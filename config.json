@@ -1,16 +1,17 @@
 {
   "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
-  "active_subject": "LIVESTOCK_FARMING",
+  "active_subject": "CHEMISTRY",
   "hotkey": "ctrl+shift+z",
   "dismiss_hotkey": "ctrl+shift+x",
   "auto_hide_secs": 10,
   "theory_page_secs": 6,
   "n_threads": 4,
   "n_ctx": 2048,
+  "n_gpu_layers": -1,
   "temperature": 0.0,
   "max_tokens": 220,
   "rag_max_chars": 3500,
   "answer_mode": "direct",
-  "auto_copy_clipboard": false,
+  "auto_copy_clipboard": true,
   "custom_system_prompt": ""
 }

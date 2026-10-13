@@ -32,6 +32,7 @@ from config import (
     is_model_installed,
     get_model_by_id_or_filename,
     format_bytes,
+    get_gpu_status,
 )
 from model_downloader import ModelDownloader
 
@@ -64,6 +65,9 @@ class SettingsApp(tk.Tk):
         self.active_downloader = None
         self.active_nav_btn = None
         self.active_tab_frame = None
+        self.current_tab_id = "models"
+        self.tab_canvases = {}
+        self._toast_timer = None
 
         # Build UI layout
         self._setup_styles()
@@ -80,8 +84,54 @@ class SettingsApp(tk.Tk):
         # Configure generic TTK styles for dark theme
         self.style.configure(".", background=BG_DARK, foreground=TEXT_MAIN, font=("Segoe UI", 10))
         self.style.configure("TProgressbar", thickness=10, troughcolor=SIDEBAR_BG, background=ACCENT_BLUE)
-        self.style.configure("Vertical.TScrollbar", background=SIDEBAR_BG, troughcolor=BG_DARK, borderwidth=0)
-        self.style.configure("TCombobox", fieldbackground=INPUT_BG, background=SIDEBAR_BG, foreground=TEXT_MAIN)
+        self.style.configure("Vertical.TScrollbar", background=SIDEBAR_BG, troughcolor=BG_DARK, borderwidth=0, arrowcolor=TEXT_MUTED)
+        
+        # Modern Dark Combobox
+        self.style.configure(
+            "TCombobox",
+            fieldbackground=INPUT_BG,
+            background=SIDEBAR_BG,
+            foreground=TEXT_MAIN,
+            bordercolor=CARD_BORDER,
+            arrowcolor=TEXT_MAIN,
+            padding=4
+        )
+        self.style.map(
+            "TCombobox",
+            fieldbackground=[("readonly", INPUT_BG), ("!disabled", INPUT_BG)],
+            foreground=[("readonly", TEXT_MAIN), ("!disabled", TEXT_MAIN)],
+            selectbackground=[("readonly", ACCENT_BLUE)],
+            selectforeground=[("readonly", TEXT_MAIN)]
+        )
+
+        # Modern Dark Spinbox
+        self.style.configure(
+            "TSpinbox",
+            fieldbackground=INPUT_BG,
+            background=SIDEBAR_BG,
+            foreground=TEXT_MAIN,
+            bordercolor=CARD_BORDER,
+            arrowcolor=TEXT_MAIN,
+            padding=3
+        )
+        self.style.map(
+            "TSpinbox",
+            fieldbackground=[("readonly", INPUT_BG), ("!disabled", INPUT_BG)],
+            foreground=[("!disabled", TEXT_MAIN)]
+        )
+
+        # Entry
+        self.style.configure("TEntry", fieldbackground=INPUT_BG, foreground=TEXT_MAIN, bordercolor=CARD_BORDER)
+
+        # Configure dropdown popup listbox dark styling
+        self.option_add("*TCombobox*Listbox.background", INPUT_BG)
+        self.option_add("*TCombobox*Listbox.foreground", TEXT_MAIN)
+        self.option_add("*TCombobox*Listbox.selectBackground", ACCENT_BLUE)
+        self.option_add("*TCombobox*Listbox.selectForeground", TEXT_MAIN)
+
+    def _add_btn_hover(self, btn: tk.Button, normal_bg: str, hover_bg: str):
+        btn.bind("<Enter>", lambda e: btn.configure(bg=hover_bg))
+        btn.bind("<Leave>", lambda e: btn.configure(bg=normal_bg))
 
     def _build_sidebar(self):
         self.sidebar = tk.Frame(self, bg=SIDEBAR_BG, width=240)
@@ -129,6 +179,17 @@ class SettingsApp(tk.Tk):
             btn.pack(fill=tk.X, pady=2)
             self.nav_buttons[tab_id] = btn
 
+            def _on_nav_enter(e, b=btn, tid=tab_id):
+                if self.current_tab_id != tid:
+                    b.configure(bg="#283548", fg=TEXT_MAIN)
+
+            def _on_nav_leave(e, b=btn, tid=tab_id):
+                if self.current_tab_id != tid:
+                    b.configure(bg=SIDEBAR_BG, fg=TEXT_MUTED)
+
+            btn.bind("<Enter>", _on_nav_enter)
+            btn.bind("<Leave>", _on_nav_leave)
+
         # Bottom Section (Active Model Banner & Quick Actions)
         bottom_frame = tk.Frame(self.sidebar, bg=SIDEBAR_BG, padx=12, pady=16)
         bottom_frame.pack(side=tk.BOTTOM, fill=tk.X)
@@ -154,6 +215,7 @@ class SettingsApp(tk.Tk):
             command=self._launch_assistant
         )
         run_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(run_btn, ACCENT_BLUE, ACCENT_HOVER)
 
         log_btn = tk.Button(
             bottom_frame, text="📄  View Assistant Logs", font=("Segoe UI", 9),
@@ -162,6 +224,7 @@ class SettingsApp(tk.Tk):
             command=self._open_log_file
         )
         log_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(log_btn, BTN_SECONDARY, CARD_BORDER)
 
         folder_btn = tk.Button(
             bottom_frame, text="📂  Open Models Folder", font=("Segoe UI", 9),
@@ -170,6 +233,7 @@ class SettingsApp(tk.Tk):
             command=self._open_models_folder
         )
         folder_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(folder_btn, BTN_SECONDARY, CARD_BORDER)
 
     def _build_content_area(self):
         self.content_area = tk.Frame(self, bg=BG_DARK, padx=24, pady=20)
@@ -178,7 +242,7 @@ class SettingsApp(tk.Tk):
         # Top Toast Notification Bar
         self.toast_bar = tk.Label(
             self.content_area, text="", font=("Segoe UI", 9, "bold"),
-            bg=SUCCESS_GREEN, fg="white", pady=6
+            bg=SUCCESS_GREEN, fg="white", pady=7
         )
 
         # Container for Tab Views
@@ -193,12 +257,42 @@ class SettingsApp(tk.Tk):
             "prompts": self._create_prompts_tab(),
         }
 
+    def _create_scrollable_tab(self, tab_id: str) -> tuple[tk.Frame, tk.Frame]:
+        """Creates a smooth scrollable container frame for a tab."""
+        outer = tk.Frame(self.tab_container, bg=BG_DARK)
+
+        canvas = tk.Canvas(outer, bg=BG_DARK, highlightthickness=0, bd=0)
+        scrollbar = ttk.Scrollbar(outer, orient="vertical", command=canvas.yview)
+        content = tk.Frame(canvas, bg=BG_DARK)
+
+        content.bind(
+            "<Configure>",
+            lambda e: canvas.configure(scrollregion=canvas.bbox("all"))
+        )
+        canvas_window = canvas.create_window((0, 0), window=content, anchor="nw")
+        canvas.configure(yscrollcommand=scrollbar.set)
+
+        canvas.bind(
+            "<Configure>",
+            lambda e: canvas.itemconfig(canvas_window, width=e.width)
+        )
+
+        canvas.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
+
+        self.tab_canvases[tab_id] = canvas
+        return outer, content
+
     def _show_toast(self, message: str, is_error: bool = False, duration_ms: int = 3000):
+        if self._toast_timer:
+            self.after_cancel(self._toast_timer)
+        prefix = "⚠️ " if is_error else "✓ "
         self.toast_bar.configure(
-            text=message, bg=DANGER_RED if is_error else SUCCESS_GREEN
+            text=f" {prefix} {message} ",
+            bg=DANGER_RED if is_error else SUCCESS_GREEN
         )
         self.toast_bar.pack(fill=tk.X, pady=(0, 10), before=self.tab_container)
-        self.after(duration_ms, self.toast_bar.pack_forget)
+        self._toast_timer = self.after(duration_ms, self.toast_bar.pack_forget)
 
     def _update_sidebar_active_model(self):
         active = self.config_data.get("active_model", DEFAULT_CONFIG["active_model"])
@@ -208,6 +302,7 @@ class SettingsApp(tk.Tk):
         self.sidebar_model_lbl.configure(text=f"{status}\n{active}", fg=color)
 
     def _show_tab(self, tab_id: str):
+        self.current_tab_id = tab_id
         # Update Nav Button Highlighting
         for tid, btn in self.nav_buttons.items():
             if tid == tab_id:
@@ -290,6 +385,7 @@ class SettingsApp(tk.Tk):
             command=self._import_custom_model
         )
         import_btn.pack(side=tk.RIGHT)
+        self._add_btn_hover(import_btn, BTN_SECONDARY, CARD_BORDER)
 
         # Download Progress Card (Hidden until download starts)
         self.dl_card = tk.Frame(frame, bg=CARD_BG, highlightbackground=ACCENT_BLUE, highlightthickness=1, padx=16, pady=12)
@@ -338,11 +434,17 @@ class SettingsApp(tk.Tk):
         self.canvas.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
         self.scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
 
+        self.tab_canvases["models"] = self.canvas
+
         return frame
 
     def _on_mousewheel(self, event):
-        if self.active_tab_frame == self.tabs["models"]:
-            self.canvas.yview_scroll(int(-1 * (event.delta / 120)), "units")
+        if isinstance(event.widget, tk.Text) or str(event.widget).endswith("text"):
+            return
+        active_id = getattr(self, "current_tab_id", "models")
+        canvas = self.tab_canvases.get(active_id)
+        if canvas:
+            canvas.yview_scroll(int(-1 * (event.delta / 120)), "units")
 
     def _refresh_banner(self):
         active_filename = self.config_data.get("active_model", DEFAULT_CONFIG["active_model"])
@@ -455,6 +557,7 @@ class SettingsApp(tk.Tk):
                 command=lambda fn=m["filename"]: self._activate_model(fn)
             )
             set_btn.pack(side=tk.RIGHT, padx=(4, 0))
+            self._add_btn_hover(set_btn, ACCENT_BLUE, ACCENT_HOVER)
 
             del_btn = tk.Button(
                 btn_box, text="🗑 Delete", font=("Segoe UI", 8),
@@ -463,6 +566,7 @@ class SettingsApp(tk.Tk):
                 command=lambda fn=m["filename"]: self._delete_model(fn)
             )
             del_btn.pack(side=tk.RIGHT)
+            self._add_btn_hover(del_btn, CARD_BORDER, DANGER_RED)
         else:
             dl_btn = tk.Button(
                 btn_box, text=f"⬇ Download ({m.get('size_str','')})", font=("Segoe UI", 9, "bold"),
@@ -471,6 +575,7 @@ class SettingsApp(tk.Tk):
                 command=lambda mod=m: self._start_model_download(mod)
             )
             dl_btn.pack(side=tk.RIGHT)
+            self._add_btn_hover(dl_btn, BTN_SECONDARY, ACCENT_BLUE)
 
         # Description row
         desc_lbl = tk.Label(
@@ -582,10 +687,10 @@ class SettingsApp(tk.Tk):
     # TAB 2: INFERENCE & SPEED SETTINGS
     # ---------------------------------------------------------------------------
     def _create_inference_tab(self) -> tk.Frame:
-        frame = tk.Frame(self.tab_container, bg=BG_DARK)
+        outer, frame = self._create_scrollable_tab("inference")
 
         header = tk.Frame(frame, bg=BG_DARK)
-        header.pack(fill=tk.X, pady=(0, 16))
+        header.pack(fill=tk.X, pady=(0, 14))
 
         title = tk.Label(header, text="Inference & Performance Settings", font=("Segoe UI", 16, "bold"), bg=BG_DARK, fg=TEXT_MAIN)
         title.pack(anchor="w")
@@ -593,9 +698,43 @@ class SettingsApp(tk.Tk):
         desc = tk.Label(header, text="Tune how the local llama.cpp engine utilizes your CPU, context length, and generation rules.", font=("Segoe UI", 9), bg=BG_DARK, fg=TEXT_MUTED)
         desc.pack(anchor="w", pady=(2, 0))
 
+        # GPU Hardware & Status Banner Card
+        gpu_card = tk.Frame(frame, bg=CARD_BG, padx=16, pady=12, highlightbackground=CARD_BORDER, highlightthickness=1)
+        gpu_card.pack(fill=tk.X, pady=(0, 10))
+
+        gpu_status = get_gpu_status()
+        gpu_title_row = tk.Frame(gpu_card, bg=CARD_BG)
+        gpu_title_row.pack(fill=tk.X)
+
+        tk.Label(gpu_title_row, text="🎮  HARDWARE & ACCELERATION", font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MUTED).pack(side=tk.LEFT)
+        if gpu_status.get("supports_offload") and gpu_status.get("has_gpu"):
+            pill = tk.Label(gpu_title_row, text="● GPU ACCELERATION ACTIVE", font=("Segoe UI", 8, "bold"), bg=SUCCESS_GREEN, fg="white", padx=8, pady=2)
+            pill.pack(side=tk.RIGHT)
+        else:
+            pill = tk.Label(gpu_title_row, text="● CPU MODE (NO GPU OFFLOAD)", font=("Segoe UI", 8, "bold"), bg=BTN_SECONDARY, fg=TEXT_MUTED, padx=8, pady=2)
+            pill.pack(side=tk.RIGHT)
+
+        gpu_info_text = gpu_status.get("details", "") or gpu_status.get("gpu_name", "Standard CPU")
+        if gpu_status.get("supports_offload") and gpu_status.get("has_gpu"):
+            status_desc = f"Detected: {gpu_info_text}. Model neural network layers are automatically offloaded to your dedicated GPU for rapid ~1-3s answering."
+        else:
+            status_desc = f"Detected: {gpu_info_text}. The model runs on system RAM and CPU threads. If an NVIDIA GPU is present, run install_dependencies.bat to activate CUDA."
+
+        gpu_desc_lbl = tk.Label(gpu_card, text=status_desc, font=("Segoe UI", 9), bg=CARD_BG, fg=TEXT_MAIN, wraplength=680, justify="left")
+        gpu_desc_lbl.pack(anchor="w", pady=(6, 0))
+        gpu_card.bind("<Configure>", lambda e, d=gpu_desc_lbl: d.configure(wraplength=max(300, e.width - 32)))
+
         # Main Settings Card
-        card = tk.Frame(frame, bg=CARD_BG, padx=20, pady=20, highlightbackground=CARD_BORDER, highlightthickness=1)
-        card.pack(fill=tk.X, pady=8)
+        card = tk.Frame(frame, bg=CARD_BG, padx=18, pady=14, highlightbackground=CARD_BORDER, highlightthickness=1)
+        card.pack(fill=tk.X, pady=6)
+
+        # 0. GPU Offload Layers (n_gpu_layers)
+        self.gpu_layers_var = tk.IntVar(value=self.config_data.get("n_gpu_layers", -1))
+        self._create_setting_row(
+            card, "GPU Offload Layers (n_gpu_layers)",
+            "-1 = Auto / Offload all model layers to dedicated GPU (Fastest). 0 = Force CPU only. Positive integer = Offload specific layer count.",
+            lambda p: ttk.Spinbox(p, from_=-1, to=100, textvariable=self.gpu_layers_var, width=9, justify="center")
+        )
 
         # 1. CPU Threads
         cpu_count = os.cpu_count() or 4
@@ -603,43 +742,40 @@ class SettingsApp(tk.Tk):
         self._create_setting_row(
             card, "CPU Threads for Inference",
             f"Number of CPU cores dedicated to answering questions. Recommended: 4 to {max(4, cpu_count - 1)}.",
-            tk.Spinbox(card, from_=1, to=max(16, cpu_count * 2), textvariable=self.threads_var, width=10, bg=INPUT_BG, fg=TEXT_MAIN, bd=1)
+            lambda p: ttk.Spinbox(p, from_=1, to=max(16, cpu_count * 2), textvariable=self.threads_var, width=9, justify="center")
         )
 
         # 2. Context Window (n_ctx)
         self.ctx_var = tk.IntVar(value=self.config_data.get("n_ctx", 2048))
-        ctx_cb = ttk.Combobox(card, textvariable=self.ctx_var, values=[1024, 2048, 4096, 8192], state="readonly", width=10)
         self._create_setting_row(
             card, "Context Window Size (n_ctx)",
             "Maximum tokens for question + study notes. 2048 is optimal for CPU speed; 4096 holds longer notes.",
-            ctx_cb
+            lambda p: ttk.Combobox(p, textvariable=self.ctx_var, values=[1024, 2048, 4096, 8192], state="readonly", width=9, justify="center")
         )
 
         # 3. Temperature
         self.temp_var = tk.DoubleVar(value=self.config_data.get("temperature", 0.0))
-        temp_spin = tk.Spinbox(card, from_=0.0, to=1.0, increment=0.05, format="%.2f", textvariable=self.temp_var, width=10, bg=INPUT_BG, fg=TEXT_MAIN, bd=1)
         self._create_setting_row(
             card, "Sampling Temperature",
             "0.0 = completely deterministic & exact (best for exams & multiple choice). Higher = more creative.",
-            temp_spin
+            lambda p: ttk.Spinbox(p, from_=0.0, to=1.0, increment=0.05, format="%.2f", textvariable=self.temp_var, width=9, justify="center")
         )
 
         # 4. Max Answer Tokens
-        self.tokens_var = tk.IntVar(value=self.config_data.get("max_tokens", 180))
-        tokens_spin = tk.Spinbox(card, from_=20, to=512, increment=10, textvariable=self.tokens_var, width=10, bg=INPUT_BG, fg=TEXT_MAIN, bd=1)
+        self.tokens_var = tk.IntVar(value=self.config_data.get("max_tokens", 220))
         self._create_setting_row(
             card, "Max Output Tokens",
             "Limit tokens generated for answer. 50-60 for single-line options; 150-250 for multi-line theory explanations.",
-            tokens_spin
+            lambda p: ttk.Spinbox(p, from_=20, to=512, increment=10, textvariable=self.tokens_var, width=9, justify="center")
         )
 
         # 5. RAG Notes Size (Chars)
         self.rag_var = tk.IntVar(value=self.config_data.get("rag_max_chars", 3500))
-        rag_spin = tk.Spinbox(card, from_=1000, to=10000, increment=500, textvariable=self.rag_var, width=10, bg=INPUT_BG, fg=TEXT_MAIN, bd=1)
         self._create_setting_row(
             card, "RAG Context Match Limit (Characters)",
             "Maximum characters of subject notes injected into prompt matching question keywords. Default: 3500.",
-            rag_spin
+            lambda p: ttk.Spinbox(p, from_=1000, to=10000, increment=500, textvariable=self.rag_var, width=9, justify="center"),
+            is_last=True
         )
 
         # Save Button
@@ -649,28 +785,42 @@ class SettingsApp(tk.Tk):
             activeforeground="white", bd=0, padx=20, pady=10, cursor="hand2",
             command=self._save_inference_settings
         )
-        save_btn.pack(anchor="w", pady=16)
+        save_btn.pack(anchor="w", pady=(14, 24))
+        self._add_btn_hover(save_btn, ACCENT_BLUE, ACCENT_HOVER)
 
-        return frame
+        return outer
 
-    def _create_setting_row(self, parent: tk.Widget, label_text: str, desc_text: str, input_widget: tk.Widget):
+    def _create_setting_row(self, parent: tk.Widget, label_text: str, desc_text: str, widget_creator, is_last: bool = False) -> tk.Widget:
         row = tk.Frame(parent, bg=CARD_BG)
-        row.pack(fill=tk.X, pady=10)
+        row.pack(fill=tk.X, pady=6)
 
         left = tk.Frame(row, bg=CARD_BG)
-        left.pack(side=tk.LEFT, fill=tk.X, expand=True)
+        left.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
 
         lbl = tk.Label(left, text=label_text, font=("Segoe UI", 10, "bold"), bg=CARD_BG, fg=TEXT_MAIN, anchor="w")
-        lbl.pack(anchor="w")
+        lbl.pack(anchor="w", fill=tk.X)
 
-        desc = tk.Label(left, text=desc_text, font=("Segoe UI", 8), bg=CARD_BG, fg=TEXT_MUTED, anchor="w")
-        desc.pack(anchor="w", pady=(2, 0))
+        desc = tk.Label(left, text=desc_text, font=("Segoe UI", 8), bg=CARD_BG, fg=TEXT_MUTED, anchor="w", justify="left", wraplength=480)
+        desc.pack(anchor="w", fill=tk.X, pady=(2, 0))
 
-        input_widget.pack(side=tk.RIGHT, padx=10)
+        left.bind("<Configure>", lambda e, d=desc: d.configure(wraplength=max(260, e.width - 20)))
+
+        right = tk.Frame(row, bg=CARD_BG)
+        right.pack(side=tk.RIGHT, padx=(16, 0))
+
+        widget = widget_creator(right)
+        widget.pack(side=tk.RIGHT)
+
+        if not is_last:
+            sep = tk.Frame(parent, bg=CARD_BORDER, height=1)
+            sep.pack(fill=tk.X, pady=(6, 6))
+
+        return widget
 
     def _save_inference_settings(self):
         try:
             updates = {
+                "n_gpu_layers": int(self.gpu_layers_var.get()),
                 "n_threads": int(self.threads_var.get()),
                 "n_ctx": int(self.ctx_var.get()),
                 "temperature": float(self.temp_var.get()),
@@ -687,10 +837,10 @@ class SettingsApp(tk.Tk):
     # TAB 3: HOTKEYS & DISPLAY SETTINGS
     # ---------------------------------------------------------------------------
     def _create_hotkeys_tab(self) -> tk.Frame:
-        frame = tk.Frame(self.tab_container, bg=BG_DARK)
+        outer, frame = self._create_scrollable_tab("hotkeys")
 
         header = tk.Frame(frame, bg=BG_DARK)
-        header.pack(fill=tk.X, pady=(0, 16))
+        header.pack(fill=tk.X, pady=(0, 14))
 
         title = tk.Label(header, text="Hotkeys & Overlay Display", font=("Segoe UI", 16, "bold"), bg=BG_DARK, fg=TEXT_MAIN)
         title.pack(anchor="w")
@@ -698,67 +848,61 @@ class SettingsApp(tk.Tk):
         desc = tk.Label(header, text="Customize the keyboard shortcuts and auto-hide timing for the screen assistant overlay.", font=("Segoe UI", 9), bg=BG_DARK, fg=TEXT_MUTED)
         desc.pack(anchor="w", pady=(2, 0))
 
-        card = tk.Frame(frame, bg=CARD_BG, padx=20, pady=20, highlightbackground=CARD_BORDER, highlightthickness=1)
-        card.pack(fill=tk.X, pady=8)
+        card = tk.Frame(frame, bg=CARD_BG, padx=18, pady=14, highlightbackground=CARD_BORDER, highlightthickness=1)
+        card.pack(fill=tk.X, pady=6)
 
         # 1. Trigger Hotkey
         self.hotkey_var = tk.StringVar(value=self.config_data.get("hotkey", "ctrl+shift+z"))
-        hk_entry = tk.Entry(card, textvariable=self.hotkey_var, font=("Segoe UI", 10), width=16, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN)
         self._create_setting_row(
             card, "Capture & Answer Trigger Hotkey",
             "Press this global key combination to take a screen capture, match notes, and display the answer.",
-            hk_entry
+            lambda p: tk.Entry(p, textvariable=self.hotkey_var, font=("Segoe UI", 9, "bold"), width=15, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, justify="center")
         )
 
-        # 2. Dismiss Hotkey
+        # 2. Dismiss & Replay Hotkey
         self.dismiss_var = tk.StringVar(value=self.config_data.get("dismiss_hotkey", "ctrl+shift+x"))
-        dis_entry = tk.Entry(card, textvariable=self.dismiss_var, font=("Segoe UI", 10), width=16, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN)
         self._create_setting_row(
-            card, "Dismiss / Hide Answer Hotkey",
-            "Instantly hides the answer overlay text immediately.",
-            dis_entry
+            card, "Dismiss / Replay Answer Hotkey",
+            "Instantly hides visible answer, or replays the last shown answer once it disappears.",
+            lambda p: tk.Entry(p, textvariable=self.dismiss_var, font=("Segoe UI", 9, "bold"), width=15, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, justify="center")
         )
 
         # 3. Auto-Hide Duration
         self.hide_var = tk.IntVar(value=self.config_data.get("auto_hide_secs", 10))
-        hide_cb = ttk.Combobox(card, textvariable=self.hide_var, values=[3, 5, 8, 10, 15, 20, 30, 60], state="readonly", width=12)
         self._create_setting_row(
             card, "Auto-Hide Answer Duration (Seconds)",
             "How many seconds the answer remains visible on screen before hiding itself automatically.",
-            hide_cb
+            lambda p: ttk.Combobox(p, textvariable=self.hide_var, values=[3, 5, 8, 10, 15, 20, 30, 60], state="readonly", width=13, justify="center")
         )
 
         # 4. Answer Mode
         self.mode_var = tk.StringVar(value=self.config_data.get("answer_mode", "direct"))
-        mode_cb = ttk.Combobox(card, textvariable=self.mode_var, values=["direct", "short_explanation"], state="readonly", width=16)
         self._create_setting_row(
             card, "Answer Display Mode",
             "'direct' = exact option or short phrase. 'short_explanation' = includes a 1-sentence note reasoning.",
-            mode_cb
+            lambda p: ttk.Combobox(p, textvariable=self.mode_var, values=["direct", "short_explanation"], state="readonly", width=13, justify="center")
         )
 
         # 5. Theory 2-Line Page Duration
         self.theory_page_var = tk.IntVar(value=self.config_data.get("theory_page_secs", 6))
-        page_cb = ttk.Combobox(card, textvariable=self.theory_page_var, values=[3, 4, 5, 6, 8, 10, 12, 15], state="readonly", width=12)
         self._create_setting_row(
             card, "Theory 2-Line Page Duration (Seconds)",
             "How many seconds each 2-line page of a theory answer stays visible before automatically advancing to the next 2 lines (Default: 6s).",
-            page_cb
+            lambda p: ttk.Combobox(p, textvariable=self.theory_page_var, values=[3, 4, 5, 6, 8, 10, 12, 15], state="readonly", width=13, justify="center")
         )
 
         # 6. Auto-Copy Answer to Clipboard (Default: OFF)
         self.clipboard_var = tk.BooleanVar(value=bool(self.config_data.get("auto_copy_clipboard", False)))
-        clip_check = tk.Checkbutton(
-            card, text="Enable auto-copy to clipboard",
-            variable=self.clipboard_var,
-            font=("Segoe UI", 9, "bold"),
-            bg=CARD_BG, fg=TEXT_MAIN, selectcolor=INPUT_BG,
-            activebackground=CARD_BG, activeforeground=TEXT_MAIN
-        )
         self._create_setting_row(
             card, "Auto-Copy Answer to Clipboard",
             "Automatically copy the AI's generated answer to your Windows clipboard so you can paste (Ctrl+V) it directly into test fields. Default: OFF.",
-            clip_check
+            lambda p: tk.Checkbutton(
+                p, text="Enabled", variable=self.clipboard_var,
+                font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MAIN,
+                selectcolor=INPUT_BG, activebackground=CARD_BG, activeforeground=TEXT_MAIN,
+                cursor="hand2"
+            ),
+            is_last=True
         )
 
         save_btn = tk.Button(
@@ -767,9 +911,10 @@ class SettingsApp(tk.Tk):
             activeforeground="white", bd=0, padx=20, pady=10, cursor="hand2",
             command=self._save_hotkeys_settings
         )
-        save_btn.pack(anchor="w", pady=16)
+        save_btn.pack(anchor="w", pady=(14, 24))
+        self._add_btn_hover(save_btn, ACCENT_BLUE, ACCENT_HOVER)
 
-        return frame
+        return outer
 
     def _save_hotkeys_settings(self):
         updates = {
@@ -811,6 +956,7 @@ class SettingsApp(tk.Tk):
             command=lambda: self._set_prompt_text(DEFAULT_SYSTEM_PROMPT)
         )
         p1.pack(side=tk.LEFT, padx=3)
+        self._add_btn_hover(p1, BTN_SECONDARY, CARD_BORDER)
 
         p2 = tk.Button(
             preset_bar, text="Answer + Explanation Preset", font=("Segoe UI", 8),
@@ -818,6 +964,7 @@ class SettingsApp(tk.Tk):
             command=lambda: self._set_prompt_text(EXPLANATION_SYSTEM_PROMPT)
         )
         p2.pack(side=tk.LEFT, padx=3)
+        self._add_btn_hover(p2, BTN_SECONDARY, CARD_BORDER)
 
         p3 = tk.Button(
             preset_bar, text="↺ Reset to Factory Default", font=("Segoe UI", 8),
@@ -825,13 +972,21 @@ class SettingsApp(tk.Tk):
             command=lambda: self._set_prompt_text(DEFAULT_SYSTEM_PROMPT)
         )
         p3.pack(side=tk.RIGHT)
+        self._add_btn_hover(p3, BTN_SECONDARY, CARD_BORDER)
 
-        # Multiline Text Box
+        # Editor container with styled border & scrollbar
+        text_container = tk.Frame(frame, bg=CARD_BORDER, bd=1)
+        text_container.pack(fill=tk.BOTH, expand=True, pady=(0, 12))
+
         self.prompt_text = tk.Text(
-            frame, font=("Consolas", 10), bg=INPUT_BG, fg=TEXT_MAIN,
-            insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, height=14, padx=12, pady=10
+            text_container, font=("Consolas", 10), bg=INPUT_BG, fg=TEXT_MAIN,
+            insertbackground=TEXT_MAIN, bd=0, padx=12, pady=10, wrap=tk.WORD
         )
-        self.prompt_text.pack(fill=tk.BOTH, expand=True, pady=(0, 12))
+        text_scroll = ttk.Scrollbar(text_container, orient="vertical", command=self.prompt_text.yview)
+        self.prompt_text.configure(yscrollcommand=text_scroll.set)
+
+        self.prompt_text.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        text_scroll.pack(side=tk.RIGHT, fill=tk.Y)
 
         # Initial content
         curr_prompt = self.config_data.get("custom_system_prompt", "").strip() or DEFAULT_SYSTEM_PROMPT
@@ -843,7 +998,8 @@ class SettingsApp(tk.Tk):
             activeforeground="white", bd=0, padx=20, pady=10, cursor="hand2",
             command=self._save_prompt
         )
-        save_btn.pack(anchor="w")
+        save_btn.pack(anchor="w", pady=(0, 4))
+        self._add_btn_hover(save_btn, ACCENT_BLUE, ACCENT_HOVER)
 
         return frame
 

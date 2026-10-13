@@ -16,7 +16,7 @@ try:
     import keyboard, mss
     from PIL import Image
     import winocr
-except ImportError:
+except (ImportError, Exception):
     venv_py = Path(__file__).resolve().parent.parent / ".venv" / "Scripts" / "python.exe"
     if venv_py.exists() and sys.executable.lower() != str(venv_py).lower():
         import subprocess
@@ -34,9 +34,9 @@ import threading, time, re, tkinter as tk, ctypes, traceback, textwrap
 from datetime import datetime
 
 try:
-    from config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT
+    from config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status
 except ImportError:
-    from utility.config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT
+    from utility.config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status
 
 CFG            = load_config()
 HOTKEY         = CFG.get("hotkey", "ctrl+shift+z")
@@ -45,6 +45,7 @@ MODEL_PATH     = get_active_model_path()
 AUTO_HIDE_SECS = CFG.get("auto_hide_secs", 10)
 N_THREADS      = CFG.get("n_threads", 4)
 N_CTX          = CFG.get("n_ctx", 2048)
+N_GPU_LAYERS   = CFG.get("n_gpu_layers", -1)
 
 LOG_FILE = Path(__file__).resolve().parent / "helper.log"
 _mutex_handle = None
@@ -489,6 +490,9 @@ class Overlay:
         self._page_secs  = CFG.get("theory_page_secs", 6)
         self._pulse_stop = threading.Event()
         self._dx = self._dy = 0          # drag state
+        self._last_answer = ""
+        self._last_page_secs = self._page_secs
+        self._is_showing_answer = False
 
         # Initial position: bottom-left, above taskbar
         sh = self.root.winfo_screenheight()
@@ -525,13 +529,13 @@ class Overlay:
         # Secret hotkeys
         keyboard.add_hotkey(HOTKEY,
             lambda: threading.Thread(target=self.go, daemon=True).start())
-        keyboard.add_hotkey(DISMISS_HOTKEY, self.dismiss)
+        keyboard.add_hotkey(DISMISS_HOTKEY, self.dismiss_or_replay)
 
         # Start background colour sampler
         threading.Thread(target=self._adaptive_loop, daemon=True).start()
 
     def _init_model(self):
-        """Preload the GGUF model in memory so inference is fast."""
+        """Preload the GGUF model in memory / GPU so inference is fast."""
         patch_llama_suppress()
 
         if not MODEL_PATH.exists():
@@ -540,19 +544,52 @@ class Overlay:
             log(f"[ERROR] Active model file missing at: {MODEL_PATH}")
             return
 
-        log(f"Preloading model: {MODEL_PATH.name} (threads={N_THREADS}, ctx={N_CTX})...")
+        cfg = load_config()
+        gpu_layers = cfg.get("n_gpu_layers", -1)
+        n_ctx = cfg.get("n_ctx", N_CTX)
+        n_threads = cfg.get("n_threads", N_THREADS)
+
+        # Detect GPU support
+        gpu_status = get_gpu_status()
+        if gpu_status.get("supports_offload") and gpu_layers != 0:
+            log(f"GPU acceleration ENABLED: {gpu_status.get('details', 'GPU detected')} (n_gpu_layers={gpu_layers})")
+        else:
+            log(f"Running on CPU (n_gpu_layers=0, threads={n_threads}).")
+            gpu_layers = 0
+
+        log(f"Preloading model: {MODEL_PATH.name} (gpu_layers={gpu_layers}, threads={n_threads}, ctx={n_ctx})...")
         try:
             self.llm = Llama(
                 model_path=str(MODEL_PATH),
-                n_ctx=N_CTX,
-                n_threads=N_THREADS,
+                n_ctx=n_ctx,
+                n_threads=n_threads,
+                n_gpu_layers=gpu_layers,
                 verbose=False
             )
             self._llm_loading = False
-            log("[OK] Model preloaded and ready.")
+            log(f"[OK] Model preloaded and ready (GPU offload: {gpu_layers != 0}).")
+            return
         except Exception as e:
             err_str = str(e)
-            log(f"[ERROR] Model load failed: {type(e).__name__}: {err_str}\n{traceback.format_exc()}")
+            log(f"[WARN] Initial model load with gpu_layers={gpu_layers} failed: {err_str}")
+
+            # If GPU load failed, automatically attempt CPU fallback
+            if gpu_layers != 0:
+                try:
+                    log("Attempting graceful fallback to CPU mode (n_gpu_layers=0)...")
+                    self.llm = Llama(
+                        model_path=str(MODEL_PATH),
+                        n_ctx=n_ctx,
+                        n_threads=n_threads,
+                        n_gpu_layers=0,
+                        verbose=False
+                    )
+                    self._llm_loading = False
+                    log("[OK] Model successfully preloaded in CPU fallback mode.")
+                    return
+                except Exception as cpu_e:
+                    err_str = str(cpu_e)
+                    log(f"[ERROR] CPU fallback also failed: {cpu_e}")
 
             # If suppress_stdout_stderr failed with bad file descriptor, retry with verbose=True
             if "bad file descriptor" in err_str.lower() or getattr(e, "errno", None) == 9:
@@ -560,12 +597,13 @@ class Overlay:
                     log("Retrying with verbose=True fallback...")
                     self.llm = Llama(
                         model_path=str(MODEL_PATH),
-                        n_ctx=N_CTX,
-                        n_threads=N_THREADS,
+                        n_ctx=n_ctx,
+                        n_threads=n_threads,
+                        n_gpu_layers=gpu_layers if gpu_layers == 0 else 0,
                         verbose=True
                     )
                     self._llm_loading = False
-                    log("[OK] Model preloaded successfully on fallback.")
+                    log("[OK] Model preloaded successfully on verbose fallback.")
                     return
                 except Exception as retry_e:
                     err_str = str(retry_e)
@@ -573,7 +611,7 @@ class Overlay:
 
             win_err = getattr(e, "winerror", None)
             if win_err in (1455, 8) or "paging file" in err_str.lower() or "not enough memory" in err_str.lower():
-                self._llm_error = "err: Out of RAM (select 1.5B/3B in Settings)"
+                self._llm_error = "err: Out of RAM/VRAM"
             elif win_err == 32 or "used by another process" in err_str.lower():
                 self._llm_error = "err: Model locked by another process"
             elif "not exist" in err_str.lower():
@@ -647,6 +685,7 @@ class Overlay:
     def _set(self, text):
         """Thread-safe single-line status label update."""
         self._cancel_paging()
+        self._is_showing_answer = False
         def _do():
             self.label_var.set(text)
             self.label.update_idletasks()
@@ -669,10 +708,32 @@ class Overlay:
         """Revert to the idle state immediately and cancel any paged answers."""
         self._cancel_hide()
         self._cancel_paging()
+        self._is_showing_answer = False
         def _revert():
             self.label_var.set(":")
             self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
         self.root.after(0, _revert)
+
+    def dismiss_or_replay(self):
+        """
+        Smart toggle hotkey:
+        - If an answer is currently visible on screen, dismiss/hide it immediately.
+        - If idle/expired, replay the last answer without querying the model or re-running OCR.
+        - Pressing twice while showing dismisses and then restarts replay from page 1.
+        """
+        if self._is_showing_answer and self.label_var.get() != ":":
+            log("[INFO] Dismissing visible answer...")
+            self.dismiss()
+        elif self._last_answer:
+            cfg = load_config()
+            page_secs = cfg.get("theory_page_secs", self._last_page_secs or 6)
+            log(f"[OK] Replaying last answer ({len(self._last_answer)} chars, {page_secs}s/page)...")
+            if cfg.get("auto_copy_clipboard", False) and not self._last_answer.startswith("err:"):
+                clean_for_clipboard = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", self._last_answer.strip(), flags=re.IGNORECASE).strip()
+                copy_to_clipboard(clean_for_clipboard)
+            self._display_answer(self._last_answer, page_secs=page_secs)
+        else:
+            self.dismiss()
 
     def copy_to_clipboard(self, text: str) -> bool:
         """Copies text to system clipboard via robust Win32/clip helper."""
@@ -681,6 +742,7 @@ class Overlay:
     def _schedule_hide(self, immediate=False):
         """After AUTO_HIDE_SECS (or immediately) revert to idle state."""
         self._cancel_hide()
+        self._is_showing_answer = False
         def _revert():
             self.label_var.set(":")
             self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
@@ -694,18 +756,24 @@ class Overlay:
         self._cancel_hide()
         self._cancel_paging()
 
-        if not text or not text.strip():
-            self._set("(no response)")
+        if not text or not text.strip() or text.strip().startswith("err:"):
+            self._is_showing_answer = False
+            self._set(text.strip() if text else "(no response)")
             self._schedule_hide()
             return
 
+        # Store last valid answer and page duration for instant replay
+        self._last_answer = text.strip()
+        self._last_page_secs = max(2, page_secs)
+        self._is_showing_answer = True
+
         # 1. Clean answer prefix
-        text = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", text.strip(), flags=re.IGNORECASE).strip()
+        clean_text = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", text.strip(), flags=re.IGNORECASE).strip()
 
         # 2. Extract logical lines
-        raw_lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        raw_lines = [ln.strip() for ln in clean_text.splitlines() if ln.strip()]
         if not raw_lines:
-            raw_lines = [text.strip()]
+            raw_lines = [clean_text.strip()]
 
         # 3. Soft-wrap any line longer than 100 characters so it fits on screen
         lines = []
@@ -722,7 +790,7 @@ class Overlay:
             pages.append("\n".join(page_chunk))
 
         if not pages:
-            pages = [text]
+            pages = [clean_text]
 
         self._pages = pages
         self._page_idx = 0
@@ -734,6 +802,7 @@ class Overlay:
         if self._page_idx < len(self._pages):
             page_text = self._pages[self._page_idx]
             self._page_idx += 1
+            self._is_showing_answer = True
 
             def _render():
                 self.label_var.set(page_text)
@@ -766,6 +835,7 @@ class Overlay:
         else:
             # All pages completed -> revert to idle
             self._cancel_paging()
+            self._is_showing_answer = False
             def _revert():
                 self.label_var.set(":")
                 self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
@@ -776,6 +846,7 @@ class Overlay:
     def go(self):
         self._cancel_hide()
         self._cancel_paging()
+        self._is_showing_answer = False
 
         # Step 0: Check model readiness first before running OCR
         if self._llm_error:
@@ -920,7 +991,7 @@ if __name__ == "__main__":
     print("=======================================================")
     print("  MarkletNote - Screen Reader Assistant")
     print(f"  Active Exam Subject: {disp_subj}")
-    print(f"  Hotkey: {HOTKEY}  |  Dismiss: {DISMISS_HOTKEY}")
+    print(f"  Hotkey: {HOTKEY}  |  Dismiss/Replay: {DISMISS_HOTKEY}")
     print(f"  Active Model: {MODEL_PATH.name}")
     print(f"  Log File: {LOG_FILE}")
     print("=======================================================")

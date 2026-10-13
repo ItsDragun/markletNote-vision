@@ -5,7 +5,7 @@ from pathlib import Path
 # Auto-redirect to project .venv if dependencies are not in current Python
 try:
     from llama_cpp import Llama
-except ImportError:
+except (ImportError, Exception):
     venv_py = Path(__file__).resolve().parent.parent / ".venv" / "Scripts" / "python.exe"
     if venv_py.exists() and sys.executable.lower() != str(venv_py).lower():
         import subprocess
@@ -28,10 +28,10 @@ if hasattr(sys.stderr, "reconfigure"):
 # Import RAG search and config
 try:
     from helper import find_relevant_context, get_keyword_matches_section, MODEL_PATH, N_CTX, N_THREADS, patch_llama_suppress
-    from config import load_config, DEFAULT_SYSTEM_PROMPT
+    from config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status
 except ImportError:
     from utility.helper import find_relevant_context, get_keyword_matches_section, MODEL_PATH, N_CTX, N_THREADS, patch_llama_suppress
-    from utility.config import load_config, DEFAULT_SYSTEM_PROMPT
+    from utility.config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status
 
 
 def run_query(llm: Llama, question: str):
@@ -91,6 +91,15 @@ def main():
     print("=======================================================", flush=True)
     print("  MarkletNote - Interactive RAG + Model Chat Test", flush=True)
     print("=======================================================", flush=True)
+    cfg = load_config()
+    gpu_layers = cfg.get("n_gpu_layers", -1)
+    gpu_status = get_gpu_status()
+    if gpu_status.get("supports_offload") and gpu_layers != 0:
+        print(f"[*] GPU Acceleration: {gpu_status.get('details', 'GPU detected')} (n_gpu_layers={gpu_layers})", flush=True)
+    else:
+        print("[*] Running on CPU (n_gpu_layers=0)", flush=True)
+        gpu_layers = 0
+
     print(f"Loading local model: {MODEL_PATH.name}...", flush=True)
     patch_llama_suppress()
     try:
@@ -98,17 +107,28 @@ def main():
             model_path=str(MODEL_PATH),
             n_ctx=N_CTX,
             n_threads=N_THREADS,
+            n_gpu_layers=gpu_layers,
             verbose=False
         )
     except Exception as e:
-        print(f"[!] Primary load ({type(e).__name__}) failed, retrying with fallback...", flush=True)
-        llm = Llama(
-            model_path=str(MODEL_PATH),
-            n_ctx=N_CTX,
-            n_threads=N_THREADS,
-            verbose=True
-        )
-    print("[OK] Model loaded into memory successfully!\n", flush=True)
+        print(f"[!] Initial load ({type(e).__name__}) failed, retrying with fallback...", flush=True)
+        try:
+            llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=N_CTX,
+                n_threads=N_THREADS,
+                n_gpu_layers=0,
+                verbose=False
+            )
+        except Exception:
+            llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=N_CTX,
+                n_threads=N_THREADS,
+                n_gpu_layers=0,
+                verbose=True
+            )
+    print("[OK] Model loaded successfully!\n", flush=True)
 
     if len(sys.argv) > 1:
         question = " ".join(sys.argv[1:])

@@ -8,6 +8,44 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MODELS_DIR = PROJECT_ROOT / "models"
 CONFIG_FILE = PROJECT_ROOT / "config.json"
 
+# Configure Windows DLL paths for bundled and virtualenv NVIDIA CUDA runtime libraries
+def setup_cuda_env():
+    """Configures Windows DLL paths for bundled and virtualenv NVIDIA CUDA runtime libraries."""
+    if sys.platform != "win32":
+        return
+    try:
+        # 1. Search virtual environment site-packages/nvidia for CUDA DLLs
+        venv_root = Path(sys.executable).parent.parent
+        nvidia_dir = venv_root / "Lib" / "site-packages" / "nvidia"
+        if nvidia_dir.exists():
+            for sub in nvidia_dir.iterdir():
+                bin_dir = sub / "bin"
+                if bin_dir.exists():
+                    try:
+                        os.add_dll_directory(str(bin_dir))
+                    except Exception:
+                        pass
+                    bin_str = str(bin_dir)
+                    if bin_str not in os.environ.get("PATH", ""):
+                        os.environ["PATH"] = bin_str + os.pathsep + os.environ.get("PATH", "")
+        # 2. Check standard CUDA_PATH if present
+        cuda_path = os.environ.get("CUDA_PATH")
+        if cuda_path:
+            bin_path = Path(cuda_path) / "bin"
+            if bin_path.exists():
+                try:
+                    os.add_dll_directory(str(bin_path))
+                except Exception:
+                    pass
+                bin_str = str(bin_path)
+                if bin_str not in os.environ.get("PATH", ""):
+                    os.environ["PATH"] = bin_str + os.pathsep + os.environ.get("PATH", "")
+    except Exception:
+        pass
+
+# Ensure CUDA paths are registered immediately on import
+setup_cuda_env()
+
 # Default configuration settings
 DEFAULT_CONFIG = {
     "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
@@ -18,6 +56,7 @@ DEFAULT_CONFIG = {
     "theory_page_secs": 6,
     "n_threads": 4,
     "n_ctx": 2048,
+    "n_gpu_layers": -1,  # -1 = auto-offload all layers to GPU if available; 0 = CPU only
     "temperature": 0.0,
     "max_tokens": 220,
     "rag_max_chars": 3500,
@@ -742,3 +781,69 @@ def format_bytes(b: int) -> str:
     if b >= 1024:
         return f"{b / 1024:.0f} KB"
     return f"{b} B"
+
+
+def get_gpu_status() -> dict:
+    """Detects available GPU devices and checks whether llama_cpp has GPU acceleration enabled."""
+    setup_cuda_env()
+    status = {
+        "has_gpu": False,
+        "gpu_name": "No Dedicated GPU detected",
+        "supports_offload": False,
+        "vram_mb": 0,
+        "recommended_layers": 0,
+        "details": ""
+    }
+    try:
+        import llama_cpp
+        supports = getattr(llama_cpp, "llama_supports_gpu_offload", lambda: False)()
+        status["supports_offload"] = bool(supports)
+    except Exception:
+        status["supports_offload"] = False
+
+    # Check for NVIDIA GPU via nvidia-smi
+    try:
+        import subprocess
+        proc = subprocess.run(
+            ["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader,nounits"],
+            capture_output=True, text=True, timeout=2,
+            creationflags=0x08000000 if sys.platform == "win32" else 0
+        )
+        if proc.returncode == 0 and proc.stdout.strip():
+            first_line = proc.stdout.strip().splitlines()[0]
+            parts = [p.strip() for p in first_line.split(",")]
+            status["has_gpu"] = True
+            status["gpu_name"] = parts[0]
+            if len(parts) > 1 and parts[1].isdigit():
+                status["vram_mb"] = int(parts[1])
+            status["details"] = f"{status['gpu_name']} ({status['vram_mb']} MB VRAM)"
+    except Exception:
+        pass
+
+    # Windows CIM fallback if nvidia-smi not in PATH
+    if not status["has_gpu"]:
+        try:
+            import subprocess
+            proc = subprocess.run(
+                ["powershell", "-NoProfile", "-Command", "Get-CimInstance Win32_VideoController | Select-Object -ExpandProperty Name"],
+                capture_output=True, text=True, timeout=3,
+                creationflags=0x08000000 if sys.platform == "win32" else 0
+            )
+            if proc.returncode == 0:
+                for line in proc.stdout.splitlines():
+                    line = line.strip()
+                    if any(vendor in line.lower() for vendor in ("nvidia", "geforce", "rtx", "gtx", "quadro", "radeon")):
+                        status["has_gpu"] = True
+                        status["gpu_name"] = line
+                        status["details"] = line
+                        break
+        except Exception:
+            pass
+
+    if status["supports_offload"] and status["has_gpu"]:
+        status["recommended_layers"] = -1
+    else:
+        status["recommended_layers"] = 0
+
+    return status
+

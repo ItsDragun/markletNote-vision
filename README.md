@@ -69,7 +69,7 @@ If not, double-click **`utility\download_model.bat`** (or select option `[4]` in
    - `...` → RAG searching notes + querying AI
    - answer text → displayed for 10 seconds then hides
 
-5. To clear the answer early: **`Ctrl + Shift + X`**
+5. To clear the answer early or replay it after it disappears: **`Ctrl + Shift + X`** (Hides if visible, replays if already gone)
 6. To close entirely: close the Command Prompt window running `run.bat`
 
 ---
@@ -98,10 +98,11 @@ You can configure all settings visually by launching **`settings.bat`** (or edit
 |---|---|---|
 | `active_model` | `qwen3-4b-instruct-q4_k_m.gguf` | Selected active model (choose from 50 models in Settings) |
 | `hotkey` | `ctrl+shift+z` | Trigger screen capture & answer hotkey |
-| `dismiss_hotkey` | `ctrl+shift+x` | Instant hide overlay hotkey |
+| `dismiss_hotkey` | `ctrl+shift+x` | Dismiss visible answer / replay last answer hotkey |
 | `auto_hide_secs` | `10` | Seconds before answer hides automatically |
 | `n_threads` | `4` | CPU cores used for local model inference |
 | `n_ctx` | `2048` | Context window size (question + notes) |
+| `n_gpu_layers` | `-1` | GPU offload layers (-1 = auto offload all layers to dedicated GPU; 0 = CPU only) |
 | `temperature` | `0.0` | 0.0 for exact/deterministic answers |
 | `max_tokens` | `60` | Maximum response token limit |
 | `rag_max_chars` | `3500` | Max notes context characters injected into query |

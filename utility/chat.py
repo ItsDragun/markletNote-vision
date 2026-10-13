@@ -6,7 +6,7 @@ from pathlib import Path
 # Auto-redirect to project .venv if dependencies are not in current Python
 try:
     from llama_cpp import Llama
-except ImportError:
+except (ImportError, Exception):
     venv_py = Path(__file__).resolve().parent.parent / ".venv" / "Scripts" / "python.exe"
     if venv_py.exists() and sys.executable.lower() != str(venv_py).lower():
         import subprocess
@@ -27,9 +27,9 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
 
 try:
-    from config import load_config, get_active_model_path
+    from config import load_config, get_active_model_path, get_gpu_status
 except ImportError:
-    from utility.config import load_config, get_active_model_path
+    from utility.config import load_config, get_active_model_path, get_gpu_status
 
 try:
     from helper import patch_llama_suppress
@@ -39,10 +39,11 @@ except ImportError:
     except ImportError:
         def patch_llama_suppress(): pass
 
-CFG        = load_config()
-MODEL_PATH = get_active_model_path()
-N_THREADS  = CFG.get("n_threads", 4)
-N_CTX      = CFG.get("n_ctx", 2048)
+CFG          = load_config()
+MODEL_PATH   = get_active_model_path()
+N_THREADS    = CFG.get("n_threads", 4)
+N_CTX        = CFG.get("n_ctx", 2048)
+N_GPU_LAYERS = CFG.get("n_gpu_layers", -1)
 
 SYSTEM_PROMPT = (
     "You are a helpful, knowledgeable, and concise AI assistant. "
@@ -96,24 +97,43 @@ def main():
     print("=======================================================", flush=True)
     print("  MarkletNote - Direct AI Chat (No RAG / Pure Model)", flush=True)
     print("=======================================================", flush=True)
+    cfg = load_config()
+    gpu_layers = cfg.get("n_gpu_layers", -1)
+    gpu_status = get_gpu_status()
+    if gpu_status.get("supports_offload") and gpu_layers != 0:
+        print(f"[*] GPU Acceleration: {gpu_status.get('details', 'GPU detected')} (n_gpu_layers={gpu_layers})", flush=True)
+    else:
+        print("[*] Running on CPU (n_gpu_layers=0)", flush=True)
+        gpu_layers = 0
+
     print(f"Loading local model: {MODEL_PATH.name}...", flush=True)
-    
     patch_llama_suppress()
     try:
         llm = Llama(
             model_path=str(MODEL_PATH),
             n_ctx=N_CTX,
             n_threads=N_THREADS,
+            n_gpu_layers=gpu_layers,
             verbose=False
         )
     except Exception as e:
-        print(f"[!] Primary load ({type(e).__name__}) failed, retrying with fallback...", flush=True)
-        llm = Llama(
-            model_path=str(MODEL_PATH),
-            n_ctx=N_CTX,
-            n_threads=N_THREADS,
-            verbose=True
-        )
+        print(f"[!] Initial load ({type(e).__name__}) failed, retrying with fallback...", flush=True)
+        try:
+            llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=N_CTX,
+                n_threads=N_THREADS,
+                n_gpu_layers=0,
+                verbose=False
+            )
+        except Exception:
+            llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=N_CTX,
+                n_threads=N_THREADS,
+                n_gpu_layers=0,
+                verbose=True
+            )
     print("[OK] Model loaded! Ready to chat.", flush=True)
     print("Commands: 'clear' to reset conversation, 'exit' to quit.\n", flush=True)
 

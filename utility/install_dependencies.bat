@@ -159,7 +159,23 @@ if exist "%SystemRoot%\System32\vcruntime140_1.dll" (
 :vc_check_done
 
 :: ---------------------------------------------------------
-:: 4. Install llama-cpp-python (Local Wheel -> GitHub -> Index)
+:: 3.8 Check for GPU Hardware (NVIDIA CUDA)
+:: ---------------------------------------------------------
+set "HAS_NVIDIA=0"
+where nvidia-smi >nul 2>&1
+if %ERRORLEVEL% EQU 0 (
+    set "HAS_NVIDIA=1"
+    echo [OK] Dedicated NVIDIA GPU detected via nvidia-smi.
+) else (
+    powershell -NoProfile -Command "Get-CimInstance Win32_VideoController | Select-Object -ExpandProperty Name" 2>nul | findstr /i "NVIDIA GeForce RTX GTX" >nul 2>&1
+    if !ERRORLEVEL! EQU 0 (
+        set "HAS_NVIDIA=1"
+        echo [OK] Dedicated NVIDIA GPU detected via Windows Video Controller.
+    )
+)
+
+:: ---------------------------------------------------------
+:: 4. Install llama-cpp-python (GPU if available, else CPU)
 :: ---------------------------------------------------------
 echo.
 echo [*] Checking llama-cpp-python...
@@ -168,15 +184,30 @@ set "LLAMA_OK=0"
 :: First try copying bundled VC++ DLLs if llama_cpp is already present in venv
 call :copy_vc_dlls
 
-!RUN_PY! -c "import llama_cpp" >nul 2>&1
+!RUN_PY! -c "import os, sys; from pathlib import Path; p = Path(sys.executable).parent.parent / 'Lib' / 'site-packages' / 'nvidia'; [os.add_dll_directory(str(s/'bin')) for s in p.iterdir() if (s/'bin').exists()] if p.exists() else None; import llama_cpp" >nul 2>&1
 if !ERRORLEVEL! EQU 0 (
     set "LLAMA_OK=1"
     echo [*] llama-cpp-python is already working.
     goto :llama_done
 )
 
+if "!HAS_NVIDIA!"=="1" (
+    echo [*] Laptop has NVIDIA GPU. Installing CUDA-accelerated engine...
+    !RUN_PY! -m pip install nvidia-cuda-runtime-cu12 nvidia-cublas-cu12 --no-warn-script-location
+    !RUN_PY! -c "import sys; from pathlib import Path; p = Path(sys.executable).parent.parent / 'Lib' / 'site-packages' / 'sitecustomize.py'; p.write_text('import os, sys\nfrom pathlib import Path\nif sys.platform == \"win32\":\n    try:\n        v = Path(sys.executable).parent.parent / \"Lib\" / \"site-packages\" / \"nvidia\"\n        if v.exists():\n            for s in v.iterdir():\n                b = s / \"bin\"\n                if b.exists():\n                    os.add_dll_directory(str(b))\n                    os.environ[\"PATH\"] = str(b) + os.pathsep + os.environ.get(\"PATH\", \"\")\n    except Exception: pass\n', encoding='utf-8')" >nul 2>&1
+    !RUN_PY! -m pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124 --no-warn-script-location
+    call :copy_vc_dlls
+    !RUN_PY! -c "import llama_cpp; print('GPU Offload:', llama_cpp.llama_supports_gpu_offload())" >nul 2>&1
+    if !ERRORLEVEL! EQU 0 (
+        set "LLAMA_OK=1"
+        echo [OK] GPU Acceleration activated successfully!
+        goto :llama_done
+    )
+    echo [!] GPU acceleration wheel setup failed, falling back to CPU...
+)
+
 if exist "!WHEELS_DIR!\llama_cpp_python-0.3.35-py3-none-win_amd64.whl" (
-    echo [*] Installing from local bundled wheel...
+    echo [*] Installing from local bundled wheel (CPU)...
     !RUN_PY! -m pip install "!WHEELS_DIR!\llama_cpp_python-0.3.35-py3-none-win_amd64.whl" --no-warn-script-location
     call :copy_vc_dlls
     !RUN_PY! -c "import llama_cpp" >nul 2>&1
@@ -219,7 +250,7 @@ if "!LLAMA_OK!"=="0" (
     echo =======================================================
     echo  [DIAGNOSTIC] Exact error when importing llama-cpp-python:
     echo =======================================================
-    !RUN_PY! -c "import llama_cpp"
+    !RUN_PY! -c "import os, sys; from pathlib import Path; p = Path(sys.executable).parent.parent / 'Lib' / 'site-packages' / 'nvidia'; [os.add_dll_directory(str(s/'bin')) for s in p.iterdir() if (s/'bin').exists()] if p.exists() else None; import llama_cpp"
     echo =======================================================
     echo.
     if not exist "%SystemRoot%\System32\vcruntime140_1.dll" (
@@ -233,7 +264,7 @@ if "!LLAMA_OK!"=="0" (
     echo [ERROR] Failed to initialize llama-cpp-python.
     echo Note: If using Python 3.13 or 3.14, install Python 3.11 or 3.12 64-bit:
     echo   https://www.python.org/downloads/
-    pause
+    echo pause
     exit /b 1
 )
 echo [OK] llama-cpp-python is ready.
