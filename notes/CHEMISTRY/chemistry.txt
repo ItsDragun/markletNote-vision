@@ -1,0 +1,924 @@
+# SS1 / G11 CHEMISTRY COMPREHENSIVE STUDY NOTES
+# MODULES: THE PERIODIC TABLE, PERIODIC TRENDS, OXIDATION STATES, AND REDOX REACTIONS
+
+
+================================================================================
+MODULE 1: THE PERIODIC TABLE (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 EARLY ATTEMPTS AT ELEMENTAL CLASSIFICATION
+--------------------------------------------------------------------------------
+Before the modern periodic table, scientists attempted to classify chemical elements based on simple physical states, chemical triads, and atomic mass octaves:
+
+1. Antoine Lavoisier (1789):
+   - Published one of the earliest modern lists of 33 chemical elements.
+   - Grouped substances into four simple categories: gases (light, heat, oxygen, nitrogen), non-metals (sulfur, phosphorus, carbon), metals (copper, lead, tin, iron, zinc), and earths (silica, baryta, magnesia).
+   - Limitation: Included heat (caloric) and light as chemical substances; too simplistic to show recurring chemical patterns.
+
+2. Johann Wolfgang Döbereiner's Law of Triads (1829):
+   - Arranged chemically similar elements into groups of three called TRIADS.
+   - Principle: The atomic weight of the middle element is approximately equal to the arithmetic average (mean) of the atomic weights of the first and third elements.
+   - Examples of Triads:
+     * Alkali Metal Triad: Lithium (Li = 7), Sodium (Na = 23), Potassium (K = 39).
+       Mean: (7 + 39) / 2 = 23 (matches Sodium exactly).
+     * Halogen Triad: Chlorine (Cl = 35.5), Bromine (Br = 80), Iodine (I = 127).
+       Mean: (35.5 + 127) / 2 = 81.25 (matches Bromine closely).
+     * Alkaline Earth Triad: Calcium (Ca = 40), Strontium (Sr = 88), Barium (Ba = 137).
+   - Limitation: Only a few elements fit into triads; failed for most known elements.
+
+3. John Newlands' Law of Octaves (1864):
+   - Arranged known elements in order of increasing atomic weight.
+   - Principle: Noticed that every eighth element exhibited physical and chemical properties similar to the first element, analogous to musical octaves (do, re, mi, fa, so, la, ti, do).
+   - Limitations:
+     * Only held true for lighter elements up to Calcium (Ca, atomic mass 40).
+     * Placed chemically unrelated elements in the same row (e.g., placing iron with oxygen and sulfur).
+     * Left no room or blank spaces for undiscovered elements.
+
+
+--------------------------------------------------------------------------------
+### 1.2 DMITRI MENDELEEV'S BREAKTHROUGH & THE FIRST PERIODIC TABLE (1869)
+--------------------------------------------------------------------------------
+* DMITRI MENDELEEV'S BREAKTHROUGH (1869):
+  - In 1869, the Russian chemist Dmitri Ivanovich Mendeleev constructed the first widely accepted Periodic Table.
+  - Mendeleev's Basis: Arranged the known 63 elements in order of INCREASING ATOMIC WEIGHT (atomic mass).
+  - Mendeleev's Genius:
+    1. He left deliberate gaps/blank spaces for undiscovered elements (e.g., Eka-silicon, Eka-aluminum, Eka-boron).
+    2. He accurately predicted the physical and chemical properties of these unknown elements before they were discovered (which later became Germanium, Gallium, and Scandium).
+    3. He prioritized chemical family relationships over strict numerical mass order (e.g., placing Tellurium before Iodine despite Tellurium having a higher atomic mass).
+  - Defects of Mendeleev's Table:
+    1. Anomalous pairs: Certain elements with higher atomic masses had to be placed before elements with lower atomic masses to fit into the right chemical group (e.g., Argon at 39.9 before Potassium at 39.1; Cobalt at 58.9 before Nickel at 58.7; Tellurium at 127.6 before Iodine at 126.9).
+    2. Position of Isotopes: Isotopes have different atomic masses but identical chemical properties. Mendeleev's mass-based system had no logical place for isotopes.
+    3. Position of Hydrogen: Hydrogen has properties resembling both Group 1 (alkali metals) and Group 17 (halogens).
+
+
+--------------------------------------------------------------------------------
+### 1.3 HENRY MOSELEY & THE MODERN PERIODIC LAW (1913)
+--------------------------------------------------------------------------------
+In 1913, British physicist Henry Moseley discovered that the true fundamental property of an element is its Atomic Number (Z, number of protons), not its atomic weight:
+
+1. Henry Moseley's Experiment (1913):
+   - Moseley bombarded metallic elements with high-energy cathode rays (electrons) and measured the frequencies of the resulting characteristic X-rays.
+   - Discovery (Moseley's Law): The square root of the X-ray frequency is directly proportional to a whole number integer representing the positive nuclear charge of the atom.
+   - This whole number integer was named the ATOMIC NUMBER (symbol Z), representing the exact number of protons in the atomic nucleus.
+
+2. Statement of the Modern Periodic Law:
+   "The physical and chemical properties of chemical elements are periodic functions of their atomic numbers."
+
+3. How Moseley Resolved the Defects of Mendeleev's Table:
+   - When elements are ordered by increasing atomic number instead of atomic weight, all anomalous pairs disappear naturally:
+     * Argon (Z = 18, mass 39.95) naturally precedes Potassium (Z = 19, mass 39.10) because its atomic number is lower.
+     * Cobalt (Z = 27, mass 58.93) naturally precedes Nickel (Z = 28, mass 58.69).
+     * Tellurium (Z = 52, mass 127.6) naturally precedes Iodine (Z = 53, mass 126.9).
+   - Isotopes of the same element (e.g., Chlorine-35 and Chlorine-37) occupy the exact same position because they possess identical atomic numbers (Z = 17).
+
+
+--------------------------------------------------------------------------------
+### 1.4 ARCHITECTURE OF THE MODERN PERIODIC TABLE (PERIODS, GROUPS, BLOCKS)
+--------------------------------------------------------------------------------
+1. Definition of the Modern Periodic Table:
+   The Periodic Table is a systematic tabular arrangement of all 118 confirmed chemical elements in order of increasing atomic number (Z), organized in horizontal rows (Periods) and vertical columns (Groups) such that elements with identical valence electron configurations and recurring properties fall into the same vertical columns.
+
+2. Structural Breakdown:
+   - Total Confirmed Elements: 118 elements (Hydrogen, Z=1, through Oganesson, Z=118).
+   - Total Periods: 7 horizontal rows.
+   - Total Groups: 18 vertical columns (designated Groups 1 to 18 by IUPAC).
+
+3. The Four Quantum Blocks:
+   - s-block (Groups 1 and 2, plus He): Valence electrons occupy s-orbitals. Highly reactive electropositive metals.
+   - p-block (Groups 13 to 18): Valence electrons occupy p-orbitals. Non-metals, metalloids, halogens, and noble gases.
+   - d-block (Groups 3 to 12): Filling inner (n-1)d orbitals. Transition metals.
+   - f-block (Separated at bottom): Filling (n-2)f orbitals. Lanthanides (4f) and Actinides (5f).
+
+
+--------------------------------------------------------------------------------
+### 1.5 PERIODS IN THE PERIODIC TABLE
+--------------------------------------------------------------------------------
+1. Period Number Represents Occupied Electron Shells:
+   - The period number corresponds directly to the principal quantum number (n) of the outermost occupied valence shell of the atom.
+   - Period 1 elements (H, He) have 1 shell (K shell occupied, n=1).
+   - Period 2 elements (Li to Ne) have 2 shells (K, L shells occupied, n=2).
+   - Period 3 elements (Na to Ar) have 3 shells (K, L, M shells occupied, n=3).
+   - Period 4 elements (K to Kr) have 4 shells (K, L, M, N shells occupied, n=4).
+
+2. Length of the 7 Periods:
+   - Period 1: Very short period (2 elements: H and He).
+   - Period 2: Short period (8 elements: Li to Ne).
+   - Period 3: Short period (8 elements: Na to Ar).
+   - Period 4: Long period (18 elements: K to Kr).
+   - Period 5: Long period (18 elements: Rb to Xe).
+   - Period 6: Very long period (32 elements: Cs to Rn, includes Lanthanides).
+   - Period 7: Very long period (32 elements: Fr to Og, includes Actinides).
+
+3. Gradation Across a Period:
+   - Each successive element has 1 additional proton in its nucleus and 1 additional electron in the same outer shell.
+   - Chemical properties change progressively across a period: elements transition from reactive electropositive metals (Group 1-2), through metalloids (Group 13-14), to electronegative non-metals (Group 15-17), ending with unreactive noble gases (Group 18).
+
+
+--------------------------------------------------------------------------------
+### 1.6 GROUPS IN THE PERIODIC TABLE & CHEMICAL FAMILIES
+--------------------------------------------------------------------------------
+1. Chemical Behavior is Governed by Valence Electrons:
+   - Elements in the same group possess the exact same number of valence electrons (electrons in the outermost shell).
+   - Because chemical reactions involve losing, gaining, or sharing valence electrons, elements in the same group exhibit SIMILAR CHEMICAL PROPERTIES and form analogous compounds.
+     * Group 1 elements (Li, Na, K, Rb, Cs) all have 1 valence electron -> all react vigorously with water to produce basic metal hydroxides and hydrogen gas.
+     * Group 17 elements (F, Cl, Br, I) all have 7 valence electrons -> all require 1 electron to complete an octet and form -1 halide ions.
+
+2. Comprehensive Chemical Family Profiles:
+   - Group 1: Alkali Metals (Li, Na, K, Rb, Cs, Fr)
+     * Valence configuration: ns^1 (1 valence electron).
+     * Properties: Soft silvery metals, low melting points, low density, highly electropositive, form +1 cations, react vigorously with cold water.
+   - Group 2: Alkaline Earth Metals (Be, Mg, Ca, Sr, Ba, Ra)
+     * Valence configuration: ns^2 (2 valence electrons).
+     * Properties: Harder and denser than Group 1, form +2 cations, react with water/steam to form alkaline solutions.
+   - Groups 3 to 12: Transition Metals (d-block)
+     * Properties: High melting and boiling points, high density, variable oxidation states, form colored compounds and complex ions, act as industrial catalysts.
+   - Group 16: Chalcogens / Oxygen Family (O, S, Se, Te, Po)
+     * Valence configuration: ns^2 np^4 (6 valence electrons).
+     * Name origin: "Ore formers" (most metal ores exist as oxides or sulfides); form -2 anions.
+   - Group 17: Halogens (F, Cl, Br, I, At)
+     * Valence configuration: ns^2 np^5 (7 valence electrons).
+     * Name origin: "Salt formers"; highly reactive non-metals; exist as diatomic molecules (F2 gas, Cl2 gas, Br2 liquid, I2 solid); form -1 halide ions.
+   - Group 18 / Group 0: Noble Gases / Rare Gases / Inert Gases (He, Ne, Ar, Kr, Xe, Rn)
+     * Valence configuration: ns^2 np^6 (complete stable octet; He has a duplet 1s^2).
+     * Properties: Colorless, odorless monoatomic gases; chemically inert under standard conditions due to full outer electron shells.
+
+
+--------------------------------------------------------------------------------
+### 1.7 ELECTRONIC CONFIGURATION & SHELL CAPACITIES (THE 2n^2 RULE)
+--------------------------------------------------------------------------------
+1. Structure of Electron Shells:
+   - Electrons revolve around the dense positive nucleus at high speeds within concentric spherical energy levels or SHELLS, labeled K, L, M, N, O, P, Q.
+
+2. The 2n^2 Formula Breakdown:
+   - Formula: Maximum Capacity = 2n^2 (where n is the principal quantum number / shell number).
+   - Shell K (n = 1): 2(1)^2 = 2 * 1 = 2 electrons maximum.
+   - Shell L (n = 2): 2(2)^2 = 2 * 4 = 8 electrons maximum.
+   - Shell M (n = 3): 2(3)^2 = 2 * 9 = 18 electrons maximum.
+   - Shell N (n = 4): 2(4)^2 = 2 * 16 = 32 electrons maximum.
+   - Shell O (n = 5): 2(5)^2 = 2 * 25 = 50 electrons maximum.
+
+3. The Octet Rule Constraint for Valence Shells:
+   - Even though the M-shell has a theoretical maximum of 18 electrons, when it is the OUTERMOST (valence) shell, it cannot hold more than 8 electrons under stable conditions.
+   - Example - Potassium (Z = 19):
+     * Electronic configuration is 2, 8, 8, 1 (NOT 2, 8, 9).
+     * The 4s subshell fills with electrons before the 3d subshell can be occupied.
+
+
+--------------------------------------------------------------------------------
+### 1.8 QUANTUM SUBSHELLS, ORBITALS, AND FILLING RULES
+--------------------------------------------------------------------------------
+1. Subshell Capacities:
+   - s-subshell: 1 orbital -> holds a maximum of 2 electrons.
+   - p-subshell: 3 orbitals (px, py, pz) -> holds a maximum of 6 electrons.
+   - d-subshell: 5 orbitals -> holds a maximum of 10 electrons.
+   - f-subshell: 7 orbitals -> holds a maximum of 14 electrons.
+
+2. The Three Cardinal Electronic Rules:
+   - AUFBAU PRINCIPLE (Building-Up Principle):
+     Electrons sequentially occupy the lowest energy atomic orbitals available before filling higher energy levels.
+     Energy sequence: 1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < 4d < 5p < 6s < 4f < 5d...
+     (Crucial note: 4s has lower energy than 3d and fills first).
+   - PAULI EXCLUSION PRINCIPLE:
+     No two electrons in the same atom can possess the identical set of four quantum numbers. Each orbital can hold a maximum of two electrons, and they must have antiparallel (opposite) spins (shown as [up, down]).
+   - HUND'S RULE OF MAXIMUM MULTIPLICITY:
+     When filling degenerate orbitals (orbitals with identical energy, such as px, py, pz), electrons occupy them singly with parallel spins before any pairing occurs.
+
+
+================================================================================
+MODULE 2: PERIODIC TRENDS & PERIODIC PROPERTIES (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 THE CONCEPT OF PERIODICITY & UNDERLYING FORCES
+--------------------------------------------------------------------------------
+1. Definition of Periodicity:
+   Periodicity is the regular recurrence of similar physical and chemical properties and elemental behaviors at predictable intervals across the periodic table when elements are arranged in order of increasing atomic numbers. It occurs because valence electron configurations recur periodically.
+
+2. The Three Fundamental Driving Forces Governing Periodic Trends:
+   a) Nuclear Charge (Z) & Effective Nuclear Charge (Z_eff):
+      - Nuclear Charge (Z): Total positive charge in the nucleus (equal to the number of protons).
+      - Effective Nuclear Charge (Z_eff): The actual net positive attraction experienced by a valence electron after accounting for electron-electron repulsion and inner-shell shielding:
+            Z_eff = Z - S   (where S is the shielding/screening constant).
+      - Trend: Z_eff increases significantly from left to right across a period, but remains relatively constant down a group.
+   b) Screening / Shielding Effect:
+      - Core inner-shell electrons form an electrostatic barrier between the positive nucleus and the outermost valence electrons.
+      - Inner electrons repel valence electrons, shielding them from the full positive nuclear attraction.
+      - Trend: Shielding stays almost constant across a period (electrons enter the same shell), but INCREASES RAPIDLY DOWN A GROUP as entire new inner shells are added.
+   c) Atomic Radius / Distance from Nucleus:
+      - According to Coulomb's Law, electrostatic attraction weakens exponentially as distance increases (F proportional to 1 / r^2).
+
+
+--------------------------------------------------------------------------------
+### 2.2 ATOMIC RADIUS (ATOMIC SIZE)
+--------------------------------------------------------------------------------
+1. Definition of Atomic Radius (Covalent Radius):
+   Atomic radius is defined as half the internuclear distance (half the covalent bond distance) between the nuclei of two identical atoms covalently bonded together in a molecule:
+       Atomic Radius (r) = d / 2
+
+2. Trend Across a Period (Left to Right -> DECREASES):
+   - Trend: Atomic radius DECREASES across a period from Group 1 to Group 17.
+   - Mechanism:
+     * Atomic number increases across the period (more protons in the nucleus).
+     * Electrons are added to the SAME principal energy level (same shell n).
+     * Inner-shell screening remains approximately constant.
+     * Effective nuclear charge (Z_eff) increases steadily, exerting a stronger electrostatic inward pull that draws the electron cloud closer to the nucleus.
+
+3. Trend Down a Group (Top to Bottom -> INCREASES):
+   - Trend: Atomic radius INCREASES down a group.
+   - Mechanism:
+     * Each successive element down a group possesses a completely NEW, additional electron shell (n increases by 1).
+     * Valence electrons are located physically farther away from the nucleus.
+     * Increased inner electron shells create a powerful screening effect that shields valence electrons from nuclear pull.
+     * The effect of added shells and shielding far outweighs the increase in nuclear charge.
+
+
+--------------------------------------------------------------------------------
+### 2.3 IONIC RADIUS (CATION CONTRACTION VS. ANION EXPANSION)
+--------------------------------------------------------------------------------
+1. Definition of Ionic Radius:
+   Ionic radius is half the distance between the centers of two neighboring monoatomic ions of opposite charge in a crystalline ionic salt.
+
+2. Cations (Positive Ions) - Contraction:
+   - Formed when metals LOSE valence electrons.
+   - Cation radius is always smaller than parent atomic radius (r_cation < r_atom).
+   - Example: Neutral Sodium Na (2, 8, 1; radius 0.186 nm) loses its valence electron to become Na+ (2, 8; radius 0.095 nm) - nearly a 50% reduction.
+   - Reasons:
+     1. Loss of valence electrons often results in the COMPLETE LOSS OF THE ENTIRE OUTER SHELL.
+     2. Remaining electrons experience reduced electron-electron repulsion.
+     3. The proton-to-electron ratio increases (11 protons in Na+ pull only 10 electrons), pulling the remaining electron cloud inward more tightly.
+
+3. Anions (Negative Ions) - Expansion:
+   - Formed when non-metals GAIN valence electrons.
+   - Anion radius is always larger than parent atomic radius (r_anion > r_atom).
+   - Example: Neutral Chlorine Cl (2, 8, 7; radius 0.099 nm) gains an electron to form Chloride Cl- (2, 8, 8; radius 0.181 nm) - nearly doubling in size.
+   - Reasons:
+     1. Adding electrons increases mutual electron-electron repulsion in the valence shell.
+     2. Nuclear charge (protons) remains unchanged, so the pull per electron is reduced.
+     3. The electron cloud expands outwards to minimize repulsive forces.
+
+4. Isoelectronic Series:
+   - A series of ions/atoms having identical electron configurations (e.g., O^2-, F^-, Na+, Mg^2+, Al^3+ all have 10 electrons: 1s^2 2s^2 2p^6).
+   - Size decreases as nuclear charge (atomic number Z) increases:
+     O^2- (8 protons) > F^- (9 protons) > Na+ (11 protons) > Mg^2+ (12 protons) > Al^3+ (13 protons).
+     Al^3+ is the smallest because 13 protons pull the 10 electrons with the greatest force.
+
+
+--------------------------------------------------------------------------------
+### 2.4 IONIZATION ENERGY (FIRST & SUCCESSIVE IONIZATION ENERGIES)
+--------------------------------------------------------------------------------
+1. Definition & Chemical Equation:
+   First Ionization Energy is the minimum amount of energy required to remove the most loosely bound electron from one mole of isolated gaseous atoms in their ground state, producing one mole of univalent positive gaseous ions:
+       Equation: X(g) + IE_1 -> X+(g) + e-
+       Unit: Kilojoules per mole (kJ/mol).
+
+2. Factors Affecting Ionization Energy:
+   - Atomic Radius: Greater distance from nucleus -> weaker attraction -> lower IE.
+   - Nuclear Charge: Greater positive charge -> stronger attraction -> higher IE.
+   - Shielding Effect: More inner electrons -> greater shielding -> lower IE.
+
+3. Trend Across a Period (Left to Right -> INCREASES):
+   - Nuclear charge increases while electrons are added to the same shell.
+   - Atomic radius contracts, holding valence electrons closer and tighter to the nucleus.
+   - Significantly more energy is required to dislodge a valence electron.
+   - Group 18 Noble gases have the highest ionization energy in their periods due to stable full octets.
+
+4. Trend Down a Group (Top to Bottom -> DECREASES):
+   - Extra electron shells increase distance from the nucleus.
+   - Heavier inner-core shielding weakens nuclear electrostatic attraction.
+   - Outer electrons are loosely held and removed with minimal energy.
+
+5. Successive Ionization Energies:
+   - IE_1 < IE_2 < IE_3 < IE_4...
+   - Removing subsequent electrons from already positive ions requires exponentially more energy because electrons experience greater effective nuclear pull.
+   - A dramatic jump occurs when removing an electron from a NOBLE GAS CORE (a complete inner shell), which identifies an element's group number.
+
+
+--------------------------------------------------------------------------------
+### 2.5 ELECTRON AFFINITY
+--------------------------------------------------------------------------------
+1. Definition & Chemical Equation:
+   Electron affinity is the energy change (typically energy released) that occurs when one mole of electrons is added to one mole of neutral isolated gaseous atoms in their ground state to form univalent gaseous anions:
+       Equation: X(g) + e- -> X-(g)   (Delta H is negative / exothermic).
+       Unit: Kilojoules per mole (kJ/mol).
+   - Alternatively: It is the energy required to detach an electron from a univalent gaseous negative ion.
+   - Measures an atom's readiness or tendency to gain an electron.
+
+2. Trend Across a Period (Left to Right -> INCREASES):
+   - Atomic radius decreases and effective nuclear charge increases.
+   - The nucleus exerts a powerful electrostatic pull on incoming electrons.
+   - Group 17 Halogens have the highest electron affinities because adding one electron achieves a noble gas octet configuration.
+
+3. Trend Down a Group (Top to Bottom -> DECREASES):
+   - Atomic radius increases and inner-shell electron shielding intensifies.
+   - The nucleus is farther from the incoming electron, reducing the attractive force and energy released.
+
+
+--------------------------------------------------------------------------------
+### 2.6 ELECTRONEGATIVITY & INDUCTIVE EFFECTS
+--------------------------------------------------------------------------------
+1. Definition of Electronegativity:
+   Electronegativity is the relative measure of an atom's ability, when participating in a chemical covalent bond, to attract the bonding electron pair towards its own nucleus.
+
+2. The Pauling Scale:
+   - Devised by Linus Pauling as a dimensionless relative scale ranging from ~0.7 to 4.0.
+   - Fluorine (F) is the MOST electronegative element (EN = 4.0).
+   - Caesium (Cs) and Francium (Fr) are the LEAST electronegative (most electropositive, EN = 0.7).
+   - Relative order: F (4.0) > O (3.5) > Cl (3.0) ~ N (3.0) > Br (2.8) > C (2.5) ~ S (2.5) > H (2.1).
+
+3. Bond Polarity & Inductive Effect:
+   - When atoms of unequal electronegativity share electrons, the more electronegative atom pulls the bonding pair closer, developing a partial negative charge (delta-), while the other atom acquires a partial positive charge (delta+).
+   - This electron displacement along a covalent bond produces a POLAR COVALENT BOND and an INDUCTIVE EFFECT.
+
+4. Periodic Variations:
+   - Across a period (Left to Right -> INCREASES): Decreasing atomic radius and increasing effective nuclear charge allow the nucleus to attract shared bonding electrons much more strongly.
+   - Down a group (Top to Bottom -> DECREASES): Larger atomic radius and greater screening distance the nucleus from shared bonding electrons, weakening attraction.
+
+
+--------------------------------------------------------------------------------
+### 2.7 COMPREHENSIVE SUMMARY MATRIX OF PERIODIC TRENDS
+--------------------------------------------------------------------------------
+
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Periodic Property              | Across Period (->) | Down Group (v)    | Fundamental Driving Cause                |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Atomic Radius                  | DECREASES          | INCREASES         | Higher Z_eff pulls electrons inwards;    |
+|                                |                    |                   | added shells increase distance & shield  |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Ionic Radius (Cations)         | DECREASES          | INCREASES         | Loss of valence shell + higher p/e ratio;|
+|                                |                    |                   | added shells increase size               |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Ionic Radius (Anions)          | DECREASES          | INCREASES         | Electron-electron repulsion;             |
+|                                |                    |                   | added shells increase size               |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| First Ionization Energy        | INCREASES          | DECREASES         | Small radius holds electrons tightly;    |
+|                                |                    |                   | large radius holds electrons loosely     |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Electron Affinity              | INCREASES          | DECREASES         | Strong nuclear attraction pulls extra e-;|
+|                                |                    |                   | distance and shielding weaken pull       |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Electronegativity              | INCREASES          | DECREASES         | High Z_eff attracts shared pair;         |
+|                                |                    |                   | large radius weakens attraction on pair  |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Metallic Character             | DECREASES          | INCREASES         | Metals lose electrons; easier to lose e- |
+| (Electropositivity)            |                    |                   | as atomic radius grows                   |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+| Non-Metallic Character         | INCREASES          | DECREASES         | Non-metals gain electrons; easier to gain|
+|                                |                    |                   | electrons as atomic radius contracts     |
++--------------------------------+--------------------+-------------------+------------------------------------------+
+
+
+================================================================================
+MODULE 3: OXIDATION STATES / OXIDATION NUMBERS (WEEK 3 - PART 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 DEFINITION AND CONCEPTUAL BASIS OF OXIDATION STATES
+--------------------------------------------------------------------------------
+1. Definition of Oxidation State:
+   An oxidation state (or oxidation number, O.N.) is an apparent or formal electrical charge assigned to an atom or ion in a chemical substance based on arbitrary rules that assume all bonds are 100% ionic (assigning shared bonding electrons entirely to the more electronegative partner).
+   - Positive Oxidation State (+): The atom has formally lost electron density (electron-deficient).
+   - Negative Oxidation State (-): The atom has formally gained electron density (electron-rich).
+   - Zero Oxidation State (0): The atom is in its natural, uncombined elemental state.
+
+2. Key Distinction: Oxidation State vs. Valency vs. Ionic Charge:
+   - VALENCY: The combining power of an atom. It is ALWAYS a whole number WITHOUT any mathematical sign (e.g., Valency of Carbon = 4, Oxygen = 2, Magnesium = 2).
+   - IONIC CHARGE: The actual physical electrostatic charge on a real ion, written with the sign AFTER the numeral (e.g., Mg^2+, Al^3+, SO4^2-, Cl^-).
+   - OXIDATION STATE: A formal bookkeeping integer written with the sign BEFORE the numeral (e.g., +2, +3, -2, -1, +7).
+
+3. Tracking Redox through Oxidation States:
+   - When a substance undergoes OXIDATION, its oxidation number INCREASES algebraically (e.g., from -1 to 0, or from +2 to +3).
+   - When a substance undergoes REDUCTION, its oxidation number DECREASES algebraically (e.g., from +7 to +2, or from 0 to -1).
+
+
+--------------------------------------------------------------------------------
+### 3.2 THE FIVE UNIVERSAL RULES FOR ASSIGNING OXIDATION STATES
+--------------------------------------------------------------------------------
+RULE 1: UNCOMBINED / FREE ELEMENTS:
+- Any element in its uncombined standard state has an oxidation state of 0.
+- Examples: Na = 0, Fe = 0, Zn = 0, He = 0, H2 = 0, O2 = 0, N2 = 0, Cl2 = 0, P4 = 0, S8 = 0.
+
+RULE 2: NEUTRAL COMPOUNDS:
+- In any neutral molecule or formula unit, the algebraic sum of the oxidation numbers of all atoms equals 0.
+- Example: In NaCl: (+1) + (-1) = 0.
+- Example: In H2O: 2(+1) + (-2) = 0.
+
+RULE 3: IONS (MONATOMIC & POLYATOMIC):
+- In a monatomic ion, the oxidation state equals the net charge: Na+ = +1, Ca^2+ = +2, Al^3+ = +3, Cl^- = -1, O^2- = -2.
+- In a polyatomic (complex) ion, the sum of all oxidation numbers equals the net charge of the ion:
+  * Sum for Nitrate (NO3^-) = -1.
+  * Sum for Sulfate (SO4^2-) = -2.
+  * Sum for Dichromate (Cr2O7^2-) = -2.
+  * Sum for Ammonium (NH4^+) = +1.
+
+RULE 4: ELECTRONEGATIVITY PRIORITY:
+- In any bond between two different elements, the MORE ELECTRONEGATIVE element is assigned the negative oxidation state.
+- Example: In Oxygen Difluoride (OF2), Fluorine is more electronegative than Oxygen. Thus F = -1. Since 2(-1) = -2, Oxygen MUST be +2!
+
+RULE 5: FIXED ELEMENT VALUES & CRITICAL EXCEPTIONS:
+- Group 1 Alkali Metals (Li, Na, K, Rb, Cs): ALWAYS +1 in compounds. No exceptions.
+- Group 2 Alkaline Earth Metals (Be, Mg, Ca, Sr, Ba): ALWAYS +2 in compounds. No exceptions.
+- Aluminium (Al): ALWAYS +3 in compounds.
+- Fluorine (F): ALWAYS -1 in all compounds (most electronegative element).
+- Hydrogen (H):
+  * Usually +1 in non-metal compounds (HCl, H2O, CH4, NH3).
+  * CRITICAL EXCEPTION: -1 in METAL HYDRIDES (e.g., NaH, CaH2, LiAlH4) where Hydrogen is the more electronegative partner.
+- Chlorine (Cl), Bromine (Br), Iodine (I):
+  * Usually -1 in binary halides (NaCl, KBr, KI).
+  * CRITICAL EXCEPTION: Positive oxidation states when bonded to Oxygen or Fluorine (e.g., in KClO3, Cl is +5; in ClO^-, Cl is +1).
+- Oxygen (O):
+  * Usually -2 in almost all oxides, hydroxides, and oxoacids (H2O, CO2, MgO, H2SO4).
+  * CRITICAL EXCEPTIONS:
+    1. In PEROXIDES (compounds with -O-O- bond, e.g., H2O2, Na2O2, BaO2), Oxygen is -1!
+    2. In SUPEROXIDES (e.g., KO2), Oxygen is -1/2!
+    3. In FLUORIDES (e.g., OF2), Oxygen is +2; in O2F2, Oxygen is +1!
+
+
+--------------------------------------------------------------------------------
+### 3.3 STEP-BY-STEP CALCULATION ALGORITHM: FINDING OXIDATION NUMBERS
+--------------------------------------------------------------------------------
+FOLLOW THIS EXACT 5-STEP INSTRUCTION ALGORITHM TO COMPUTE ANY OXIDATION NUMBER:
+
+STEP 1: Identify Target & Note Subscript
+  - Identify the target atom whose oxidation number is unknown. Assign it the variable 'x'.
+  - Note its stoichiometric subscript 'n'. Its algebraic contribution is (n * x).
+
+STEP 2: Assign Known Values from the Rule Priority Hierarchy
+  - Group 1 metals (Li, Na, K): always +1.
+  - Group 2 metals (Be, Mg, Ca): always +2.
+  - Aluminium (Al): always +3.
+  - Fluorine (F): always -1.
+  - Hydrogen (H): +1 (EXCEPTION: -1 in metal hydrides like NaH, CaH2).
+  - Oxygen (O): -2 (EXCEPTION: -1 in peroxides like H2O2, Na2O2; +2 in OF2).
+  - Halogens (Cl, Br, I): -1 in binary halides.
+
+STEP 3: Formulate the Charge Balance Equation
+  - Formula: [Sum of all known atoms: (subscript * known O.N.)] + (n * x) = Net Charge
+  - For a NEUTRAL molecule: Net Charge = 0.
+  - For an ION: Net Charge = Total ionic charge (including sign).
+
+STEP 4: Solve the Linear Algebraic Equation for x
+  - Combine constant terms and isolate x.
+
+STEP 5: State the Final Answer with Explicit Sign (+ or -)
+  - Always write the sign before the numeral (e.g., +6, +7, -3).
+
+--------------------------------------------------------------------------------
+WORKED CALCULATION DRILLS (APPLYING THE ALGORITHM STEP-BY-STEP):
+--------------------------------------------------------------------------------
+
+* DRILL 1: Calculate the oxidation state of Sulfur (S) in H2SO4.
+  - Step 1: Target = S (subscript 1 -> 1x).
+  - Step 2: Knowns: H = +1 (2 atoms -> 2 * +1 = +2); O = -2 (4 atoms -> 4 * -2 = -8).
+  - Step 3: Molecule is neutral -> Net Charge = 0.
+            Equation: (+2) + 1x + (-8) = 0
+  - Step 4: x - 6 = 0  =>  x = +6.
+  - Step 5: Output: The oxidation state of Sulfur in H2SO4 is +6.
+
+* DRILL 2: Calculate the oxidation state of Manganese (Mn) in KMnO4.
+  - Step 1: Target = Mn (subscript 1 -> 1x).
+  - Step 2: Knowns: K = +1 (Group 1 metal -> +1); O = -2 (4 atoms -> 4 * -2 = -8).
+  - Step 3: Molecule is neutral -> Net Charge = 0.
+            Equation: (+1) + 1x + (-8) = 0
+  - Step 4: x - 7 = 0  =>  x = +7.
+  - Step 5: Output: The oxidation state of Manganese in KMnO4 is +7.
+
+* DRILL 3: Calculate the oxidation state of Chromium (Cr) in Cr2O7^2-.
+  - Step 1: Target = Cr (subscript 2 -> 2x).
+  - Step 2: Knowns: O = -2 (7 atoms -> 7 * -2 = -14).
+  - Step 3: Net ionic charge = -2.
+            Equation: 2x + (-14) = -2
+  - Step 4: 2x = -2 + 14 = +12  =>  x = +12 / 2 = +6.
+  - Step 5: Output: The oxidation state of Chromium in Cr2O7^2- is +6.
+
+* DRILL 4: Calculate the oxidation state of Nitrogen (N) in the Nitrate ion (NO3^-).
+  - Step 1: Target = N (subscript 1 -> 1x).
+  - Step 2: Knowns: O = -2 (3 atoms -> 3 * -2 = -6).
+  - Step 3: Net ionic charge = -1.
+            Equation: 1x + (-6) = -1
+  - Step 4: x = -1 + 6 = +5.
+  - Step 5: Output: The oxidation state of Nitrogen in NO3^- is +5.
+
+* DRILL 5: Calculate the oxidation state of Nitrogen (N) in the Ammonium ion (NH4^+).
+  - Step 1: Target = N (subscript 1 -> 1x).
+  - Step 2: Knowns: H = +1 (4 atoms -> 4 * +1 = +4).
+  - Step 3: Net ionic charge = +1.
+            Equation: 1x + (+4) = +1
+  - Step 4: x = +1 - 4 = -3.
+  - Step 5: Output: The oxidation state of Nitrogen in NH4^+ is -3.
+
+* DRILL 6: Calculate the oxidation state of Carbon (C) in Glucose (C6H12O6).
+  - Step 1: Target = C (subscript 6 -> 6x).
+  - Step 2: Knowns: H = +1 (12 atoms -> +12); O = -2 (6 atoms -> -12).
+  - Step 3: Neutral molecule -> Net Charge = 0.
+            Equation: 6x + (+12) + (-12) = 0
+  - Step 4: 6x + 0 = 0  =>  x = 0.
+  - Step 5: Output: The average oxidation state of Carbon in C6H12O6 is 0.
+
+
+--------------------------------------------------------------------------------
+### 3.4 IUPAC NOMENCLATURE & THE STOCK SYSTEM
+--------------------------------------------------------------------------------
+The IUPAC Stock System specifies the oxidation state of the central or metallic element using Roman numerals enclosed in parentheses directly after the element's name:
+- Purpose: Eliminates ambiguity for transition metals and non-metals possessing multiple oxidation states.
+- Classic vs. Stock Nomenclature:
+  * FeCl2 (Fe is +2): Classic name = Ferrous chloride; IUPAC Stock name = Iron(II) chloride.
+  * FeCl3 (Fe is +3): Classic name = Ferric chloride; IUPAC Stock name = Iron(III) chloride.
+  * Cu2O (Cu is +1): Classic name = Cuprous oxide; IUPAC Stock name = Copper(I) oxide.
+  * CuO (Cu is +2): Classic name = Cupric oxide; IUPAC Stock name = Copper(II) oxide.
+  * KMnO4 (Mn is +7): Potassium tetraoxomanganate(VII).
+  * K2Cr2O7 (Cr is +6): Potassium heptaoxodichromate(VI).
+  * KClO3 (Cl is +5): Potassium trioxochlorate(V).
+  * Na2SO3 (S is +4): Sodium trioxosulphate(IV).
+  * Na2SO4 (S is +6): Sodium tetraoxosulphate(VI).
+  * HNO2 (N is +3): Dioxonitric(III) acid.
+  * HNO3 (N is +5): Trioxonitric(V) acid.
+
+
+================================================================================
+MODULE 4: OXIDATION AND REDUCTION (REDOX) REACTIONS (WEEK 3 - PART 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 NATURE AND MECHANICS OF REDOX REACTIONS
+--------------------------------------------------------------------------------
+1. Definition of Redox Reaction:
+   Redox (reduction-oxidation) reactions are chemical processes involving two opposing yet complementary processes called oxidation and reduction, characterized by the transfer of electrons and reciprocal changes in oxidation states between reacting chemical species.
+
+2. The Complementary Principle:
+   - In any chemical reaction, electrons are conserved.
+   - One species acts as an electron donor (the reducing agent) and loses electrons (oxidation).
+   - Another species acts as an electron acceptor (the oxidizing agent) and captures those exact electrons (reduction).
+   - Oxidation cannot take place without an equal and opposite reduction.
+
+
+--------------------------------------------------------------------------------
+### 4.2 THE FOUR COMPREHENSIVE DEFINITIONS OF OXIDATION AND REDUCTION
+--------------------------------------------------------------------------------
+There are four complementary definitions of oxidation and reduction:
+
+1. DEFINITION 1: BASED ON OXYGEN AND HYDROGEN TRANSFER
+   - OXIDATION: Addition of oxygen OR removal of hydrogen from a substance.
+   - REDUCTION: Removal of oxygen OR addition of hydrogen to a substance.
+   - Examples:
+     * C(s) + 2ZnO(s) -> CO2(g) + 2Zn(s): Carbon gains oxygen (OXIDIZED); ZnO loses oxygen (REDUCED).
+     * H2S(g) + Cl2(g) -> 2HCl(g) + S(s): H2S loses hydrogen (OXIDIZED); Cl2 gains hydrogen (REDUCED).
+
+2. DEFINITION 2: BASED ON ELECTRONEGATIVE AND ELECTROPOSITIVE ELEMENTS
+   - OXIDATION: Addition of an electronegative element OR removal of an electropositive element.
+   - REDUCTION: Removal of an electronegative element OR addition of an electropositive element.
+   - Examples:
+     * 2Na(s) + Cl2(g) -> 2NaCl(s): Na has electronegative Cl added (OXIDIZED); Cl2 has electropositive Na added (REDUCED).
+     * H2S(g) + Br2(g) -> 2HBr(g) + S(s): H2S has electropositive H removed (OXIDIZED); Br2 has electropositive H added (REDUCED).
+
+3. DEFINITION 3: BASED ON OXIDATION NUMBER (O.N.)
+   - OXIDATION: A chemical process in which the oxidation number of an atom or element INCREASES algebraically.
+   - REDUCTION: A chemical process in which the oxidation number of an atom or element DECREASES algebraically.
+   - Example:
+     * MnO2(s) + 4HCl(aq) -> MnCl2(aq) + 2H2O(l) + Cl2(g)
+       - Manganese: +4 in MnO2 -> +2 in MnCl2 (O.N. decreases -> REDUCED).
+       - Chlorine: -1 in HCl -> 0 in Cl2 (O.N. increases -> OXIDIZED).
+
+4. DEFINITION 4: BASED ON ELECTRON TRANSFER (THE MODERN ELECTRONIC CONCEPT)
+   - OXIDATION: The process involving the LOSS OF ELECTRONS by an atom, molecule, or ion.
+   - REDUCTION: The process involving the GAIN OF ELECTRONS by an atom, molecule, or ion.
+   - Universal Mnemonic:
+         O I L    R I G
+         O = Oxidation   I = Is   L = Loss (of electrons)
+         R = Reduction   I = Is   G = Gain (of electrons)
+   - Half-Reactions:
+     * Oxidation Half-Reaction (loss of e-): Zn(s) -> Zn^2+(aq) + 2e-
+     * Reduction Half-Reaction (gain of e-): Cu^2+(aq) + 2e- -> Cu(s)
+     * Overall Redox Reaction: Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)
+
+
+--------------------------------------------------------------------------------
+### 4.3 INSTRUCT ALGORITHM: DETERMINING OXIDATION, REDUCTION & AGENTS IN REACTIONS
+--------------------------------------------------------------------------------
+FOLLOW THIS EXACT 4-STEP INSTRUCTION ALGORITHM TO ANALYZE ANY CHEMICAL REACTION:
+
+STEP 1: Construct the Full Oxidation Number Ledger
+  - Calculate and write the oxidation number of every single atom on the REACTANT side.
+  - Calculate and write the oxidation number of every single atom on the PRODUCT side.
+
+STEP 2: Compute the Algebraic Change in Oxidation Number (Delta O.N.)
+  - For each element present, calculate:
+        Delta O.N. = (Oxidation Number in Product) - (Oxidation Number in Reactant)
+
+STEP 3: Classify Using the Master Decision Rules
+  - If Delta O.N. > 0 (Positive change / algebraic increase):
+    * The element undergoes OXIDATION.
+    * The entire reactant compound containing this element is the REDUCING AGENT (Reductant).
+    * It acted as an ELECTRON DONOR.
+  - If Delta O.N. < 0 (Negative change / algebraic decrease):
+    * The element undergoes REDUCTION.
+    * The entire reactant compound containing this element is the OXIDIZING AGENT (Oxidant).
+    * It acted as an ELECTRON ACCEPTOR.
+  - If Delta O.N. = 0:
+    * The element is a spectator; it underwent neither oxidation nor reduction.
+
+STEP 4: Cross-Check and Verify
+  - Confirm that total electrons lost by the oxidized species equals total electrons gained by the reduced species.
+
+--------------------------------------------------------------------------------
+WORKED CALCULATION DRILLS (DETERMINING REDOX SPECIES & AGENTS):
+--------------------------------------------------------------------------------
+
+* DRILL 1: Analyze the reaction:
+      MnO2(s) + 4HCl(aq) -> MnCl2(aq) + 2H2O(l) + Cl2(g)
+
+  Step 1: Oxidation Number Ledger:
+  - Reactants:
+    * Mn in MnO2 = +4, O in MnO2 = -2.
+    * H in HCl = +1, Cl in HCl = -1.
+  - Products:
+    * Mn in MnCl2 = +2, Cl in MnCl2 = -1.
+    * H in H2O = +1, O in H2O = -2.
+    * Cl in Cl2 = 0 (free element).
+
+  Step 2: Delta O.N. Calculation:
+  - Manganese (Mn): Reactant = +4, Product = +2.
+    Delta O.N. = +2 - (+4) = -2 (DECREASE).
+  - Chlorine (Cl): Reactant = -1 (in HCl), Product = 0 (in Cl2).
+    Delta O.N. = 0 - (-1) = +1 (INCREASE).
+  - Hydrogen (H): +1 -> +1 (Delta = 0, spectator).
+  - Oxygen (O): -2 -> -2 (Delta = 0, spectator).
+
+  Step 3: Identification:
+  - Substance Oxidized: Hydrochloric acid (HCl), specifically Cl^-.
+  - Substance Reduced: Manganese(IV) oxide (MnO2), specifically Mn^4+.
+  - Oxidizing Agent (Oxidant): MnO2 (accepted electrons; its O.N. decreased).
+  - Reducing Agent (Reductant): HCl (donated electrons; its O.N. increased).
+
+
+* DRILL 2: Analyze the reaction:
+      2Na(s) + Cl2(g) -> 2NaCl(s)
+
+  Step 1: Ledger:
+  - Reactants: Na(s) = 0, Cl2(g) = 0 (both are free elements).
+  - Products: In NaCl, Na = +1, Cl = -1.
+
+  Step 2: Delta O.N. Calculation:
+  - Sodium (Na): 0 -> +1. Delta O.N. = +1 (INCREASE).
+  - Chlorine (Cl): 0 -> -1. Delta O.N. = -1 (DECREASE).
+
+  Step 3: Identification:
+  - Substance Oxidized: Sodium metal (Na).
+  - Substance Reduced: Chlorine gas (Cl2).
+  - Oxidizing Agent: Cl2.
+  - Reducing Agent: Na.
+
+
+* DRILL 3: Analyze the reaction:
+      H2S(g) + Cl2(g) -> 2HCl(g) + S(s)
+
+  Step 1: Ledger:
+  - In H2S: H = +1, S = -2.
+  - In Cl2: Cl = 0.
+  - In HCl: H = +1, Cl = -1.
+  - In S: S = 0.
+
+  Step 2: Delta O.N. Calculation:
+  - Sulfur (S): -2 -> 0. Delta O.N. = 0 - (-2) = +2 (INCREASE).
+  - Chlorine (Cl): 0 -> -1. Delta O.N. = -1 - 0 = -1 (DECREASE).
+
+  Step 3: Identification:
+  - Substance Oxidized: Hydrogen sulfide (H2S).
+  - Substance Reduced: Chlorine (Cl2).
+  - Oxidizing Agent: Cl2.
+  - Reducing Agent: H2S.
+
+
+--------------------------------------------------------------------------------
+### 4.4 OXIDIZING AND REDUCING AGENTS (PROFILES & PROPERTIES)
+--------------------------------------------------------------------------------
+1. Oxidizing Agent (Oxidant / Electron Acceptor):
+   - Definition: A substance that oxidizes another reactant by accepting electrons from it, and is itself reduced to a lower oxidation number.
+   - General equation: Oxidizing Agent + e- -> Reduced Product.
+   - Common Oxidizing Agents:
+     * Acidified Potassium tetraoxomanganate(VII) (KMnO4): Purple solution; reduced to colorless Mn^2+ in acid.
+     * Acidified Potassium heptaoxodichromate(VI) (K2Cr2O7): Orange solution; reduced to green Cr^3+ in acid.
+     * Concentrated Nitric acid (conc. HNO3): Strong oxidant; reduced to reddish-brown NO2 gas.
+     * Concentrated Sulfuric acid (conc. H2SO4): Reduced to pungent SO2 gas.
+     * Iron(III) salts (Fe^3+, e.g., FeCl3): Yellow/brown solution; reduced to pale green Fe^2+.
+     * Halogen gases (F2, Cl2, Br2, I2): Readily accept electrons to form halide ions (X^-).
+     * Manganese(IV) oxide (MnO2): Black powder; accepts electrons to form Mn^2+.
+     * Hydrogen peroxide (H2O2): Acts as an oxidant, reduced to water (H2O).
+     * Potassium trioxoiodate(V) (KIO3): Used in analytical titrations.
+
+2. Reducing Agent (Reductant / Electron Donor):
+   - Definition: A substance that reduces another reactant by donating electrons to it, and is itself oxidized to a higher oxidation number.
+   - General equation: Reducing Agent -> Oxidized Product + e-.
+   - Common Reducing Agents:
+     * Reactive Metals (Na, K, Ca, Mg, Zn, Al): Readily lose valence electrons to form cations.
+     * Iron(II) salts (Fe^2+, e.g., FeCl2): Pale green solution; oxidized to reddish-brown Fe^3+.
+     * Tin(II) salts (Sn^2+, e.g., SnCl2): Oxidized to Tin(IV) (Sn^4+).
+     * Potassium iodide (KI): Colorless solution containing iodide ions (I^-); oxidized to brown iodine (I2).
+     * Hydrogen sulfide (H2S): Foul-smelling gas; oxidized to deposit yellow elemental sulfur (S).
+     * Sulfur dioxide (SO2): Pungent gas; oxidized to sulfate (SO4^2-).
+     * Sodium thiosulfate (Na2S2O3): Oxidized to tetrathionate (S4O6^2-) in iodometric titrations.
+     * Carbon (C) & Carbon monoxide (CO): Universal smelting reducing agents in blast furnaces.
+     * Hydrogen gas (H2): Classic reducing agent in catalytic hydrogenation.
+     * Concentrated Hydrochloric acid (conc. HCl): Chloride ions (Cl^-) are oxidized to Chlorine gas (Cl2).
+
+
+--------------------------------------------------------------------------------
+### 4.5 LABORATORY CONFIRMATORY TESTS FOR OXIDIZING AND REDUCING AGENTS
+--------------------------------------------------------------------------------
+1. CONFIRMATORY TESTS FOR OXIDIZING AGENTS:
+   (a) The Iron(II) Chloride (FeCl2) Test:
+       - Procedure: Add the unknown substance to a freshly prepared pale green solution of Iron(II) chloride (FeCl2).
+       - Observation: The pale green solution turns REDDISH-BROWN.
+       - Chemical Explanation: The oxidizing agent oxidizes green Fe^2+ ions to reddish-brown Fe^3+ ions:
+         Fe^2+(aq) -> Fe^3+(aq) + e- (Oxidation).
+       - Inference: Confirms the presence of an Oxidizing Agent.
+
+   (b) The Moist Starch-Iodide Paper Test:
+       - Procedure: Expose a strip of moist starch-potassium iodide paper to the unknown gas or solution.
+       - Observation: The paper turns an intense BLUE-BLACK color.
+       - Chemical Explanation: The oxidizing agent oxidizes colorless iodide ions (I^-) to elemental iodine (I2). The liberated iodine reacts with starch to form an intense blue-black starch-iodine complex:
+         2I^-(aq) -> I2(aq) + 2e- (Oxidation).
+       - Inference: Confirms the presence of an Oxidizing Agent.
+
+   (c) The Hydrogen Sulfide (H2S) Test:
+       - Procedure: Bubble hydrogen sulfide gas (H2S) through the unknown solution.
+       - Observation: A YELLOW PRECIPITATE (turbidity) of elemental sulfur settles at the bottom.
+       - Chemical Explanation: The oxidizing agent oxidizes sulfide ions in H2S to elemental solid sulfur (S):
+         H2S(g) -> 2H+(aq) + S(s) + 2e- (Oxidation).
+       - Inference: Confirms the presence of an Oxidizing Agent.
+
+2. CONFIRMATORY TESTS FOR REDUCING AGENTS:
+   (a) The Acidified Potassium Tetraoxomanganate(VII) (KMnO4) Test:
+       - Procedure: Add the unknown substance dropwise to a dilute, acidified solution of potassium tetraoxomanganate(VII) (KMnO4).
+       - Observation: The intense PURPLE color DECOLORIZES (TURNS COMPLETELY COLORLESS).
+       - Chemical Explanation: The reducing agent reduces purple manganate(VII) ions (MnO4^-, where Mn is +7) to colorless manganese(II) ions (Mn^2+):
+         MnO4^-(aq) + 8H+(aq) + 5e- -> Mn^2+(aq) + 4H2O(l) (Reduction).
+       - Inference: Confirms the presence of a Reducing Agent.
+
+   (b) The Acidified Potassium Heptaoxodichromate(VI) (K2Cr2O7) Test:
+       - Procedure: Add the unknown substance to an acidified solution of potassium heptaoxodichromate(VI) (K2Cr2O7).
+       - Observation: The ORANGE solution turns GREEN.
+       - Chemical Explanation: The reducing agent reduces orange dichromate(VI) ions (Cr2O7^2-, where Cr is +6) to green chromium(III) ions (Cr^3+):
+         Cr2O7^2-(aq) + 14H+(aq) + 6e- -> 2Cr^3+(aq) + 7H2O(l) (Reduction).
+       - Inference: Confirms the presence of a Reducing Agent.
+
+
+--------------------------------------------------------------------------------
+### 4.6 EVERYDAY LIFE, BIOLOGICAL, AND INDUSTRIAL REDOX APPLICATIONS
+--------------------------------------------------------------------------------
+1. Combustion of Fossil Fuels:
+   - Methane combustion: CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g) + Energy.
+   - Carbon is oxidized from -4 in CH4 to +4 in CO2. Oxygen is reduced from 0 in O2 to -2 in CO2 and H2O.
+
+2. Rusting and Corrosion of Iron:
+   - Iron metal is oxidized in the presence of water and oxygen to form rust:
+     Anode (Oxidation): Fe(s) -> Fe^2+(aq) + 2e-
+     Cathode (Reduction): O2(g) + 2H2O(l) + 4e- -> 4OH^-(aq)
+     Overall Rust Product: Hydrated iron(III) oxide, Fe2O3 . xH2O.
+
+3. Cellular Respiration in Biology:
+   - Cells oxidize glucose to generate metabolic ATP:
+     C6H12O6(aq) + 6O2(g) -> 6CO2(g) + 6H2O(l) + 36-38 ATP.
+     Carbon in glucose is oxidized to CO2; oxygen is reduced to water.
+
+4. Photosynthesis in Plants:
+   - Green plants utilize solar photons to reduce carbon dioxide into carbohydrates:
+     6CO2(g) + 6H2O(l) + Light -> C6H12O6(aq) + 6O2(g).
+
+5. Electrochemical Cells & Batteries:
+   - Primary dry cells, secondary car lead-acid batteries, and smartphone Lithium-ion batteries generate continuous electric current through spontaneous redox half-reactions.
+
+6. Industrial Metal Smelting (Blast Furnace):
+   - Hematite iron ore (Fe2O3) is reduced to elemental iron using carbon monoxide:
+     Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g).
+     Iron is reduced from +3 to 0; Carbon is oxidized from +2 in CO to +4 in CO2.
+
+7. Other Common Redox Reactions:
+   - Combination: 2Na(s) + Cl2(g) -> 2NaCl(s); 2Sb(s) + 3Cl2(g) -> 2SbCl3(s).
+   - Decomposition: 2HgO(s) -> 2Hg(l) + O2(g); 2KClO3(s) -> 2KCl(s) + 3O2(g).
+   - Displacement: Zn(s) + 2HCl(aq) -> ZnCl2(aq) + H2(g).
+
+
+--------------------------------------------------------------------------------
+### 4.7 INSTRUCT ALGORITHM: BALANCING REDOX EQUATIONS VIA HALF-REACTIONS
+--------------------------------------------------------------------------------
+FOLLOW THIS EXACT 8-STEP INSTRUCTION ALGORITHM TO BALANCE ANY REDOX EQUATION IN ACIDIC SOLUTION:
+
+STEP 1: Split into Half-Reactions
+  - Identify the oxidized and reduced species.
+  - Write the Oxidation Half-Reaction and Reduction Half-Reaction separately.
+
+STEP 2: Balance Key Atoms (Non-Oxygen, Non-Hydrogen)
+  - Balance all atoms other than O and H by inserting stoichiometric coefficients.
+
+STEP 3: Balance Oxygen (O) Atoms
+  - Add ONE water molecule (H2O) to the deficient side for each Oxygen atom needed.
+
+STEP 4: Balance Hydrogen (H) Atoms
+  - Add ONE hydrogen ion (H^+) to the deficient side for each Hydrogen atom needed.
+
+STEP 5: Balance Electrical Charges
+  - Calculate the net charge on both sides of each half-reaction.
+  - Add electrons (e-) to the MORE POSITIVE side until net charges match.
+
+STEP 6: Equalize Electron Counts
+  - Multiply each half-reaction by an integer so that:
+        Electrons Lost in Oxidation = Electrons Gained in Reduction.
+
+STEP 7: Add and Cancel Common Terms
+  - Combine both half-reactions.
+  - Cancel identical electrons on both sides (electrons must never appear in the final overall equation).
+  - Cancel common H2O molecules and H^+ ions appearing on both sides.
+
+STEP 8: Dual Verification (Mass and Charge Check)
+  - Verify every element has identical atom counts on both sides.
+  - Verify net electrical charge is identical on both sides.
+
+* PROCEDURE FOR BASIC (ALKALINE) SOLUTIONS:
+  - Complete Steps 1 to 7 as above.
+  - For every H^+ ion remaining, add an equal number of OH^- ions to BOTH sides.
+  - Combine (H^+ + OH^-) into H2O, and cancel redundant H2O across sides.
+
+--------------------------------------------------------------------------------
+WORKED CALCULATION DRILLS (BALANCING STEP-BY-STEP):
+--------------------------------------------------------------------------------
+
+* BALANCING DRILL 1: Balance Fe^2+ + MnO4^- -> Fe^3+ + Mn^2+ in acidic solution.
+
+  - Step 1: Half-reactions:
+    Oxidation: Fe^2+ -> Fe^3+
+    Reduction: MnO4^- -> Mn^2+
+
+  - Step 2: Non-O, Non-H atoms:
+    Fe: 1 on left, 1 on right (Balanced).
+    Mn: 1 on left, 1 on right (Balanced).
+
+  - Step 3: Balance Oxygen with H2O:
+    Oxidation: Fe^2+ -> Fe^3+ (no O present).
+    Reduction: MnO4^- -> Mn^2+ + 4H2O (added 4 H2O to right).
+
+  - Step 4: Balance Hydrogen with H+:
+    Reduction: MnO4^- + 8H+ -> Mn^2+ + 4H2O (added 8 H+ to left).
+
+  - Step 5: Balance Charges with electrons (e-):
+    Oxidation: Fe^2+ -> Fe^3+ + e-
+      (Left charge = +2; Right charge = +3 - 1 = +2).
+    Reduction: MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O
+      (Left charge = -1 + 8 - 5 = +2; Right charge = +2).
+
+  - Step 6: Equalize electrons:
+    Oxidation has 1e-; Reduction has 5e-.
+    Multiply Oxidation by 5:
+    5Fe^2+ -> 5Fe^3+ + 5e-
+    Reduction remains:
+    MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O
+
+  - Step 7: Add half-reactions:
+    5Fe^2+ + MnO4^- + 8H+ + 5e- -> 5Fe^3+ + Mn^2+ + 4H2O + 5e-
+
+  - Step 8: Cancel 5e- & Verify:
+    FINAL BALANCED EQUATION:
+    5Fe^2+(aq) + MnO4^-(aq) + 8H+(aq) -> 5Fe^3+(aq) + Mn^2+(aq) + 4H2O(l)
+
+    Verification:
+    - Mass: 5 Fe, 1 Mn, 8 H, 4 O on both sides (MATCH).
+    - Charge: Left = 5(+2) + (-1) + 8(+1) = +17; Right = 5(+3) + (+2) = +17 (MATCH).
+
+
+* BALANCING DRILL 2: Balance Cr2O7^2- + I^- -> Cr^3+ + I2 in acidic solution.
+
+  - Step 1: Half-reactions:
+    Oxidation: I^- -> I2
+    Reduction: Cr2O7^2- -> Cr^3+
+
+  - Step 2: Balance key atoms:
+    Oxidation: 2I^- -> I2 (balance Iodine).
+    Reduction: Cr2O7^2- -> 2Cr^3+ (balance Chromium).
+
+  - Step 3: Balance Oxygen with H2O:
+    Reduction: Cr2O7^2- -> 2Cr^3+ + 7H2O (added 7 H2O to right).
+
+  - Step 4: Balance Hydrogen with H+:
+    Reduction: Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O (added 14 H+ to left).
+
+  - Step 5: Balance charges with electrons:
+    Oxidation: 2I^- -> I2 + 2e- (left = -2; right = -2).
+    Reduction: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O
+      (Left charge: -2 + 14 - 6 = +6; Right charge: 2*(+3) = +6).
+
+  - Step 6: Equalize electrons:
+    Oxidation has 2e-; Reduction has 6e-.
+    Multiply Oxidation by 3:
+    6I^- -> 3I2 + 6e-
+
+  - Step 7: Add half-reactions & cancel 6e-:
+    FINAL BALANCED EQUATION:
+    Cr2O7^2-(aq) + 6I^-(aq) + 14H+(aq) -> 2Cr^3+(aq) + 3I2(aq) + 7H2O(l)
+
+    Verification:
+    - Mass: 2 Cr, 7 O, 6 I, 14 H on both sides (MATCH).
+    - Charge: Left = -2 + 6(-1) + 14(+1) = +6; Right = 2(+3) = +6 (MATCH).
+
+================================================================================
+END OF CHEMISTRY KNOWLEDGE BASE
+================================================================================

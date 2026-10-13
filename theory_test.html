@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livestock Farming &amp; Aquaculture — Theory CBT Examination</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-main: #f1f5f9;
+    --surface: #ffffff;
+    --surface-card: #ffffff;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #15803d; /* Forest Green for Agriculture / Livestock */
+    --primary-hover: #166534;
+    --primary-light: #f0fdf4;
+    --primary-border: #bbf7d0;
+    --accent: #0284c7;
+    --success: #16a34a;
+    --warning: #f59e0b;
+    --danger: #dc2626;
+    --header-bg: #14532d; /* Deep Exam Green */
+    --header-text: #f8fafc;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  /* ── TOP CBT HEADER ── */
+  header.cbt-header {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 0 24px;
+    height: 66px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .brand-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .exam-badge {
+    background: #22c55e;
+    color: #052e16;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+
+  .exam-title-text h1 {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: -0.2px;
+  }
+
+  .exam-title-text p {
+    font-size: 12px;
+    color: #bbf7d0;
+  }
+
+  .header-center-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .subject-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 6px 14px;
+    border-radius: 8px;
+  }
+
+  .subject-pill span.label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #86efac;
+    text-transform: uppercase;
+  }
+
+  .subject-pill span.val {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .timer-pill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 14px;
+    border-radius: 8px;
+  }
+
+  .timer-icon {
+    font-size: 16px;
+  }
+
+  .timer-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 17px;
+    font-weight: 700;
+    color: #fef08a;
+    letter-spacing: 1px;
+  }
+
+  .timer-val.warning {
+    color: #f87171;
+    animation: pulse 1s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+
+  .btn-submit-exam {
+    background-color: var(--danger);
+    color: #ffffff;
+    border: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+
+  .btn-submit-exam:hover {
+    background-color: #b91c1c;
+  }
+
+  /* ── MAIN CBT CONTAINER ── */
+  .cbt-container {
+    display: flex;
+    flex: 1;
+    max-width: 1600px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 24px;
+    gap: 22px;
+  }
+
+  /* ── LEFT: QUESTION & ANSWER WORKSPACE ── */
+  .cbt-main-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Question Card */
+  .question-card {
+    padding: 26px 28px;
+    background: #ffffff;
+    position: relative;
+    border-left: 6px solid var(--primary);
+  }
+
+  .q-meta-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .q-number-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .q-badge {
+    background: var(--primary-light);
+    color: var(--primary);
+    border: 1px solid var(--primary-border);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 6px;
+  }
+
+  .q-category-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+  }
+
+  .q-marks-pill {
+    font-size: 12px;
+    font-weight: 700;
+    background: #f1f5f9;
+    color: var(--text-secondary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+  }
+
+  .question-body {
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--text-primary);
+    font-weight: 600;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  .question-body p {
+    margin-bottom: 8px;
+  }
+
+  .question-body .sub-part {
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    padding-left: 16px;
+    border-left: 3px solid #86efac;
+    background: #fcfdfc;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-radius: 0 6px 6px 0;
+  }
+
+  .formula-highlight {
+    font-family: 'JetBrains Mono', monospace;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 15px;
+    color: #14532d;
+    font-weight: 700;
+  }
+
+  /* Answer Workspace Card */
+  .answer-card {
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 280px;
+  }
+
+  .answer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .answer-header h3 {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-secondary);
+  }
+
+  .answer-tools {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .answer-textarea {
+    width: 100%;
+    flex: 1;
+    min-height: 200px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background: #ffffff;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .answer-textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.12);
+  }
+
+  /* Bottom Actions Toolbar */
+  .cbt-nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+
+  .nav-left-actions, .nav-right-actions {
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.15s ease;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border-color: var(--border-strong);
+    color: var(--text-secondary);
+  }
+
+  .btn-outline:hover {
+    background: #f8fafc;
+    color: var(--text-primary);
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background: var(--primary-hover);
+  }
+
+  .btn-flag {
+    background: #fffbeb;
+    border-color: #fde68a;
+    color: #b45309;
+  }
+
+  .btn-flag.active {
+    background: #f59e0b;
+    color: #ffffff;
+    border-color: #d97706;
+  }
+
+  /* ── RIGHT: PALETTE & TEST INSTRUCTIONS ── */
+  .cbt-side-panel {
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .palette-card {
+    padding: 20px;
+  }
+
+  .palette-title {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .q-btn {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    position: relative;
+  }
+
+  .q-btn:hover {
+    background: #e2e8f0;
+    color: var(--text-primary);
+  }
+
+  .q-btn.active {
+    border-color: var(--primary);
+    background: var(--primary-light);
+    color: var(--primary);
+    box-shadow: 0 0 0 2px var(--primary);
+  }
+
+  .q-btn.answered {
+    background: #dcfce7;
+    border-color: #86efac;
+    color: #15803d;
+  }
+
+  .q-btn.flagged {
+    background: #fef3c7;
+    border-color: #fcd34d;
+    color: #92400e;
+  }
+
+  .q-btn.flagged::after {
+    content: "★";
+    position: absolute;
+    top: 2px;
+    right: 4px;
+    font-size: 8px;
+    color: #d97706;
+  }
+
+  .palette-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 11px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+  }
+
+  .dot-current { background: var(--primary); }
+  .dot-answered { background: var(--success); }
+  .dot-flagged { background: var(--warning); }
+  .dot-unanswered { background: #cbd5e1; }
+
+  /* MarkletNote Tips Box */
+  .assistant-tips-card {
+    padding: 18px 20px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+  }
+
+  .tips-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .tips-header h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #166534;
+  }
+
+  .tips-content p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #14532d;
+    margin-bottom: 8px;
+  }
+
+  .hotkey-tag {
+    font-family: 'JetBrains Mono', monospace;
+    background: #ffffff;
+    border: 1px solid #86efac;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 700;
+    color: #15803d;
+  }
+
+  /* Candidate Info Card */
+  .candidate-card {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .candidate-row {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-secondary);
+  }
+
+  .candidate-row strong {
+    color: var(--text-primary);
+  }
+
+  /* Modal */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.7);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .modal-overlay.active {
+    display: flex;
+  }
+
+  .modal-box {
+    background: #ffffff;
+    border-radius: 14px;
+    max-width: 480px;
+    width: 90%;
+    padding: 28px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+  }
+
+  .modal-box h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .modal-box p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="cbt-header">
+    <div class="brand-area">
+      <span class="exam-badge">Theory CBT</span>
+      <div class="exam-title-text">
+        <h1>WASSCE / SSCE ANIMAL HUSBANDRY &amp; AQUACULTURE</h1>
+        <p>Paper 2: Extended Theory, Formulation &amp; Pond Management</p>
+      </div>
+    </div>
+
+    <div class="header-center-info">
+      <div class="subject-pill">
+        <span class="label">Course:</span>
+        <span class="val">Livestock Farming &amp; Aquaculture</span>
+      </div>
+
+      <div class="timer-pill">
+        <span class="timer-icon">⏱️</span>
+        <span class="timer-val" id="timerDisplay">02:00:00</span>
+      </div>
+    </div>
+
+    <div class="header-right-actions">
+      <button class="btn-submit-exam" onclick="confirmFinishExam()">Submit Exam</button>
+    </div>
+  </header>
+
+  <!-- MAIN CBT CONTAINER -->
+  <main class="cbt-container">
+    
+    <!-- LEFT: QUESTION DISPLAY & ANSWER WORKSPACE -->
+    <section class="cbt-main-panel">
+      
+      <!-- Question Card -->
+      <article class="card question-card">
+        <div class="q-meta-bar">
+          <div class="q-number-title">
+            <span class="q-badge" id="qNumBadge">Question 1 of 10</span>
+            <span class="q-category-tag" id="qCategory">Fish Nutrition &amp; Feed Classification</span>
+          </div>
+          <span class="q-marks-pill" id="qMarks">10 Marks</span>
+        </div>
+
+        <div class="question-body" id="qBody">
+          <!-- Dynamic Question Injected Here -->
+        </div>
+      </article>
+
+      <!-- Answer Workspace -->
+      <section class="card answer-card">
+        <div class="answer-header">
+          <h3>Your Answer &amp; Explanations</h3>
+          <div class="answer-tools">
+            <span id="charCount">0 characters</span>
+            <span>•</span>
+            <span id="wordCount">0 words</span>
+          </div>
+        </div>
+        <textarea
+          id="answerInput"
+          class="answer-textarea"
+          placeholder="Type your structured explanation, bullet points, or calculation steps here..."
+          oninput="handleAnswerInput()"
+        ></textarea>
+      </section>
+
+      <!-- Bottom Nav Bar -->
+      <footer class="cbt-nav-bar">
+        <div class="nav-left-actions">
+          <button class="btn btn-outline" id="btnPrev" onclick="navigateQuestion(-1)">← Previous</button>
+          <button class="btn btn-primary" id="btnNext" onclick="navigateQuestion(1)">Next →</button>
+        </div>
+
+        <div class="nav-right-actions">
+          <button class="btn btn-flag" id="btnFlag" onclick="toggleFlag()">★ Flag for Review</button>
+          <button class="btn btn-outline" onclick="clearAnswer()">Clear Answer</button>
+        </div>
+      </footer>
+
+    </section>
+
+    <!-- RIGHT: NAVIGATION PALETTE & ASSISTANT TEST TIPS -->
+    <aside class="cbt-side-panel">
+      
+      <!-- Candidate Details Card -->
+      <div class="card candidate-card">
+        <div class="candidate-row">
+          <span>Candidate No:</span>
+          <strong>2026-LIVESTOCK-0418</strong>
+        </div>
+        <div class="candidate-row">
+          <span>Examination:</span>
+          <strong>SS1 / Grade 11 Promotion</strong>
+        </div>
+        <div class="candidate-row">
+          <span>Active Subject:</span>
+          <strong style="color: var(--primary);">Livestock Farming</strong>
+        </div>
+      </div>
+
+      <!-- Question Palette -->
+      <div class="card palette-card">
+        <div class="palette-title">
+          <span>Question Palette</span>
+          <span style="font-size: 11px; color: var(--muted);" id="answeredStats">0 / 10 Answered</span>
+        </div>
+        <div class="palette-grid" id="paletteGrid">
+          <!-- 10 Buttons Populated Dynamically -->
+        </div>
+
+        <div class="palette-legend">
+          <div class="legend-item"><div class="legend-dot dot-current"></div> Current</div>
+          <div class="legend-item"><div class="legend-dot dot-answered"></div> Answered</div>
+          <div class="legend-item"><div class="legend-dot dot-flagged"></div> Flagged</div>
+          <div class="legend-item"><div class="legend-dot dot-unanswered"></div> Unanswered</div>
+        </div>
+      </div>
+
+      <!-- MarkletNote Assistant Test Instructions -->
+      <div class="assistant-tips-card">
+        <div class="tips-header">
+          <span style="font-size: 16px;">⚡</span>
+          <h4>Testing MarkletNote with Livestock</h4>
+        </div>
+        <div class="tips-content">
+          <p>
+            1. Make sure your active subject in MarkletNote is set to <strong>Livestock Farming</strong>.
+          </p>
+          <p>
+            2. When viewing any question, press <span class="hotkey-tag">Ctrl+Shift+Z</span>.
+          </p>
+          <p>
+            3. The overlay reads this screen and displays the 2-line theory points <strong>in 6-second pages</strong>!
+          </p>
+          <p>
+            4. Press <span class="hotkey-tag">Ctrl+Shift+X</span> to hide immediately.
+          </p>
+        </div>
+      </div>
+
+    </aside>
+
+  </main>
+
+  <!-- FINISH CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="finishModal">
+    <div class="modal-box">
+      <h3>Submit Livestock Examination?</h3>
+      <p id="modalSummary">You have answered 0 of 10 questions. Are you sure you wish to end your exam session?</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" onclick="closeModal()">Return to Exam</button>
+        <button class="btn btn-primary" style="background: var(--danger);" onclick="submitFinal()">Confirm &amp; Finish</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+  // ── 10 DEDICATED LIVESTOCK FARMING & AQUACULTURE THEORY QUESTIONS ──
+  const QUESTIONS = [
+    {
+      id: 1,
+      category: "Fish Nutrition & Feed Classification",
+      marks: "10 Marks",
+      body: `Explain the Classification of Fish Feed Types. Describe the three major categories and their characteristics.`,
+      subParts: [
+        "a) Natural Food (living pond organisms such as phytoplankton and zooplankton).",
+        "b) Supplementary Feeds (agricultural mill byproducts like rice bran and wheat offal).",
+        "c) Complete Compound Feeds (scientifically formulated extruded floating vs sinking commercial pellets).",
+        "State two major advantages of extruded floating pellets over sinking pellets in catfish farming."
+      ]
+    },
+    {
+      id: 2,
+      category: "Water Quality & Feed Management",
+      marks: "10 Marks",
+      body: `Explain why overfeeding is universally regarded as the "double sin" in commercial fish farming.`,
+      subParts: [
+        "Detail the First Sin: Severe financial loss and feed cost erosion (accounting for 60% to 70% of total operating expenses).",
+        "Detail the Second Sin: Bacterial decomposition causing nocturnal dissolved oxygen depletion, spikes in toxic unionized ammonia (NH3) and nitrite (NO2-), and pathogen outbreaks."
+      ]
+    },
+    {
+      id: 3,
+      category: "Aquaculture Production Systems",
+      marks: "10 Marks",
+      body: `Compare and contrast Extensive, Semi-Intensive, and Intensive aquaculture systems.`,
+      subParts: [
+        "Structure your comparison clearly covering:",
+        "1. Stocking density per square meter (fish/m²).",
+        "2. Nutritional feeding regime (natural food vs supplementary vs 100% extruded pellets).",
+        "3. Enclosure architecture (large floodplains, managed earthen ponds, or concrete tanks/RAS).",
+        "4. Annual harvest yield benchmarks (kg/hectare/year)."
+      ]
+    },
+    {
+      id: 4,
+      category: "Feed Conversion Ratio (FCR) Calculation",
+      marks: "12 Marks",
+      body: `A commercial catfish farmer stocks 4,000 African catfish fingerlings into a pond. Over a 5-month culture cycle, the fish consume a total of 5,400 kg of commercial extruded feed. At harvest, the total biomass of live table-size fish harvested is 3,600 kg.`,
+      subParts: [
+        "(a) State the mathematical formula for Feed Conversion Ratio (FCR).",
+        "(b) Calculate the FCR achieved on this farm.",
+        "(c) Interpret the result: What does this numerical FCR value mean economically, and does it fall within the acceptable industry benchmark of 1.2 to 1.5?"
+      ]
+    },
+    {
+      id: 5,
+      category: "Pond Siting & Soil Ball Test",
+      marks: "10 Marks",
+      body: `Site selection is the single most critical decision in fish farm establishment:`,
+      subParts: [
+        "(a) List the five critical factors required when selecting a site for an earthen fish pond (water quality, soil texture, topography, accessibility, vegetation).",
+        "(b) Describe step-by-step how a farmer performs the practical 'Soil Ball Test' in the field to confirm high clay content for water retention."
+      ]
+    },
+    {
+      id: 6,
+      category: "Hatchery Management & Induced Breeding",
+      marks: "10 Marks",
+      body: `Explain the sequential procedure for induced artificial propagation (hypophysation) in the African catfish (Clarias gariepinus):`,
+      subParts: [
+        "1. Broodstock selection and sexual dimorphism identification.",
+        "2. Synthetic hormone injection (dosage and intramuscular injection site).",
+        "3. Stripping of unfertilized eggs from the female and sacrifice of the male for milt.",
+        "4. Dry fertilization method and larval feeding with Artemia once yolk sacs are absorbed."
+      ]
+    },
+    {
+      id: 7,
+      category: "Earthen Pond Construction & Components",
+      marks: "8 Marks",
+      body: `Describe the structural design of an engineered earthen fish pond:`,
+      subParts: [
+        "Explain the specific engineering functions of:",
+        "• Dike (embankment) trapezoidal cross-section and 2:1 slope.",
+        "• Pond bottom slope (1:100 toward outlet).",
+        "• Inlet structure and screening.",
+        "• Spillway (emergency overflow channel)."
+      ]
+    },
+    {
+      id: 8,
+      category: "Tilapia Breeding vs Catfish Reproduction",
+      marks: "8 Marks",
+      body: `Explain natural reproduction and mouthbrooding in Nile Tilapia (Oreochromis niloticus):`,
+      subParts: [
+        "(a) Explain how male and female breeders are stocked together in shallow spawning ponds (ratio 1 male to 3 females).",
+        "(b) Describe buccal mouthbrooding by the female and explain why Tilapia naturally reproduce without artificial hormone injection."
+      ]
+    },
+    {
+      id: 9,
+      category: "Pond Liming & Fertilization Calculation",
+      marks: "12 Marks",
+      body: `A farmer prepares an earthen fish pond measuring 40 meters in length and 25 meters in width:`,
+      subParts: [
+        "(i) Calculate the total surface area of the pond in square meters.",
+        "(ii) Given application dosages of 0.15 kg/m² for agricultural limestone (CaCO3) and 0.10 kg/m² for organic dried poultry manure, calculate the total kilograms of lime and poultry manure required.",
+        "(iii) State two biological reasons why liming must precede pond fertilization by at least one week."
+      ]
+    },
+    {
+      id: 10,
+      category: "Stocking Density & Survival Rate Calculations",
+      marks: "10 Marks",
+      body: `A farmer constructs a semi-intensive earthen pond measuring 30 meters long and 15 meters wide:`,
+      subParts: [
+        "(a) Calculate the pond surface area (m²).",
+        "(b) At a recommended semi-intensive stocking density of 6 fish per m², calculate the total fingerlings to stock.",
+        "(c) If 2,484 table-size fish are harvested at the end of the culture period, calculate the Survival Rate (%) and Mortality Rate (%)."
+      ]
+    }
+  ];
+
+  let currentIndex = 0;
+  let answers = {};
+  let flags = {};
+
+  // ── INITIALIZATION ──
+  function initExam() {
+    renderPalette();
+    loadQuestion(0);
+    startTimer(2 * 60 * 60); // 2 hours
+  }
+
+  function renderPalette() {
+    const grid = document.getElementById("paletteGrid");
+    grid.innerHTML = "";
+
+    QUESTIONS.forEach((q, idx) => {
+      const btn = document.createElement("button");
+      btn.className = "q-btn";
+      btn.innerText = idx + 1;
+      btn.id = `palBtn-${idx}`;
+
+      if (idx === currentIndex) btn.classList.add("active");
+      if (answers[q.id] && answers[q.id].trim().length > 0) btn.classList.add("answered");
+      if (flags[q.id]) btn.classList.add("flagged");
+
+      btn.onclick = () => loadQuestion(idx);
+      grid.appendChild(btn);
+    });
+
+    updateAnsweredStats();
+  }
+
+  function loadQuestion(idx) {
+    if (idx < 0 || idx >= QUESTIONS.length) return;
+    
+    // Save current before switching
+    saveCurrentAnswer();
+
+    currentIndex = idx;
+    const q = QUESTIONS[idx];
+
+    // Meta
+    document.getElementById("qNumBadge").innerText = `Question ${idx + 1} of ${QUESTIONS.length}`;
+    document.getElementById("qCategory").innerText = q.category;
+    document.getElementById("qMarks").innerText = q.marks;
+
+    // Body
+    let bodyHtml = `<p>${q.body}</p>`;
+    if (q.subParts && q.subParts.length > 0) {
+      q.subParts.forEach(sp => {
+        bodyHtml += `<div class="sub-part">${sp}</div>`;
+      });
+    }
+    document.getElementById("qBody").innerHTML = bodyHtml;
+
+    // Answer textarea
+    const textarea = document.getElementById("answerInput");
+    textarea.value = answers[q.id] || "";
+    handleAnswerInput();
+
+    // Flag button
+    const btnFlag = document.getElementById("btnFlag");
+    if (flags[q.id]) {
+      btnFlag.classList.add("active");
+      btnFlag.innerText = "★ Flagged";
+    } else {
+      btnFlag.classList.remove("active");
+      btnFlag.innerText = "★ Flag for Review";
+    }
+
+    // Prev / Next button states
+    document.getElementById("btnPrev").disabled = (idx === 0);
+    document.getElementById("btnNext").disabled = (idx === QUESTIONS.length - 1);
+
+    // Update palette active states
+    QUESTIONS.forEach((_, pIdx) => {
+      const b = document.getElementById(`palBtn-${pIdx}`);
+      if (b) {
+        b.classList.remove("active");
+        if (pIdx === idx) b.classList.add("active");
+      }
+    });
+  }
+
+  function navigateQuestion(delta) {
+    loadQuestion(currentIndex + delta);
+  }
+
+  function saveCurrentAnswer() {
+    if (!QUESTIONS[currentIndex]) return;
+    const qId = QUESTIONS[currentIndex].id;
+    const text = document.getElementById("answerInput").value;
+    answers[qId] = text;
+
+    const palBtn = document.getElementById(`palBtn-${currentIndex}`);
+    if (palBtn) {
+      if (text.trim().length > 0) {
+        palBtn.classList.add("answered");
+      } else {
+        palBtn.classList.remove("answered");
+      }
+    }
+    updateAnsweredStats();
+  }
+
+  function handleAnswerInput() {
+    const val = document.getElementById("answerInput").value;
+    const charCount = val.length;
+    const words = val.trim() ? val.trim().split(/\s+/).length : 0;
+
+    document.getElementById("charCount").innerText = `${charCount} characters`;
+    document.getElementById("wordCount").innerText = `${words} words`;
+
+    saveCurrentAnswer();
+  }
+
+  function clearAnswer() {
+    if (confirm("Clear your typed answer for this question?")) {
+      document.getElementById("answerInput").value = "";
+      handleAnswerInput();
+    }
+  }
+
+  function toggleFlag() {
+    const qId = QUESTIONS[currentIndex].id;
+    flags[qId] = !flags[qId];
+    const btnFlag = document.getElementById("btnFlag");
+    const palBtn = document.getElementById(`palBtn-${currentIndex}`);
+
+    if (flags[qId]) {
+      btnFlag.classList.add("active");
+      btnFlag.innerText = "★ Flagged";
+      if (palBtn) palBtn.classList.add("flagged");
+    } else {
+      btnFlag.classList.remove("active");
+      btnFlag.innerText = "★ Flag for Review";
+      if (palBtn) palBtn.classList.remove("flagged");
+    }
+  }
+
+  function updateAnsweredStats() {
+    let count = 0;
+    QUESTIONS.forEach(q => {
+      if (answers[q.id] && answers[q.id].trim().length > 0) count++;
+    });
+    document.getElementById("answeredStats").innerText = `${count} / ${QUESTIONS.length} Answered`;
+  }
+
+  // ── TIMER ──
+  let timerInterval = null;
+  function startTimer(durationSeconds) {
+    let remain = durationSeconds;
+    const display = document.getElementById("timerDisplay");
+
+    if (timerInterval) clearInterval(timerInterval);
+
+    timerInterval = setInterval(() => {
+      remain--;
+      if (remain <= 0) {
+        clearInterval(timerInterval);
+        alert("Time is up! The examination will now automatically submit.");
+        submitFinal();
+        return;
+      }
+
+      const hrs = Math.floor(remain / 3600);
+      const mins = Math.floor((remain % 3600) / 60);
+      const secs = remain % 60;
+
+      display.innerText = `${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+
+      if (remain < 300) {
+        display.classList.add("warning");
+      }
+    }, 1000);
+  }
+
+  // ── FINISH MODAL ──
+  function confirmFinishExam() {
+    saveCurrentAnswer();
+    let answered = 0;
+    QUESTIONS.forEach(q => {
+      if (answers[q.id] && answers[q.id].trim().length > 0) answered++;
+    });
+
+    document.getElementById("modalSummary").innerText = 
+      `You have answered ${answered} of ${QUESTIONS.length} questions. Are you sure you wish to end your exam session?`;
+    document.getElementById("finishModal").classList.add("active");
+  }
+
+  function closeModal() {
+    document.getElementById("finishModal").classList.remove("active");
+  }
+
+  function submitFinal() {
+    closeModal();
+    if (timerInterval) clearInterval(timerInterval);
+    alert("Examination answers saved and submitted successfully!");
+  }
+
+  // Launch on page load
+  window.addEventListener("DOMContentLoaded", initExam);
+</script>
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question Practice — Biology &amp; Chemistry</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #f0f4f8;
+    --surface:   #ffffff;
+    --border:    #d1d5db;
+    --accent:    #1d4ed8;
+    --accent-lt: #dbeafe;
+    --correct:   #16a34a;
+    --danger:    #dc2626;
+    --text:      #111827;
+    --muted:     #6b7280;
+    --header:    #1e3a5f;
+    --bio-clr:   #15803d;
+    --chem-clr:  #b45309;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  #lock-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.88);
+    z-index: 9999;
+    align-items: center; justify-content: center; flex-direction: column;
+    color: white; text-align: center; gap: 16px;
+  }
+  #lock-overlay.active { display: flex; }
+  #lock-overlay h2 { font-size: 22px; color: #fca5a5; }
+  #lock-overlay p  { font-size: 14px; color: #d1d5db; max-width: 320px; line-height: 1.6; }
+  #lock-overlay button {
+    margin-top: 8px; padding: 10px 28px;
+    background: #1d4ed8; color: white; border: none;
+    border-radius: 8px; font-size: 14px; font-weight: 600;
+    cursor: pointer; font-family: inherit;
+  }
+
+  #score-screen {
+    display: none;
+    position: fixed; inset: 0;
+    background: var(--bg);
+    z-index: 5000;
+    overflow-y: auto;
+    padding: 40px 20px;
+  }
+  #score-screen.active { display: block; }
+  .score-wrap { max-width: 720px; margin: 0 auto; }
+
+  .score-header { text-align: center; margin-bottom: 32px; }
+  .score-circle {
+    width: 150px; height: 150px; border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-weight: 700; border: 6px solid;
+  }
+  .score-circle.pass { border-color: var(--correct); color: var(--correct); background: #dcfce7; }
+  .score-circle.fail { border-color: var(--danger);  color: var(--danger);  background: #fee2e2; }
+  .score-circle .big { font-size: 38px; line-height: 1; }
+  .score-circle .sub { font-size: 12px; color: var(--muted); }
+  .score-title    { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+  .score-subtitle { font-size: 14px; color: var(--muted); }
+
+  .score-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 12px; margin-bottom: 28px;
+  }
+  .stat-box {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px; text-align: center;
+  }
+  .stat-val { font-size: 22px; font-weight: 700; }
+  .stat-lbl { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .stat-correct { color: var(--correct); }
+  .stat-wrong   { color: var(--danger); }
+  .stat-skipped { color: #f59e0b; }
+
+  .section-score-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 24px;
+  }
+  .section-score-box {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px;
+  }
+  .ssb-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+  .ssb-title.bio  { color: var(--bio-clr); }
+  .ssb-title.chem { color: var(--chem-clr); }
+  .ssb-val { font-size: 28px; font-weight: 700; }
+  .ssb-sub { font-size: 12px; color: var(--muted); }
+
+  .review-title { font-size: 14px; font-weight: 700; margin-bottom: 12px; color: var(--text); }
+  .review-item {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;
+  }
+  .r-q { font-size: 13px; font-weight: 500; margin-bottom: 8px; line-height: 1.5; }
+  .r-row { font-size: 12px; display: flex; gap: 8px; align-items: flex-start; }
+  .r-tag {
+    font-size: 10px; font-weight: 700; padding: 2px 8px;
+    border-radius: 20px; flex-shrink: 0; text-transform: uppercase;
+  }
+  .r-tag.c   { background: #dcfce7; color: var(--correct); }
+  .r-tag.w   { background: #fee2e2; color: var(--danger); }
+  .r-tag.s   { background: #fef3c7; color: #92400e; }
+  .r-tag.ans { background: var(--accent-lt); color: var(--accent); }
+
+  .topbar {
+    background: var(--header);
+    color: #fff;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 24px; height: 56px;
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  .topbar-left { display: flex; align-items: center; gap: 12px; }
+  .topbar-logo { font-size: 20px; }
+  .topbar-title { font-weight: 700; font-size: 15px; letter-spacing: 0.3px; }
+  .topbar-sub   { font-size: 11px; color: #93c5fd; }
+
+  .timer-box {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px; padding: 6px 18px; text-align: center;
+  }
+  .timer-label { font-size: 10px; color: #93c5fd; text-transform: uppercase; letter-spacing: 1px; }
+  .timer-value { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 2px; }
+  .timer-value.low { color: #fca5a5; animation: pulse-red 1s infinite; }
+  @keyframes pulse-red { 0%,100%{opacity:1} 50%{opacity:.5} }
+
+  .topbar-right { display: flex; align-items: center; gap: 16px; font-size: 13px; }
+  .candidate-info { text-align: right; }
+  .candidate-name { font-weight: 600; }
+  .candidate-sub  { font-size: 11px; color: #93c5fd; }
+
+  .main {
+    display: flex; flex: 1;
+    max-width: 1100px; margin: 0 auto; width: 100%;
+    padding: 24px 16px; gap: 20px;
+  }
+  .question-panel { flex: 1; min-width: 0; }
+
+  .section-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 11px; font-weight: 600;
+    padding: 4px 12px; border-radius: 20px;
+    margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  .badge-bio  { background: #dcfce7; color: var(--bio-clr); }
+  .badge-chem { background: #fef3c7; color: var(--chem-clr); }
+
+  .question-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 28px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06); margin-bottom: 16px;
+  }
+  .question-meta {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 16px;
+  }
+  .question-num {
+    font-size: 12px; font-weight: 600; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  .question-mark {
+    font-size: 11px; background: #fef3c7; color: #92400e;
+    padding: 3px 10px; border-radius: 20px; font-weight: 600;
+  }
+  .question-text {
+    font-size: 15.5px; font-weight: 500; line-height: 1.75;
+    margin-bottom: 24px; color: var(--text);
+  }
+
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-item {
+    display: flex; align-items: center; gap: 14px;
+    padding: 13px 18px; border: 2px solid var(--border);
+    border-radius: 8px; cursor: pointer; transition: all 0.15s ease;
+  }
+  .option-item:hover  { border-color: var(--accent); background: var(--accent-lt); }
+  .option-item.selected { border-color: var(--accent); background: var(--accent-lt); }
+  .option-item.correct  { border-color: var(--correct) !important; background: #dcfce7 !important; pointer-events: none; }
+  .option-item.wrong    { border-color: var(--danger)  !important; background: #fee2e2 !important; pointer-events: none; }
+  .option-item.disabled { pointer-events: none; }
+  .option-letter {
+    width: 30px; height: 30px; border-radius: 50%;
+    border: 2px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; flex-shrink: 0;
+    color: var(--muted); transition: all 0.15s;
+  }
+  .option-item.selected .option-letter { background: var(--accent); border-color: var(--accent); color: white; }
+  .option-item.correct  .option-letter { background: var(--correct); border-color: var(--correct); color: white; }
+  .option-item.wrong    .option-letter { background: var(--danger);  border-color: var(--danger);  color: white; }
+  .option-text { font-size: 14px; line-height: 1.5; }
+
+  .nav-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 14px 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .btn {
+    padding: 9px 22px; border: none; border-radius: 8px;
+    font-size: 13px; font-weight: 600; cursor: pointer;
+    transition: all 0.15s; font-family: inherit;
+  }
+  .btn-outline { background: transparent; border: 2px solid var(--border); color: var(--text); }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { background: #1e40af; }
+  .btn-submit  { background: var(--correct); color: white; }
+  .btn-submit:hover  { background: #15803d; }
+  .progress-info { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+  .sidebar { width: 220px; flex-shrink: 0; }
+  .sidebar-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06); margin-bottom: 16px;
+  }
+  .sidebar-title {
+    font-size: 11px; font-weight: 700; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px;
+  }
+
+  .q-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+  .q-btn {
+    aspect-ratio: 1; border-radius: 6px;
+    border: 1.5px solid var(--border); background: var(--bg);
+    font-size: 10px; font-weight: 600; cursor: pointer;
+    color: var(--muted); transition: all 0.12s;
+  }
+  .q-btn.current      { background: var(--accent); border-color: var(--accent); color: white; }
+  .q-btn.answered     { background: #dcfce7; border-color: #86efac; color: var(--correct); }
+  .q-btn.correct-done { background: #dcfce7; border-color: #86efac; color: var(--correct); }
+  .q-btn.wrong-done   { background: #fee2e2; border-color: #fca5a5; color: var(--danger); }
+
+  .grid-section-label {
+    font-size: 9px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.5px; margin: 8px 0 4px; padding-left: 2px;
+  }
+  .gsl-bio  { color: var(--bio-clr); }
+  .gsl-chem { color: var(--chem-clr); }
+
+  .legend { display: flex; flex-direction: column; gap: 6px; }
+  .legend-item { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); }
+  .legend-dot  { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<div id="lock-overlay">
+  <h2>Focus Notice</h2>
+  <p>You switched away from the practice window.<br>Return to continue practicing your questions.</p>
+  <button onclick="dismissLock()">Return to Practice</button>
+</div>
+
+<div id="score-screen">
+  <div class="score-wrap">
+    <div class="score-header">
+      <div class="score-circle" id="score-circle">
+        <span class="big" id="score-pct">--</span>
+        <span class="sub">Score</span>
+      </div>
+      <div class="score-title" id="score-title">Practice Completed</div>
+      <div class="score-subtitle" id="score-sub"></div>
+    </div>
+    <div class="score-stats">
+      <div class="stat-box"><div class="stat-val" id="s-total">40</div><div class="stat-lbl">Total Questions</div></div>
+      <div class="stat-box"><div class="stat-val stat-correct" id="s-correct">0</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat-box"><div class="stat-val stat-wrong"   id="s-wrong">0</div><div class="stat-lbl">Wrong</div></div>
+      <div class="stat-box"><div class="stat-val stat-skipped" id="s-skipped">0</div><div class="stat-lbl">Skipped</div></div>
+    </div>
+    <div class="section-score-row">
+      <div class="section-score-box">
+        <div class="ssb-title bio">Biology</div>
+        <div class="ssb-val" id="ss-bio">--</div>
+        <div class="ssb-sub" id="ss-bio-sub"></div>
+      </div>
+      <div class="section-score-box">
+        <div class="ssb-title chem">Chemistry</div>
+        <div class="ssb-val" id="ss-chem">--</div>
+        <div class="ssb-sub" id="ss-chem-sub"></div>
+      </div>
+    </div>
+    <div class="review-title">Answer Review</div>
+    <div id="review-list"></div>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <span class="topbar-logo">&#127891;</span>
+    <div>
+      <div class="topbar-title">Question Practice &mdash; SS1 Third Term</div>
+      <div class="topbar-sub">Biology &amp; Chemistry</div>
+    </div>
+  </div>
+  <div class="timer-box">
+    <div class="timer-label">Time Left</div>
+    <div class="timer-value" id="timer">01:20:00</div>
+  </div>
+  <div class="topbar-right">
+    <div class="candidate-info">
+      <div class="candidate-name">Festus O.</div>
+      <div class="candidate-sub">Student ID: 2024/SS1/047</div>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+  <div class="question-panel">
+    <div id="section-badge" class="section-badge badge-bio">Section A &mdash; Biology</div>
+    <div class="question-card">
+      <div class="question-meta">
+        <span class="question-num" id="q-label">Question 1 of 40</span>
+        <span class="question-mark">2 marks</span>
+      </div>
+      <div class="question-text" id="q-text"></div>
+      <div class="options-list" id="options-list"></div>
+    </div>
+    <div class="nav-bar">
+      <button class="btn btn-outline" onclick="navigate(-1)">Previous</button>
+      <span class="progress-info" id="progress-info">0 answered of 40</span>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-primary" onclick="navigate(1)">Next</button>
+        <button class="btn btn-submit" onclick="submitExam()">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="sidebar-card">
+      <div class="sidebar-title">Navigator</div>
+      <div class="grid-section-label gsl-bio">Biology (1-20)</div>
+      <div class="q-grid" id="q-grid-bio"></div>
+      <div class="grid-section-label gsl-chem">Chemistry (21-40)</div>
+      <div class="q-grid" id="q-grid-chem"></div>
+    </div>
+    <div class="sidebar-card">
+      <div class="sidebar-title">Legend</div>
+      <div class="legend">
+        <div class="legend-item"><div class="legend-dot" style="background:#dbeafe;border:1.5px solid #93c5fd;"></div>Current</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#dcfce7;border:1.5px solid #86efac;"></div>Answered</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#f3f4f6;border:1.5px solid #d1d5db;"></div>Not answered</div>
+      </div>
+    </div>
+    <div class="sidebar-card" style="background:#fefce8;border-color:#fde68a;">
+      <div class="sidebar-title" style="color:#92400e;">Instructions</div>
+      <p style="font-size:11px;color:#78350f;line-height:1.6;">
+        40 questions. Section A: Biology (Q1-20). Section B: Chemistry (Q21-40).
+        Do <strong>not</strong> close, refresh, or leave this tab. Click <strong>Submit</strong> when done.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [
+  // SECTION A: BIOLOGY (0-19)
+  { sec:"bio", text:"The organelle responsible for producing energy (ATP) in the cell is the:", opts:["Nucleus","Ribosome","Mitochondria","Golgi apparatus"], ans:2 },
+  { sec:"bio", text:"Which of the following is NOT found in a plant cell?", opts:["Cell wall","Chloroplast","Centriole","Vacuole"], ans:2 },
+  { sec:"bio", text:"The process by which water moves from a region of high water potential to low water potential through a semi-permeable membrane is called:", opts:["Diffusion","Active transport","Osmosis","Plasmolysis"], ans:2 },
+  { sec:"bio", text:"The cell organelle that is the site of protein synthesis is the:", opts:["Lysosome","Ribosome","Nucleus","Endoplasmic reticulum"], ans:1 },
+  { sec:"bio", text:"Plasmolysis in plant cells occurs when the cell is placed in a:", opts:["Hypotonic solution","Isotonic solution","Hypertonic solution","Distilled water"], ans:2 },
+  { sec:"bio", text:"Which vitamin is essential for blood clotting?", opts:["Vitamin A","Vitamin B","Vitamin C","Vitamin K"], ans:3 },
+  { sec:"bio", text:"The enzyme pepsin, found in the stomach, acts on:", opts:["Carbohydrates","Fats","Proteins","Nucleic acids"], ans:2 },
+  { sec:"bio", text:"Bile is produced by the liver and stored in the:", opts:["Pancreas","Duodenum","Gall bladder","Ileum"], ans:2 },
+  { sec:"bio", text:"The main site of absorption of digested food in humans is the:", opts:["Stomach","Large intestine","Small intestine","Oesophagus"], ans:2 },
+  { sec:"bio", text:"Which of the following is a fat-soluble vitamin?", opts:["Vitamin C","Vitamin B12","Vitamin D","Vitamin B1"], ans:2 },
+  { sec:"bio", text:"The net gain of ATP molecules from one molecule of glucose during glycolysis is:", opts:["2","4","36","38"], ans:0 },
+  { sec:"bio", text:"Anaerobic respiration in yeast produces:", opts:["Lactic acid and CO2","Ethanol and CO2","Ethanol and water","Lactic acid and water"], ans:1 },
+  { sec:"bio", text:"The exchange of gases between the blood and body tissues is called:", opts:["External respiration","Internal respiration","Breathing","Ventilation"], ans:1 },
+  { sec:"bio", text:"In humans, gaseous exchange takes place across the walls of the:", opts:["Bronchi","Trachea","Alveoli","Bronchioles"], ans:2 },
+  { sec:"bio", text:"The observable characteristics of an organism are referred to as its:", opts:["Genotype","Allele","Phenotype","Locus"], ans:2 },
+  { sec:"bio", text:"A cross between two heterozygous tall plants (Tt x Tt) gives what ratio of tall to short offspring?", opts:["1:1","2:1","3:1","1:2:1"], ans:2 },
+  { sec:"bio", text:"Sex-linked traits in humans are carried on the:", opts:["Autosome","Y chromosome only","X chromosome","Both X and Y chromosomes"], ans:2 },
+  { sec:"bio", text:"The stage of mitosis in which chromosomes line up along the equator of the cell is called:", opts:["Prophase","Anaphase","Metaphase","Telophase"], ans:2 },
+  { sec:"bio", text:"Organisms that break down dead organic matter into simpler inorganic substances are called:", opts:["Producers","Consumers","Decomposers","Herbivores"], ans:2 },
+  { sec:"bio", text:"In a food chain, energy transfer between trophic levels is approximately:", opts:["100%","50%","25%","10%"], ans:3 },
+
+  // SECTION B: CHEMISTRY (20-39)
+  { sec:"chem", text:"The number of protons in the nucleus of an atom is called its:", opts:["Mass number","Atomic number","Neutron number","Nucleon number"], ans:1 },
+  { sec:"chem", text:"Elements in the same group of the periodic table have the same number of:", opts:["Neutrons","Electrons","Valence electrons","Protons"], ans:2 },
+  { sec:"chem", text:"Isotopes of the same element have the same number of protons but different numbers of:", opts:["Electrons","Neutrons","Protons","Valence electrons"], ans:1 },
+  { sec:"chem", text:"The element with the electronic configuration 2, 8, 7 belongs to:", opts:["Group I","Group V","Group VI","Group VII"], ans:3 },
+  { sec:"chem", text:"Which of the following is a noble gas?", opts:["Chlorine","Nitrogen","Argon","Oxygen"], ans:2 },
+  { sec:"chem", text:"The type of bond formed between Na and Cl in sodium chloride is:", opts:["Covalent bond","Metallic bond","Ionic bond","Hydrogen bond"], ans:2 },
+  { sec:"chem", text:"Which of the following molecules has a covalent bond?", opts:["NaCl","KBr","H2O","MgO"], ans:2 },
+  { sec:"chem", text:"Dative (coordinate) covalent bonds are formed when:", opts:["Both atoms share one electron each","One atom provides both electrons for the shared pair","Electrons are transferred from one atom to another","Atoms share electrons unequally"], ans:1 },
+  { sec:"chem", text:"In the reaction: Zn + H2SO4 → ZnSO4 + H2, zinc undergoes:", opts:["Reduction","Oxidation","Neutralisation","Decomposition"], ans:1 },
+  { sec:"chem", text:"A reaction in which a compound breaks down into simpler substances is called:", opts:["Synthesis","Decomposition","Displacement","Neutralisation"], ans:1 },
+  { sec:"chem", text:"What is the molar mass of H2SO4? (H=1, S=32, O=16)", opts:["96 g/mol","98 g/mol","80 g/mol","100 g/mol"], ans:1 },
+  { sec:"chem", text:"A solution with a pH of 3 is:", opts:["Strongly alkaline","Weakly alkaline","Neutral","Acidic"], ans:3 },
+  { sec:"chem", text:"The product of the neutralisation of an acid with a base is:", opts:["An acid and water","A salt and water","A base and hydrogen","A salt and hydrogen"], ans:1 },
+  { sec:"chem", text:"Which of the following is a strong acid?", opts:["Ethanoic acid","Citric acid","Hydrochloric acid","Carbonic acid"], ans:2 },
+  { sec:"chem", text:"The indicator that turns red in acid and blue in alkali is:", opts:["Phenolphthalein","Methyl orange","Litmus","Universal indicator"], ans:2 },
+  { sec:"chem", text:"During electrolysis, oxidation takes place at the:", opts:["Cathode","Anode","Electrolyte","Battery"], ans:1 },
+  { sec:"chem", text:"In the electrolysis of dilute sulphuric acid, hydrogen gas is produced at the:", opts:["Anode","Cathode","Both electrodes","Neither electrode"], ans:1 },
+  { sec:"chem", text:"The process by which a thin layer of one metal is deposited on another using electrolysis is called:", opts:["Galvanising","Anodising","Electroplating","Smelting"], ans:2 },
+  { sec:"chem", text:"Which of the following is NOT an electrolyte?", opts:["Dilute H2SO4","Molten NaCl","Sugar solution","CuSO4 solution"], ans:2 },
+  { sec:"chem", text:"The process of separating a mixture of miscible liquids based on differences in their boiling points is called:", opts:["Filtration","Crystallisation","Fractional distillation","Chromatography"], ans:2 },
+];
+
+let current   = 0;
+let submitted = false;
+const answers  = new Array(QUESTIONS.length).fill(null);
+const BIO_END  = 20;
+const MARKS_EACH = 2;
+const PASS_PCT   = 50;
+
+document.addEventListener('visibilitychange', () => {
+  if (submitted) return;
+  if (document.hidden) document.getElementById('lock-overlay').classList.add('active');
+});
+window.addEventListener('blur', () => {
+  if (submitted) return;
+  document.getElementById('lock-overlay').classList.add('active');
+});
+window.addEventListener('beforeunload', e => {
+  if (submitted) return;
+  e.preventDefault();
+  e.returnValue = 'Leaving this page will end your practice session.';
+  return e.returnValue;
+});
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  const ctrl = e.ctrlKey || e.metaKey;
+  if (e.key === 'F5' || e.key === 'F12' ||
+      (ctrl && 'rRwWtTnNlLuU'.includes(e.key)) ||
+      (e.altKey && e.key === 'F4')) {
+    e.preventDefault(); e.stopPropagation(); return false;
+  }
+});
+
+function dismissLock() {
+  document.getElementById('lock-overlay').classList.remove('active');
+  window.focus();
+}
+
+let seconds   = 4800;
+const timerEl = document.getElementById('timer');
+const timerID = setInterval(() => {
+  if (submitted) return;
+  if (seconds <= 0) { clearInterval(timerID); submitExam(true); return; }
+  seconds--;
+  const h = Math.floor(seconds / 3600);
+  const m = Math.floor((seconds % 3600) / 60);
+  const s = seconds % 60;
+  timerEl.textContent = String(h).padStart(2,'0') + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+  timerEl.className   = 'timer-value' + (seconds < 300 ? ' low' : '');
+}, 1000);
+
+function render() {
+  const q     = QUESTIONS[current];
+  const isBio = current < BIO_END;
+  const letters = ['A','B','C','D'];
+
+  const badge = document.getElementById('section-badge');
+  badge.textContent = isBio ? 'Section A - Biology' : 'Section B - Chemistry';
+  badge.className   = isBio ? 'section-badge badge-bio' : 'section-badge badge-chem';
+
+  document.getElementById('q-label').textContent = 'Question ' + (current + 1) + ' of ' + QUESTIONS.length;
+  document.getElementById('q-text').textContent  = q.text;
+
+  const list = document.getElementById('options-list');
+  list.innerHTML = '';
+  q.opts.forEach((opt, i) => {
+    const div = document.createElement('div');
+    let cls = 'option-item';
+    if (submitted) {
+      cls += ' disabled';
+      if (i === q.ans)                 cls += ' correct';
+      else if (answers[current] === i) cls += ' wrong';
+    } else {
+      if (answers[current] === i) cls += ' selected';
+    }
+    div.className = cls;
+    div.innerHTML = '<div class="option-letter">' + letters[i] + '</div><div class="option-text">' + opt + '</div>';
+    if (!submitted) div.onclick = () => { answers[current] = i; render(); };
+    list.appendChild(div);
+  });
+
+  const answered = answers.filter(a => a !== null).length;
+  document.getElementById('progress-info').textContent = answered + ' answered of ' + QUESTIONS.length;
+  renderGrid();
+}
+
+function renderGrid() {
+  ['bio','chem'].forEach((sec, si) => {
+    const grid  = document.getElementById('q-grid-' + sec);
+    const start = si * BIO_END;
+    const end   = start + BIO_END;
+    grid.innerHTML = '';
+    for (let i = start; i < end; i++) {
+      const btn = document.createElement('button');
+      let cls = 'q-btn';
+      if (submitted) {
+        if (answers[i] === QUESTIONS[i].ans) cls += ' correct-done';
+        else if (answers[i] !== null)        cls += ' wrong-done';
+      } else {
+        if (i === current)            cls += ' current';
+        else if (answers[i] !== null) cls += ' answered';
+      }
+      btn.className   = cls;
+      btn.textContent = i + 1;
+      btn.onclick     = () => { current = i; render(); };
+      grid.appendChild(btn);
+    }
+  });
+}
+
+function navigate(dir) {
+  const next = current + dir;
+  if (next >= 0 && next < QUESTIONS.length) { current = next; render(); }
+}
+
+function submitExam(timedOut) {
+  timedOut = timedOut || false;
+  if (submitted) return;
+  const answered = answers.filter(a => a !== null).length;
+  if (!timedOut && answered < QUESTIONS.length) {
+    if (!confirm('You have only answered ' + answered + ' of ' + QUESTIONS.length + ' questions. Submit anyway?')) return;
+  }
+
+  submitted = true;
+  clearInterval(timerID);
+
+  let correct = 0, wrong = 0, skipped = 0, bioCorrect = 0, chemCorrect = 0;
+  QUESTIONS.forEach((q, i) => {
+    const right = answers[i] === q.ans;
+    if (answers[i] === null) skipped++;
+    else if (right)          correct++;
+    else                     wrong++;
+    if (right && i < BIO_END)  bioCorrect++;
+    if (right && i >= BIO_END) chemCorrect++;
+  });
+
+  const total   = QUESTIONS.length;
+  const marks   = correct * MARKS_EACH;
+  const maxMark = total * MARKS_EACH;
+  const pct     = Math.round((marks / maxMark) * 100);
+  const pass    = pct >= PASS_PCT;
+
+  document.getElementById('score-circle').className = 'score-circle ' + (pass ? 'pass' : 'fail');
+  document.getElementById('score-pct').textContent   = pct + '%';
+  document.getElementById('score-title').textContent = pass ? 'Congratulations! You Passed' : 'You Did Not Pass';
+  document.getElementById('score-sub').textContent   =
+    marks + ' / ' + maxMark + ' marks  -  ' + correct + ' correct, ' + wrong + ' wrong, ' + skipped + ' skipped' +
+    (timedOut ? '  -  Time expired' : '');
+
+  document.getElementById('s-total').textContent   = total;
+  document.getElementById('s-correct').textContent = correct;
+  document.getElementById('s-wrong').textContent   = wrong;
+  document.getElementById('s-skipped').textContent = skipped;
+
+  document.getElementById('ss-bio').textContent      = (bioCorrect * MARKS_EACH) + ' / ' + (BIO_END * MARKS_EACH);
+  document.getElementById('ss-bio-sub').textContent  = bioCorrect + ' of 20 correct';
+  document.getElementById('ss-chem').textContent     = (chemCorrect * MARKS_EACH) + ' / ' + (BIO_END * MARKS_EACH);
+  document.getElementById('ss-chem-sub').textContent = chemCorrect + ' of 20 correct';
+
+  const reviewList = document.getElementById('review-list');
+  reviewList.innerHTML = '';
+  const letters = ['A','B','C','D'];
+  QUESTIONS.forEach((q, i) => {
+    const isCorrect = answers[i] === q.ans;
+    const isSkipped = answers[i] === null;
+    const div = document.createElement('div');
+    div.className = 'review-item';
+    const secTag = i < BIO_END
+      ? '<span style="font-size:10px;color:#15803d;font-weight:700;">Bio Q' + (i+1) + '</span>'
+      : '<span style="font-size:10px;color:#b45309;font-weight:700;">Chem Q' + (i+1) + '</span>';
+    const yourRow = isSkipped
+      ? '<div class="r-row"><span class="r-tag s">Skipped</span></div>'
+      : '<div class="r-row">' + (isCorrect ? '<span class="r-tag c">Correct</span>' : '<span class="r-tag w">Wrong</span>') + '<span>Your answer: ' + q.opts[answers[i]] + '</span></div>';
+    const corrRow = !isCorrect
+      ? '<div class="r-row" style="margin-top:4px"><span class="r-tag ans">Answer</span><span>' + q.opts[q.ans] + '</span></div>'
+      : '';
+    div.innerHTML = '<div class="r-q">' + secTag + ' ' + q.text + '</div>' + yourRow + corrRow;
+    reviewList.appendChild(div);
+  });
+
+  document.getElementById('score-screen').classList.add('active');
+}
+
+render();
+</script>
+</body>
+</html>

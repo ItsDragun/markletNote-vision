@@ -1,0 +1,927 @@
+"""
+Screen Reader Utility
+Reads visible text and looks up a quick summary.
+"""
+
+import sys
+from pathlib import Path
+
+# Auto-redirect to project .venv if dependencies are not in current Python
+try:
+    import llama_cpp
+    from llama_cpp import Llama
+    if not getattr(Llama, "_Llama__backend_initialized", False):
+        llama_cpp.llama_backend_init()
+        Llama._Llama__backend_initialized = True
+    import keyboard, mss
+    from PIL import Image
+    import winocr
+except ImportError:
+    venv_py = Path(__file__).resolve().parent.parent / ".venv" / "Scripts" / "python.exe"
+    if venv_py.exists() and sys.executable.lower() != str(venv_py).lower():
+        import subprocess
+        sys.exit(subprocess.call([str(venv_py)] + sys.argv))
+    print("\n" + "=" * 60)
+    print(" [ERROR] Required dependencies are missing!")
+    print("=" * 60)
+    print(" Please run: utility\\install_dependencies.bat")
+    print(" Or use the launcher:")
+    print("   utility\\run.bat")
+    print("=" * 60 + "\n")
+    sys.exit(1)
+
+import threading, time, re, tkinter as tk, ctypes, traceback, textwrap
+from datetime import datetime
+
+try:
+    from config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT
+except ImportError:
+    from utility.config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT
+
+CFG            = load_config()
+HOTKEY         = CFG.get("hotkey", "ctrl+shift+z")
+DISMISS_HOTKEY = CFG.get("dismiss_hotkey", "ctrl+shift+x")
+MODEL_PATH     = get_active_model_path()
+AUTO_HIDE_SECS = CFG.get("auto_hide_secs", 10)
+N_THREADS      = CFG.get("n_threads", 4)
+N_CTX          = CFG.get("n_ctx", 2048)
+
+LOG_FILE = Path(__file__).resolve().parent / "helper.log"
+_mutex_handle = None
+
+
+def log(msg: str):
+    """Write timestamped log to console and helper.log."""
+    ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    line = f"[{ts}] {msg}"
+    print(line, flush=True)
+    try:
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(line + "\n")
+    except Exception:
+        pass
+
+
+def patch_llama_suppress():
+    """Ensure llama_cpp's suppress_stdout_stderr does not crash with OSError on Windows."""
+    try:
+        import llama_cpp._utils as utils
+        orig_class = utils.suppress_stdout_stderr
+        if getattr(orig_class, "_is_patched", False):
+            return
+
+        class SafeSuppress(orig_class):
+            _is_patched = True
+            def __enter__(self):
+                if self.disable:
+                    return self
+                try:
+                    return super().__enter__()
+                except OSError:
+                    self.disable = True
+                    return self
+
+            def __exit__(self, *args):
+                if self.disable:
+                    return
+                try:
+                    return super().__exit__(*args)
+                except Exception:
+                    pass
+
+        utils.suppress_stdout_stderr = SafeSuppress
+        import sys
+        for mod_name in ("llama_cpp._internals", "llama_cpp.llama_chat_format", "llama_cpp.llama"):
+            if mod_name in sys.modules:
+                mod = sys.modules[mod_name]
+                if hasattr(mod, "suppress_stdout_stderr"):
+                    setattr(mod, "suppress_stdout_stderr", SafeSuppress)
+    except Exception:
+        pass
+
+
+def copy_to_clipboard(text: str) -> bool:
+    """Safely copies text to Windows clipboard using Win32 API with clip.exe fallback.
+    Guaranteed not to crash or freeze if clipboard is temporarily locked or inaccessible.
+    """
+    if not text:
+        return False
+
+    # Attempt 1: Win32 API with retries
+    try:
+        user32 = ctypes.windll.user32
+        kernel32 = ctypes.windll.kernel32
+
+        GMEM_MOVEABLE = 0x0002
+        CF_UNICODETEXT = 13
+
+        user32.OpenClipboard.argtypes = [ctypes.c_void_p]
+        user32.OpenClipboard.restype = ctypes.c_bool
+        user32.CloseClipboard.argtypes = []
+        user32.CloseClipboard.restype = ctypes.c_bool
+        user32.EmptyClipboard.argtypes = []
+        user32.EmptyClipboard.restype = ctypes.c_bool
+        user32.SetClipboardData.argtypes = [ctypes.c_uint, ctypes.c_void_p]
+        user32.SetClipboardData.restype = ctypes.c_void_p
+
+        kernel32.GlobalAlloc.argtypes = [ctypes.c_uint, ctypes.c_size_t]
+        kernel32.GlobalAlloc.restype = ctypes.c_void_p
+        kernel32.GlobalLock.argtypes = [ctypes.c_void_p]
+        kernel32.GlobalLock.restype = ctypes.c_void_p
+        kernel32.GlobalUnlock.argtypes = [ctypes.c_void_p]
+        kernel32.GlobalUnlock.restype = ctypes.c_bool
+
+        text_bytes = (text + "\0").encode("utf-16le")
+
+        for _ in range(6):
+            if user32.OpenClipboard(None):
+                try:
+                    user32.EmptyClipboard()
+                    h_mem = kernel32.GlobalAlloc(GMEM_MOVEABLE, len(text_bytes))
+                    if h_mem:
+                        ptr = kernel32.GlobalLock(h_mem)
+                        if ptr:
+                            ctypes.memmove(ptr, text_bytes, len(text_bytes))
+                            kernel32.GlobalUnlock(h_mem)
+                            if user32.SetClipboardData(CF_UNICODETEXT, h_mem):
+                                return True
+                    return False
+                finally:
+                    user32.CloseClipboard()
+            time.sleep(0.04)
+    except Exception:
+        pass
+
+    # Attempt 2: clip.exe fallback
+    try:
+        import subprocess
+        proc = subprocess.Popen(
+            ["clip.exe"],
+            stdin=subprocess.PIPE,
+            shell=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL
+        )
+        proc.communicate(input=text.encode("utf-16le"), timeout=2)
+        if proc.returncode == 0:
+            return True
+    except Exception:
+        pass
+
+    return False
+
+
+def acquire_single_instance() -> bool:
+    """Ensures only a single instance of helper.py runs at a time."""
+    global _mutex_handle
+    try:
+        mutex_name = "Local\\MarkletNote_ScreenReader_Overlay_Mutex"
+        _mutex_handle = ctypes.windll.kernel32.CreateMutexW(None, False, mutex_name)
+        if ctypes.windll.kernel32.GetLastError() == 183:  # ERROR_ALREADY_EXISTS
+            return False
+        return True
+    except Exception:
+        return True
+
+
+# ---------------------------------------------------------------------------
+# Dynamic RAG (Retrieval-Augmented Generation) for CPU speed.
+# Instead of sending all notes to Ollama on every query (which hangs CPU),
+# we extract only the most relevant sections matching the captured text.
+# ---------------------------------------------------------------------------
+# Dynamic RAG (Retrieval-Augmented Generation) & Keyword Matching
+# ---------------------------------------------------------------------------
+_NOTES_DIR = Path(__file__).parent.parent / "notes"
+
+QUESTION_STOP_WORDS = {
+    # Question / prompt words
+    "what", "which", "who", "whom", "whose", "where", "when", "why", "how",
+    "is", "are", "was", "were", "be", "been", "being", "have", "has", "had",
+    "do", "does", "did", "done", "can", "could", "will", "would", "shall", "should", "may", "might", "must",
+    # Articles / pronouns / prepositions / conjunctions
+    "the", "a", "an", "and", "or", "of", "to", "in", "on", "for", "with", "by",
+    "at", "from", "as", "into", "through", "during", "before", "after", "above", "below",
+    "under", "between", "among", "out", "off", "over", "about", "against",
+    "it", "its", "they", "them", "their", "theirs", "this", "that", "these", "those",
+    "he", "him", "his", "she", "her", "hers", "we", "us", "our", "ours", "you", "your", "yours",
+    "i", "me", "my", "mine", "not", "but", "all", "any", "both", "each", "few", "more", "most", "other", "some", "such",
+    # Exam / test prompt filler words
+    "question", "answer", "option", "options", "choose", "select", "following", "correct",
+    "incorrect", "true", "false", "statement", "statements", "best", "describes", "define",
+    "defined", "give", "state", "mention", "name", "explain", "describe", "discuss", "calculate",
+    "find", "determine", "evaluate", "value", "given", "shown", "diagram", "figure", "table",
+    "below", "above", "passage", "text", "read", "according", "refer", "case", "study"
+}
+
+
+def extract_keywords(text: str, max_keywords: int = 20) -> list:
+    """Extract substantive keywords and 2-word domain phrases from question text."""
+    clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", text.lower())
+    raw_tokens = [w.strip("-") for w in clean.split() if len(w.strip("-")) >= 3]
+
+    # Content words excluding filler/stop words
+    content_words = [w for w in raw_tokens if w not in QUESTION_STOP_WORDS]
+
+    # Adjacent 2-word phrases within lines
+    lines = text.lower().splitlines()
+    phrases = []
+    for line in lines:
+        line_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", line)
+        line_tokens = [w.strip("-") for w in line_clean.split() if len(w.strip("-")) >= 3]
+        for i in range(len(line_tokens) - 1):
+            w1, w2 = line_tokens[i], line_tokens[i + 1]
+            if w1 not in QUESTION_STOP_WORDS and w2 not in QUESTION_STOP_WORDS:
+                phrases.append(w1 + " " + w2)
+
+    seen = set()
+    keywords = []
+    for w in content_words:
+        if w not in seen:
+            seen.add(w)
+            keywords.append(w)
+    for p in phrases:
+        if p not in seen:
+            seen.add(p)
+            keywords.append(p)
+
+    return keywords[:max_keywords]
+
+
+def get_keyword_matches_section(question_text: str, notes_text: str = "") -> str:
+    """Returns a formatted section highlighting key terms matched between question and notes."""
+    keywords = extract_keywords(question_text)
+    if not keywords:
+        return "No specific keywords identified."
+
+    notes_lower = notes_text.lower() if notes_text else ""
+    matched = [k for k in keywords if k in notes_lower]
+    unmatched = [k for k in keywords if k not in notes_lower and " " not in k]
+
+    lines = []
+    if matched:
+        lines.append("- Matched in Notes: " + ", ".join(matched[:12]))
+    if unmatched:
+        lines.append("- Question Keywords: " + ", ".join(unmatched[:8]))
+    elif not matched:
+        lines.append("- Question Keywords: " + ", ".join(keywords[:10]))
+
+    return "\n".join(lines)
+
+
+def get_available_subjects() -> list:
+    """Returns a sorted list of subject directory names containing study notes."""
+    if not _NOTES_DIR.exists():
+        return []
+    subjects = []
+    for d in sorted(_NOTES_DIR.iterdir()):
+        if d.is_dir() and d.name.lower() not in ("to-convert", "__pycache__", ".git"):
+            if any(d.glob("*.txt")) or any(d.glob("*.md")):
+                subjects.append(d.name)
+    return subjects
+
+
+def prompt_select_subject() -> str:
+    """Interactively prompts the user in terminal to select an active subject."""
+    subjects = get_available_subjects()
+    if not subjects:
+        return "ALL"
+
+    cfg = load_config()
+    current_sub = cfg.get("active_subject", "ALL")
+
+    # Check CLI arguments e.g. --subject "Chemistry" or -s "Livestock"
+    for i, arg in enumerate(sys.argv):
+        if arg.lower() in ("--subject", "-s") and i + 1 < len(sys.argv):
+            target = sys.argv[i + 1].strip()
+            for s in subjects:
+                if target.lower() in (s.lower(), s.replace("_", " ").lower()):
+                    save_config({"active_subject": s})
+                    return s
+            if target.upper() == "ALL":
+                save_config({"active_subject": "ALL"})
+                return "ALL"
+
+    print("\n" + "=" * 60)
+    print("  SELECT EXAM SUBJECT FOR THIS SESSION")
+    print("  (RAG will ONLY retrieve notes from your chosen subject)")
+    print("=" * 60)
+    print("  [0] ALL SUBJECTS (Search across all notes)")
+
+    current_idx = 0
+    for idx, s in enumerate(subjects, start=1):
+        display_name = s.replace("_", " ").title()
+        is_curr = "  <-- (Current)" if s.upper() == current_sub.upper() else ""
+        if s.upper() == current_sub.upper():
+            current_idx = idx
+        print(f"  [{idx}] {display_name}{is_curr}")
+    print("=" * 60)
+
+    default_hint = f"[{current_idx}]" if current_idx != 0 else "[0]"
+    try:
+        user_input = input(f" Select subject number {default_hint} (or press Enter): ").strip()
+    except (EOFError, KeyboardInterrupt):
+        user_input = ""
+
+    selected = current_sub
+    if user_input:
+        if user_input == "0" or user_input.lower() in ("all", "0"):
+            selected = "ALL"
+        elif user_input.isdigit():
+            val = int(user_input)
+            if 1 <= val <= len(subjects):
+                selected = subjects[val - 1]
+        else:
+            for s in subjects:
+                if user_input.lower() in (s.lower(), s.replace("_", " ").lower()):
+                    selected = s
+                    break
+
+    save_config({"active_subject": selected})
+    disp = "ALL SUBJECTS" if selected == "ALL" else selected.replace("_", " ").title()
+    print(f"\n [OK] Active Subject locked to: {disp}")
+    if selected != "ALL":
+        print(f" [*] RAG is restricted strictly to: notes\\{selected}\\")
+    else:
+        print(" [*] RAG will search across all subject folders.")
+    print("-" * 60 + "\n")
+    return selected
+
+
+def find_relevant_context(question_text: str, max_chars: int = 4000, target_subject: str = None) -> str:
+    """Finds the most relevant blocks of text from the notes directory matching the query."""
+    if not _NOTES_DIR.exists():
+        return ""
+
+    cfg = load_config()
+    active_sub = target_subject if target_subject is not None else cfg.get("active_subject", "ALL")
+
+    # Clean and tokenize the query using substantive extracted keywords
+    words = extract_keywords(question_text, max_keywords=15)
+    if not words:
+        words = ["exam", "question", "definition", "concept"]
+
+    # Read files from the chosen subject (or all subjects if ALL)
+    blocks = []
+    for subj_dir in sorted(_NOTES_DIR.iterdir()):
+        if not subj_dir.is_dir() or subj_dir.name.lower() in ("to-convert", "__pycache__"):
+            continue
+
+        # If a specific subject is active, filter strictly
+        if active_sub and active_sub.upper() != "ALL":
+            if subj_dir.name.upper() != active_sub.upper():
+                continue
+
+        subj_name = subj_dir.name.replace("_", " ").title()
+        for f in sorted(subj_dir.glob("*.txt")):
+            try:
+                content = f.read_text(encoding="utf-8")
+            except UnicodeDecodeError:
+                content = f.read_text(encoding="latin-1")
+            
+            # Split by double newline to get sections/paragraphs
+            paragraphs = [p.strip() for p in content.split("\n\n") if p.strip()]
+            for p in paragraphs:
+                if len(p) > 40:
+                    blocks.append((subj_name, p))
+
+    # Score blocks based on word and phrase overlap
+    scored_blocks = []
+    for subj_name, block in blocks:
+        block_lower = block.lower()
+        matched_words = [w for w in words if w in block_lower]
+
+        # Reject incidental single-word noise on longer queries
+        if len(words) >= 3 and len(matched_words) < 2 and not any(" " in w for w in matched_words):
+            continue
+
+        # Score with 3x multiplier for exact domain phrases
+        score = sum(block_lower.count(w) * (3 if " " in w else 1) for w in matched_words)
+        if score > 0:
+            scored_blocks.append((score, subj_name, block))
+
+    # Sort by score descending
+    scored_blocks.sort(key=lambda x: x[0], reverse=True)
+
+    # Take the top blocks until we hit max_chars
+    selected_chunks = []
+    current_len = 0
+    seen_blocks = set()
+
+    for score, subj_name, block in scored_blocks:
+        if block in seen_blocks:
+            continue
+        seen_blocks.add(block)
+        
+        chunk = f"### SUBJECT: {subj_name}\n{block}"
+        if current_len + len(chunk) > max_chars:
+            if not selected_chunks:
+                selected_chunks.append(chunk)
+            break
+        selected_chunks.append(chunk)
+        current_len += len(chunk)
+
+    # Note: If no keywords matched, do not inject irrelevant paragraphs!
+    # Returning empty allows the AI model to answer independently from its own pre-trained knowledge.
+    return "\n\n".join(selected_chunks)
+
+
+
+# ── Colour helpers ─────────────────────────────────────────────────────────────
+
+def _get_pixel(x, y):
+    """Read a single screen pixel via Windows GDI."""
+    dc  = ctypes.windll.user32.GetDC(0)
+    raw = ctypes.windll.gdi32.GetPixel(dc, x, y)
+    ctypes.windll.user32.ReleaseDC(0, dc)
+    if raw == -1:                          # error / off-screen
+        return (240, 240, 240)
+    r = raw & 0xFF
+    g = (raw >> 8) & 0xFF
+    b = (raw >> 16) & 0xFF
+    return r, g, b
+
+
+def _luminance(r, g, b):
+    return 0.299 * r + 0.587 * g + 0.114 * b
+
+
+def _adaptive_fg(r, g, b):
+    """
+    Return a fg colour that is dimly visible against (r,g,b).
+    Light bg  → slightly darkened tint of the bg.
+    Dark / coloured bg → slightly lightened tint of the bg.
+    In both cases the result looks 'dimly seeable' rather than stark.
+    """
+    lum = _luminance(r, g, b)
+    if lum > 155:          # light background → dim it down
+        factor = 0.52      # darken
+        nr = int(r * factor)
+        ng = int(g * factor)
+        nb = int(b * factor)
+    else:                  # dark / vivid background → lighten toward bg colour
+        factor = 0.50      # how far to push toward white
+        nr = int(r + (255 - r) * factor)
+        ng = int(g + (255 - g) * factor)
+        nb = int(b + (255 - b) * factor)
+    return f"#{nr:02x}{ng:02x}{nb:02x}"
+
+
+# ── Overlay ────────────────────────────────────────────────────────────────────
+
+class Overlay:
+    def __init__(self):
+        self.root = tk.Tk()
+        self.root.overrideredirect(True)
+        self.root.attributes("-topmost", True)
+        self.root.attributes("-alpha", 0.4)
+        self.root.configure(bg="#f0f0f0")
+
+        # Prevent focus steal
+        self.root.update_idletasks()
+        hwnd  = self.root.winfo_id()
+        style = ctypes.windll.user32.GetWindowLongW(hwnd, -20)  # GWL_EXSTYLE
+        ctypes.windll.user32.SetWindowLongW(hwnd, -20, style | 0x08000000)
+
+        self._hide_job   = None
+        self._page_job   = None
+        self._pages      = []
+        self._page_idx   = 0
+        self._page_secs  = CFG.get("theory_page_secs", 6)
+        self._pulse_stop = threading.Event()
+        self._dx = self._dy = 0          # drag state
+
+        # Initial position: bottom-left, above taskbar
+        sh = self.root.winfo_screenheight()
+        self._win_x = 5
+        self._win_y = sh - 16 - 40
+        self.root.geometry(f"20x16+{self._win_x}+{self._win_y}")
+
+        # Label configured for 1 or 2 lines
+        self.label_var = tk.StringVar(value=":")
+        self.label = tk.Label(
+            self.root,
+            textvariable=self.label_var,
+            bg="#f0f0f0",
+            fg="#888888",
+            font=("Arial", 7),
+            justify="left",
+            anchor="w",
+            padx=2, pady=1,
+            cursor="arrow",
+        )
+        self.label.pack(fill=tk.BOTH, expand=True)
+
+        # Drag only
+        for w in (self.root, self.label):
+            w.bind("<ButtonPress-1>", self._drag_start)
+            w.bind("<B1-Motion>",     self._drag_move)
+
+        # Standalone model state
+        self.llm = None
+        self._llm_loading = True
+        self._llm_error = None
+        threading.Thread(target=self._init_model, daemon=True).start()
+
+        # Secret hotkeys
+        keyboard.add_hotkey(HOTKEY,
+            lambda: threading.Thread(target=self.go, daemon=True).start())
+        keyboard.add_hotkey(DISMISS_HOTKEY, self.dismiss)
+
+        # Start background colour sampler
+        threading.Thread(target=self._adaptive_loop, daemon=True).start()
+
+    def _init_model(self):
+        """Preload the GGUF model in memory so inference is fast."""
+        patch_llama_suppress()
+
+        if not MODEL_PATH.exists():
+            self._llm_error = "model missing"
+            self._llm_loading = False
+            log(f"[ERROR] Active model file missing at: {MODEL_PATH}")
+            return
+
+        log(f"Preloading model: {MODEL_PATH.name} (threads={N_THREADS}, ctx={N_CTX})...")
+        try:
+            self.llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=N_CTX,
+                n_threads=N_THREADS,
+                verbose=False
+            )
+            self._llm_loading = False
+            log("[OK] Model preloaded and ready.")
+        except Exception as e:
+            err_str = str(e)
+            log(f"[ERROR] Model load failed: {type(e).__name__}: {err_str}\n{traceback.format_exc()}")
+
+            # If suppress_stdout_stderr failed with bad file descriptor, retry with verbose=True
+            if "bad file descriptor" in err_str.lower() or getattr(e, "errno", None) == 9:
+                try:
+                    log("Retrying with verbose=True fallback...")
+                    self.llm = Llama(
+                        model_path=str(MODEL_PATH),
+                        n_ctx=N_CTX,
+                        n_threads=N_THREADS,
+                        verbose=True
+                    )
+                    self._llm_loading = False
+                    log("[OK] Model preloaded successfully on fallback.")
+                    return
+                except Exception as retry_e:
+                    err_str = str(retry_e)
+                    log(f"[ERROR] Fallback failed: {retry_e}")
+
+            win_err = getattr(e, "winerror", None)
+            if win_err in (1455, 8) or "paging file" in err_str.lower() or "not enough memory" in err_str.lower():
+                self._llm_error = "err: Out of RAM (select 1.5B/3B in Settings)"
+            elif win_err == 32 or "used by another process" in err_str.lower():
+                self._llm_error = "err: Model locked by another process"
+            elif "not exist" in err_str.lower():
+                self._llm_error = "err: Model missing"
+            else:
+                clean_err = re.sub(r"\[.*?\]\s*", "", err_str).strip()
+                short_msg = clean_err[:30] if clean_err else type(e).__name__
+                self._llm_error = f"load err: {short_msg}"
+
+            self._llm_loading = False
+
+    # ── Drag ─────────────────────────────────────────────────────────────────
+
+    def _drag_start(self, e):
+        self._dx = e.x
+        self._dy = e.y
+
+    def _drag_move(self, e):
+        x = self.root.winfo_x() + e.x - self._dx
+        y = self.root.winfo_y() + e.y - self._dy
+        self._win_x = x
+        self._win_y = y
+        self.root.geometry(f"+{x}+{y}")
+
+    # ── Adaptive background ───────────────────────────────────────────────────
+
+    def _adaptive_loop(self):
+        """Sample screen colour near the window every 400 ms."""
+        while True:
+            try:
+                wx = self.root.winfo_x()
+                wy = self.root.winfo_y()
+                wh = self.root.winfo_height()
+                sw = self.root.winfo_screenwidth()
+                sh = self.root.winfo_screenheight()
+
+                # Sample a pixel just outside the window
+                sx = max(0, min(wx + 4, sw - 1))
+                if wy > 10:
+                    sy = wy - 3
+                else:
+                    sy = wy + wh + 3
+                sy = max(0, min(sy, sh - 1))
+
+                r, g, b = _get_pixel(sx, sy)
+                bg_hex  = f"#{r:02x}{g:02x}{b:02x}"
+                fg_hex  = _adaptive_fg(r, g, b)
+
+                self.root.after(0, lambda bh=bg_hex, fh=fg_hex: self._apply_colors(bh, fh))
+            except Exception:
+                pass
+            time.sleep(0.4)
+
+    def _apply_colors(self, bg, fg):
+        self.root.configure(bg=bg)
+        self.label.configure(bg=bg, fg=fg)
+
+    # ── Helpers ───────────────────────────────────────────────────────────────
+
+    def _cancel_paging(self):
+        """Cancel any ongoing multi-page pagination."""
+        if self._page_job:
+            try:
+                self.root.after_cancel(self._page_job)
+            except Exception:
+                pass
+            self._page_job = None
+        self._pages = []
+        self._page_idx = 0
+
+    def _set(self, text):
+        """Thread-safe single-line status label update."""
+        self._cancel_paging()
+        def _do():
+            self.label_var.set(text)
+            self.label.update_idletasks()
+            sw = self.root.winfo_screenwidth()
+            w  = max(self.label.winfo_reqwidth() + 6, 10)
+            w  = min(w, int(sw * 0.95))
+            # Keep current x/y position (user may have dragged it)
+            self.root.geometry(f"{w}x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+        self.root.after(0, _do)
+
+    def _cancel_hide(self):
+        if self._hide_job:
+            try:
+                self.root.after_cancel(self._hide_job)
+            except Exception:
+                pass
+            self._hide_job = None
+
+    def dismiss(self):
+        """Revert to the idle state immediately and cancel any paged answers."""
+        self._cancel_hide()
+        self._cancel_paging()
+        def _revert():
+            self.label_var.set(":")
+            self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+        self.root.after(0, _revert)
+
+    def copy_to_clipboard(self, text: str) -> bool:
+        """Copies text to system clipboard via robust Win32/clip helper."""
+        return copy_to_clipboard(text)
+
+    def _schedule_hide(self, immediate=False):
+        """After AUTO_HIDE_SECS (or immediately) revert to idle state."""
+        self._cancel_hide()
+        def _revert():
+            self.label_var.set(":")
+            self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+        if immediate:
+            self.root.after(0, _revert)
+        else:
+            self._hide_job = self.root.after(AUTO_HIDE_SECS * 1000, _revert)
+
+    def _display_answer(self, text: str, page_secs: int = 6):
+        """Chunks answer into 2-line pages and cycles through them sequentially."""
+        self._cancel_hide()
+        self._cancel_paging()
+
+        if not text or not text.strip():
+            self._set("(no response)")
+            self._schedule_hide()
+            return
+
+        # 1. Clean answer prefix
+        text = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", text.strip(), flags=re.IGNORECASE).strip()
+
+        # 2. Extract logical lines
+        raw_lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        if not raw_lines:
+            raw_lines = [text.strip()]
+
+        # 3. Soft-wrap any line longer than 100 characters so it fits on screen
+        lines = []
+        for ln in raw_lines:
+            if len(ln) > 105:
+                lines.extend(textwrap.wrap(ln, width=105))
+            else:
+                lines.append(ln)
+
+        # 4. Group lines into pairs of 2 lines per page
+        pages = []
+        for i in range(0, len(lines), 2):
+            page_chunk = lines[i:i + 2]
+            pages.append("\n".join(page_chunk))
+
+        if not pages:
+            pages = [text]
+
+        self._pages = pages
+        self._page_idx = 0
+        self._page_secs = max(2, page_secs)
+        self._step_page()
+
+    def _step_page(self):
+        """Renders the current 2-line page and schedules the next page or auto-hide."""
+        if self._page_idx < len(self._pages):
+            page_text = self._pages[self._page_idx]
+            self._page_idx += 1
+
+            def _render():
+                self.label_var.set(page_text)
+                self.label.update_idletasks()
+                sw = self.root.winfo_screenwidth()
+                sh = self.root.winfo_screenheight()
+
+                # Dynamic geometry accommodating 1 or 2 lines
+                num_lines = len(page_text.splitlines())
+                min_h = 28 if num_lines > 1 else 16
+                req_w = max(self.label.winfo_reqwidth() + 8, 30)
+                req_h = max(self.label.winfo_reqheight() + 2, min_h)
+
+                w = min(req_w, int(sw * 0.95))
+                h = min(req_h, 45)
+
+                curr_x = self.root.winfo_x()
+                curr_y = self.root.winfo_y()
+
+                # Keep window above bottom edge of screen
+                if curr_y + h > sh - 5:
+                    curr_y = max(5, sh - h - 5)
+
+                self.root.geometry(f"{w}x{h}+{curr_x}+{curr_y}")
+
+                # Schedule transition to next page after page_secs
+                self._page_job = self.root.after(int(self._page_secs * 1000), self._step_page)
+
+            self.root.after(0, _render)
+        else:
+            # All pages completed -> revert to idle
+            self._cancel_paging()
+            def _revert():
+                self.label_var.set(":")
+                self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+            self.root.after(0, _revert)
+
+    # ── Main flow ─────────────────────────────────────────────────────────────
+
+    def go(self):
+        self._cancel_hide()
+        self._cancel_paging()
+
+        # Step 0: Check model readiness first before running OCR
+        if self._llm_error:
+            self._set(self._llm_error)
+            self._schedule_hide()
+            return
+
+        if self._llm_loading:
+            self._set("loading...")
+            # Wait up to 60s for model loading to finish
+            for i in range(120):
+                if not self._llm_loading:
+                    break
+                if i % 4 == 0:
+                    dots = "." * ((i // 4) % 4)
+                    self._set(f"loading{dots}")
+                time.sleep(0.5)
+
+        if self.llm is None:
+            err_msg = self._llm_error or ("no model" if not MODEL_PATH.exists() else "model error")
+            self._set(err_msg)
+            self._schedule_hide()
+            return
+
+        try:
+            # 1. Capture screen
+            self._set("cap")
+            text = capture_text()
+
+            if not text:
+                self._set("no text")
+                self._schedule_hide()
+                return
+
+            if len(text) > 2000:
+                text = text[:2000]
+
+            # 2. RAG & Keyword Matching: find relevant notes and match key terms
+            cfg = load_config()
+            rag_limit = cfg.get("rag_max_chars", 3500)
+            active_sub = cfg.get("active_subject", "ALL")
+            relevant_notes = find_relevant_context(text, max_chars=rag_limit, target_subject=active_sub)
+            keywords_section = get_keyword_matches_section(text, relevant_notes)
+
+            # 3. Query model directly via llama_cpp
+            self._set("...")
+            answer = ""
+            try:
+                custom_prompt = cfg.get("custom_system_prompt", "").strip()
+                system_prompt = custom_prompt if custom_prompt else DEFAULT_SYSTEM_PROMPT
+                max_tokens = cfg.get("max_tokens", 220)
+                temp = cfg.get("temperature", 0.0)
+
+                if relevant_notes:
+                    study_notes_block = f"STUDY NOTES (PRIORITY KNOWLEDGE BASE):\n{relevant_notes}\n\n"
+                else:
+                    study_notes_block = "STUDY NOTES: No relevant notes found for this question. (Answer independently using your general knowledge).\n\n"
+
+                user_prompt = (
+                    f"KEYWORD MATCHES:\n{keywords_section}\n\n"
+                    f"{study_notes_block}"
+                    f"SCREEN TEXT:\n{text}\n\n"
+                    f"Answer:"
+                )
+
+                response = self.llm.create_chat_completion(
+                    messages=[
+                        {"role": "system", "content": system_prompt},
+                        {"role": "user", "content": user_prompt}
+                    ],
+                    max_tokens=max_tokens,
+                    temperature=temp
+                )
+                raw_answer = response["choices"][0]["message"]["content"] or ""
+                # Strip thinking tags if generated (closed or unclosed)
+                clean_answer = re.sub(r"<think>.*?(?:</think>|$)", "", raw_answer, flags=re.DOTALL).strip()
+                answer = clean_answer or raw_answer.strip()
+            except Exception as fe:
+                log(f"[ERROR] Inference error: {fe}")
+                self._set(f"err: {type(fe).__name__}")
+                self._schedule_hide()
+                return
+
+            # If auto-copy is enabled in settings, copy clean answer to clipboard
+            if cfg.get("auto_copy_clipboard", False) and answer and not answer.startswith("err:"):
+                clean_for_clipboard = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", answer.strip(), flags=re.IGNORECASE).strip()
+                if copy_to_clipboard(clean_for_clipboard):
+                    log("[OK] Answer auto-copied to clipboard.")
+
+            page_secs = cfg.get("theory_page_secs", 6)
+            self._display_answer(answer, page_secs=page_secs)
+
+        except Exception as e:
+            log(f"[ERROR] Unexpected error in go(): {e}")
+            self._set(f"err: {type(e).__name__}")
+            self._schedule_hide()
+
+    def run(self):
+        self.root.mainloop()
+
+
+# ── OCR ────────────────────────────────────────────────────────────────────────
+
+def capture_text():
+    """Screenshot → OCR → text string."""
+    img = None
+    try:
+        with mss.mss() as sct:
+            mon = sct.monitors[1] if len(sct.monitors) > 1 else sct.monitors[0]
+            raw = sct.grab(mon)
+            img = Image.frombytes("RGB", raw.size, raw.bgra, "raw", "BGRX")
+    except Exception:
+        try:
+            from PIL import ImageGrab
+            img = ImageGrab.grab()
+        except Exception:
+            return ""
+
+    if img is None:
+        return ""
+
+    try:
+        result = winocr.recognize_pil_sync(img, "en")
+        return result.get("text", "").strip() if result else ""
+    except Exception:
+        return ""
+
+
+if __name__ == "__main__":
+    if not acquire_single_instance():
+        print("\n" + "=" * 60)
+        print(" [INFO] MarkletNote Screen Assistant is ALREADY running!")
+        print(f" Press your hotkey ({HOTKEY}) anywhere to capture and answer.")
+        print(" To restart it, close any existing assistant process first.")
+        print("=" * 60 + "\n")
+        sys.exit(0)
+
+    # Prompt user to select their exam subject for this session
+    active_subj = prompt_select_subject()
+    disp_subj = "ALL SUBJECTS (Auto-Detect)" if active_subj == "ALL" else active_subj.replace("_", " ").title()
+
+    print("=======================================================")
+    print("  MarkletNote - Screen Reader Assistant")
+    print(f"  Active Exam Subject: {disp_subj}")
+    print(f"  Hotkey: {HOTKEY}  |  Dismiss: {DISMISS_HOTKEY}")
+    print(f"  Active Model: {MODEL_PATH.name}")
+    print(f"  Log File: {LOG_FILE}")
+    print("=======================================================")
+    Overlay().run()

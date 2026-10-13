@@ -1,0 +1,24 @@
+# Large Model Weights (Downloaded via utility\download_model.bat)
+models/*.gguf
+models/*.part
+models/*.bin
+!models/.gitkeep
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Temporary files & OS files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Editor configs
+.vscode/
+.idea/
