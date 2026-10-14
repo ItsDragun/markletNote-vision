@@ -1,5 +1,5 @@
 # SS1 / G11 CIVIC EDUCATION COMPREHENSIVE STUDY NOTES
-# MODULES: THE NIGERIAN CONSTITUTION, FUNDAMENTAL OBJECTIVES & DIRECTIVE PRINCIPLES, SEPARATION OF POWERS & CHECKS AND BALANCES, PUBLIC SERVICE & CITIZENSHIP, NIGERIAN CULTURAL HERITAGE & TRADITIONAL INSTITUTIONS, COLONIAL HERITAGE & PRESERVATION OF HISTORICAL RECORDS, CONTEMPORARY GOVERNMENT LEADERSHIP & KEY CONSTITUTIONAL BODIES
+# MODULES: THE NIGERIAN CONSTITUTION, FUNDAMENTAL OBJECTIVES & DIRECTIVE PRINCIPLES, SEPARATION OF POWERS & CHECKS AND BALANCES, PUBLIC SERVICE & CITIZENSHIP, NIGERIAN CULTURAL HERITAGE & TRADITIONAL INSTITUTIONS, COLONIAL HERITAGE & PRESERVATION OF HISTORICAL RECORDS, CONTEMPORARY GOVERNMENT LEADERSHIP & KEY CONSTITUTIONAL BODIES, COMPREHENSIVE CIVIC ACRONYMS & ABBREVIATIONS, COMPLETE CHRONOLOGY OF HISTORICAL DATES & CONSTITUTIONAL MILESTONES
 
 
 ================================================================================
@@ -146,12 +146,32 @@ The Nigerian constitution developed gradually through a sequence of constitution
    - Serves simultaneously as Head of State, Head of Government, and Commander-in-Chief.
    - Ministers cannot be serving members of the legislature (strict separation of personnel).
 
-5. Separation of Powers and Bicameralism:
+5. Separation of Powers, Bicameralism, and Core Numerical Statistics:
    - Provides for three distinct branches: Executive, Legislature, Judiciary.
-   - Bicameral National Assembly at the center:
-     * Senate: 109 Senators (3 from each of the 36 states + 1 from FCT).
-     * House of Representatives: 360 members representing federal constituencies nationwide.
-   - Unicameral State House of Assembly in each of the 36 states.
+   - Bicameral National Assembly (NASS) at the federal level (Total: 469 Federal Lawmakers):
+     * Senate (Upper Chamber): 109 Senators in total.
+       - Exact Composition: 3 Senators per State × 36 States = 108 Senators + 1 Senator representing the Federal Capital Territory (FCT), Abuja = 109 Senators.
+       - Age qualification: Minimum of 35 years old.
+       - Presiding Officer: President of the Senate & Chairman of the National Assembly.
+     * House of Representatives (Lower Chamber): 360 Members (Representatives).
+       - Exact Composition: 360 single-member Federal Constituencies demarcated across Nigeria on the basis of population quota.
+       - Age qualification: Minimum of 25 years old.
+       - Presiding Officer: Speaker of the House of Representatives.
+     * Combined National Assembly Total: 109 Senators + 360 Representatives = 469 Lawmakers.
+   - State Houses of Assembly (State Legislatures):
+     * 36 Unicameral State Houses of Assembly (one in each state).
+     * Membership varies by state population (constitutionally between 24 and 40 members).
+     * Presiding Officer: Speaker of the State House of Assembly.
+   - Core Governmental Numbers to Memorize for Exams:
+     * Number of Federating States: 36 States.
+     * Number of Local Government Areas (LGAs): 774 Local Government Areas.
+     * Number of Geopolitical Zones: 6 Zones (North-Central, North-East, North-West, South-East, South-South, South-West).
+     * Legislative Quorum: One-third (1/3) of all members of the chamber required to be present to sit and conduct official business.
+     * Ordinary Bills Majority: Simple majority (50% + 1 of members present and voting).
+     * Constitutional Amendment Majority: Two-thirds (2/3) super-majority in both Senate (73 Senators) and House of Representatives (240 Reps), PLUS approval by resolutions of at least two-thirds of the State Houses of Assembly (at least 24 of the 36 states).
+     * High-Threshold Amendment Majority (Creation of new states, boundary adjustments under Section 8, or alteration of Chapter IV fundamental human rights): Four-fifths (4/5) super-majority (88 Senators and 288 Reps) in the National Assembly.
+     * Overriding Presidential Veto: Two-thirds (2/3) majority vote in both Senate and House of Representatives.
+     * Impeachment of President, Vice President, Governor, or Deputy Governor: Two-thirds (2/3) majority vote of all members.
 
 6. Fundamental Human Rights (Chapter IV):
    - Guarantees inalienable civil and political rights:
@@ -678,4 +698,202 @@ MODULE 7: CONTEMPORARY NIGERIAN GOVERNMENT LEADERSHIP & KEY CONSTITUTIONAL BODIE
 | Chief of Defence Staff (CDS) | General Christopher Gwabin Musa | Operational command of the Armed Forces (Army, Navy, Air Force) |
 | Governor of Central Bank of Nigeria | Olayemi Cardoso | Formulates monetary policy, manages currency and foreign reserves |
 | Speaker of State House of Assembly | Respective State Speaker | Heads unicameral state legislature in each of the 36 states |
+
+
+================================================================================
+MODULE 8: COMPREHENSIVE CIVIC ACRONYMS, ABBREVIATIONS & INSTITUTIONAL CODES
+================================================================================
+
+--------------------------------------------------------------------------------
+### 8.1 GOVERNMENTAL, LEGISLATIVE, AND JUDICIAL ACRONYMS
+--------------------------------------------------------------------------------
+1. Core Constitutional & Legislative Organs:
+   - NASS: National Assembly of Nigeria (Bicameral federal legislature: Senate + House of Reps).
+   - SEN: The Senate of the Federal Republic of Nigeria (Upper Chamber, 109 Senators).
+   - HOR / House of Reps: House of Representatives (Lower Chamber, 360 Federal Constituencies).
+   - CJN: Chief Justice of Nigeria (Head of the Supreme Court and the entire Nigerian Judiciary).
+   - PCA: President of the Court of Appeal.
+   - NICN: National Industrial Court of Nigeria (specialized court for labor and trade disputes).
+   - NJC: National Judicial Council (regulates appointments, ethics, and discipline of judges).
+   - FJSC: Federal Judicial Service Commission (screens and advises NJC on judicial nominees).
+   - LPPC: Legal Practitioners Privileges Committee (awards the rank of SAN).
+   - SAN: Senior Advocate of Nigeria (highest professional distinction for Nigerian legal practitioners).
+
+2. Core Executive & Administrative Acronyms:
+   - SGF: Secretary to the Government of the Federation (administrative coordinator of Federal Cabinet).
+   - HCSF: Head of the Civil Service of the Federation (career head of federal civil servants).
+   - AGF: Attorney-General of the Federation (& Minister of Justice; Chief Law Officer of Nigeria).
+   - NSA: National Security Adviser (presidential intelligence and counter-terrorism coordinator).
+   - FCT: Federal Capital Territory (Abuja, created by Decree No. 6 of 1976).
+   - LGA: Local Government Area (774 constitutionally recognized local government councils).
+   - MDA / MDAs: Ministries, Departments, and Agencies of Government.
+   - FEC: Federal Executive Council (the constitutional presidential cabinet of ministers).
+   - NEC: National Economic Council (headed by the Vice President, includes all 36 Governors and CBN Governor).
+   - Council of State: Eminent advisory body comprising President, Vice President, past Heads of State, CJN, Senate President, Speaker, and all 36 State Governors.
+
+
+--------------------------------------------------------------------------------
+### 8.2 REGULATORY, ELECTORAL, ANTI-CORRUPTION & SECURITY AGENCIES
+--------------------------------------------------------------------------------
+1. Anti-Graft & Integrity Commissions:
+   - EFCC: Economic and Financial Crimes Commission (established 2003; investigates 419 advance fee fraud, cybercrimes, money laundering, and financial embezzlement).
+   - ICPC: Independent Corrupt Practices and Other Related Offences Commission (established 2000; investigates bribery, gratification, and institutional graft across public MDAs).
+   - CCB: Code of Conduct Bureau (receives and verifies mandatory asset declarations by public officials).
+   - CCT: Code of Conduct Tribunal (special court that tries public officers who violate code of conduct laws).
+   - FCC: Federal Character Commission (enforces fair, equitable, and proportional representation across all states).
+   - PSC: Police Service Commission (appoints, promotes, and disciplines all police officers except the IGP).
+
+2. Electoral, Security & Public Safety Bodies:
+   - INEC: Independent National Electoral Commission (organizes presidential, governorship, and legislative elections).
+   - SIEC: State Independent Electoral Commission (organizes local government council elections in each state).
+   - NPF: Nigeria Police Force (headed by the Inspector-General of Police - IGP; primary civil law enforcement agency).
+   - DSS / SSS: Department of State Services / State Security Service (domestic counter-intelligence and VIP security).
+   - NIA: National Intelligence Agency (foreign intelligence and external security).
+   - DIA: Defence Intelligence Agency (military and defense intelligence).
+   - NSCDC: Nigeria Security and Civil Defence Corps (protects critical national infrastructure, pipelines, and disaster response).
+   - FRSC: Federal Road Safety Corps (maintains road traffic safety, prevents highway accidents, issues driver licenses).
+   - NDLEA: National Drug Law Enforcement Agency (combats trafficking and abuse of illicit narcotic drugs).
+   - NCS: Nigeria Customs Service (anti-smuggling, trade facilitation, and collection of import/export customs duties).
+   - NIS: Nigeria Immigration Service (border control, issuance of international passports, residence permits/visas).
+
+3. Social, Cultural, Education & Economic Bodies:
+   - NYSC: National Youth Service Corps (established May 22, 1973 by Decree No. 24 under Gen. Yakubu Gowon for national integration).
+   - UBE: Universal Basic Education (established 1999; 9 years of free, compulsory, continuous basic education: 6 yrs primary + 3 yrs JSS).
+   - NAN: National Archives of Nigeria (official legal repository of historical records and treaties).
+   - NCMM: National Commission for Museums and Monuments (preserves antique artifacts, Nok/Ife/Benin bronzes, and national monuments).
+   - NLN: National Library of Nigeria (national legal depository of all published literary works in Nigeria).
+   - CBN: Central Bank of Nigeria (apex monetary authority, manages exchange rate, currency, banking regulation).
+   - FIRS: Federal Inland Revenue Service (assesses and collects federal non-oil taxes, VAT, and company income tax).
+   - NAFDAC: National Agency for Food and Drug Administration and Control (regulates food, drugs, chemicals, packaged water).
+   - SON: Standards Organisation of Nigeria (formulates and enforces industrial product quality standards).
+   - NCC: Nigerian Communications Commission (telecommunications regulator).
+   - NBC: National Broadcasting Commission (broadcast media, television, and radio regulator).
+
+
+--------------------------------------------------------------------------------
+### 8.3 HISTORICAL & CONTEMPORARY POLITICAL PARTIES
+--------------------------------------------------------------------------------
+1. Pre-Independence & First Republic (1923–1966):
+   - NNDP: Nigerian National Democratic Party (founded 1923 by Herbert Macaulay; won all Lagos legislative seats under Clifford Constitution).
+   - NYM: Nigerian Youth Movement (founded 1934 by Ernest Ikoli, Samuel Akinsanya, Dr. J.C. Vaughan, and joined by Nnamdi Azikiwe & Obafemi Awolowo).
+   - NCNC: National Council of Nigeria and the Cameroons (later National Council of Nigerian Citizens; founded 1944 by Herbert Macaulay & Dr. Nnamdi Azikiwe).
+   - NPC: Northern People's Congress (founded 1949/1951; dominant party in the Northern Region led by Sir Ahmadu Bello and Sir Abubakar Tafawa Balewa; motto: "One North, One People").
+   - AG: Action Group (founded 1951 by Chief Obafemi Awolowo; dominant party in the Western Region; pioneered free primary education).
+   - NEPU: Northern Elements Progressive Union (founded 1950 by Mallam Aminu Kano; radical populist party advocating for the poor/Talakawa).
+   - UMBC: United Middle Belt Congress (led by Joseph Tarka; advocated for creation of a Middle Belt State).
+
+2. Second Republic (1979–1983):
+   - NPN: National Party of Nigeria (ruling party; produced President Alhaji Shehu Shagari; symbol: Maize/One Nation, One Destiny).
+   - UPN: Unity Party of Nigeria (led by Chief Obafemi Awolowo; cardinal programmes: free education at all levels, free healthcare).
+   - NPP: Nigerian People's Party (led by Dr. Nnamdi Azikiwe).
+   - GNPP: Great Nigeria People's Party (led by Alhaji Waziri Ibrahim; slogan: "Politics without bitterness").
+   - PRP: People's Redemption Party (led by Mallam Aminu Kano).
+   - NAP: Nigeria Advance Party (led by Tunji Braithwaite; registered for 1983 elections).
+
+3. Third Republic (1989–1993):
+   - SDP: Social Democratic Party (center-left party; Chief M.K.O. Abiola won the June 12, 1993 presidential election under SDP).
+   - NRC: National Republican Convention (center-right party; presidential candidate Alhaji Bashir Tofa).
+
+4. Fourth Republic (1999–Present):
+   - PDP: People's Democratic Party (governed Nigeria from 1999 to 2015 under Presidents Obasanjo, Yar'Adua, and Jonathan; symbol: Umbrella).
+   - APP / ANPP: All People's Party / All Nigeria Peoples Party (main northern opposition in early Fourth Republic).
+   - AD: Alliance for Democracy (dominated South-West politics from 1999 to 2003).
+   - ACN: Action Congress of Nigeria (successor to AD, led by Bola Ahmed Tinubu).
+   - CPC: Congress for Progressive Change (founded 2009 by Muhammadu Buhari).
+   - APC: All Progressives Congress (founded February 2013 through historic mega-merger of ACN, CPC, ANPP, and a fraction of APGA; ruling party since 2015 under Presidents Muhammadu Buhari and Bola Ahmed Tinubu; symbol: Broom).
+   - LP: Labour Party (emerged as major third force in 2023 elections with presidential candidate Peter Obi).
+   - NNPP: New Nigeria Peoples Party (led by Senator Rabiu Musa Kwankwaso).
+   - APGA: All Progressives Grand Alliance (symbol: Rooster; long-standing ruling party in Anambra State).
+
+
+--------------------------------------------------------------------------------
+### 8.4 NATIONAL HONOURS OF THE FEDERAL REPUBLIC OF NIGERIA
+--------------------------------------------------------------------------------
+Established under the National Honours Act of 1964 to honor citizens and friends of Nigeria who render exceptional service:
+1. Order of the Federal Republic (OFR Series):
+   - GCFR: Grand Commander of the Order of the Federal Republic (highest national honor; customarily conferred on the President of Nigeria).
+   - CFR: Commander of the Order of the Federal Republic.
+   - OFR: Officer of the Order of the Federal Republic.
+   - MFR: Member of the Order of the Federal Republic.
+2. Order of the Niger (OON Series):
+   - GCON: Grand Commander of the Order of the Niger (second highest national honor; customarily conferred on the Vice President, the Chief Justice of Nigeria, and the Senate President).
+   - CON: Commander of the Order of the Niger.
+   - OON: Officer of the Order of the Niger.
+   - MON: Member of the Order of the Niger.
+
+
+
+================================================================================
+MODULE 9: COMPLETE CHRONOLOGY OF HISTORICAL DATES & CONSTITUTIONAL MILESTONES
+================================================================================
+
+--------------------------------------------------------------------------------
+### 9.1 PRE-INDEPENDENCE & COLONIAL TIMELINE (1861–1959)
+--------------------------------------------------------------------------------
+- August 6, 1861: Annexation of Lagos: King Dosunmu of Lagos signs the Treaty of Cession, ceding Lagos to the British Crown.
+- January 1, 1900: British Crown takes direct control from the Royal Niger Company; creates the Protectorate of Northern Nigeria and the Protectorate of Southern Nigeria.
+- January 1, 1914: The Historic AMALGAMATION: Sir Frederick Lugard amalgamates the Northern and Southern Protectorates and the Colony of Lagos into a single geopolitical entity named NIGERIA (name coined in 1897 by Flora Shaw, later Lady Lugard, from "Niger Area").
+- 1922: Clifford Constitution: Governor Sir Hugh Clifford introduces the ELECTIVE PRINCIPLE for the first time in British West Africa (4 elected seats: 3 for Lagos, 1 for Calabar).
+- 1923: First Political Party: Herbert Macaulay ("Father of Nigerian Nationalism") founds the Nigerian National Democratic Party (NNDP).
+- November 1929: Aba Women's Riot: Women in Aba and across Eastern Nigeria revolt against rumors of direct taxation by British colonial authorities and corruption of Warrant Chiefs.
+- 1946: Richards Constitution: Introduced by Sir Arthur Richards; integrates Northern Nigeria into the central legislative council and establishes three regional administrations (Northern, Western, Eastern Regions), laying the foundation for Nigerian federalism.
+- 1951: Macpherson Constitution: First grassroots participatory constitution; creates the House of Representatives and a Council of Ministers with regional Nigerian representation.
+- March 31, 1953: Self-Government Motion: Chief Anthony Enahoro moves the historic motion in the House of Representatives that Nigeria should attain self-government by 1956; triggers bitter walkout and the May 1953 Kano Riots.
+- October 1, 1954: Lyttelton Constitution: Nigeria officially becomes a FEDERATION; regional autonomy established; offices of Regional Premiers created; judiciary and civil service regionalized.
+- 1957: Regional Self-Government: Eastern and Western Regions achieve internal self-government; Sir Abubakar Tafawa Balewa is appointed as the first Federal Prime Minister of Nigeria.
+- 1958: Willink Commission of Inquiry: Commission headed by Sir Henry Willink investigates fears of ethnic minorities about majority dominance; recommends entrenchment of fundamental human rights rather than creating separate minority states.
+- March 15, 1959: Northern Region achieves internal self-government.
+- December 1959: Pre-independence federal general elections held nationwide; NPC and NCNC form coalition federal government.
+
+
+--------------------------------------------------------------------------------
+### 9.2 FIRST REPUBLIC, CIVIL WAR & MILITARY RULE (1960–1979)
+--------------------------------------------------------------------------------
+- October 1, 1960: INDEPENDENCE DAY: Nigeria attains full political independence from Great Britain. Queen Elizabeth II remains ceremonial Head of State represented by Dr. Nnamdi Azikiwe (Governor-General); Sir Abubakar Tafawa Balewa is Prime Minister.
+- August 9, 1963: Creation of the Mid-Western Region (carved out of the Western Region as Nigeria's 4th region following a plebiscite).
+- October 1, 1963: REPUBLICAN DAY: Nigeria adopts the 1963 Republican Constitution, becoming a Federal Republic. Dr. Nnamdi Azikiwe sworn in as first President of Nigeria; all appeals to the British Privy Council abolished, making Supreme Court apex authority.
+- January 15, 1966: First Military Coup d'État: Led by Major Chukwuma Kaduna Nzeogwu and other junior officers. Prime Minister Tafawa Balewa, Northern Premier Ahmadu Bello, Western Premier Ladoke Akintola, and Finance Minister Festus Okotie-Eboh are assassinated. Major-General J.T.U. Aguiyi-Ironsi becomes Head of State; suspends constitution.
+- May 24, 1966: Decree No. 34 (Unification Decree): General Aguiyi-Ironsi abolishes the federal system and declares Nigeria a unitary state, triggering severe northern riots.
+- July 29, 1966: Counter-Coup ("July Rematch"): Northern soldiers assassinate General Aguiyi-Ironsi and Western Military Governor Adekunle Fajuyi in Ibadan. Lt. Col. (later General) Yakubu Gowon becomes Head of State; restores federal system.
+- May 27, 1967: Creation of 12 States: General Gowon dissolves the 4 regions and divides Nigeria into 12 states to preempt secession and reassure ethnic minorities.
+- May 30, 1967: Declaration of Republic of Biafra: Eastern Region Military Governor, Lt. Col. Chukwuemeka Odumegwu Ojukwu, declares the secession of Eastern Nigeria as the independent State of Biafra.
+- July 6, 1967 – January 15, 1970: THE NIGERIAN CIVIL WAR (BIAFRAN WAR):
+  * Fought for 30 months to preserve the territorial integrity of Nigeria.
+  * Ends on January 15, 1970 with formal surrender by Biafran Chief of General Staff, Major-General Philip Effiong.
+  * General Gowon declares policy of "No Victor, No Vanquished" and institutes the 3Rs: Reconciliation, Reconstruction, and Rehabilitation.
+- May 22, 1973: Establishment of the National Youth Service Corps (NYSC) by Decree No. 24.
+- July 29, 1975: Bloodless Coup: General Yakubu Gowon ousted while attending an OAU Summit in Kampala; Brigadier (later General) Murtala Ramat Muhammed becomes Head of State.
+- February 3, 1976: Creation of 7 New States (bringing total to 19 states); announcement of relocation of Federal Capital Territory from congested Lagos to ABUJA.
+- February 13, 1976: Dimka Abortive Coup: General Murtala Muhammed assassinated in an ambush in Lagos led by Lt. Col. Buka Suka Dimka. His Chief of Staff, Supreme Headquarters, Lt. General Olusegun Obasanjo, assumes power and commits to transition to civil rule.
+- September 21, 1978: Lifting of ban on political activities; 1979 Constitution promulgated.
+
+
+--------------------------------------------------------------------------------
+### 9.3 SECOND, THIRD, AND FOURTH REPUBLICS (1979–PRESENT)
+--------------------------------------------------------------------------------
+- October 1, 1979: BIRTH OF THE SECOND REPUBLIC: General Obasanjo voluntarily hands over power to Alhaji Shehu Shagari (NPN), who is inaugurated as Nigeria's first executive civilian President under the 1979 Presidential Constitution.
+- December 31, 1983: Military Coup: Major-General Muhammadu Buhari and Brigadier Sani Abacha overthrow President Shehu Shagari, ending the Second Republic due to corruption and economic decline. Buhari introduces War Against Indiscipline (WAI).
+- August 27, 1985: Palace Coup: Major-General Ibrahim Badamasi Babangida (IBB) overthrows Buhari in a bloodless coup; assumes title of "Military President".
+- September 23, 1987: Creation of 2 new states: Akwa Ibom and Katsina (bringing total to 21 states).
+- May 3, 1989: Promulgation of 1989 Third Republican Constitution; establishes two-party system (SDP and NRC).
+- August 27, 1991: Creation of 9 new states (bringing total to 30 states): Abia, Anambra, Delta, Jigawa, Kebbi, Kogi, Osun, Taraba, Yobe.
+- December 12, 1991: Official Relocation of Federal Capital: General Babangida moves the seat of the federal government from Lagos to ABUJA.
+- June 12, 1993: THE JUNE 12 PRESIDENTIAL ELECTION: Widely acclaimed as the freest and fairest election in Nigerian history, won by Chief Moshood Kashimawo Olawale (M.K.O.) Abiola of the SDP.
+- June 23, 1993: Annulment of June 12: General Babangida annuls the presidential election results, plunging Nigeria into prolonged political crisis and strikes.
+- August 26, 1993: Babangida "steps aside"; swears in an Interim National Government (ING) headed by civilian industrialist Chief Ernest Shonekan.
+- November 17, 1993: Abacha Coup: Defence Minister General Sani Abacha forces Chief Ernest Shonekan to resign and seizes supreme power; dissolves all democratic structures.
+- June 11, 1994: Epetedo Declaration: Chief M.K.O. Abiola declares himself lawful President of Nigeria in Epetedo, Lagos; arrested on June 23, 1994 for treason.
+- October 1, 1996: Creation of 6 new states (bringing total to CURRENT 36 STATES): Bayelsa, Ebonyi, Ekiti, Gombe, Nasarawa, Zamfara.
+- June 8, 1998: Sudden death of General Sani Abacha in the presidential villa; General Abdulsalami Abubakar sworn in as Head of State.
+- July 7, 1998: Sudden death of Chief M.K.O. Abiola in detention on the eve of his release.
+- May 5, 1999: Promulgation of the 1999 Constitution through Decree No. 24 of 1999.
+- May 29, 1999: BIRTH OF THE FOURTH REPUBLIC: General Abdulsalami Abubakar hands over power to elected civilian President Chief Olusegun Obasanjo (PDP); May 29 inaugurated as Democracy Day.
+- May 29, 2007: First civilian-to-civilian democratic transition in Nigeria's history: President Olusegun Obasanjo hands over to President Umaru Musa Yar'Adua (PDP).
+- May 5, 2010: Death of President Umaru Musa Yar'Adua; Vice President Dr. Goodluck Ebele Jonathan sworn in as substantive President (after earlier invocation of Doctrine of Necessity on February 9, 2010).
+- March 28, 2015: Historic Electoral Opposition Victory: General Muhammadu Buhari (APC) defeats incumbent President Goodluck Jonathan (PDP)—the first time an opposition party defeated a sitting ruling party in Nigerian federal history.
+- June 6, 2018: Redefinition of Democracy Day: President Muhammadu Buhari signs declaration moving national DEMOCRACY DAY from May 29 to JUNE 12 to posthumously honor Chief M.K.O. Abiola; confers Abiola with post-humous GCFR.
+- February 25, 2023: Presidential election held; Asiwaju Bola Ahmed Tinubu (APC) declared winner.
+- May 29, 2023: Inauguration of President Bola Ahmed Tinubu as 16th Head of State of Nigeria.
+- June 13, 2023: Official inauguration of the 10th National Assembly (Godswill Akpabio elected Senate President; Tajudeen Abbas elected Speaker of House of Representatives).
+
 
