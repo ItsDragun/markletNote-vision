@@ -55,13 +55,13 @@ DEFAULT_CONFIG = {
     "auto_hide_secs": 10,
     "theory_page_secs": 6,
     "n_threads": 4,
-    "n_ctx": 2048,
+    "n_ctx": 4096,
     "n_gpu_layers": -1,  # -1 = auto-offload all layers to GPU if available; 0 = CPU only
     "temperature": 0.0,
     "max_tokens": 220,
-    "rag_max_chars": 3500,
+    "rag_max_chars": 6000,
     "answer_mode": "direct",  # direct, short_explanation, hint
-    "auto_copy_clipboard": False,
+    "auto_copy_clipboard": True,
     "custom_system_prompt": ""
 }
 
@@ -70,7 +70,9 @@ DEFAULT_SYSTEM_PROMPT = (
     "You are an expert exam answering assistant. Produce complete, high-scoring, concise answers.\n"
     "Study notes are provided below when available. Use them to answer the question in SCREEN TEXT.\n\n"
     "RULES:\n"
-    "1. Multiple-choice: Output ONLY the exact text of the correct option. Zero other words.\n"
+    "1. Multiple-choice:\n"
+    "   - Output ONLY the exact text or letter + text of the correct option. Zero other words.\n"
+    "   - Read all options carefully. Distinguish regulatory/licensing bodies from research institutes according to the specific function in the question.\n"
     "2. Theory / 'Explain' / 'List' questions:\n"
     "   - NEVER write introductory or concluding phrases (e.g., 'The classification includes...', 'Here are...'). Start IMMEDIATELY with Point 1.\n"
     "   - Cover ALL key categories/points concisely (1-2 lines per point, under 25 words). Explain the core concept directly without writing deep sub-essays.\n"

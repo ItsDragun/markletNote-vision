@@ -42,7 +42,7 @@ except ImportError:
 CFG          = load_config()
 MODEL_PATH   = get_active_model_path()
 N_THREADS    = CFG.get("n_threads", 4)
-N_CTX        = CFG.get("n_ctx", 2048)
+N_CTX        = CFG.get("n_ctx", 4096)
 N_GPU_LAYERS = CFG.get("n_gpu_layers", -1)
 
 SYSTEM_PROMPT = (

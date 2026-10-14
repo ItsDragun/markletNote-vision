@@ -110,10 +110,10 @@ Edit visually in **`settings.bat`** or via `config.json`:
 | `active_model` | `qwen3-4b-instruct-q4_k_m.gguf` | Filename of the active GGUF model in `models/` |
 | `n_gpu_layers` | `-1` | GPU offload layers (`-1` = Auto / all layers to GPU; `0` = CPU only) |
 | `n_threads` | `4` | CPU cores allocated for local model inference |
-| `n_ctx` | `2048` | Context window size in tokens (question + notes) |
+| `n_ctx` | `4096` | Context window size in tokens (question + notes) |
 | `temperature` | `0.0` | Sampling temperature (`0.0` for exact, deterministic exam answers) |
 | `max_tokens` | `220` | Maximum token limit generated for answers |
-| `rag_max_chars` | `3500` | Maximum characters of matched notes injected into prompt |
+| `rag_max_chars` | `6000` | Maximum characters of matched notes injected into prompt |
 | `hotkey` | `ctrl+shift+z` | Global keyboard shortcut to capture screen and answer |
 | `dismiss_hotkey` | `ctrl+shift+x` | Global keyboard shortcut to hide or replay answer |
 | `auto_hide_secs` | `10` | Seconds before direct answer overlay auto-hides |

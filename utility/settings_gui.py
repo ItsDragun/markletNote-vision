@@ -746,10 +746,10 @@ class SettingsApp(tk.Tk):
         )
 
         # 2. Context Window (n_ctx)
-        self.ctx_var = tk.IntVar(value=self.config_data.get("n_ctx", 2048))
+        self.ctx_var = tk.IntVar(value=self.config_data.get("n_ctx", 4096))
         self._create_setting_row(
             card, "Context Window Size (n_ctx)",
-            "Maximum tokens for question + study notes. 2048 is optimal for CPU speed; 4096 holds longer notes.",
+            "Maximum tokens for question + study notes. 4096 holds deep study notes; 2048 for low-RAM machines.",
             lambda p: ttk.Combobox(p, textvariable=self.ctx_var, values=[1024, 2048, 4096, 8192], state="readonly", width=9, justify="center")
         )
 
@@ -770,11 +770,11 @@ class SettingsApp(tk.Tk):
         )
 
         # 5. RAG Notes Size (Chars)
-        self.rag_var = tk.IntVar(value=self.config_data.get("rag_max_chars", 3500))
+        self.rag_var = tk.IntVar(value=self.config_data.get("rag_max_chars", 6000))
         self._create_setting_row(
             card, "RAG Context Match Limit (Characters)",
-            "Maximum characters of subject notes injected into prompt matching question keywords. Default: 3500.",
-            lambda p: ttk.Spinbox(p, from_=1000, to=10000, increment=500, textvariable=self.rag_var, width=9, justify="center"),
+            "Maximum characters of subject notes injected into prompt matching question keywords. Default: 6000.",
+            lambda p: ttk.Spinbox(p, from_=1000, to=15000, increment=500, textvariable=self.rag_var, width=9, justify="center"),
             is_last=True
         )
 

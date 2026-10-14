@@ -44,7 +44,7 @@ DISMISS_HOTKEY = CFG.get("dismiss_hotkey", "ctrl+shift+x")
 MODEL_PATH     = get_active_model_path()
 AUTO_HIDE_SECS = CFG.get("auto_hide_secs", 10)
 N_THREADS      = CFG.get("n_threads", 4)
-N_CTX          = CFG.get("n_ctx", 2048)
+N_CTX          = CFG.get("n_ctx", 4096)
 N_GPU_LAYERS   = CFG.get("n_gpu_layers", -1)
 
 LOG_FILE = Path(__file__).resolve().parent / "helper.log"
@@ -211,46 +211,88 @@ QUESTION_STOP_WORDS = {
     "incorrect", "true", "false", "statement", "statements", "best", "describes", "define",
     "defined", "give", "state", "mention", "name", "explain", "describe", "discuss", "calculate",
     "find", "determine", "evaluate", "value", "given", "shown", "diagram", "figure", "table",
-    "below", "above", "passage", "text", "read", "according", "refer", "case", "study"
+    "below", "above", "passage", "text", "read", "according", "refer", "case", "study",
+    # UI, Timer & Screen CBT Clutter
+    "senior", "secondary", "cbt", "exam", "examination", "test", "candidate", "id", "timer",
+    "time", "left", "marks", "mark", "section", "previous", "next", "submit", "review", "clear",
+    "palette", "shortcuts", "keyboard", "press", "overlay", "minutes", "seconds", "hours", "total",
+    "practice", "assistant", "window", "answered", "unanswered", "legend", "status"
+}
+
+# Domain common words to down-weight so specific technical discriminators take priority
+DOMAIN_COMMON = {
+    "farming", "fish", "water", "pond", "ponds", "system", "systems", "species", "feed", "feeds",
+    "production", "method", "methods", "element", "elements", "table", "reaction", "reactions",
+    "compound", "compounds", "acid", "acids", "metal", "metals", "group", "period"
 }
 
 
-def extract_keywords(text: str, max_keywords: int = 20) -> list:
-    """Extract substantive keywords and 2-word domain phrases from question text."""
-    clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", text.lower())
-    raw_tokens = [w.strip("-") for w in clean.split() if len(w.strip("-")) >= 3]
-
-    # Content words excluding filler/stop words
-    content_words = [w for w in raw_tokens if w not in QUESTION_STOP_WORDS]
-
-    # Adjacent 2-word phrases within lines
+def extract_keywords_structured(text: str, max_keywords: int = 60) -> tuple:
+    """Extracts substantive keywords, multi-word n-gram phrases, and high-priority question/option tokens."""
     lines = text.lower().splitlines()
-    phrases = []
-    for line in lines:
-        line_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", line)
-        line_tokens = [w.strip("-") for w in line_clean.split() if len(w.strip("-")) >= 3]
-        for i in range(len(line_tokens) - 1):
-            w1, w2 = line_tokens[i], line_tokens[i + 1]
-            if w1 not in QUESTION_STOP_WORDS and w2 not in QUESTION_STOP_WORDS:
-                phrases.append(w1 + " " + w2)
 
+    # 1. Identify Question Lines & Multiple Choice Option Lines
+    q_lines = []
+    opt_lines = []
+    for l in lines:
+        stripped = l.strip()
+        if any(stripped.startswith(prefix) for prefix in ["a)", "b)", "c)", "d)", "a.", "b.", "c.", "d.", "(a)", "(b)", "(c)", "(d)"]):
+            opt_lines.append(stripped)
+        elif any(marker in stripped for marker in ["?", "which", "what", "primary", "federal", "calculate", "identify", "called", "known", "defined", "law", "formula", "state"]):
+            q_lines.append(stripped)
+
+    # 2. Extract Token Lists (clean words, >= 2 chars, non-digit)
+    clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", text.lower())
+    raw_tokens = [w.strip("-") for w in clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit()]
+
+    q_opt_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", " ".join(q_lines + opt_lines))
+    high_priority_tokens = [w.strip("-") for w in q_opt_clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit() and w.strip("-") not in QUESTION_STOP_WORDS]
+
+    # 3. N-Gram Phrases (2-word & 3-word)
+    phrases = []
+    for l in (q_lines + opt_lines + lines):
+        l_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", l)
+        tokens = [w.strip("-") for w in l_clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit()]
+        for i in range(len(tokens) - 1):
+            w1, w2 = tokens[i], tokens[i + 1]
+            if w1 not in QUESTION_STOP_WORDS and w2 not in QUESTION_STOP_WORDS:
+                phrases.append(f"{w1} {w2}")
+        for i in range(len(tokens) - 2):
+            w1, w2, w3 = tokens[i], tokens[i + 1], tokens[i + 2]
+            if w1 not in QUESTION_STOP_WORDS and w3 not in QUESTION_STOP_WORDS:
+                phrases.append(f"{w1} {w2} {w3}")
+
+    # Build unique keywords preserving tier priority
     seen = set()
-    keywords = []
-    for w in content_words:
-        if w not in seen:
-            seen.add(w)
-            keywords.append(w)
+    tier1 = []
     for p in phrases:
         if p not in seen:
             seen.add(p)
-            keywords.append(p)
+            tier1.append(p)
+    for w in high_priority_tokens:
+        if w not in seen:
+            seen.add(w)
+            tier1.append(w)
 
-    return keywords[:max_keywords]
+    tier2 = []
+    for w in raw_tokens:
+        if w not in QUESTION_STOP_WORDS and w not in seen:
+            seen.add(w)
+            tier2.append(w)
+
+    all_kws = (tier1 + tier2)[:max_keywords]
+    return all_kws, phrases, high_priority_tokens
+
+
+def extract_keywords(text: str, max_keywords: int = 60) -> list:
+    """Extract substantive keywords and domain phrases from question text, prioritizing question lines and options."""
+    all_kws, _, _ = extract_keywords_structured(text, max_keywords=max_keywords)
+    return all_kws
 
 
 def get_keyword_matches_section(question_text: str, notes_text: str = "") -> str:
     """Returns a formatted section highlighting key terms matched between question and notes."""
-    keywords = extract_keywords(question_text)
+    keywords = extract_keywords(question_text, max_keywords=60)
     if not keywords:
         return "No specific keywords identified."
 
@@ -260,11 +302,11 @@ def get_keyword_matches_section(question_text: str, notes_text: str = "") -> str
 
     lines = []
     if matched:
-        lines.append("- Matched in Notes: " + ", ".join(matched[:12]))
+        lines.append("- Matched in Notes: " + ", ".join(matched[:15]))
     if unmatched:
-        lines.append("- Question Keywords: " + ", ".join(unmatched[:8]))
+        lines.append("- Question Keywords: " + ", ".join(unmatched[:10]))
     elif not matched:
-        lines.append("- Question Keywords: " + ", ".join(keywords[:10]))
+        lines.append("- Question Keywords: " + ", ".join(keywords[:12]))
 
     return "\n".join(lines)
 
@@ -348,23 +390,23 @@ def prompt_select_subject() -> str:
     return selected
 
 
-def find_relevant_context(question_text: str, max_chars: int = 4000, target_subject: str = None) -> str:
-    """Finds the most relevant blocks of text from the notes directory matching the query."""
+def find_relevant_context(question_text: str, max_chars: int = 6000, target_subject: str = None) -> str:
+    """Finds the most relevant blocks of text from the notes directory matching the query, with multi-tier phrase scoring."""
     if not _NOTES_DIR.exists():
         return ""
 
     cfg = load_config()
     active_sub = target_subject if target_subject is not None else cfg.get("active_subject", "ALL")
 
-    # Clean and tokenize the query using substantive extracted keywords
-    words = extract_keywords(question_text, max_keywords=15)
-    if not words:
-        words = ["exam", "question", "definition", "concept"]
+    # Structured keywords and multi-word phrases
+    kws, phrases, high_priority = extract_keywords_structured(question_text, max_keywords=60)
+    if not kws:
+        kws = ["exam", "question", "definition", "concept"]
 
     # Read files from the chosen subject (or all subjects if ALL)
     blocks = []
     for subj_dir in sorted(_NOTES_DIR.iterdir()):
-        if not subj_dir.is_dir() or subj_dir.name.lower() in ("to-convert", "__pycache__"):
+        if not subj_dir.is_dir() or subj_dir.name.lower() in ("to-convert", "__pycache__", ".git"):
             continue
 
         # If a specific subject is active, filter strictly
@@ -377,28 +419,66 @@ def find_relevant_context(question_text: str, max_chars: int = 4000, target_subj
             try:
                 content = f.read_text(encoding="utf-8")
             except UnicodeDecodeError:
-                content = f.read_text(encoding="latin-1")
-            
+                content = f.read_text(encoding="latin-1", errors="replace")
+
+            curr_section = ""
             # Split by double newline to get sections/paragraphs
             paragraphs = [p.strip() for p in content.split("\n\n") if p.strip()]
             for p in paragraphs:
+                lines = [l.strip() for l in p.splitlines() if l.strip()]
+                for l in lines:
+                    if l.startswith("###") or l.startswith("MODULE") or (l.startswith("==") and len(lines) > 1):
+                        cleaned = l.strip("#=- ").strip()
+                        if len(cleaned) > 3:
+                            curr_section = cleaned
+                            break
                 if len(p) > 40:
-                    blocks.append((subj_name, p))
+                    blocks.append((subj_name, curr_section, p))
 
-    # Score blocks based on word and phrase overlap
+    # Score blocks with multi-tier weighting
     scored_blocks = []
-    for subj_name, block in blocks:
-        block_lower = block.lower()
-        matched_words = [w for w in words if w in block_lower]
+    phrase_set = set(phrases)
+    high_pri_set = set(high_priority)
 
-        # Reject incidental single-word noise on longer queries
-        if len(words) >= 3 and len(matched_words) < 2 and not any(" " in w for w in matched_words):
+    for subj_name, section, block in blocks:
+        block_lower = block.lower()
+        score = 0
+        matches_found = []
+
+        # 1. Multi-word phrases (Highest weight: 12 pts each)
+        for ph in phrase_set:
+            if ph in block_lower:
+                cnt = block_lower.count(ph)
+                score += cnt * 12
+                matches_found.append(ph)
+
+        # 2. High priority question/option tokens (6 pts each)
+        for token in high_pri_set:
+            if token in block_lower:
+                cnt = block_lower.count(token)
+                score += cnt * 6
+                matches_found.append(token)
+
+        # 3. General substantive keywords
+        for kw in kws:
+            if " " not in kw and kw not in high_pri_set and kw in block_lower:
+                cnt = block_lower.count(kw)
+                weight = 1 if kw in DOMAIN_COMMON else 3
+                score += cnt * weight
+                matches_found.append(kw)
+
+        # 4. Section header match bonus (+8 pts)
+        if section:
+            sec_lower = section.lower()
+            if any(k in sec_lower for k in high_pri_set):
+                score += 8
+
+        # Reject incidental single-word noise on longer queries (unless an exact multi-word phrase matched)
+        if len(kws) >= 4 and len(set(matches_found)) < 2 and not any(" " in m for m in matches_found):
             continue
 
-        # Score with 3x multiplier for exact domain phrases
-        score = sum(block_lower.count(w) * (3 if " " in w else 1) for w in matched_words)
         if score > 0:
-            scored_blocks.append((score, subj_name, block))
+            scored_blocks.append((score, subj_name, section, block))
 
     # Sort by score descending
     scored_blocks.sort(key=lambda x: x[0], reverse=True)
@@ -408,12 +488,13 @@ def find_relevant_context(question_text: str, max_chars: int = 4000, target_subj
     current_len = 0
     seen_blocks = set()
 
-    for score, subj_name, block in scored_blocks:
+    for score, subj_name, section, block in scored_blocks:
         if block in seen_blocks:
             continue
         seen_blocks.add(block)
-        
-        chunk = f"### SUBJECT: {subj_name}\n{block}"
+
+        sec_header = f" [{section}]" if section else ""
+        chunk = f"### SUBJECT: {subj_name}{sec_header}\n{block}"
         if current_len + len(chunk) > max_chars:
             if not selected_chunks:
                 selected_chunks.append(chunk)
@@ -881,12 +962,12 @@ class Overlay:
                 self._schedule_hide()
                 return
 
-            if len(text) > 2000:
-                text = text[:2000]
+            if len(text) > 4000:
+                text = text[:4000]
 
             # 2. RAG & Keyword Matching: find relevant notes and match key terms
             cfg = load_config()
-            rag_limit = cfg.get("rag_max_chars", 3500)
+            rag_limit = cfg.get("rag_max_chars", 6000)
             active_sub = cfg.get("active_subject", "ALL")
             relevant_notes = find_relevant_context(text, max_chars=rag_limit, target_subject=active_sub)
             keywords_section = get_keyword_matches_section(text, relevant_notes)

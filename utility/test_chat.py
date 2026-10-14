@@ -38,7 +38,7 @@ def run_query(llm: Llama, question: str):
     print(f"\n[?] Question: {question}")
     print("[*] Retrieving relevant notes & matching keywords...")
     cfg = load_config()
-    rag_limit = cfg.get("rag_max_chars", 3500)
+    rag_limit = cfg.get("rag_max_chars", 6000)
     active_sub = cfg.get("active_subject", "ALL")
     relevant_notes = find_relevant_context(question, max_chars=rag_limit, target_subject=active_sub)
     keywords_section = get_keyword_matches_section(question, relevant_notes)

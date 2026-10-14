@@ -22,7 +22,8 @@ MODULE 1: MEANING, SCOPE, AND SYSTEMS OF AQUACULTURE (WEEK 1)
 
 3. Key Regulatory & Research Institutions in Nigeria:
    - Federal Department of Fisheries (FDF): The PRIMARY FEDERAL REGULATORY AGENCY in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, surveillance, and licensing.
-   - NIOMR: Nigerian Institute for Oceanography and Marine Research (the premier national research institute dedicated to marine resources, coastal aquaculture research, oceanography, and fish processing technology; it is a research body, NOT the licensing/regulatory agency).
+     * EXAM RULE: When asked for the primary federal regulatory agency in Nigeria responsible for national fisheries policy, standards, and licensing, the correct answer is Federal Department of Fisheries (FDF).
+   - NIOMR (Nigerian Institute for Oceanography and Marine Research): A national marine research institute focusing on oceanography, coastal aquaculture research, and fish processing technology. NIOMR is STRICTLY A RESEARCH INSTITUTE and is NOT a regulatory, licensing, or policy-making agency.
 
 
 --------------------------------------------------------------------------------
@@ -565,7 +566,8 @@ MODULE 5: HIGH-YIELD AQUACULTURE & LIVESTOCK CBT EXAM MASTER DRILLS
    The practice of stocking two or more compatible fish species with non-competing feeding habits in the same pond (such as surface-feeding Nile Tilapia and bottom-dwelling African Catfish). This maximizes the utilization of natural food across the surface, water column, and pond bottom without dietary competition.
 
 3. Federal Department of Fisheries (FDF):
-   The primary federal regulatory agency in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, quality assurance, and licensing. (NIOMR is a marine research and oceanography institute, NOT the regulatory/licensing authority).
+   The primary federal regulatory agency in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, quality assurance, and licensing is the Federal Department of Fisheries (FDF).
+   (Note: NIOMR is strictly a marine research and oceanography institute with zero regulatory, policy, or licensing authority. The correct answer for regulatory agency is Federal Department of Fisheries (FDF)).
 
 4. Extensive Aquaculture Nutritional Source:
    In an extensive aquaculture system, the primary nutritional source for the fish population is natural food organisms produced in the water (phytoplankton, zooplankton, aquatic insects, benthic worms), supported by sunlight and occasional organic manure. Commercial feeds contribute 0%.
