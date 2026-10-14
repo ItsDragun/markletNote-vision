@@ -614,15 +614,18 @@
     <div class="brand-area">
       <span class="exam-badge">Theory CBT</span>
       <div class="exam-title-text">
-        <h1>WASSCE / SSCE ANIMAL HUSBANDRY &amp; AQUACULTURE</h1>
-        <p>Paper 2: Extended Theory, Formulation &amp; Pond Management</p>
+        <h1 id="examSubjectHeading">WASSCE / SSCE ANIMAL HUSBANDRY &amp; AQUACULTURE</h1>
+        <p id="examSubjectSub">Paper 2: Extended Theory, Formulation &amp; Pond Management</p>
       </div>
     </div>
 
     <div class="header-center-info">
       <div class="subject-pill">
         <span class="label">Course:</span>
-        <span class="val">Livestock Farming &amp; Aquaculture</span>
+        <select id="theorySubjectSelect" onchange="switchSubject(this.value)" style="background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px; padding: 4px 8px; font-weight: 700; cursor: pointer; outline: none; font-size: 13px;">
+          <option value="livestock" style="color: #0f172a; font-weight: 600;">🐟 Livestock Farming &amp; Aquaculture</option>
+          <option value="civic" style="color: #0f172a; font-weight: 600;">🏛️ Civic Education &amp; Governance</option>
+        </select>
       </div>
 
       <div class="timer-pill">
@@ -697,7 +700,7 @@
       <div class="card candidate-card">
         <div class="candidate-row">
           <span>Candidate No:</span>
-          <strong>2026-LIVESTOCK-0418</strong>
+          <strong id="candNo">2026-LIVESTOCK-0418</strong>
         </div>
         <div class="candidate-row">
           <span>Examination:</span>
@@ -705,7 +708,7 @@
         </div>
         <div class="candidate-row">
           <span>Active Subject:</span>
-          <strong style="color: var(--primary);">Livestock Farming</strong>
+          <strong id="candSubject" style="color: var(--primary);">Livestock Farming</strong>
         </div>
       </div>
 
@@ -731,10 +734,10 @@
       <div class="assistant-tips-card">
         <div class="tips-header">
           <span style="font-size: 16px;">⚡</span>
-          <h4>Testing MarkletNote with Livestock</h4>
+          <h4 id="tipsTitle">Testing MarkletNote with Livestock</h4>
         </div>
         <div class="tips-content">
-          <p>
+          <p id="tipsSubjectText">
             1. Make sure your active subject in MarkletNote is set to <strong>Livestock Farming</strong>.
           </p>
           <p>
@@ -767,7 +770,7 @@
 
 <script>
   // ── 10 DEDICATED LIVESTOCK FARMING & AQUACULTURE THEORY QUESTIONS ──
-  const QUESTIONS = [
+  const LIVESTOCK_QUESTIONS = [
     {
       id: 1,
       category: "Fish Nutrition & Feed Classification",
@@ -883,9 +886,153 @@
     }
   ];
 
+  // ── 10 DEDICATED CIVIC EDUCATION & GOVERNANCE THEORY QUESTIONS ──
+  const CIVIC_QUESTIONS = [
+    {
+      id: 1,
+      category: "Separation of Powers & Checks and Balances",
+      marks: "10 Marks",
+      body: `Explain the doctrine of Separation of Powers and describe how the three organs of government check one another under the 1999 Constitution of Nigeria:`,
+      subParts: [
+        "(a) Define Separation of Powers and state its primary constitutional objective according to Baron de Montesquieu.",
+        "(b) Explain three distinct constitutional checks the Legislature exercises over the Executive (e.g., budget approval, screening/confirmation, impeachment).",
+        "(c) Explain how the Judiciary checks both the Executive and the Legislature through the power of Judicial Review."
+      ]
+    },
+    {
+      id: 2,
+      category: "Evolution of Nigerian Constitutions",
+      marks: "12 Marks",
+      body: `Trace the historical evolution of Nigerian Constitutions from colonial rule to the Fourth Republic:`,
+      subParts: [
+        "(a) State the landmark political achievement of the Clifford Constitution of 1922 and the Richards Constitution of 1946.",
+        "(b) Explain why the 1954 Lyttelton Constitution is regarded as the structural foundation of Nigerian federalism.",
+        "(c) Contrast the 1960 Independence Constitution with the 1963 Republican Constitution, highlighting the abolition of appeals to the British Privy Council."
+      ]
+    },
+    {
+      id: 3,
+      category: "Public Service Structure & Challenges",
+      marks: "10 Marks",
+      body: `Discuss the organization, essential characteristics, and contemporary challenges of the Public Service in Nigeria:`,
+      subParts: [
+        "(a) Distinguish clearly between the Civil Service and the Public Service.",
+        "(b) Explain the core civil service principles of Permanence of Tenure, Political Neutrality, and Anonymity.",
+        "(c) Detail three major administrative challenges facing the Nigerian public service (e.g., bureaucratic red-tapism, corruption, poor infrastructure) and propose practical reforms."
+      ]
+    },
+    {
+      id: 4,
+      category: "Citizenship & Fundamental Human Rights",
+      marks: "10 Marks",
+      body: `Examine the constitutional provisions governing Citizenship and Fundamental Human Rights under the 1999 Constitution of Nigeria:`,
+      subParts: [
+        "(a) Detail the three constitutional modes of acquiring Nigerian citizenship (Birth, Registration, Naturalization).",
+        "(b) State three legal grounds upon which a naturalized citizen can be deprived of Nigerian citizenship.",
+        "(c) List four fundamental human rights entrenched under Chapter IV and state two civic duties of citizens under Section 24."
+      ]
+    },
+    {
+      id: 5,
+      category: "The 10th National Assembly Structure & Numbers",
+      marks: "10 Marks",
+      body: `Describe the structural composition, presiding officers, and law-making authority of the 10th National Assembly of Nigeria:`,
+      subParts: [
+        "(a) State the exact membership size and composition formula of the Senate (109 Senators) and House of Representatives (360 Members).",
+        "(b) Identify the current President of the Senate (Senator Godswill Akpabio) and current Speaker of the House of Representatives (Rt. Hon. Abbas Tajudeen).",
+        "(c) Explain the legislative procedure by which a bill is passed through First, Second, Committee, and Third Readings to become an Act."
+      ]
+    },
+    {
+      id: 6,
+      category: "Judicial Hierarchy & Apex Institutions",
+      marks: "10 Marks",
+      body: `Analyze the hierarchy of courts in Nigeria and the constitutional mandate of the National Judicial Council (NJC):`,
+      subParts: [
+        "(a) Outline the judicial hierarchy from the Supreme Court down to the Court of Appeal and Federal/State High Courts.",
+        "(b) Name the current Chief Justice of Nigeria (CJN, Hon. Justice Kudirat Kekere-Ekun) and President of the Court of Appeal (PCA, Hon. Justice Monica Dongban-Mensem).",
+        "(c) Explain the disciplinary and appointment screening roles of the National Judicial Council (NJC)."
+      ]
+    },
+    {
+      id: 7,
+      category: "Fundamental Objectives & Directive Principles",
+      marks: "8 Marks",
+      body: `Analyze Chapter II of the 1999 Constitution: Fundamental Objectives and Directive Principles of State Policy:`,
+      subParts: [
+        "(a) Explain the meaning and non-justiciable legal status of Chapter II directives.",
+        "(b) Outline the Political and Economic Objectives of the Federal Republic of Nigeria.",
+        "(c) State the Educational Objectives regarding Universal Basic Education (UBE) and the eradication of illiteracy."
+      ]
+    },
+    {
+      id: 8,
+      category: "Colonial Heritage & Indirect Rule",
+      marks: "10 Marks",
+      body: `Critically evaluate the British colonial policy of Indirect Rule in Nigeria:`,
+      subParts: [
+        "(a) Define Indirect Rule and state two primary administrative reasons why Lord Lugard instituted it.",
+        "(b) Explain why Indirect Rule was successful in Northern Nigeria but failed in Eastern Nigeria.",
+        "(c) Detail the root causes and historical consequences of the 1929 Aba Women's Riot."
+      ]
+    },
+    {
+      id: 9,
+      category: "Cultural Heritage & Traditional Institutions",
+      marks: "10 Marks",
+      body: `Examine the classification and preservation of Nigerian Cultural Heritage and Traditional Rulership:`,
+      subParts: [
+        "(a) Differentiate between Tangible (material) and Intangible (non-material) cultural heritage, citing two examples of each in Nigeria.",
+        "(b) Highlight the archaeological and metallurgical significance of the Nok terracotta culture and Benin bronze heads.",
+        "(c) Explain three vital functions performed by traditional rulers (Emirs, Obas, Igwes) in contemporary grassroots governance and conflict mediation."
+      ]
+    },
+    {
+      id: 10,
+      category: "Anti-Corruption Commissions & National Integrity",
+      marks: "10 Marks",
+      body: `Evaluate the statutory roles of Nigeria's primary integrity and accountability agencies:`,
+      subParts: [
+        "(a) Differentiate between the statutory mandates of the Economic and Financial Crimes Commission (EFCC) and the Independent Corrupt Practices Commission (ICPC).",
+        "(b) Explain the constitutional function of the Code of Conduct Bureau (CCB) and Code of Conduct Tribunal (CCT) regarding asset declarations.",
+        "(c) Define the Federal Character Principle and explain the mandate of the Federal Character Commission (FCC)."
+      ]
+    }
+  ];
+
+  let currentSubject = 'livestock';
+  let QUESTIONS = LIVESTOCK_QUESTIONS;
   let currentIndex = 0;
   let answers = {};
   let flags = {};
+
+  function switchSubject(newSubj) {
+    currentSubject = newSubj;
+    if (newSubj === 'civic') {
+      QUESTIONS = CIVIC_QUESTIONS;
+      document.getElementById('examSubjectHeading').textContent = 'WASSCE / SSCE CIVIC EDUCATION & GOVERNANCE';
+      document.getElementById('examSubjectSub').textContent = 'Paper 2: Extended Theory, Constitutional Law & Public Administration';
+      document.getElementById('candNo').textContent = '2026-CIVIC-0418';
+      document.getElementById('candSubject').textContent = 'Civic Education';
+      document.getElementById('candSubject').style.color = '#7c3aed';
+      document.getElementById('tipsTitle').textContent = 'Testing MarkletNote with Civic Education';
+      document.getElementById('tipsSubjectText').innerHTML = '1. Make sure your active subject in MarkletNote is set to <strong>Civic Education</strong> (or ALL).';
+    } else {
+      QUESTIONS = LIVESTOCK_QUESTIONS;
+      document.getElementById('examSubjectHeading').textContent = 'WASSCE / SSCE ANIMAL HUSBANDRY & AQUACULTURE';
+      document.getElementById('examSubjectSub').textContent = 'Paper 2: Extended Theory, Formulation & Pond Management';
+      document.getElementById('candNo').textContent = '2026-LIVESTOCK-0418';
+      document.getElementById('candSubject').textContent = 'Livestock Farming';
+      document.getElementById('candSubject').style.color = 'var(--primary)';
+      document.getElementById('tipsTitle').textContent = 'Testing MarkletNote with Livestock';
+      document.getElementById('tipsSubjectText').innerHTML = '1. Make sure your active subject in MarkletNote is set to <strong>Livestock Farming</strong>.';
+    }
+    currentIndex = 0;
+    answers = {};
+    flags = {};
+    renderPalette();
+    loadQuestion(0);
+  }
 
   // ── INITIALIZATION ──
   function initExam() {

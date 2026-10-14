@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBT Examination — Livestock Farming &amp; Chemistry</title>
+<title>CBT Examination — Livestock Farming, Chemistry &amp; Civic Education</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +31,8 @@
     --ls-bg: #f0fdf4;
     --chem-color: #0284c7;
     --chem-bg: #f0f9ff;
+    --civic-color: #7c3aed;
+    --civic-bg: #f5f3ff;
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   }
@@ -144,6 +146,7 @@
   }
   .sec-ls   { background: var(--ls-bg); color: var(--ls-color); border: 1px solid #bbf7d0; }
   .sec-chem { background: var(--chem-bg); color: var(--chem-color); border: 1px solid #bae6fd; }
+  .sec-civic { background: var(--civic-bg); color: var(--civic-color); border: 1px solid #ddd6fe; }
 
   .question-card {
     background: var(--surface);
@@ -427,6 +430,11 @@
         <div class="sec-sum-pct" id="sec-chem-score">0 / 20</div>
         <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;" id="sec-chem-pct">0% accuracy</div>
       </div>
+      <div class="sec-sum-card" style="border-top: 4px solid var(--civic-color);">
+        <div class="sec-sum-title" style="color: var(--civic-color);">Section C — Civic Education</div>
+        <div class="sec-sum-pct" id="sec-civic-score">0 / 20</div>
+        <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;" id="sec-civic-pct">0% accuracy</div>
+      </div>
     </div>
 
     <div class="review-header">
@@ -443,12 +451,12 @@
     <div class="topbar-badge">📝</div>
     <div>
       <div class="topbar-title">Senior Secondary CBT Examination</div>
-      <div class="topbar-sub">Livestock Farming &amp; Aquaculture + Chemistry Practice</div>
+      <div class="topbar-sub">Livestock Farming, Chemistry &amp; Civic Education Practice</div>
     </div>
   </div>
   <div class="timer-box">
     <span class="timer-label">Time Left:</span>
-    <span class="timer-value" id="timer-display">40:00</span>
+    <span class="timer-value" id="timer-display">60:00</span>
   </div>
   <div class="candidate-info">
     <div class="candidate-name">Candidate: Festus O.</div>
@@ -493,6 +501,9 @@
 
       <div class="grid-section-label gsl-chem">⚗️ Chemistry (21–40)</div>
       <div class="q-grid" id="grid-chem"></div>
+
+      <div class="grid-section-label" style="color: var(--civic-color);">🏛️ Civic Education (41–60)</div>
+      <div class="q-grid" id="grid-civic"></div>
     </div>
 
     <div class="sidebar-card">
@@ -799,6 +810,148 @@ const QUESTIONS = [
     opts: ["-2", "-1", "+1", "0"],
     ans: 1,
     expl: "In peroxides containing the O-O single bond, each oxygen atom exhibits an oxidation state of -1: 2(1) + 2(O) = 0 => 2O = -2 => O = -1."
+  },
+
+  // SECTION C: CIVIC EDUCATION & GOVERNANCE (40-59)
+  {
+    sec: "civic",
+    text: "The Clifford Constitution of 1922 is historically significant in Nigeria because it introduced:",
+    opts: ["The federal system of government", "The elective principle for legislative representation", "The bicameral central legislature", "The executive presidential system"],
+    ans: 1,
+    expl: "The Clifford Constitution of 1922 introduced the elective principle for the first time in Nigeria, allowing 4 elected seats in the Legislative Council (3 for Lagos, 1 for Calabar)."
+  },
+  {
+    sec: "civic",
+    text: "Which colonial constitutional reform divided Nigeria into three administrative regions (Northern, Western, and Eastern) and brought the North into the central legislature for the first time?",
+    opts: ["Lyttelton Constitution of 1954", "Clifford Constitution of 1922", "Richards Constitution of 1946", "Macpherson Constitution of 1951"],
+    ans: 2,
+    expl: "The Richards Constitution of 1946 integrated Northern Nigeria into the central legislative council and established three regional administrations, laying the foundation for federalism."
+  },
+  {
+    sec: "civic",
+    text: "The formal adoption of a federal system of government with regional autonomy, the creation of regional premiers, and the regionalization of the judiciary occurred under the:",
+    opts: ["Independence Constitution of 1960", "Lyttelton Constitution of 1954", "Macpherson Constitution of 1951", "1979 Presidential Constitution"],
+    ans: 1,
+    expl: "The 1954 Lyttelton Constitution formally made Nigeria a federation, dividing legislative powers into Exclusive, Concurrent, and Residual lists."
+  },
+  {
+    sec: "civic",
+    text: "A major constitutional change brought about by the 1963 Republican Constitution of Nigeria was that:",
+    opts: ["Nigeria shifted from a presidential to a parliamentary system", "Queen Elizabeth II was replaced by an indigenous President and appeals to the British Privy Council were terminated", "The federal system was abolished in favor of a unitary system", "The elective principle was introduced"],
+    ans: 1,
+    expl: "Under the 1963 Republican Constitution, Nigeria severed remaining constitutional ties with the British Monarchy, Dr. Nnamdi Azikiwe became the first President, and the Supreme Court became the apex court."
+  },
+  {
+    sec: "civic",
+    text: "The current Speaker of the House of Representatives in the 10th National Assembly of Nigeria is:",
+    opts: ["Senator Godswill Akpabio", "Rt. Hon. Abbas Tajudeen", "Rt. Hon. Femi Gbajabiamila", "Rt. Hon. Benjamin Kalu"],
+    ans: 1,
+    expl: "Rt. Hon. Abbas Tajudeen (PhD, GCON) is the Speaker of the House of Representatives in the 10th National Assembly, elected on June 13, 2023."
+  },
+  {
+    sec: "civic",
+    text: "Who currently serves as the President of the Senate and Chairman of the National Assembly of the Federal Republic of Nigeria?",
+    opts: ["Senator Ahmed Lawan", "Senator Barau Jibrin", "Senator Godswill Obot Akpabio", "Senator George Akume"],
+    ans: 2,
+    expl: "Senator Godswill Obot Akpabio (CON) is the President of the Senate and presides over joint sittings of the National Assembly."
+  },
+  {
+    sec: "civic",
+    text: "Under the 1999 Constitution of the Federal Republic of Nigeria, the total number of Senators in the Senate is:",
+    opts: ["100 Senators", "109 Senators", "360 Senators", "469 Senators"],
+    ans: 1,
+    expl: "The Senate comprises 109 Senators: 3 Senators from each of the 36 states (108) plus 1 Senator representing the Federal Capital Territory (FCT), Abuja."
+  },
+  {
+    sec: "civic",
+    text: "How many single-member federal constituencies make up the House of Representatives of Nigeria?",
+    opts: ["109", "240", "360", "774"],
+    ans: 2,
+    expl: "The House of Representatives has 360 members representing 360 federal constituencies demarcated across Nigeria on the basis of population."
+  },
+  {
+    sec: "civic",
+    text: "What is the combined total membership of the bicameral National Assembly (Senate and House of Representatives)?",
+    opts: ["469 lawmakers", "360 lawmakers", "109 lawmakers", "774 lawmakers"],
+    ans: 0,
+    expl: "109 Senators + 360 House of Representatives members = 469 federal lawmakers in the National Assembly."
+  },
+  {
+    sec: "civic",
+    text: "The current Chief Justice of Nigeria (CJN) and head of the judicial arm of government is:",
+    opts: ["Hon. Justice Olukayode Ariwoola", "Hon. Justice Kudirat Motonmori Olatokunbo Kekere-Ekun", "Hon. Justice Monica Dongban-Mensem", "Hon. Justice Walter Onnoghen"],
+    ans: 1,
+    expl: "Hon. Justice Kudirat Kekere-Ekun (GCON) is the Chief Justice of Nigeria, appointed to succeed Justice Olukayode Ariwoola in August 2024."
+  },
+  {
+    sec: "civic",
+    text: "For an amendment to the 1999 Constitution to become law, it must be approved by resolutions of at least how many of the 36 State Houses of Assembly?",
+    opts: ["12 states (one-third)", "18 states (one-half)", "24 states (two-thirds)", "36 states (unanimous)"],
+    ans: 2,
+    expl: "Section 9 of the 1999 Constitution mandates that constitutional alterations passed by the National Assembly must be approved by resolutions of not less than two-thirds of all the States (at least 24 of the 36 states)."
+  },
+  {
+    sec: "civic",
+    text: "The political doctrine of Separation of Powers was famously formulated in 1748 by Baron de Montesquieu primarily to:",
+    opts: ["Speed up the process of passing statutory decrees", "Safeguard individual liberty and prevent governmental tyranny or dictatorship", "Concentrate power in the hands of the executive monarch", "Eliminate political opposition parties"],
+    ans: 1,
+    expl: "Montesquieu argued that dividing legislative, executive, and judicial powers prevents any single organ from abusing power and acting tyrannically."
+  },
+  {
+    sec: "civic",
+    text: "The constitutional power of the law courts to examine the legality of executive actions or legislative enactments and declare them unconstitutional, null, and void is termed:",
+    opts: ["Habeas corpus", "Judicial review", "Prerogative of mercy", "Immunity clause"],
+    ans: 1,
+    expl: "Judicial review is the power of the judiciary to invalidate laws or executive orders that violate the supreme provisions of the constitution."
+  },
+  {
+    sec: "civic",
+    text: "Which of the following is an essential characteristic of career civil servants in the public service?",
+    opts: ["Active partisanship in political election campaigns", "Anonymity, permanence of tenure, and political neutrality", "Automatic term expiration when a new President is elected", "Unilateral control of the armed forces"],
+    ans: 1,
+    expl: "Civil servants enjoy security of tenure (permanence), must remain non-partisan (neutrality), and operate behind the scenes while ministers take public credit or blame (anonymity)."
+  },
+  {
+    sec: "civic",
+    text: "Under Chapter III of the 1999 Constitution, a foreign national who has continuously resided in Nigeria for at least 15 years, is of good character, and has assimilated into local culture can acquire Nigerian citizenship by:",
+    opts: ["Birth", "Registration", "Naturalization", "Conquest"],
+    ans: 2,
+    expl: "Citizenship by Naturalization (Section 27) requires 15 years continuous residence, full age, good character, cultural assimilation, and swearing the Oath of Allegiance."
+  },
+  {
+    sec: "civic",
+    text: "The British administrative system of governing Nigerian local populations through their existing traditional rulers and customary institutions was known as:",
+    opts: ["Direct rule", "Indirect rule", "Assimilation policy", "Association policy"],
+    ans: 1,
+    expl: "Indirect rule, pioneered by Lord Lugard, utilized traditional rulers (Emirs and Obas) to administer local governance under British supervision."
+  },
+  {
+    sec: "civic",
+    text: "The 1929 Aba Women's Riot in Eastern Nigeria was primarily triggered by:",
+    opts: ["Opposition to the amalgamation of 1914", "Rumors of direct taxation of women and oppressive corruption by Warrant Chiefs", "The imposition of English Common Law in customary courts", "Demands for immediate national independence"],
+    ans: 1,
+    expl: "The Aba Women's Riot was sparked by British attempts to assess and tax women's property and the despotic behavior of colonial Warrant Chiefs."
+  },
+  {
+    sec: "civic",
+    text: "Which Nigerian archaeological culture, dating back to 500 BC – 200 AD in Kaduna State, represents the earliest known terracotta and iron-smelting culture in sub-Saharan Africa?",
+    opts: ["Igbo-Ukwu bronze culture", "Benin royal court culture", "Nok culture", "Ife naturalistic bronze culture"],
+    ans: 2,
+    expl: "The Nok culture of Kaduna State produced the earliest known terracotta sculptures and iron-smelting furnaces in sub-Saharan Africa."
+  },
+  {
+    sec: "civic",
+    text: "The National Youth Service Corps (NYSC) was established on May 22, 1973 by Decree No. 24 under the military regime of:",
+    opts: ["General Murtala Muhammed", "General Yakubu Gowon", "General Olusegun Obasanjo", "General Ibrahim Babangida"],
+    ans: 1,
+    expl: "General Yakubu Gowon established the NYSC in 1973 following the Civil War to foster national unity, reconciliation, and integration among Nigerian graduates."
+  },
+  {
+    sec: "civic",
+    text: "Who is constitutionally recognized as the Chief Law Officer of the Federal Republic of Nigeria?",
+    opts: ["The Chief Justice of Nigeria", "The Inspector-General of Police", "The Attorney-General of the Federation and Minister of Justice", "The Chairman of the EFCC"],
+    ans: 2,
+    expl: "Section 150 of the 1999 Constitution establishes the Attorney-General of the Federation as the Chief Law Officer of the Federation."
   }
 ];
 
@@ -807,7 +960,7 @@ let currentIndex = 0;
 let userAnswers = new Array(QUESTIONS.length).fill(null);
 let reviewMarks = new Array(QUESTIONS.length).fill(false);
 let isExamSubmitted = false;
-let timeRemaining = 40 * 60; // 40 minutes in seconds
+let timeRemaining = 60 * 60; // 60 minutes in seconds
 
 // Anti-cheat window blur listener
 window.addEventListener('blur', () => {
@@ -837,8 +990,10 @@ const timerInterval = setInterval(() => {
 function initGrids() {
   const gridLs = document.getElementById('grid-ls');
   const gridChem = document.getElementById('grid-chem');
+  const gridCivic = document.getElementById('grid-civic');
   gridLs.innerHTML = '';
   gridChem.innerHTML = '';
+  if (gridCivic) gridCivic.innerHTML = '';
 
   for (let i = 0; i < QUESTIONS.length; i++) {
     const btn = document.createElement('button');
@@ -848,8 +1003,10 @@ function initGrids() {
     btn.onclick = () => jumpToQuestion(i);
     if (i < 20) {
       gridLs.appendChild(btn);
-    } else {
+    } else if (i < 40) {
       gridChem.appendChild(btn);
+    } else if (gridCivic) {
+      gridCivic.appendChild(btn);
     }
   }
   updateGridUI();
@@ -877,9 +1034,12 @@ function renderQuestion() {
   if (q.sec === 'ls') {
     badge.className = 'section-indicator sec-ls';
     badge.textContent = '🌱 Section A — Livestock Farming & Aquaculture';
-  } else {
+  } else if (q.sec === 'chem') {
     badge.className = 'section-indicator sec-chem';
     badge.textContent = '⚗️ Section B — General & Physical Chemistry';
+  } else {
+    badge.className = 'section-indicator sec-civic';
+    badge.textContent = '🏛️ Section C — Civic Education & Governance';
   }
 
   // Render Options
@@ -973,6 +1133,7 @@ function submitExam() {
   let skippedCount = 0;
   let lsCorrect = 0;
   let chemCorrect = 0;
+  let civicCorrect = 0;
 
   const reviewList = document.getElementById('review-list');
   reviewList.innerHTML = '';
@@ -988,7 +1149,8 @@ function submitExam() {
 
     if (isCorrect) {
       if (idx < 20) lsCorrect++;
-      else chemCorrect++;
+      else if (idx < 40) chemCorrect++;
+      else civicCorrect++;
     }
 
     // Build Review Card
@@ -997,7 +1159,8 @@ function submitExam() {
 
     const title = document.createElement('div');
     title.className = 'review-q-title';
-    title.textContent = `Q${idx + 1}. [${q.sec === 'ls' ? 'Livestock' : 'Chemistry'}] ${q.text}`;
+    const secName = q.sec === 'ls' ? 'Livestock' : (q.sec === 'chem' ? 'Chemistry' : 'Civic Education');
+    title.textContent = `Q${idx + 1}. [${secName}] ${q.text}`;
     card.appendChild(title);
 
     const userText = (userChoice !== null) ? `${letters[userChoice]}) ${q.opts[userChoice]}` : "None (Skipped)";
@@ -1042,6 +1205,9 @@ function submitExam() {
   document.getElementById('sec-chem-score').textContent = `${chemCorrect} / 20`;
   document.getElementById('sec-chem-pct').textContent = `${Math.round((chemCorrect / 20) * 100)}% accuracy`;
 
+  document.getElementById('sec-civic-score').textContent = `${civicCorrect} / 20`;
+  document.getElementById('sec-civic-pct').textContent = `${Math.round((civicCorrect / 20) * 100)}% accuracy`;
+
   document.getElementById('score-screen').classList.add('active');
 }
 
@@ -1050,7 +1216,7 @@ function restartTest() {
   reviewMarks = new Array(QUESTIONS.length).fill(false);
   isExamSubmitted = false;
   currentIndex = 0;
-  timeRemaining = 40 * 60;
+  timeRemaining = 60 * 60;
   timerEl.classList.remove('warning');
   document.getElementById('score-screen').classList.remove('active');
   renderQuestion();
