@@ -297,8 +297,21 @@ def get_keyword_matches_section(question_text: str, notes_text: str = "") -> str
         return "No specific keywords identified."
 
     notes_lower = notes_text.lower() if notes_text else ""
-    matched = [k for k in keywords if k in notes_lower]
-    unmatched = [k for k in keywords if k not in notes_lower and " " not in k]
+    notes_words = set(re.findall(r"\b[a-z0-9-]+\b", notes_lower))
+    matched = []
+    unmatched = []
+
+    for k in keywords:
+        if " " in k:
+            if k in notes_lower:
+                matched.append(k)
+            else:
+                unmatched.append(k)
+        else:
+            if k in notes_words:
+                matched.append(k)
+            else:
+                unmatched.append(k)
 
     lines = []
     if matched:
@@ -442,36 +455,48 @@ def find_relevant_context(question_text: str, max_chars: int = 6000, target_subj
 
     for subj_name, section, block in blocks:
         block_lower = block.lower()
+        # Fast whole-word frequency dictionary
+        block_words = re.findall(r"\b[a-z0-9-]+\b", block_lower)
+        word_counts = {}
+        for w in block_words:
+            word_counts[w] = word_counts.get(w, 0) + 1
+
         score = 0
         matches_found = []
 
-        # 1. Multi-word phrases (Highest weight: 12 pts each)
+        # 1. Multi-word phrases (Highest weight: 15 pts each)
         for ph in phrase_set:
             if ph in block_lower:
                 cnt = block_lower.count(ph)
-                score += cnt * 12
+                score += cnt * 15
                 matches_found.append(ph)
 
-        # 2. High priority question/option tokens (6 pts each)
+        # 2. High priority question/option tokens (Whole-word: 6 pts each)
         for token in high_pri_set:
-            if token in block_lower:
-                cnt = block_lower.count(token)
+            cnt = word_counts.get(token, 0)
+            if cnt > 0:
                 score += cnt * 6
                 matches_found.append(token)
 
-        # 3. General substantive keywords
+        # 3. General substantive keywords (Whole-word: 3 pts each, 1 if common)
         for kw in kws:
-            if " " not in kw and kw not in high_pri_set and kw in block_lower:
-                cnt = block_lower.count(kw)
-                weight = 1 if kw in DOMAIN_COMMON else 3
-                score += cnt * weight
-                matches_found.append(kw)
+            if " " not in kw and kw not in high_pri_set:
+                cnt = word_counts.get(kw, 0)
+                if cnt > 0:
+                    weight = 1 if kw in DOMAIN_COMMON else 3
+                    score += cnt * weight
+                    matches_found.append(kw)
 
-        # 4. Section header match bonus (+8 pts)
+        # 4. Alphanumeric/chemical formula boost (e.g., cr2o7, mno4, fe2, etc. +20 pts)
+        for kw in kws:
+            if any(c.isdigit() for c in kw) and kw in word_counts:
+                score += 20
+
+        # 5. Section header match bonus (+10 pts)
         if section:
             sec_lower = section.lower()
-            if any(k in sec_lower for k in high_pri_set):
-                score += 8
+            if any(k in sec_lower for k in high_pri_set) or any(k in sec_lower for k in kws if " " not in k and len(k) > 2):
+                score += 10
 
         # Reject incidental single-word noise on longer queries (unless an exact multi-word phrase matched)
         if len(kws) >= 4 and len(set(matches_found)) < 2 and not any(" " in m for m in matches_found):
