@@ -919,6 +919,85 @@ WORKED CALCULATION DRILLS (BALANCING STEP-BY-STEP):
     - Mass: 2 Cr, 7 O, 6 I, 14 H on both sides (MATCH).
     - Charge: Left = -2 + 6(-1) + 14(+1) = +6; Right = 2(+3) = +6 (MATCH).
 
+
+================================================================================
+MODULE 5: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 QUICK REFERENCE: THE 20 CORE GENERAL & PHYSICAL CHEMISTRY CONCEPTS
+--------------------------------------------------------------------------------
+
+1. Johann Wolfgang Döbereiner's Law of Triads (1829):
+   According to Döbereiner's Law of Triads, chemically similar elements are grouped in sets of three (triads) where the atomic weight of the middle element is approximately the arithmetic mean (average) of the first and third elements: e.g. Li (7) + K (39) / 2 = 23 (Na).
+
+2. John Newlands' Law of Octaves (1864):
+   Newlands arranged known elements in order of increasing atomic mass and noted that every eighth element exhibited similar properties (like musical octaves). The Law of Octaves failed to gain universal acceptance primarily because it broke down for elements heavier than Calcium (Ca, atomic weight 40), grouped dissimilar elements together, and left no gaps for undiscovered elements.
+
+3. Dmitri Mendeleev's Periodic Table (1869):
+   In constructing his groundbreaking 1869 Periodic Table, Dmitri Mendeleev arranged chemical elements in order of increasing atomic weight (atomic mass), leaving deliberate gaps and accurately predicting the chemical and physical properties of undiscovered elements.
+
+4. Henry Moseley & Atomic Number (1913):
+   British physicist Henry Moseley used X-ray spectroscopy in 1913 to prove that Atomic Number (nuclear charge Z / number of protons) is the true fundamental property of an element, resolving all anomalous pairs in Mendeleev's mass-based table.
+
+5. Periodic Trend in Atomic Radius:
+   Across a period from left to right in the modern periodic table, atomic radius generally decreases because effective nuclear charge increases while the number of principal electron shells remains constant, pulling the valence electrons closer to the nucleus. Down a group, atomic radius increases as additional electron shells and shielding are added.
+
+6. Group with Highest First Ionization Energies:
+   Noble Gases (Group 18 elements) possess the highest first ionization energies across their respective periods due to their completely filled, exceptionally stable duplet/octet valence configurations and high effective nuclear attraction.
+
+7. Electronegativity Definition:
+   Electronegativity is defined as the relative power or tendency of an atom in a molecule to attract shared bonding electron pairs towards itself.
+
+8. Element with Highest Electronegativity:
+   Fluorine (F) possesses the highest electronegativity value on the Pauling scale (3.98 / ~4.0) due to its small atomic radius and high effective nuclear pull.
+
+9. Oxidation Number of Sulfur in Sulfate Ion (SO4^2-):
+   Calculation: S + 4(-2) = -2  =>  S - 8 = -2  =>  S = +6.
+   The oxidation number of sulfur in the sulfate ion (SO4^2-) is +6.
+
+10. Oxidation Number of Manganese in Potassium Permanganate (KMnO4):
+    Calculation: (+1) + Mn + 4(-2) = 0  =>  Mn - 7 = 0  =>  Mn = +7.
+    The oxidation number of manganese in potassium permanganate (KMnO4) is +7.
+
+11. Oxidation Number of Chromium in Potassium Dichromate (K2Cr2O7):
+    Calculation: 2(+1) + 2Cr + 7(-2) = 0  =>  2 + 2Cr - 14 = 0  =>  2Cr - 12 = 0  =>  2Cr = +12  =>  Cr = +6.
+    The oxidation state of chromium in potassium dichromate (K2Cr2O7) is +6.
+
+12. Definition of Oxidation in Electron Transfer Terminology (OIL RIG):
+    In electron transfer terminology, OXIDATION is defined as the loss of electrons and an algebraic increase in oxidation number.
+    (Mnemonic: OIL RIG — Oxidation Is Loss of electrons, Reduction Is Gain of electrons).
+
+13. Reducing Agent in Zn + CuSO4 -> ZnSO4 + Cu:
+    In the redox displacement reaction Zn(s) + CuSO4(aq) -> ZnSO4(aq) + Cu(s), Zinc (Zn) acts as the REDUCING AGENT. Zinc loses two electrons (oxidized from 0 to +2), donating electrons to reduce copper(II) ions to metallic copper.
+
+14. Acidified Potassium Permanganate (KMnO4) Color Change:
+    When acidified potassium permanganate (KMnO4) acts as an oxidizing agent in an acidic medium, the deep purple permanganate ions (MnO4^-, Mn = +7) are reduced to colorless or pale-pink manganese(II) ions (Mn^2+).
+    Observed Color Change: Deep purple to colorless (pale pink).
+
+15. Acidified Potassium Dichromate (K2Cr2O7) Color Change:
+    When acidified potassium dichromate (K2Cr2O7) oxidizes a reducing agent such as sulfur dioxide (SO2) or hydrogen sulfide (H2S), the bright orange dichromate ions (Cr2O7^2-, Cr = +6) are reduced to green chromium(III) ions (Cr^3+).
+    Observed Color Change: Orange to green.
+
+16. Disproportionation (Dismutation) Redox Reactions:
+    A redox reaction in which atoms of the same element in a single substance are simultaneously oxidized and reduced is called a disproportionation (or dismutation) reaction.
+    Example: Cl2 + 2NaOH -> NaCl (Cl is -1, reduced) + NaClO (Cl is +1, oxidized) + H2O.
+    Example: 2H2O2 -> 2H2O (O is -2, reduced) + O2 (O is 0, oxidized).
+
+17. Oxidation State of Hydrogen in Metal Hydrides (NaH, CaH2):
+    In binary metal hydrides with reactive metals such as Sodium Hydride (NaH) or Calcium Hydride (CaH2), hydrogen is present as the hydride anion (H^-) with an oxidation number of -1.
+
+18. Group 17 Elements — Halogens:
+    Elements in Group 17 of the periodic table (Fluorine, Chlorine, Bromine, Iodine, Astatine) are collectively designated as the Halogens ('salt-formers'), possessing 7 valence electrons (ns^2 np^5).
+
+19. First Ionization Energy Trend Down a Group:
+    Down a group in the periodic table, the first ionization energy generally decreases because atomic radius increases and inner electron shells shield/screen the outermost valence electron from the electrostatic pull of the nucleus.
+
+20. Oxidation Number of Oxygen in Hydrogen Peroxide (H2O2):
+    Calculation: 2(+1) + 2(O) = 0  =>  2 + 2(O) = 0  =>  2(O) = -2  =>  O = -1.
+    In peroxides containing the O-O single covalent bond (such as H2O2, Na2O2, BaO2), the oxidation number of oxygen is -1.
+
 ================================================================================
 END OF CHEMISTRY KNOWLEDGE BASE
 ================================================================================
+

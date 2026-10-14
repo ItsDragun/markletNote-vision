@@ -21,8 +21,8 @@ MODULE 1: MEANING, SCOPE, AND SYSTEMS OF AQUACULTURE (WEEK 1)
      * Advantage: Maximizes natural food utilization across surface, water column, and bottom pond zones.
 
 3. Key Regulatory & Research Institutions in Nigeria:
-   - FDF: Federal Department of Fisheries (the federal governmental regulatory authority responsible for national fisheries policy, licensing, and standards in Nigeria).
-   - NIOMR: Nigerian Institute for Oceanography and Marine Research (the premier national research institute dedicated to marine resources, coastal aquaculture, and fish processing technology).
+   - Federal Department of Fisheries (FDF): The PRIMARY FEDERAL REGULATORY AGENCY in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, surveillance, and licensing.
+   - NIOMR: Nigerian Institute for Oceanography and Marine Research (the premier national research institute dedicated to marine resources, coastal aquaculture research, oceanography, and fish processing technology; it is a research body, NOT the licensing/regulatory agency).
 
 
 --------------------------------------------------------------------------------
@@ -107,17 +107,20 @@ Site selection is the single most critical decision in fish farming; poor site s
      * Clean, unpolluted water free from agricultural pesticides, industrial chemicals, and raw sewage.
      * Optimal Water pH: 6.5 to 8.5 (acidic water below 6.0 stunts growth; alkaline water above 9.0 damages gills).
      * Optimal Temperature: 26°C to 32°C for warm-water tropical species like African catfish and tilapia.
-     * Dissolved Oxygen: Maintained above 4.0 - 5.0 mg/L.
+     * Dissolved Oxygen (DO): Maintained at an optimal concentration of 5.0 to 8.0 mg/L (ppm) for maximum growth, metabolism, and active feeding in Clarias gariepinus and tilapia. Dissolved oxygen levels below 3.0 mg/L cause severe respiratory distress, lethargy, and immediate cessation of feeding. DO levels under 1.0 to 2.0 mg/L result in mass suffocation and fish mortality.
+     * Secchi Disk Water Transparency & Plankton Density: Optimal Secchi disk visibility depth is 25 to 40 cm for a fertile pond. A Secchi disk reading under 15 cm (such as 12 cm) indicates an excessively dense phytoplankton bloom (eutrophication), creating a dangerous risk of nocturnal dissolved oxygen crashes when algae respire without sunlight. Readings above 50 cm denote sterile, nutrient-poor water.
 
-2. Soil Characteristics (for Earthen Ponds):
+2. Soil Characteristics & Suitability Testing (for Earthen Ponds):
    - Permeability: Soil must possess low water permeability (high water-retention capacity).
-   - Ideal Soils: Clay, Clay-Loam, and Sandy-Clay.
-   - Unsuitable Soils: Coarse sand, gravel, and rocky soils (water leaks through rapidly).
+   - Ideal Clay Percentage Benchmark: Earthen fish ponds require 20% to 35% clay (sandy clay, clay loam, or sandy clay loam). This precise 20% to 35% clay proportion provides optimal water impermeability to prevent seepage without causing severe cracks when dry.
+   - Unsuitable Soil Types:
+     * 0% to 5% clay (coarse river sand, gravel, and rocky soils): Cannot hold water; fails catastrophically due to rapid underground water seepage and dike leaks.
+     * Pure heavy clay (>60% clay): Tends to shrink, fracture, and develop deep, wide cracks when dried in the sun, leading to dike instability.
    - Field Diagnostic: THE "SOIL BALL TEST":
      * Step 1: Take a handful of moist topsoil from a depth of 0.5 to 1 meter.
      * Step 2: Squeeze it firmly in your fist to compress it into a compact ball.
      * Step 3: Toss the ball 30 to 50 cm into the air and catch it.
-     * Outcome: If the ball holds its shape without crumbling, it contains sufficient clay. If it crumbles or fractures, the soil is excessively sandy and unsuitable for earthen pond dikes.
+     * Outcome: If the ball holds its shape without crumbling, it contains sufficient clay (20% to 35% clay). If it crumbles or fractures, the soil is excessively sandy (0% to 5% clay) and unsuitable for earthen pond dikes.
 
 3. Topography (The Lay of the Land):
    - Ideal: Gently sloping land (1% to 3% natural incline).
@@ -144,11 +147,12 @@ Site selection is the single most critical decision in fish farming; poor site s
 
 2. Structural Components of an Engineered Earthen Pond:
    - Dike (Wall / Embankment): Compacted earthen barrier built with a trapezoidal cross-section (wide base, sloping sides of 2:1 or 3:1 slope, and a flat crest) that holds the water volume securely.
+   - Core Trench (Puddle Trench / Key Trench): A deep trench excavated along the centerline beneath the pond embankment down into the solid, impermeable subsoil layer and repacked with compacted clay. Its primary function is to prevent underground water seepage beneath the earthen embankment and stop piping failure.
    - Pond Bottom: Must be thoroughly de-stumped, smoothed, and graded with a continuous gentle downward slope (typically 1:100 or 1%) from the shallow inlet end toward the deep outlet end to facilitate complete drainage.
    - Inlet Structure: The pipe or concrete channel positioned at the shallow end that delivers clean incoming water into the pond, usually elevated above water level to aerate inflow and fitted with a screen to block wild fish.
    - Outlet Structure: Positioned at the deepest corner to allow controlled water discharge during water changes, harvesting, or emergency drainage.
    - Spillway (Emergency Overflow): A reinforced bypass channel or pipe situated at the top of the dike to safely discharge excess floodwaters during severe rainstorms, preventing water from overtopping and eroding the dike.
-   - Monk / Sluice Gate: A concrete drainage tower constructed inside the pond at the deepest point. Fitted with removable wooden flashboards (to regulate water depth) and fine mesh screens (to stop fish escaping) that enables the farmer to drain old deoxygenated bottom water while keeping fresh surface water.
+   - Monk Structure (Drainage Tower / Sluice Gate): A reinforced concrete drainage tower constructed inside the pond at the deepest point. Fitted with removable wooden flashboards (stop-logs) in slots and internal mesh screens. It is used to regulate water depth, discharge stagnant bottom water, prevent fish escape, and allow complete pond drainage during harvest.
 
 
 --------------------------------------------------------------------------------
@@ -164,8 +168,12 @@ Before introducing ("stocking") fish into an earthen pond, complete this 4-step 
      * Eradicates pathogenic bacteria, fungi, and virus spores.
      * Aerates bottom sediments, allowing atmospheric oxygen to oxidize toxic hydrogen sulfide (H2S) and methane (CH4) gases into harmless sulfates and carbon dioxide.
 
-2. Step 2: Liming (Chemical Soil Conditioning):
-   - What: Uniformly broadcasting agricultural limestone (Calcium Carbonate, CaCO3), hydrated lime (Ca(OH)2), or quicklime (CaO) over the dry pond floor and inner dike walls.
+2. Step 2: Liming (Chemical Soil Conditioning & Disinfection):
+   - What: Uniformly broadcasting agricultural limestone (Calcium Carbonate, CaCO3), hydrated lime (Ca(OH)2), or quicklime (Calcium Oxide, CaO) over the dry pond floor and inner dike walls.
+   - Liming Materials Compared:
+     * Quicklime (Calcium Oxide, CaO / Burnt Lime): Reacts vigorously and exothermically with water, generating intense heat. It acts as an exceptionally powerful pond bottom disinfectant and sterilizing agent, eradicating persistent parasites, predatory weed fish, and bacterial spores, while rapidly neutralizing severe soil acidity.
+     * Agricultural Limestone (Calcium Carbonate, CaCO3): Mild, slow-acting, and safe for routine buffering of alkalinity and total hardness.
+     * Slaked / Hydrated Lime (Calcium Hydroxide, Ca(OH)2): Intermediate reactivity and moderate disinfection power.
    - Key Functions of Liming:
      * Disinfection & Pest Control: Destroys persistent parasites, snail vectors, and fungal spores.
      * Neutralizing Soil & Water Acidity: Elevates soil and pond water pH into the optimal neutral/slightly alkaline zone (pH 6.5 to 8.5).
@@ -250,14 +258,14 @@ MODULE 3: FISH BREEDS, FINGERLING PRODUCTION, AND HATCHERY MANAGEMENT (WEEK 3)
      * Female: Select a gravid female with a soft, distended, swollen pinkish abdomen and a reddish, swollen genital opening (papilla).
      * Male: Select an active, healthy male with a prominent, elongated, reddish-tipped conical genital papilla.
    - Step 2: Hormone Injection (Hypophysation):
-     * Synthetic hormone (e.g., OVAPRIM, Ovatide, or Carp Pituitary Extract) is injected intramuscularly at a 45-degree angle below the dorsal fin to trigger ovulation (ripening and release of eggs from ovarian follicles).
+     * The synthetic hormone formulation of choice is OVAPRIM, which combines a GnRH analogue (Gonadotropin-Releasing Hormone analogue) with Domperidone (a dopamine receptor antagonist). Domperidone blocks dopamine (which normally inhibits gonadotropin release), allowing the GnRH analogue to trigger a surge of pituitary gonadotropins, inducing complete oocyte maturation and ovulation in female broodstock.
    - Step 3: Latency Period:
      * The injected female is isolated in a dark, quiet tank for 10 to 12 hours (at 26-28°C) to allow the hormone to trigger complete ovulation.
    - Step 4: Stripping the Female:
      * The female's head is covered with a damp towel.
      * The farmer gently applies downward pressure along her abdomen ("stripping") to extrude hundreds of thousands of greenish-brown ripe eggs into a clean, bone-dry plastic bowl (water must be strictly avoided as it prematurely closes the egg micropyle).
    - Step 5: Milt Collection (The Male Sacrifice):
-     * Unlike female catfish, male catfish have serrated testes that cannot be manually stripped without damaging the fish. The male is sacrificed, the abdomen is incised, and the testes (milt sacs) are dissected out and blotted dry.
+     * In artificial propagation of African catfish (Clarias gariepinus), male broodstock must typically be sacrificed to obtain milt. This is because catfish testes have serrated lobes (finger-like projections) that firmly retain milt, preventing it from being stripped manually by external abdominal pressure. The male is humanely sacrificed, the abdominal cavity incised, and the testes dissected out and blotted dry.
    - Step 6: Artificial Fertilization:
      * The milt sacs are cut open with razor blades and sperm (milt) is squeezed directly over the eggs.
      * A clean 0.9% normal saline solution or clean water is added to activate sperm motility.
@@ -265,12 +273,12 @@ MODULE 3: FISH BREEDS, FINGERLING PRODUCTION, AND HATCHERY MANAGEMENT (WEEK 3)
    - Step 7: Incubation:
      * Fertilized catfish eggs are naturally sticky. They are immediately poured and spread in a single layer over submerged mosquito netting (spawning mats or "kakaban") placed inside shallow incubation troughs with continuous, gentle water flow and aeration.
    - Step 8: Hatching:
-     * Eggs hatch into tiny swimming fry within 24 to 36 hours at optimal water temperatures (26°C to 28°C).
+     * The expected incubation and hatching duration for fertilized Clarias gariepinus eggs at optimal water temperatures of 26°C to 28°C is 24 to 28 hours.
      * Healthy fry wriggle through the mesh to the trough bottom; dead unfertilized eggs turn white and are promptly removed to prevent saprolegnia fungal outbreaks.
-   - Step 9: First Feeding (Larval Rearing):
-     * Hatchlings carry a yolk sac that provides internal nourishment for 48 to 72 hours (2 to 3 days).
-     * Once the yolk sac is fully absorbed, exogenous feeding begins immediately.
-     * The tiny fry are fed live decapsulated ARTEMIA (brine shrimp nauplii), zooplankton, or micro-encapsulated feeds containing 50-55% crude protein, 4 to 6 times daily.
+   - Step 9: First Feeding (Larval Rearing & Sac-Fry):
+     * Newly hatched catfish larvae carrying attached ventral yolk sacs and relying on internal endogenous reserves are termed SAC-FRY (larvae).
+     * Sac-fry nourish themselves exclusively via yolk sac absorption for the first 48 to 72 hours (2 to 3 days) before exogenous feeding commences.
+     * Starter Feeds & Protein Requirements: Once the yolk sac is absorbed, exogenous feeding begins. Early starter micro-diets formulated for catfish fry and early fingerlings require a high crude protein content of 45% to 56% crude protein (derived from premium fishmeal) for rapid cellular proliferation, tissue growth, and enzymatic development. Tiny fry are fed decapsulated Artemia or 45-56% crude protein micro-starter feeds 4 to 6 times daily.
 
 2. TILAPIA NATURAL BREEDING (MOUTHBROODING):
    - Tilapia breed readily and naturally in captivity without chemical hormone injections.
@@ -541,6 +549,78 @@ Overfeeding is recognized across commercial fish farming as the "double sin" bec
      * AMMONIA & NITRITE SPIKES: Decomposing protein releases toxic unionized ammonia (NH3) and nitrite (NO2^-), which burn fish gill filaments, destroy hemoglobin, and cause mass mortality.
      * PATHOGENIC OUTBREAKS: Accumulated decomposing sludge creates a fertile breeding medium for virulent opportunistic bacteria (Aeromonas, Pseudomonas) and saprolegnia fungal infections.
 
+
+================================================================================
+MODULE 5: HIGH-YIELD AQUACULTURE & LIVESTOCK CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 QUICK REFERENCE: THE 20 CORE AQUACULTURE & LIVESTOCK CONCEPTS
+--------------------------------------------------------------------------------
+
+1. Pisciculture:
+   The specialized branch of aquaculture dedicated strictly to the farming, breeding, and husbandry of finfish. In contrast, aquaculture encompasses all aquatic organisms including molluscs, crustaceans, and aquatic plants.
+
+2. Polyculture:
+   The practice of stocking two or more compatible fish species with non-competing feeding habits in the same pond (such as surface-feeding Nile Tilapia and bottom-dwelling African Catfish). This maximizes the utilization of natural food across the surface, water column, and pond bottom without dietary competition.
+
+3. Federal Department of Fisheries (FDF):
+   The primary federal regulatory agency in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, quality assurance, and licensing. (NIOMR is a marine research and oceanography institute, NOT the regulatory/licensing authority).
+
+4. Extensive Aquaculture Nutritional Source:
+   In an extensive aquaculture system, the primary nutritional source for the fish population is natural food organisms produced in the water (phytoplankton, zooplankton, aquatic insects, benthic worms), supported by sunlight and occasional organic manure. Commercial feeds contribute 0%.
+
+5. Intensive Aquaculture Stocking Density:
+   An intensive aquaculture system using concrete tanks, tarpaulin vats, or RAS utilizes very high stocking densities of 20 to 100+ fish per m² (or 50 to 150 kg biomass per cubic meter), supported by continuous aeration and complete commercial feeds.
+
+6. Soil Clay Percentage for Earthen Pond Construction:
+   When conducting soil suitability tests for earthen pond construction, the ideal clay percentage required to prevent water seepage is 20% to 35% clay (sandy clay or clay loam). Soils with 0% to 5% clay (coarse sand/gravel) fail due to catastrophic water seepage, while soils with over 60% heavy clay crack severely when dry.
+
+7. Core Trench (Puddle Trench):
+   A deep trench excavated along the centerline beneath the pond embankment down to the impermeable subsoil layer and packed tightly with compacted clay. Its primary function is to prevent underground water seepage beneath the earthen embankment and stop piping failure.
+
+8. Monk Structure (Pond Drainage Tower):
+   A reinforced concrete outlet tower constructed at the deepest point of an earthen pond. Fitted with removable wooden flashboards (stop-logs) in double slots and an internal screen, it allows the farmer to regulate pond water depth, discharge deoxygenated bottom water, prevent fish escapes, and achieve complete pond drainage during harvest.
+
+9. Quicklime (Calcium Oxide, CaO / Burnt Lime):
+   A liming material also known as burnt lime (Calcium Oxide, CaO) that reacts vigorously and exothermically with water, generating intense heat. It provides strong pond bottom disinfection and sterilization, kills parasites, weed fish, and bacterial spores, and rapidly neutralizes severe soil acidity.
+
+10. Optimal Dissolved Oxygen (DO) Concentration:
+    The optimal dissolved oxygen (DO) concentration for optimum growth, metabolism, and active feeding in warmwater tropical finfish (such as Clarias gariepinus and Tilapia) is 5.0 to 8.0 mg/L (ppm). Levels below 3.0 mg/L cause severe respiratory distress and appetite loss, while levels under 1.0 to 2.0 mg/L are lethal.
+
+11. Secchi Disk Visibility (12 cm Plankton Reading):
+    Optimal Secchi disk visibility depth in a fertile earthen pond is 25 to 40 cm. A Secchi disk visibility reading of 12 cm indicates that the pond water is overly dense with plankton bloom (eutrophication), posing a severe, acute risk of nocturnal dissolved oxygen crashes when algae respire overnight without sunlight.
+
+12. Arborescent Organ (Suprabranchial Organ) in African Catfish:
+    The anatomical adaptation that allows the African catfish (Clarias gariepinus) to breathe atmospheric air and survive in stagnant, low-oxygen (hypoxic) water is the arborescent organ (suprabranchial organ), a tree-like branched vascular accessory breathing organ situated above the gills.
+
+13. Synthetic Hormone for Catfish Hypophysation (Ovaprim):
+    In artificial catfish hypophysation (induced breeding), the synthetic hormone combination commonly injected into female broodstock to induce ovulation is Ovaprim, which combines a synthetic GnRH analogue (Gonadotropin-Releasing Hormone analogue) with Domperidone (a dopamine receptor antagonist that blocks dopamine inhibition).
+
+14. Male Catfish Milt & Serrated Testes:
+    In artificial propagation of African catfish, male broodstock must typically be sacrificed to obtain milt because the testes are serrated (finger-like lobes) that retain milt, making it impossible to strip milt manually by external abdominal pressure.
+
+15. Catfish Egg Incubation and Hatching Duration:
+    The expected incubation and hatching duration for fertilized Clarias gariepinus eggs at an optimal temperature of 26°C to 28°C on submerged kakaban mesh is 24 to 28 hours.
+
+16. Sac-fry (Yolk-Sac Larvae) & Endogenous Reserves:
+    Newly hatched catfish larvae carrying attached ventral yolk sacs and relying strictly on internal endogenous reserves are termed sac-fry (larvae). They nourish themselves via yolk sac absorption for 48 to 72 hours before exogenous feeding commences.
+
+17. Starter Diets Crude Protein Percentage:
+    Early starter micro-diets formulated for catfish fry and early fingerlings require a high crude protein content of 45% to 56% crude protein (derived from high-grade fishmeal) for rapid cellular proliferation, tissue formation, and organ development.
+
+18. Feed Conversion Ratio (FCR) Calculation:
+    FCR = Total Feed Fed ÷ Total Weight Gain.
+    Calculation Drill: A fish farmer feeds 1,200 kg of commercial feed to a pond of catfish and harvests 1,000 kg of net live weight gain.
+    FCR = 1,200 kg ÷ 1,000 kg = 1.20.
+
+19. Extruded Floating Pellets:
+    Extruded floating pellets are widely preferred over sinking pellets in modern commercial catfish grow-out farming because farmers can directly monitor feeding activity and fish appetite in real time, adjust rations, and eliminate feed wastage and pond bottom water pollution.
+
+20. Fish Grading & Shooter / Jumper Management:
+    The routine management practice of sorting fish by size into uniform groups using grading boxes or nets to prevent cannibalism by aggressive, fast-growing "jumpers" or "shooters" is called Grading.
+
 ================================================================================
 END OF LIVESTOCK FARMING & AQUACULTURE KNOWLEDGE BASE
 ================================================================================
+
