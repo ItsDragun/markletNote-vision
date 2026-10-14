@@ -800,92 +800,181 @@ WORKED CALCULATION DRILLS (DETERMINING REDOX SPECIES & AGENTS):
 
 
 --------------------------------------------------------------------------------
-### 4.7 INSTRUCT ALGORITHM: BALANCING REDOX EQUATIONS VIA HALF-REACTIONS
---------------------------------------------------------------------------------
-FOLLOW THIS EXACT 8-STEP INSTRUCTION ALGORITHM TO BALANCE ANY REDOX EQUATION IN ACIDIC SOLUTION:
-
-STEP 1: Split into Half-Reactions
-  - Identify the oxidized and reduced species.
-  - Write the Oxidation Half-Reaction and Reduction Half-Reaction separately.
-
-STEP 2: Balance Key Atoms (Non-Oxygen, Non-Hydrogen)
-  - Balance all atoms other than O and H by inserting stoichiometric coefficients.
-
-STEP 3: Balance Oxygen (O) Atoms
-  - Add ONE water molecule (H2O) to the deficient side for each Oxygen atom needed.
-
-STEP 4: Balance Hydrogen (H) Atoms
-  - Add ONE hydrogen ion (H^+) to the deficient side for each Hydrogen atom needed.
-
-STEP 5: Balance Electrical Charges
-  - Calculate the net charge on both sides of each half-reaction.
-  - Add electrons (e-) to the MORE POSITIVE side until net charges match.
-
-STEP 6: Equalize Electron Counts
-  - Multiply each half-reaction by an integer so that:
-        Electrons Lost in Oxidation = Electrons Gained in Reduction.
-
-STEP 7: Add and Cancel Common Terms
-  - Combine both half-reactions.
-  - Cancel identical electrons on both sides (electrons must never appear in the final overall equation).
-  - Cancel common H2O molecules and H^+ ions appearing on both sides.
-
-STEP 8: Dual Verification (Mass and Charge Check)
-  - Verify every element has identical atom counts on both sides.
-  - Verify net electrical charge is identical on both sides.
-
-* PROCEDURE FOR BASIC (ALKALINE) SOLUTIONS:
-  - Complete Steps 1 to 7 as above.
-  - For every H^+ ion remaining, add an equal number of OH^- ions to BOTH sides.
-  - Combine (H^+ + OH^-) into H2O, and cancel redundant H2O across sides.
-
---------------------------------------------------------------------------------
-WORKED CALCULATION DRILLS (BALANCING STEP-BY-STEP):
+### 4.7 GENERAL INSTRUCTION, UNIVERSAL FORMULAS & ALGORITHMS FOR BALANCING REDOX REACTIONS
 --------------------------------------------------------------------------------
 
-* BALANCING DRILL 1: Balance Fe^2+ + MnO4^- -> Fe^3+ + Mn^2+ in acidic solution.
+================================================================================
+A. THE CORE GOVERNING LAWS & UNIVERSAL CONSERVATION FORMULA
+================================================================================
+Every balanced oxidation-reduction (redox) equation MUST simultaneously obey two fundamental conservation laws:
+1. Conservation of Mass:
+   The total number of atoms of each individual element on the reactants side must be identical to that on the products side:
+   Σ (Atoms of element X on Left) = Σ (Atoms of element X on Right).
 
-  - Step 1: Half-reactions:
+2. Conservation of Charge (Electron Balance):
+   The total algebraic electrical charge on the reactants side must equal the total algebraic electrical charge on the products side:
+   Σ (Net Charge on Left) = Σ (Net Charge on Right).
+
+3. The Golden Redox Balance Formula:
+   TOTAL ELECTRONS LOST IN OXIDATION = TOTAL ELECTRONS GAINED IN REDUCTION
+   or equivalently:
+   TOTAL INCREASE IN OXIDATION NUMBER = TOTAL DECREASE IN OXIDATION NUMBER
+   Where:
+   Δ(Oxidation Number) = |Initial O.N. - Final O.N.| × (Number of atoms in formula)
+
+
+================================================================================
+B. METHOD 1: THE ION-ELECTRON (HALF-REACTION) METHOD
+================================================================================
+This is the universally standard method for balancing redox equations occurring in aqueous solutions (acidic or basic).
+
+--------------------------------------------------------------------------------
+GENERAL INSTRUCTION ALGORITHM FOR ACIDIC MEDIUM:
+--------------------------------------------------------------------------------
+Follow this sequential 8-step instruction pipeline:
+
+* STEP 1: Split into Two Separate Half-Reactions
+  - Determine oxidation numbers to identify what is oxidized and what is reduced.
+  - Write the Oxidation Half-Reaction (species losing electrons, O.N. increases).
+  - Write the Reduction Half-Reaction (species gaining electrons, O.N. decreases).
+
+* STEP 2: Balance Key Atoms (All elements OTHER THAN Oxygen and Hydrogen)
+  - Insert stoichiometric coefficients in front of formulas so that all non-O and non-H atoms are equal on both sides.
+
+* STEP 3: Balance Oxygen (O) Atoms Using Water (H2O)
+  - Add ONE molecule of H2O to the oxygen-deficient side for every Oxygen atom needed:
+    Deficient side + n H2O  (where n = number of missing O atoms).
+
+* STEP 4: Balance Hydrogen (H) Atoms Using Hydrogen Ions (H+)
+  - Add ONE hydrogen ion (H+) to the hydrogen-deficient side for every Hydrogen atom needed:
+    Deficient side + m H+  (where m = number of missing H atoms).
+
+* STEP 5: Balance Electrical Charges Using Electrons (e-)
+  - Calculate the algebraic sum of electrical charges on both sides of each half-reaction.
+  - Add electrons (e-, charge = -1) to the MORE POSITIVE side until the net charge on the left equals the net charge on the right:
+    In Oxidation: Electrons appear on the RIGHT (products): A -> A^n+ + n e-
+    In Reduction: Electrons appear on the LEFT (reactants): B^m+ + m e- -> B
+
+* STEP 6: Equalize the Number of Electrons Transferred
+  - Determine the Lowest Common Multiple (LCM) of the electrons lost in oxidation and gained in reduction.
+  - Multiply each half-reaction by the appropriate whole number integer factor:
+    Factor for Oxidation = LCM / (electrons in oxidation half-reaction)
+    Factor for Reduction = LCM / (electrons in reduction half-reaction)
+  - Result: Number of electrons lost = Number of electrons gained.
+
+* STEP 7: Combine Half-Reactions and Cancel Spectator Species
+  - Add the two multiplied half-reactions together.
+  - Cancel electrons completely (electrons MUST cancel out and NEVER appear in the final balanced net equation).
+  - Cancel identical spectator species (H+ and H2O) present on both sides by subtracting the smaller quantity from the larger.
+
+* STEP 8: Final Dual Verification (The 2-Point Check)
+  - Check 1 (Mass): Count atoms of each element on both sides.
+  - Check 2 (Charge): Sum charges on both sides. They must be mathematically equal.
+
+--------------------------------------------------------------------------------
+GENERAL INSTRUCTION ALGORITHM FOR BASIC (ALKALINE) MEDIUM:
+--------------------------------------------------------------------------------
+To balance in basic solution, use either of two reliable techniques:
+
+TECHNIQUE 1: THE NEUTRALIZATION / OH- ADDITION CONVERSION (RECOMMENDED):
+1. Balance the entire redox equation exactly as if it were in ACIDIC solution (Steps 1 through 7 above).
+2. Count the remaining H+ ions in the balanced acidic equation.
+3. Add an EQUAL number of Hydroxide ions (OH-) to BOTH sides of the equation.
+   (Adding identical species to both sides maintains mass and charge balance).
+4. Combine (H+ + OH-) on whichever side they both occur to form liquid water:
+   n H+ + n OH- -> n H2O.
+5. Cancel redundant H2O molecules across the reaction arrow (subtract smaller H2O count from larger).
+6. Verify final mass and charge.
+
+TECHNIQUE 2: DIRECT BASIC BALANCING RULES:
+- In basic solution, balance Oxygen by adding:
+  1 H2O to the side with MORE oxygen, and 2 OH- to the side with LESS oxygen per excess O atom.
+- Balance Hydrogen by adding:
+  1 OH- to the side with MORE hydrogen, and 1 H2O to the side with LESS hydrogen per excess H atom.
+
+
+================================================================================
+C. METHOD 2: THE CHANGE IN OXIDATION NUMBER METHOD
+================================================================================
+Ideal for molecular gas reactions and solid-state/smelting processes where ions are not dissociated.
+
+GENERAL INSTRUCTIONS & FORMULA:
+* STEP 1: Assign oxidation numbers to every atom in the skeletal equation.
+* STEP 2: Identify the element oxidized and the element reduced.
+* STEP 3: Compute the change in oxidation number (Δ O.N.) per atom:
+  - Increase in O.N. per atom = Final O.N. - Initial O.N. (Oxidation)
+  - Decrease in O.N. per atom = Initial O.N. - Final O.N. (Reduction)
+* STEP 4: Calculate the TOTAL change per formula unit:
+  Total Δ O.N. = (Change per atom) × (Number of that atom in the formula unit).
+* STEP 5: Cross-multiply the formulas containing the oxidized and reduced atoms:
+  Use whole-number multipliers such that:
+  Multiplier(oxidized) × Total Increase = Multiplier(reduced) × Total Decrease = LCM.
+* STEP 6: Balance the remaining atoms (other than H and O) by inspection.
+* STEP 7: Balance Oxygen and Hydrogen:
+  - In acidic medium: Add H2O to balance O, then H+ to balance H.
+  - In basic medium: Add H2O and OH-.
+  - In neutral/molecular reactions: Balance H and O by stoichiometric inspection.
+* STEP 8: Check atom totals and electrical charges.
+
+
+================================================================================
+D. MASTER QUICK-REFERENCE RULES TABLE: MEDIA SPECIFICATIONS
+================================================================================
+| Parameter / Goal         | Acidic Solution (H+, H2O)           | Basic Solution (OH-, H2O)                          |
+|--------------------------|-------------------------------------|----------------------------------------------------|
+| Dominant species present | H+ ions, H2O molecules              | OH- ions, H2O molecules                            |
+| To balance Oxygen (O)    | Add 1 H2O per missing O atom        | Balance as acid, then neutralize with OH- to H2O   |
+| To balance Hydrogen (H)  | Add 1 H+ per missing H atom         | Convert H+ to H2O by adding OH- to both sides      |
+| To balance Charge        | Add e- to the more positive side    | Add e- to the more positive side                   |
+| Final ions permitted     | H+ and H2O (NO OH- allowed)         | OH- and H2O (NO H+ allowed)                        |
+| Conservation Check       | Mass balanced AND Net charge equal  | Mass balanced AND Net charge equal                 |
+
+
+================================================================================
+E. COMPREHENSIVE WORKED CALCULATION DRILLS (STEP-BY-STEP)
+================================================================================
+
+* BALANCING DRILL 1 (ACIDIC SOLUTION):
+  Balance: Fe^2+ + MnO4^- -> Fe^3+ + Mn^2+ in acidic solution.
+
+  - Step 1: Separate half-reactions:
     Oxidation: Fe^2+ -> Fe^3+
     Reduction: MnO4^- -> Mn^2+
 
   - Step 2: Non-O, Non-H atoms:
-    Fe: 1 on left, 1 on right (Balanced).
-    Mn: 1 on left, 1 on right (Balanced).
+    Fe: 1 left, 1 right (Balanced).
+    Mn: 1 left, 1 right (Balanced).
 
-  - Step 3: Balance Oxygen with H2O:
+  - Step 3: Balance Oxygen using H2O:
     Oxidation: Fe^2+ -> Fe^3+ (no O present).
-    Reduction: MnO4^- -> Mn^2+ + 4H2O (added 4 H2O to right).
+    Reduction: MnO4^- -> Mn^2+ + 4H2O (add 4 H2O to right).
 
-  - Step 4: Balance Hydrogen with H+:
-    Reduction: MnO4^- + 8H+ -> Mn^2+ + 4H2O (added 8 H+ to left).
+  - Step 4: Balance Hydrogen using H+:
+    Reduction: MnO4^- + 8H+ -> Mn^2+ + 4H2O (add 8 H+ to left).
 
-  - Step 5: Balance Charges with electrons (e-):
+  - Step 5: Balance Charge using electrons (e-):
     Oxidation: Fe^2+ -> Fe^3+ + e-
-      (Left charge = +2; Right charge = +3 - 1 = +2).
+      (Left charge = +2; Right charge = +3 + (-1) = +2).
     Reduction: MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O
-      (Left charge = -1 + 8 - 5 = +2; Right charge = +2).
+      (Left charge = (-1) + 8(+1) + 5(-1) = +2; Right charge = +2).
 
   - Step 6: Equalize electrons:
-    Oxidation has 1e-; Reduction has 5e-.
+    Oxidation has 1 e-; Reduction has 5 e-. LCM = 5.
     Multiply Oxidation by 5:
     5Fe^2+ -> 5Fe^3+ + 5e-
-    Reduction remains:
+    Reduction remains (multiplied by 1):
     MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O
 
-  - Step 7: Add half-reactions:
-    5Fe^2+ + MnO4^- + 8H+ + 5e- -> 5Fe^3+ + Mn^2+ + 4H2O + 5e-
-
-  - Step 8: Cancel 5e- & Verify:
-    FINAL BALANCED EQUATION:
+  - Step 7: Sum and cancel 5e-:
     5Fe^2+(aq) + MnO4^-(aq) + 8H+(aq) -> 5Fe^3+(aq) + Mn^2+(aq) + 4H2O(l)
 
-    Verification:
+  - Step 8: Dual Verification:
     - Mass: 5 Fe, 1 Mn, 8 H, 4 O on both sides (MATCH).
     - Charge: Left = 5(+2) + (-1) + 8(+1) = +17; Right = 5(+3) + (+2) = +17 (MATCH).
 
 
-* BALANCING DRILL 2: Balance Cr2O7^2- + I^- -> Cr^3+ + I2 in acidic solution.
+* BALANCING DRILL 2 (ACIDIC SOLUTION - DICHROMATE):
+  Balance: Cr2O7^2- + I^- -> Cr^3+ + I2 in acidic solution.
 
   - Step 1: Half-reactions:
     Oxidation: I^- -> I2
@@ -895,29 +984,146 @@ WORKED CALCULATION DRILLS (BALANCING STEP-BY-STEP):
     Oxidation: 2I^- -> I2 (balance Iodine).
     Reduction: Cr2O7^2- -> 2Cr^3+ (balance Chromium).
 
-  - Step 3: Balance Oxygen with H2O:
-    Reduction: Cr2O7^2- -> 2Cr^3+ + 7H2O (added 7 H2O to right).
+  - Step 3: Balance Oxygen using H2O:
+    Reduction: Cr2O7^2- -> 2Cr^3+ + 7H2O (add 7 H2O to right).
 
-  - Step 4: Balance Hydrogen with H+:
-    Reduction: Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O (added 14 H+ to left).
+  - Step 4: Balance Hydrogen using H+:
+    Reduction: Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O (add 14 H+ to left).
 
-  - Step 5: Balance charges with electrons:
+  - Step 5: Balance charges using electrons:
     Oxidation: 2I^- -> I2 + 2e- (left = -2; right = -2).
     Reduction: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O
       (Left charge: -2 + 14 - 6 = +6; Right charge: 2*(+3) = +6).
 
   - Step 6: Equalize electrons:
-    Oxidation has 2e-; Reduction has 6e-.
+    Oxidation has 2e-; Reduction has 6e-. LCM = 6.
     Multiply Oxidation by 3:
     6I^- -> 3I2 + 6e-
 
-  - Step 7: Add half-reactions & cancel 6e-:
-    FINAL BALANCED EQUATION:
+  - Step 7: Sum and cancel 6e-:
     Cr2O7^2-(aq) + 6I^-(aq) + 14H+(aq) -> 2Cr^3+(aq) + 3I2(aq) + 7H2O(l)
 
-    Verification:
+  - Step 8: Dual Verification:
     - Mass: 2 Cr, 7 O, 6 I, 14 H on both sides (MATCH).
-    - Charge: Left = -2 + 6(-1) + 14(+1) = +6; Right = 2(+3) = +6 (MATCH).
+    - Charge: Left = (-2) + 6(-1) + 14(+1) = +6; Right = 2(+3) = +6 (MATCH).
+
+
+* BALANCING DRILL 3 (ACIDIC SOLUTION - DICHROMATE + IRON(II)):
+  Balance: Cr2O7^2- + Fe^2+ -> Cr^3+ + Fe^3+ in acidic solution.
+
+  - Half-reactions:
+    Oxidation: Fe^2+ -> Fe^3+ + e-  [multiply by 6]
+    Reduction: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O  [multiply by 1]
+  - Sum and cancel 6e-:
+    Cr2O7^2-(aq) + 6Fe^2+(aq) + 14H+(aq) -> 2Cr^3+(aq) + 6Fe^3+(aq) + 7H2O(l)
+  - Verification:
+    - Mass: 2 Cr, 7 O, 6 Fe, 14 H on both sides (MATCH).
+    - Charge: Left = (-2) + 6(+2) + 14(+1) = +24; Right = 2(+3) + 6(+3) = +24 (MATCH).
+
+
+* BALANCING DRILL 4 (BASIC / ALKALINE SOLUTION):
+  Balance: MnO4^- + SO3^2- -> MnO2 + SO4^2- in basic (alkaline) solution.
+
+  - Step 1: Half-reactions:
+    Oxidation: SO3^2- -> SO4^2-
+    Reduction: MnO4^- -> MnO2
+
+  - Step 2: Key atoms (S and Mn) are already balanced (1 on each side).
+
+  - Step 3 & 4: Balance O and H as in acid:
+    Oxidation: SO3^2- + H2O -> SO4^2- + 2H+
+    Reduction: MnO4^- + 4H+ -> MnO2 + 2H2O
+
+  - Step 5: Balance charge with electrons:
+    Oxidation: SO3^2- + H2O -> SO4^2- + 2H+ + 2e-
+      (Left = -2; Right = -2 + 2 - 2 = -2).
+    Reduction: MnO4^- + 4H+ + 3e- -> MnO2 + 2H2O
+      (Left = -1 + 4 - 3 = 0; Right = 0).
+
+  - Step 6: Equalize electrons (LCM of 2 and 3 is 6):
+    Multiply Oxidation by 3:
+    3SO3^2- + 3H2O -> 3SO4^2- + 6H+ + 6e-
+    Multiply Reduction by 2:
+    2MnO4^- + 8H+ + 6e- -> 2MnO2 + 4H2O
+
+  - Step 7: Sum and cancel common terms (6e-, 3H2O, 6H+):
+    2MnO4^- + 3SO3^2- + 2H+ -> 2MnO2 + 3SO4^2- + H2O  (Acidic form)
+
+  - Step 8: CONVERT TO BASIC MEDIUM (Add 2 OH- to BOTH sides):
+    2MnO4^- + 3SO3^2- + 2H+ + 2OH- -> 2MnO2 + 3SO4^2- + H2O + 2OH-
+    Combine (2H+ + 2OH-) on left into 2H2O:
+    2MnO4^- + 3SO3^2- + 2H2O -> 2MnO2 + 3SO4^2- + H2O + 2OH-
+    Cancel 1 H2O across sides (2H2O on left - 1H2O on right = 1H2O on left):
+    FINAL BALANCED BASIC EQUATION:
+    2MnO4^-(aq) + 3SO3^2-(aq) + H2O(l) -> 2MnO2(s) + 3SO4^2-(aq) + 2OH^-(aq)
+
+  - Step 9: Verification:
+    - Mass: 2 Mn, 3 S, 19 O (2*4 + 3*3 + 1 = 18 on left; 2*2 + 3*4 + 2 = 18 on right), 2 H on both sides (MATCH).
+    - Charge: Left = 2(-1) + 3(-2) = -8; Right = 3(-2) + 2(-1) = -8 (MATCH).
+
+
+* BALANCING DRILL 5 (DISPROPORTIONATION IN HOT BASIC SOLUTION):
+  Balance: Cl2 + OH^- -> Cl^- + ClO3^- + H2O in hot concentrated alkaline solution.
+
+  - Chlorine undergoes simultaneous reduction (0 to -1) and oxidation (0 to +5):
+    Reduction Half-Reaction: Cl2 + 2e- -> 2Cl^-
+    Oxidation Half-Reaction: Cl2 -> 2ClO3^-
+
+  - Balance O and H in oxidation half-reaction (acidic then convert):
+    Cl2 + 6H2O -> 2ClO3^- + 12H+ + 10e-
+
+  - Equalize electrons (LCM of 2 and 10 is 10):
+    Multiply Reduction by 5:
+    5Cl2 + 10e- -> 10Cl^-
+    Reduction + Oxidation:
+    6Cl2 + 6H2O -> 10Cl^- + 2ClO3^- + 12H+
+
+  - Convert to basic solution by adding 12 OH- to both sides:
+    6Cl2 + 6H2O + 12OH- -> 10Cl^- + 2ClO3^- + 12H2O
+    Cancel 6 H2O:
+    6Cl2 + 12OH- -> 10Cl^- + 2ClO3^- + 6H2O
+
+  - Divide all stoichiometric coefficients by 2 for simplest whole-number ratio:
+    FINAL BALANCED DISPROPORTIONATION EQUATION:
+    3Cl2(g) + 6OH^-(aq) -> 5Cl^-(aq) + ClO3^-(aq) + 3H2O(l)
+
+  - Verification:
+    - Mass: 6 Cl, 6 O, 6 H on both sides (MATCH).
+    - Charge: Left = 6(-1) = -6; Right = 5(-1) + (-1) = -6 (MATCH).
+
+
+* BALANCING DRILL 6 (OXIDATION NUMBER CHANGE METHOD):
+  Balance: HNO3 + H2S -> NO + S + H2O
+
+  - Step 1: Assign O.N.:
+    In HNO3: H = +1, N = +5, O = -2
+    In H2S: H = +1, S = -2
+    In NO: N = +2, O = -2
+    In S: S = 0
+
+  - Step 2: Compute change in oxidation number:
+    N is reduced: +5 to +2  =>  Decrease of 3 per N atom.
+    S is oxidized: -2 to 0   =>  Increase of 2 per S atom.
+
+  - Step 3: Equalize increase and decrease (LCM of 3 and 2 is 6):
+    Multiply HNO3 (and NO) by 2  => 2 × 3 = 6 electrons gained.
+    Multiply H2S (and S) by 3    => 3 × 2 = 6 electrons lost.
+
+  - Step 4: Write partial balanced equation:
+    2HNO3 + 3H2S -> 2NO + 3S + H2O
+
+  - Step 5: Balance Hydrogen and Oxygen:
+    Left has: 2 H (from 2HNO3) + 6 H (from 3H2S) = 8 H atoms; 6 O atoms (from 2HNO3).
+    Right has: 2 O (from 2NO) -> Needs 4 more O and 8 H -> Add 4 H2O to right.
+
+  - FINAL BALANCED EQUATION:
+    2HNO3(aq) + 3H2S(g) -> 2NO(g) + 3S(s) + 4H2O(l)
+
+  - Verification:
+    - Mass: 2 H + 6 H = 8 H (Right: 4*2 = 8); 2 N (Right: 2); 6 O (Right: 2 + 4 = 6); 3 S (Right: 3). (MATCH).
+    - Neutral molecular equation: Net charge 0 on both sides.
+
+
 
 
 ================================================================================
@@ -996,6 +1202,24 @@ MODULE 5: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
 20. Oxidation Number of Oxygen in Hydrogen Peroxide (H2O2):
     Calculation: 2(+1) + 2(O) = 0  =>  2 + 2(O) = 0  =>  2(O) = -2  =>  O = -1.
     In peroxides containing the O-O single covalent bond (such as H2O2, Na2O2, BaO2), the oxidation number of oxygen is -1.
+
+21. General Instruction & Formula for Balancing Redox Reactions (Ion-Electron Method):
+    - Golden Formula: Total Electrons Lost (Oxidation) = Total Electrons Gained (Reduction).
+    - Sequential 8 Steps in Acidic Medium:
+      1. Separate into Oxidation and Reduction half-reactions.
+      2. Balance key atoms (all atoms other than O and H).
+      3. Balance Oxygen atoms by adding H2O (1 H2O per deficient O atom).
+      4. Balance Hydrogen atoms by adding H+ (1 H+ per deficient H atom).
+      5. Balance electrical charges by adding electrons (e-) to the more positive side.
+      6. Equalize electron count using LCM multipliers so electrons lost = electrons gained.
+      7. Add half-reactions together and cancel identical electrons, H+, and H2O.
+      8. Dual Verification: Verify atom count and net electrical charge conservation.
+
+22. General Instruction & Procedure for Balancing Redox Reactions in Basic (Alkaline) Medium:
+    - Step 1: Balance completely under acidic conditions (using H2O, H+, and e-).
+    - Step 2: For every H+ ion remaining, add an equal number of OH- ions to BOTH sides.
+    - Step 3: Combine (H+ + OH-) into H2O, and cancel redundant H2O across sides.
+    - The final equation must contain OH- and H2O (never free H+ ions in alkaline medium).
 
 ================================================================================
 END OF CHEMISTRY KNOWLEDGE BASE

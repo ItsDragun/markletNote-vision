@@ -785,31 +785,41 @@ const QUESTIONS = [
   },
   {
     sec: "chem",
-    text: "What is the oxidation state of hydrogen in metal hydrides such as Sodium Hydride (NaH) or Calcium Hydride (CaH₂)?",
-    opts: ["+1", "-1", "0", "+2"],
-    ans: 1,
-    expl: "In binary metal hydrides with reactive metals, hydrogen acts as the hydride anion (H⁻) with an oxidation number of -1."
+    text: "In balancing redox equations using the ion-electron (half-reaction) method in an acidic medium, oxygen and hydrogen atoms are balanced by adding respectively:",
+    opts: [
+      "H₂O to the oxygen-deficient side and H⁺ to the hydrogen-deficient side",
+      "O₂ to the oxygen-deficient side and H₂ to the hydrogen-deficient side",
+      "OH⁻ to the oxygen-deficient side and H₂O to the hydrogen-deficient side",
+      "H⁺ to the oxygen-deficient side and H₂O to the hydrogen-deficient side"
+    ],
+    ans: 0,
+    expl: "Under acidic conditions, add 1 H₂O for each deficient Oxygen atom, and 1 H⁺ for each deficient Hydrogen atom."
   },
   {
     sec: "chem",
-    text: "Elements in Group 17 of the periodic table are collectively designated as the:",
-    opts: ["Alkali metals", "Pnictogens", "Chalcogens", "Halogens"],
-    ans: 3,
-    expl: "Group 17 elements (F, Cl, Br, I, At) are the Halogens ('salt-formers') with 7 valence electrons."
+    text: "According to the general procedure for balancing redox reactions in a BASIC (alkaline) solution, how is the balanced acidic equation converted into alkaline medium?",
+    opts: [
+      "By adding an equal number of OH⁻ ions to BOTH sides for each H⁺ present and combining H⁺ + OH⁻ into H₂O",
+      "By replacing all H⁺ ions with neutral H₂ molecules",
+      "By removing all oxygen atoms from the reactant side",
+      "By adding excess HCl to neutralize hydroxide ions"
+    ],
+    ans: 0,
+    expl: "Add OH⁻ to both sides equal to the number of H⁺ ions. On the side containing both H⁺ and OH⁻, combine them to form H₂O, then cancel redundant H₂O across sides."
   },
   {
     sec: "chem",
-    text: "Down a group in the periodic table, the first ionization energy generally decreases because:",
-    opts: ["The number of valence electrons increases", "Atomic radius increases and inner electron shells shield the outer electron from the nucleus", "Nuclear charge drops to zero", "Electronegativity increases"],
-    ans: 1,
-    expl: "Additional electron shells increase atomic radius and screening/shielding, weakening the electrostatic pull of the nucleus on valence electrons."
+    text: "When the redox reaction: Fe²⁺ + MnO₄⁻ + H⁺ → Fe³⁺ + Mn²⁺ + H₂O is completely balanced in acidic solution, what are the stoichiometric coefficients of Fe²⁺, MnO₄⁻, and H⁺ respectively?",
+    opts: ["5, 1, and 8", "1, 1, and 4", "5, 2, and 16", "2, 1, and 8"],
+    ans: 0,
+    expl: "5Fe²⁺(aq) + MnO₄⁻(aq) + 8H⁺(aq) → 5Fe³⁺(aq) + Mn²⁺(aq) + 4H₂O(l). Iron(II) loses 1e⁻ (multiplied by 5), while MnO₄⁻ gains 5e⁻, requiring 8H⁺."
   },
   {
     sec: "chem",
-    text: "What is the oxidation number of oxygen in hydrogen peroxide, H₂O₂?",
-    opts: ["-2", "-1", "+1", "0"],
-    ans: 1,
-    expl: "In peroxides containing the O-O single bond, each oxygen atom exhibits an oxidation state of -1: 2(1) + 2(O) = 0 => 2O = -2 => O = -1."
+    text: "In the reduction half-reaction: Cr₂O₇²⁻ + 14H⁺ + ne⁻ → 2Cr³⁺ + 7H₂O, what is the value of n (number of electrons gained)?",
+    opts: ["2 electrons", "3 electrons", "6 electrons", "14 electrons"],
+    ans: 2,
+    expl: "Each Chromium atom is reduced from +6 in Cr₂O₇²⁻ to +3 in Cr³⁺ (gain of 3e⁻ per atom). For 2 Cr atoms, n = 2 × 3 = 6 electrons."
   },
 
   // SECTION C: CIVIC EDUCATION & GOVERNANCE (40-59)

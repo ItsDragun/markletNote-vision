@@ -624,6 +624,7 @@
         <span class="label">Course:</span>
         <select id="theorySubjectSelect" onchange="switchSubject(this.value)" style="background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.3); border-radius: 6px; padding: 4px 8px; font-weight: 700; cursor: pointer; outline: none; font-size: 13px;">
           <option value="livestock" style="color: #0f172a; font-weight: 600;">🐟 Livestock Farming &amp; Aquaculture</option>
+          <option value="chemistry" style="color: #0f172a; font-weight: 600;">⚗️ Chemistry &amp; Chemical Principles</option>
           <option value="civic" style="color: #0f172a; font-weight: 600;">🏛️ Civic Education &amp; Governance</option>
         </select>
       </div>
@@ -1000,6 +1001,120 @@
     }
   ];
 
+  // 10 Comprehensive Chemistry Theory Questions
+  const CHEMISTRY_QUESTIONS = [
+    {
+      id: 1,
+      category: "Redox Reactions: Governing Laws & General Balancing Instructions",
+      marks: "10 Marks",
+      body: `Analyze the foundational scientific laws, governing formulas, and general sequential instructions for balancing oxidation-reduction (redox) reactions:`,
+      subParts: [
+        "(a) State the two universal conservation laws that every balanced redox equation must simultaneously obey, and state the Golden Redox Balance Formula linking electrons lost in oxidation to electrons gained in reduction.",
+        "(b) Formulate the sequential 8-step general instruction algorithm for balancing any redox reaction in an ACIDIC aqueous medium using the Ion-Electron (Half-Reaction) method, detailing how key atoms, oxygen atoms, hydrogen atoms, and electrical charges are balanced.",
+        "(c) Formulate the general instruction and conversion procedure for balancing redox reactions in a BASIC (alkaline) aqueous medium using the neutralization technique, explaining why free hydrogen ions (H⁺) cannot exist in the final balanced equation."
+      ]
+    },
+    {
+      id: 2,
+      category: "Worked Calculations: Balancing Redox Equations in Acidic & Basic Media",
+      marks: "10 Marks",
+      body: `Demonstrate your step-by-step mastery of redox balancing techniques by solving the following worked drills:`,
+      subParts: [
+        "(a) Using the Ion-Electron method, balance the following skeletal equation in an ACIDIC medium: Cr₂O₇²⁻(aq) + Fe²⁺(aq) → Cr³⁺(aq) + Fe³⁺(aq). Show the oxidation half-reaction, reduction half-reaction, electron equalization, final balanced ionic equation, and dual mass-charge verification.",
+        "(b) Using the Ion-Electron method, balance the following skeletal equation in a BASIC (alkaline) medium: MnO₄⁻(aq) + SO₃²⁻(aq) → MnO₂(s) + SO₄²⁻(aq). Show the intermediate acidic equation, addition of OH⁻ ions to both sides, combination to H₂O, cancellation, and final balanced basic equation.",
+        "(c) Outline the step-by-step general instructions for balancing equations via the Change in Oxidation Number Method, and apply it to: HNO₃ + H₂S → NO + S + H₂O."
+      ]
+    },
+    {
+      id: 3,
+      category: "Historical Development of the Periodic Table",
+      marks: "10 Marks",
+      body: `Examine the historical milestones and scientific laws that culminated in the Modern Periodic Table:`,
+      subParts: [
+        "(a) Explain Johann Wolfgang Döbereiner's Law of Triads (1829), and demonstrate the arithmetic relationship using the triad of Lithium (Li = 7), Sodium (Na = 23), and Potassium (K = 39).",
+        "(b) State John Newlands' Law of Octaves (1864) and explain two fundamental limitations that led to its rejection by contemporary chemists.",
+        "(c) Contrast Dmitri Mendeleev's Periodic Law (1869) with Henry Moseley's Modern Periodic Law (1913), explaining how Moseley's X-ray spectroscopy resolved anomalies involving atomic weights."
+      ]
+    },
+    {
+      id: 4,
+      category: "Periodic Trends & Atomic Properties",
+      marks: "10 Marks",
+      body: `Account for the variation of fundamental atomic properties across periods and down groups of the periodic table:`,
+      subParts: [
+        "(a) Define Atomic Radius. Explain why atomic radius decreases progressively across a period from left to right, but increases down a group.",
+        "(b) Define First Ionization Energy. Explain why noble gases (Group 18) possess the highest first ionization energies across their respective periods, whereas alkali metals (Group 1) possess the lowest.",
+        "(c) Define the Shielding (Screening) Effect and explain how it influences valence electron attraction down a group."
+      ]
+    },
+    {
+      id: 5,
+      category: "Electronegativity, Electron Affinity & Chemical Bonding",
+      marks: "10 Marks",
+      body: `Discuss the energetic and bonding parameters that dictate elemental reactivity:`,
+      subParts: [
+        "(a) Define Electronegativity. Name the chemical element with the highest Pauling electronegativity value and state its numerical value.",
+        "(b) Distinguish clearly between Electronegativity and Electron Affinity, specifying the units of measurement where applicable.",
+        "(c) Describe and explain the trend in electronegativity across Period 3 elements (from Sodium to Chlorine)."
+      ]
+    },
+    {
+      id: 6,
+      category: "The Four Comprehensive Definitions of Oxidation and Reduction",
+      marks: "10 Marks",
+      body: `Examine the historical and modern scientific frameworks used to define oxidation and reduction:`,
+      subParts: [
+        "(a) Define Oxidation and Reduction under each of the following four criteria: (i) Oxygen transfer, (ii) Hydrogen transfer, (iii) Electron transfer (using the OIL RIG mnemonic), and (iv) Change in Oxidation Number.",
+        "(b) In the redox displacement reaction: Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s), identify: (i) the species oxidized, (ii) the species reduced, (iii) the oxidizing agent, and (iv) the reducing agent, providing half-equations in terms of electron transfer.",
+        "(c) Explain why oxidation and reduction must always occur concurrently as complementary halves of a single chemical process."
+      ]
+    },
+    {
+      id: 7,
+      category: "Oxidation States & IUPAC Systematic Nomenclature",
+      marks: "10 Marks",
+      body: `Apply the fundamental rules of oxidation numbers to chemical formulas and nomenclature:`,
+      subParts: [
+        "(a) State four essential universal rules for assigning oxidation numbers to elements in uncombined states, neutral compounds, and polyatomic ions.",
+        "(b) Calculate the oxidation number of the specified element in each of the following species: (i) Mn in KMnO₄, (ii) Cr in K₂Cr₂O₇, (iii) S in SO₄²⁻, (iv) O in H₂O₂, and (v) H in NaH.",
+        "(c) Provide the systematic IUPAC name for each of the following compounds based on oxidation states: (i) Fe₂O₃, (ii) Cu₂O, and (iii) KClO₃."
+      ]
+    },
+    {
+      id: 8,
+      category: "Laboratory Color Changes & Redox Titrimetry",
+      marks: "10 Marks",
+      body: `Evaluate the qualitative and analytical behavior of common laboratory oxidizing and reducing agents:`,
+      subParts: [
+        "(a) Describe the observable color change when acidified potassium permanganate (KMnO₄) acts as an oxidizing agent in an acidic solution, and write the ionic half-equation for the reduction of MnO₄⁻.",
+        "(b) Describe the observable color change when acidified potassium dichromate (K₂Cr₂O₇) oxidizes sulfur dioxide (SO₂) or hydrogen sulfide (H₂S), and write the corresponding reduction half-equation.",
+        "(c) Explain what is meant by a 'self-indicating' reagent in volumetric redox titrations, citing acidified KMnO₄ as an example."
+      ]
+    },
+    {
+      id: 9,
+      category: "Disproportionation (Dismutation) Redox Reactions",
+      marks: "10 Marks",
+      body: `Analyze the special class of redox reactions known as disproportionation:`,
+      subParts: [
+        "(a) Define a Disproportionation (dismutation) redox reaction, stating the condition necessary for an element to undergo this reaction.",
+        "(b) Write balanced chemical equations for the reaction of chlorine gas (Cl₂) with: (i) Cold, dilute aqueous sodium hydroxide (NaOH), and (ii) Hot, concentrated aqueous sodium hydroxide (NaOH). State the oxidation number of chlorine in each product.",
+        "(c) Show by writing half-reactions that the decomposition of hydrogen peroxide: 2H₂O₂ → 2H₂O + O₂ is a disproportionation reaction."
+      ]
+    },
+    {
+      id: 10,
+      category: "Industrial & Practical Applications of Redox Chemistry",
+      marks: "10 Marks",
+      body: `Examine the technological and real-world significance of redox processes:`,
+      subParts: [
+        "(a) In the industrial extraction of iron in a blast furnace, hematite ore (Fe₂O₃) is reduced to elemental iron. Write the balanced redox equation for this reduction by carbon monoxide (CO), identifying the oxidizing and reducing agents.",
+        "(b) Explain the chemical nature of rusting (corrosion of iron) and explain how Galvanization and Sacrificial Cathodic Protection prevent rust electrochemically.",
+        "(c) Explain the chemical principle by which chlorine-based household bleaching agents (such as Sodium Hypochlorite, NaOCl) decolorize colored organic stains."
+      ]
+    }
+  ];
+
   let currentSubject = 'livestock';
   let QUESTIONS = LIVESTOCK_QUESTIONS;
   let currentIndex = 0;
@@ -1017,6 +1132,15 @@
       document.getElementById('candSubject').style.color = '#7c3aed';
       document.getElementById('tipsTitle').textContent = 'Testing MarkletNote with Civic Education';
       document.getElementById('tipsSubjectText').innerHTML = '1. Make sure your active subject in MarkletNote is set to <strong>Civic Education</strong> (or ALL).';
+    } else if (newSubj === 'chemistry') {
+      QUESTIONS = CHEMISTRY_QUESTIONS;
+      document.getElementById('examSubjectHeading').textContent = 'WASSCE / SSCE ADVANCED GENERAL & PHYSICAL CHEMISTRY';
+      document.getElementById('examSubjectSub').textContent = 'Paper 2: Extended Theory, Redox Equations & Periodic Principles';
+      document.getElementById('candNo').textContent = '2026-CHEM-0418';
+      document.getElementById('candSubject').textContent = 'Chemistry';
+      document.getElementById('candSubject').style.color = '#0284c7';
+      document.getElementById('tipsTitle').textContent = 'Testing MarkletNote with Chemistry';
+      document.getElementById('tipsSubjectText').innerHTML = '1. Make sure your active subject in MarkletNote is set to <strong>Chemistry</strong> (or ALL).';
     } else {
       QUESTIONS = LIVESTOCK_QUESTIONS;
       document.getElementById('examSubjectHeading').textContent = 'WASSCE / SSCE ANIMAL HUSBANDRY & AQUACULTURE';
