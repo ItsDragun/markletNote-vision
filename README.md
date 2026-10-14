@@ -18,7 +18,7 @@
 * **Theory & 2-Line Sequential Pagination**: For long theory, essay, or multi-point answers, MarkletNote automatically pages through 2 lines at a time (`theory_page_secs`) to keep text readable without screen crowding.
 * **Auto-Copy to Clipboard**: Automatically copies generated answers straight to the Windows clipboard for instant pasting (`Ctrl + V`).
 * **Settings & Model Manager (`settings.bat`)**: A modern dark-themed GUI to customize hotkeys, inference rules, prompts, and browse/download from a curated catalog of **50 Top GGUF Models**.
-* **Interactive Practice CBT Tests**: Includes built-in simulated exam environments for multiple-choice (`test.html`) and structured theory questions (`theory_test.html`).
+* **Interactive Practice CBT Tests**: Includes built-in simulated exam environments for multiple-choice (`test/test.html`) and structured theory questions (`test/theory_test.html`).
 
 ---
 
@@ -74,8 +74,7 @@ Double-click **`settings.bat`** to browse the **Models Hub** and 1-click downloa
 | **`utility\run.bat`** | Starts the Screen Practice Assistant overlay |
 | **`utility\chat.bat`** | Interactive direct terminal chat with the AI model |
 | **`utility\test_chat.bat`** | Test terminal question answering against notes |
-| **`theory_test.bat`** | Launches the offline Theory CBT practice test in browser |
-| **`push.bat`** | Helper script to push and sync updates to GitHub |
+| **`test\theory_test.bat`** | Launches the offline Theory CBT practice test in browser |
 
 ### Keyboard Shortcuts
 * **`Ctrl + Shift + Z`**: Trigger screen capture, match study notes, and display answer.

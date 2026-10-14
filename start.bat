@@ -16,6 +16,7 @@ echo   [4] Download / Check AI Model  (Active GGUF model)
 echo   [5] Install / Verify Deps      (Setup environment)
 echo   [6] Settings & Model Manager   (Top 50 models, hotkeys, prompt)
 echo   [7] Open Theory CBT Simulator  (Livestock & Aquaculture Exam)
+echo   [8] Open Multiple-Choice CBT   (Biology & Chemistry Exam)
 echo   [0] Exit
 echo.
 echo =======================================================
@@ -23,7 +24,11 @@ set /p choice="Select an option [Default 1]: "
 if "%choice%"=="" set "choice=1"
 
 if "%choice%"=="7" (
-    start "" "%~dp0theory_test.html"
+    start "" "%~dp0test\theory_test.html"
+    goto :menu
+)
+if "%choice%"=="8" (
+    start "" "%~dp0test\test.html"
     goto :menu
 )
 
