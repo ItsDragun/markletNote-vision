@@ -88,14 +88,16 @@ Double-click **`settings.bat`** to browse the **Models Hub** and 1-click downloa
 Place your subject study notes in the `notes/` directory as `.txt` files:
 ```
 notes/
-├── AGRICULTURAL_SCIENCE/  agricultural_science.txt
 ├── BIOLOGY/               biology.txt
 ├── CHEMISTRY/             chemistry.txt
 ├── CIVIC_EDUCATION/       civic_education.txt
+├── DIGITAL_TECHNOLOGIES/  digital_technologies.txt
 ├── ENGLISH_STUDIES/       english_studies.txt
 ├── FURTHER_MATHEMATICS/   further_mathematics.txt
+├── LIVESTOCK_FARMING/     livestock_farming.txt
 ├── MATHEMATICS/           mathematics.txt
-└── PHYSICS/               physics.txt
+├── PHYSICS/               physics.txt
+└── TECHNICAL_DRAWING/     technical_drawing.txt
 ```
 > **Tip**: You can add any custom subject folder or edit existing `.txt` files at any time — changes are read live on the next question capture without needing a restart!
 
