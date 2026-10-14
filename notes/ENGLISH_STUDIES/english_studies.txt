@@ -1,52 +1,9 @@
 # ================================================================================
 # SS2 / YEAR 11 ENGLISH STUDIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
 
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: NOMINALIZATION & CONSONANT PHONOLOGY (WEEK 1)
-  - 1.1 Nominalization: Converting Adjectives & Verbs into Nouns
-  - 1.2 Phonetics: Voiced vs. Voiceless Consonant Sounds
-  - 1.3 High-Yield Academic Vocabulary (Weekly Diagnostic Lists)
-
-MODULE 2: CONSONANT CLUSTERS & EXPOSITORY WRITING (WEEK 2)
-  - 2.1 Phonology: Consonant Clusters (Two-, Three-, and Four-Cluster Formations)
-  - 2.2 Expository Essay Writing: Structure, Objective Tone & Paragraph Development
-  - 2.3 Registers & Vocabulary of Human Anatomy & Physiology
-
-MODULE 3: NOUNS, NOUN PHRASES & NOUN CLAUSES (WEEK 3)
-  - 3.1 Noun Classification & Structural Properties
-  - 3.2 Structure and Functions of Noun Phrases (NP)
-  - 3.3 Structure and Grammatical Functions of Noun Clauses
-  - 3.4 Syllabification & Word Stress Placement
-
-MODULE 4: PRONOUNS & ARGUMENTATIVE WRITING (WEEK 4)
-  - 4.1 Pronoun Taxonomy & Rules of Pronoun-Antecedent Agreement
-  - 4.2 Argumentative Writing: Thesis Construction, Persuasion & Counter-Arguments
-
-MODULE 5: ADJECTIVES & THE ROYAL ORDER OF ADJECTIVES (WEEK 6)
-  - 5.1 Adjective Classes & Degrees of Comparison
-  - 5.2 The Master OSASCOMP Order of Cumulative Adjectives
-  - 5.3 Adjectival Phrases & Relative Clauses
-
-MODULE 6: VERB PHRASE, TENSE, ASPECT & VOICE (WEEK 8)
-  - 6.1 Finite vs. Non-Finite Verbs (Infinitives, Gerunds & Participles)
-  - 6.2 Sequence of Tenses & Modal Auxiliaries
-  - 6.3 Active Voice vs. Passive Voice Transformations
-
-MODULE 7: ADVERBS & ADVERBIAL CLAUSES (WEEK 9)
-  - 7.1 Adverbial Categories & Syntactic Positions
-  - 7.2 Subordinate Adverbial Clauses: Types, Conjunctions & Functions
-
-MODULE 8: LITERARY DEVICES, FIGURES OF SPEECH & SUMMARY TECHNIQUES (WEEK 10)
-  - 8.1 Figures of Speech: Metaphor, Simile, Irony, Synecdoche, Metonymy, etc.
-  - 8.2 Summary Writing: Rules, Distinguishing Major from Minor Ideas
-
-MODULE 9: COMPREHENSIVE GRAMMATICAL ACRONYMS, ABBREVIATIONS & LINGUISTIC CODES
-MODULE 10: COMPLETE CHRONOLOGY OF THE ENGLISH LANGUAGE & LITERARY MILESTONES
-MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION DRILLS & CORRECTION KEYS
 
 
 ================================================================================

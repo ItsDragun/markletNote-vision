@@ -1,55 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 TECHNICAL DRAWING COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: DRAWING OFFICE PRACTICE & INSTRUMENTAL STANDARDS (WEEK 1)
-  - 1.1 Drawing Equipment, Maintenance & Standard Paper Sizes (ISO A-Series)
-  - 1.2 BS 8888 & ISO Line Types, Applications & Standard Conventions
-  - 1.3 Rules of Engineering Dimensioning & Lettering
-
-MODULE 2: PLANE GEOMETRY: ANGLES & BISECTIONS (WEEK 2)
-  - 2.1 Bisection of Straight Lines & Arcs
-  - 2.2 Bisection of Angles & Compassing Techniques
-  - 2.3 Geometric Construction of Standard Angles (15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°)
-
-MODULE 3: PLANE GEOMETRY: REGULAR POLYGONS (WEEK 3)
-  - 3.1 Properties of Polygons (Interior & Exterior Angle Formulas)
-  - 3.2 Construction of Regular Pentagons, Hexagons & Octagons (Inscribed & Circumscribed)
-  - 3.3 The General Method for Constructing ANY Regular Polygon on a Given Base
-
-MODULE 4: DIVISION OF LINES & PRINCIPLES OF TANGENCY (WEEK 4)
-  - 4.1 Division of Straight Lines into Equal & Proportional Parts
-  - 4.2 Internal and External Tangents to Two Equal and Unequal Circles
-  - 4.3 Blending Arcs to Straight Lines and Other Arcs
-
-MODULE 5: SCALE DRAWINGS: PLAIN & DIAGONAL SCALES (WEEK 6)
-  - 5.1 Representative Fraction (R.F.) Calculation
-  - 5.2 Construction and Reading of Plain Scales
-  - 5.3 Construction and Reading of Diagonal Scales (Subdivision into Three Units)
-
-MODULE 6: PICTORIAL PROJECTIONS I: OBLIQUE PROJECTION (WEEK 8)
-  - 6.1 Principles & Axes of Oblique Projection (Receding Angles: 30°, 45°, 60°)
-  - 6.2 Cavalier Projection (Full Scale on Receding Axis)
-  - 6.3 Cabinet Projection (Half Scale on Receding Axis)
-
-MODULE 7: PICTORIAL PROJECTIONS II: ISOMETRIC PROJECTION (WEEK 9)
-  - 7.1 Principles of Isometric Projection & Isometric Axes (30° to Horizontal)
-  - 7.2 The Isometric Scale vs. Natural (True) Scale (Ratio = √2 / √3 ≈ 0.816)
-  - 7.3 Isometric Drawing of Box Models & Cylinders (Four-Center Ellipse Method)
-
-MODULE 8: ORTHOGRAPHIC PROJECTION & PROJECTION SYMBOLS (WEEK 10)
-  - 8.1 Principles of Multi-View Orthographic Projection
-  - 8.2 First-Angle Projection System (European / ISO Standard)
-  - 8.3 Third-Angle Projection System (American Standard)
-  - 8.4 International First-Angle and Third-Angle Projection Symbols
-
-MODULE 9: COMPREHENSIVE TECHNICAL DRAWING ACRONYMS, ABBREVIATIONS & CODES
-MODULE 10: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
-MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION CONSTRUCTION DRILLS
 
 
 ================================================================================
@@ -259,19 +212,81 @@ MODULE 10: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
 
 
 ================================================================================
-MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION CONSTRUCTION DRILLS
+MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
 ================================================================================
-1. Calculation Drill: Calculate the interior angle of a regular octagon (8 sides).
-   - Interior Angle = [(8 - 2) × 180°] / 8 = (6 × 180°) / 8 = 1080° / 8 = 135°.
-   - Each exterior angle = 360° / 8 = 45°. (Check: 135° + 45° = 180°).
 
-2. Scale Calculation Drill: A scale is to be drawn with R.F. = 1:25 to read up to 4 meters. Calculate the length of the scale on paper.
-   - Maximum length to be measured = 4 m = 400 cm.
-   - Length of scale = R.F. × Max Length = (1 / 25) × 400 cm = 16 cm.
+--------------------------------------------------------------------------------
+RECIPE 1: SCALES & REPRESENTATIVE FRACTION (R.F.) CALCULATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "construct a plain scale of", "representative fraction R.F.", "scale of 1:25", "scale of 2 cm to 1 meter", "length of scale (L.O.S.) on paper".
+2. FORMULAS TO USE:
+   - Representative Fraction:
+     R.F. = Distance on Drawing (Drawing Length) / Actual Physical Distance (True Length)
+     (Both numerator and denominator MUST be in the SAME units, e.g. cm or mm; R.F. has NO units!).
+   - Length of Scale (L.O.S.) to be drawn:
+     L.O.S. = R.F. × Maximum Length to be Measured
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Convert drawing distance and actual distance to the SAME unit (usually cm or mm) to determine R.F.
+     * E.g. "2 cm represents 1 m": R.F. = 2 cm / (1 × 100 cm) = 2 / 100 = 1 / 50.
+   - Step 2: Note the Maximum Length the scale is designed to read (e.g. 6 meters = 600 cm).
+   - Step 3: Compute Length of Scale: L.O.S. = (1 / 50) × 600 cm = 12 cm.
+   - Step 4: Draw a line of exactly 12 cm on paper, divide it into 6 equal parts of 2 cm each (each part = 1 meter).
+   - Step 5: Subdivide the leftmost unit into 10 equal parts (each subdivision = 0.1 m = 1 decimeter).
+4. WATCH OUT / EXAM TRAP:
+   - Always place '0' at the END of the first major division, so whole meters read to the right and fractional subdivisions read to the left!
 
-3. Projection Rule Drill: In First-Angle orthographic projection, where is the plan drawn relative to the front elevation?
-   - In First-Angle projection, the plan (view from above) is drawn strictly BELOW the front elevation.
+--------------------------------------------------------------------------------
+RECIPE 2: REGULAR POLYGONS — INTERIOR & EXTERIOR ANGLES
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "construct a regular pentagon / hexagon / heptagon / octagon", "calculate interior angle of polygon", "calculate exterior angle", "sum of interior angles".
+2. FORMULAS TO USE:
+   - For an n-sided regular polygon:
+     * Sum of Interior Angles = (n - 2) × 180°  or  (2n - 4) × 90°
+     * Each Interior Angle = [(n - 2) × 180°] / n
+     * Each Exterior Angle = 360° / n
+     * Relation: Interior Angle + Exterior Angle = 180°
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify number of sides n (Pentagon = 5, Hexagon = 6, Heptagon = 7, Octagon = 8, Nonagon = 9, Decagon = 10).
+   - Step 2: Find Exterior Angle first: 360° / n.
+     * Octagon: 360° / 8 = 45°.
+     * Hexagon: 360° / 6 = 60°.
+     * Pentagon: 360° / 5 = 72°.
+   - Step 3: Find Interior Angle: 180° - (Exterior Angle).
+     * Octagon: 180° - 45° = 135°.
+     * Hexagon: 180° - 60° = 120°.
+     * Pentagon: 180° - 72° = 108°.
 
+--------------------------------------------------------------------------------
+RECIPE 3: CONIC SECTIONS — ECCENTRICITY (e) & CURVE IDENTIFICATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "conic section", "eccentricity e", "distance from focus to directrix", "ratio of VF to VD", "parabola, ellipse, hyperbola".
+2. FORMULAS & DEFINITIONS TO USE:
+   - Eccentricity: e = (Distance of moving point from Focus, VF) / (Distance of point from Directrix, VD)
+   - CRITICAL IDENTIFICATION RULES:
+     * Ellipse: e < 1  (e.g., e = 2/3, e = 3/5).
+     * Parabola: e = 1  (VF = VD; e = 1/1).
+     * Hyperbola: e > 1  (e.g., e = 3/2, e = 5/4).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Inspect the given ratio e = VF / VD.
+   - Step 2: If e < 1, identify as ELLIPSE. Divide the distance between focus F and directrix D into (numerator + denominator) equal parts. The vertex V is placed at numerator parts from F.
+   - Step 3: If e = 1, identify as PARABOLA. Place vertex V exactly half-way between F and D (VD = VF).
+   - Step 4: If e > 1, identify as HYPERBOLA.
+
+--------------------------------------------------------------------------------
+RECIPE 4: ISOMETRIC PROJECTION — ISOMETRIC LENGTH VS TRUE LENGTH
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "draw isometric view using isometric scale", "true length vs isometric length", "reduction factor for isometric projection".
+2. FORMULAS TO USE:
+   - Ratio of Isometric Length to True Length = cos 45° / cos 30° = (1 / √2) / (√3 / 2) = √(2/3) ≈ 0.816 (81.6%).
+   - Isometric Length = True Length × 0.816
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Check whether question asks for "Isometric View / Isometric Drawing" or "Isometric Projection":
+     * Isometric Drawing / Isometric View: Use TRUE SCALE (100% of dimensions) along the 30° isometric axes.
+     * Isometric Projection: Use ISOMETRIC SCALE (shortened to 81.6% of true length) using standard reduction angle.
 ================================================================================
 END OF TECHNICAL DRAWING KNOWLEDGE BASE
 ================================================================================

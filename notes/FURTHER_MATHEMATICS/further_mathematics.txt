@@ -1,42 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 FURTHER MATHEMATICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: ADVANCED QUADRATIC EQUATIONS & SYMMETRIC FUNCTIONS (WEEK 1)
-  - 1.1 Review of Quadratic Theory & Methods
-  - 1.2 Symmetric Functions of Roots (α and β): Sum, Difference & Powers
-  - 1.3 Transformation of Quadratic Equations
-
-MODULE 2: CALCULUS: TANGENTS AND NORMALS TO CURVES (WEEK 2)
-  - 2.1 The Derivative as a Gradient Function (dy/dx)
-  - 2.2 Equation of a Tangent Line to a Curve
-  - 2.3 Equation of a Normal Line to a Curve
-
-MODULE 3: POLYNOMIALS I & II: ALGEBRA & THEOREMS (WEEKS 3 & 4)
-  - 3.1 Definition, Degree & Standard Form of Polynomials
-  - 3.2 Polynomial Operations & Long Division Algorithm
-  - 3.3 The Remainder Theorem (P(c) = R) & Applications
-  - 3.4 The Factor Theorem & Root Determination
-
-MODULE 4: CUBIC EQUATIONS & FACTORIZATION (WEEKS 6 & 8)
-  - 4.1 Factorizing Cubic Expressions Completely
-  - 4.2 Roots of Cubic Equations: Relations between Roots & Coefficients
-  - 4.3 Solving Higher-Degree Polynomial Equations
-
-MODULE 5: MATHEMATICAL LOGIC & FORMAL REASONING (WEEKS 9 & 10)
-  - 5.1 Simple & Compound Statements, Truth Values
-  - 5.2 Logical Connectives: Negation (~), Conjunction (∧), Disjunction (∨)
-  - 5.3 Conditional (⇒) & Biconditional (⇔) Propositions
-  - 5.4 Converse, Inverse & Contrapositive
-  - 5.5 Tautologies, Contradictions & Valid Deductive Inferences
-
-MODULE 6: COMPREHENSIVE FURTHER MATHEMATICS ACRONYMS & SYMBOLIC CODES
-MODULE 7: COMPLETE CHRONOLOGY OF ADVANCED ALGEBRAIC & LOGICAL MILESTONES
-MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & PROOFS
 
 
 ================================================================================
@@ -245,27 +211,194 @@ MODULE 7: COMPLETE CHRONOLOGY OF ADVANCED ALGEBRAIC & LOGICAL MILESTONES
 
 
 ================================================================================
-MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & PROOFS
+MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
 ================================================================================
-1. Worked Tangent & Normal Drill: Find the equations of the tangent and normal to the curve y = 2x² - 3x + 1 at the point P(2, 3).
-   - Derivative: dy/dx = 4x - 3.
-   - At x = 2: m_tangent = 4(2) - 3 = 8 - 3 = 5.
-   - Equation of Tangent: y - 3 = 5(x - 2)  =>  y - 3 = 5x - 10  =>  y = 5x - 7 (or 5x - y - 7 = 0).
-   - Normal Gradient: m_normal = -1/5.
-   - Equation of Normal: y - 3 = (-1/5)(x - 2)  =>  5(y - 3) = -x + 2  =>  5y - 15 = -x + 2  =>  x + 5y - 17 = 0.
 
-2. Worked Remainder & Factor Drill: When P(x) = 2x³ + ax² - 5x + 6 is divided by (x - 2), the remainder is 20. Find the value of constant a.
-   - By Remainder Theorem: P(2) = 20.
-   - P(2) = 2(2)³ + a(2)² - 5(2) + 6 = 2(8) + 4a - 10 + 6 = 16 + 4a - 4 = 12 + 4a.
-   - 12 + 4a = 20  =>  4a = 8  =>  a = 2.
+--------------------------------------------------------------------------------
+RECIPE 1: ADVANCED SYMMETRIC FUNCTIONS OF ROOTS (α AND β)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "roots of equation ax² + bx + c = 0 are α and β", "sum of cubes", "α³ + β³", "sum of squares", "α² + β²", "difference of roots", "α - β", "1/α² + 1/β²", "form a quadratic equation whose roots are...".
+2. FORMULAS TO USE:
+   - Base Sum: α + β = -b / a
+   - Base Product: αβ = c / a
+   - Master Expansions:
+     * Sum of Squares: α² + β² = (α + β)² - 2αβ
+     * Sum of Cubes: α³ + β³ = (α + β)³ - 3αβ(α + β)
+     * Difference of Cubes: α³ - β³ = (α - β)[(α + β)² - αβ]
+     * Difference Squared: (α - β)² = (α + β)² - 4αβ  =>  α - β = ±√[(α + β)² - 4αβ]
+     * Sum of Reciprocal Squares: 1/α² + 1/β² = (α² + β²) / (αβ)² = [(α + β)² - 2αβ] / (αβ)²
+     * Transformed Equation with roots R1, R2: x² - (R1 + R2)x + (R1 × R2) = 0
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Write down the base equation: ax² + bx + c = 0. Identify numerical values of a, b, c.
+   - Step 2: Compute numerical values of (α + β) = -b/a and (αβ) = c/a immediately.
+   - Step 3: Select the appropriate algebraic identity from the formulas list above.
+   - Step 4: Substitute the base values and simplify the fraction.
+   - Step 5: If constructing a new equation: compute (R1 + R2) and (R1 × R2), substitute into x² - (Sum)x + (Prod) = 0, and multiply through by any common denominator to clear fractions.
 
-3. Worked Truth Table Drill: Prove that P ⇒ Q is logically equivalent to ~P ∨ Q.
-   - When P = T, Q = T: P ⇒ Q = T;  ~P ∨ Q = F ∨ T = T.
-   - When P = T, Q = F: P ⇒ Q = F;  ~P ∨ Q = F ∨ F = F.
-   - When P = F, Q = T: P ⇒ Q = T;  ~P ∨ Q = T ∨ T = T.
-   - When P = F, Q = F: P ⇒ Q = T;  ~P ∨ Q = T ∨ F = T.
-   - Columns are identical in all truth value assignments; therefore (P ⇒ Q) ≡ (~P ∨ Q) (Q.E.D.).
+--------------------------------------------------------------------------------
+RECIPE 2: CALCULUS — EQUATION OF TANGENT TO A CURVE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "equation of the tangent", "gradient of curve at point", "tangent line to curve y = f(x)", "at the point (x1, y1)".
+2. FORMULAS TO USE:
+   - Gradient of Tangent: m_t = dy/dx at x = x1
+   - Equation of Line: y - y1 = m_t(x - x1)  or  y = m_t * x + c
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Differentiate the given function y = f(x) with respect to x using power rule: d/dx[a*x^n] = n*a*x^(n-1).
+   - Step 2: Substitute the given x-coordinate (x1) into dy/dx to get the numerical gradient m_t.
+   - Step 3: If only x1 is given (and y1 is missing), substitute x1 into the original curve equation y = f(x) to calculate y1.
+   - Step 4: Substitute (x1, y1) and m_t into the point-slope formula: y - y1 = m_t(x - x1).
+   - Step 5: Expand and express in standard general form: Ax + By + C = 0.
+
+--------------------------------------------------------------------------------
+RECIPE 3: CALCULUS — EQUATION OF NORMAL TO A CURVE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "equation of the normal", "perpendicular to the curve at point", "normal line to y = f(x)".
+2. FORMULAS TO USE:
+   - Perpendicular Condition: m_tangent × m_normal = -1
+   - Normal Gradient: m_n = -1 / m_tangent = -1 / (dy/dx at x = x1)
+   - Equation of Normal: y - y1 = m_n(x - x1)  =>  y - y1 = (-1 / m_t)(x - x1)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Differentiate y to find dy/dx.
+   - Step 2: Evaluate dy/dx at x = x1 to find tangent slope m_t.
+   - Step 3: Take the negative reciprocal: m_n = -1 / m_t. (If m_t = 3, m_n = -1/3; if m_t = -2/5, m_n = 5/2).
+   - Step 4: Substitute (x1, y1) and m_n into y - y1 = m_n(x - x1).
+   - Step 5: Cross-multiply by the denominator to avoid fractions and write in Ax + By + C = 0 form.
+
+--------------------------------------------------------------------------------
+RECIPE 4: POLYNOMIALS — REMAINDER THEOREM & SOLVING UNKNOWN COEFFICIENTS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "remainder theorem", "when P(x) is divided by (x - c)", "leaves a remainder of R", "find the value of constant k / a".
+2. FORMULAS / THEOREMS TO USE:
+   - For a polynomial P(x):
+     * When divided by linear divisor (x - c): Remainder R = P(c)
+     * When divided by linear divisor (ax - b): Remainder R = P(b / a)
+     * When divided by linear divisor (ax + b): Remainder R = P(-b / a)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Set the divisor equal to zero: Divisor = 0  =>  x = c.
+   - Step 2: Substitute x = c into every occurrence of x in the polynomial P(x).
+   - Step 3: Equate the result to the given remainder: P(c) = R.
+   - Step 4: Solve the resulting algebraic equation for the unknown constant (k, a, or b).
+   - Step 5: If two remainders are given for two different divisors, set up and solve two linear simultaneous equations.
+
+--------------------------------------------------------------------------------
+RECIPE 5: POLYNOMIALS — FACTOR THEOREM & COMPLETE FACTORIZATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "factor theorem", "(x - c) is a factor of", "factorize completely", "divisible by", "leaves no remainder", "roots of the cubic equation".
+2. FORMULAS / THEOREMS TO USE:
+   - (x - c) is a factor of P(x) IF AND ONLY IF P(c) = 0.
+   - If (x - c) is a factor: P(x) = (x - c) × Q(x), where Q(x) is a quadratic quotient of degree (degree of P - 1).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Use trial substitution of factors of the constant term (e.g. ±1, ±2, ±3) into P(x) until you find P(c) = 0.
+   - Step 2: Conclude: "(x - c) is a factor".
+   - Step 3: Divide P(x) by (x - c) using polynomial long division or synthetic division to find the quadratic quotient Q(x) = Ax² + Bx + C.
+   - Step 4: Factorize the quadratic quotient Q(x) into two linear factors (px + q)(rx + s).
+   - Step 5: Write the complete factorization: P(x) = (x - c)(px + q)(rx + s).
+
+--------------------------------------------------------------------------------
+RECIPE 6: CUBIC EQUATIONS — ROOTS AND COEFFICIENTS RELATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "roots of the cubic equation ax³ + bx² + cx + d = 0 are α, β, γ", "sum of roots", "sum of pairwise products", "product of roots".
+2. FORMULAS TO USE:
+   - Sum of roots (single): α + β + γ = -b / a
+   - Sum of pairwise products: αβ + βγ + γα = c / a
+   - Product of all three roots: αβγ = -d / a
+   - Sign Alternation Rule: -, +, -
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Arrange cubic into standard form: ax³ + bx² + cx + d = 0. (Ensure missing terms are given a coefficient of 0!).
+   - Step 2: Identify a, b, c, d.
+   - Step 3: Write down the three base symmetric equations.
+   - Step 4: To find α² + β² + γ²: use identity α² + β² + γ² = (α + β + γ)² - 2(αβ + βγ + γα).
+
+--------------------------------------------------------------------------------
+RECIPE 7: MATHEMATICAL LOGIC — CONVERSE, INVERSE, CONTRAPOSITIVE & TAUTOLOGIES
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "conditional statement", "P implies Q", "P ⇒ Q", "converse", "inverse", "contrapositive", "logically equivalent", "truth table", "tautology".
+2. FORMULAS & RULES TO USE:
+   - Given Conditional: P ⇒ Q  ("If P, then Q")
+   - Converse: Q ⇒ P  ("If Q, then P")
+   - Inverse: ~P ⇒ ~Q  ("If not P, then not Q")
+   - Contrapositive: ~Q ⇒ ~P  ("If not Q, then not P")
+   - MASTER LOGICAL EQUIVALENCE:
+     * (P ⇒ Q) ≡ (~Q ⇒ ~P) ≡ (~P ∨ Q)
+     * (Q ⇒ P) ≡ (~P ⇒ ~Q)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify antecedent P and consequent Q.
+   - Step 2: To form Contrapositive: Negate BOTH terms AND swap their positions (~Q ⇒ ~P).
+   - Step 3: To test Tautology: Construct truth table for all combinations (TT, TF, FT, FF). If the final column is ALL TRUE (T), it is a Tautology; if ALL FALSE (F), a Contradiction.
+
+
+--------------------------------------------------------------------------------
+RECIPE 8: COORDINATE GEOMETRY — DISTANCE, MIDPOINT, GRADIENT & PERPENDICULAR BISECTOR
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "equation of perpendicular bisector", "distance between points P(x1, y1) and Q(x2, y2)", "midpoint of line segment", "gradient of a line", "collinear points".
+2. FORMULAS TO USE:
+   - Distance between two points: d = √[(x2 - x1)² + (y2 - y1)²]
+   - Midpoint coordinates: M = ((x1 + x2)/2, (y1 + y2)/2)
+   - Gradient of line PQ: m = (y2 - y1) / (x2 - x1)
+   - Perpendicular gradient: m_perp = -1 / m = -(x2 - x1) / (y2 - y1)
+   - Equation of Perpendicular Bisector: y - y_m = m_perp * (x - x_m)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Label given coordinates clearly: P(x1, y1) and Q(x2, y2).
+   - Step 2: Calculate midpoint M(x_m, y_m): x_m = (x1 + x2)/2, y_m = (y1 + y2)/2.
+   - Step 3: Calculate slope of PQ: m = (y2 - y1) / (x2 - x1).
+   - Step 4: Take the negative reciprocal for perpendicular line: m_perp = -1 / m.
+   - Step 5: Plug midpoint M and m_perp into point-slope equation: y - y_m = m_perp(x - x_m).
+   - Step 6: Multiply through by denominator to eliminate fractions; write in standard form Ax + By + C = 0.
+4. WATCH OUT / EXAM TRAP:
+   - A perpendicular bisector MUST pass through the MIDPOINT, not point P or point Q!
+
+--------------------------------------------------------------------------------
+RECIPE 9: BINARY OPERATIONS — IDENTITY ELEMENT & INVERSE ELEMENT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "binary operation * defined by a * b = a + b - 2ab", "find the identity element e", "find the inverse of x", "is the operation commutative / associative".
+2. FORMULAS & DEFINITIONS TO USE:
+   - Commutativity: a * b = b * a
+   - Identity Element (e): a * e = e * a = a
+   - Inverse Element (a^-1 or x'): a * a^-1 = e
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: To find IDENTITY ELEMENT (e):
+     * Set up: a * e = a.
+     * Apply operation rule replacing 'b' with 'e'.
+     * Solve the resulting equation to make 'e' the subject.
+     * Ensure 'e' is a constant independent of 'a'. (If 'e' depends on 'a', no identity exists).
+   - Step 2: To find INVERSE ELEMENT (x' or a^-1):
+     * Set up: a * a^-1 = e.
+     * Substitute the value of 'e' found in Step 1.
+     * Apply the operation rule to a and a^-1.
+     * Rearrange and isolate a^-1 as a function of a.
+4. WATCH OUT / EXAM TRAP:
+   - Identity element 'e' CANNOT contain variable 'a'. It must be a fixed real number (e.g. e = 0, e = 1, e = 3/2).
+
+--------------------------------------------------------------------------------
+RECIPE 10: CALCULUS — STATIONARY POINTS & SECOND DERIVATIVE TEST
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "stationary points", "turning points", "maximum point", "minimum point", "point of inflexion", "nature of turning point".
+2. FORMULAS & CONDITIONS TO USE:
+   - Stationary Condition: dy / dx = 0
+   - Nature Criteria (Second Derivative Test):
+     * If d²y/dx² < 0 at x = x0: MAXIMUM turning point.
+     * If d²y/dx² > 0 at x = x0: MINIMUM turning point.
+     * If d²y/dx² = 0: Test inconclusive (possible point of inflexion; test sign change of dy/dx across x0).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Differentiate y = f(x) to find dy/dx.
+   - Step 2: Set dy/dx = 0 and solve for x. These are the stationary x-coordinates (x1, x2).
+   - Step 3: Substitute each x back into original y = f(x) to obtain y-coordinates.
+   - Step 4: Differentiate a second time to find d²y/dx².
+   - Step 5: Substitute each x into d²y/dx²:
+     * Value is negative (< 0) => Conclude "MAXIMUM point at (x, y)".
+     * Value is positive (> 0) => Conclude "MINIMUM point at (x, y)".
 
 ================================================================================
 END OF FURTHER MATHEMATICS KNOWLEDGE BASE
 ================================================================================
+

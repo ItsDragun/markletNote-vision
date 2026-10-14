@@ -1266,6 +1266,100 @@ MODULE 7: COMPLETE CHRONOLOGY OF CHEMICAL DISCOVERIES, SCIENTISTS & MILESTONES
 
 
 ================================================================================
+MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+================================================================================
+
+--------------------------------------------------------------------------------
+RECIPE 1: DETERMINING OXIDATION NUMBER (O.N.) OF AN ELEMENT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "find the oxidation state / number of", "oxidation number of underlined element", "in KMnO4, K2Cr2O7, SO4^2-, NO3^-", "state whether the reaction is a redox reaction".
+2. FORMULAS & ASSIGNMENT RULES TO USE:
+   - Neutral Molecule Rule: Sum of all oxidation numbers in a neutral compound = 0 (Σ O.N. = 0).
+   - Polyatomic Ion Rule: Sum of all oxidation numbers in an ion = Charge of the ion (Σ O.N. = Charge).
+   - Priority Reference Values:
+     * Group 1 metals (Li, Na, K): ALWAYS +1.
+     * Group 2 metals (Mg, Ca, Ba): ALWAYS +2.
+     * Aluminum: ALWAYS +3; Fluorine: ALWAYS -1.
+     * Hydrogen: +1 in non-metal compounds (H2O, HCl, NH3); -1 in metal hydrides (NaH, CaH2).
+     * Oxygen: -2 in standard oxides; -1 in peroxides (H2O2, Na2O2); +2 in OF2.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Assign the unknown oxidation state as variable 'x'.
+   - Step 2: Write out the algebraic sum equating to 0 (for neutral) or to the ion charge.
+     * Example for Cr in Cr2O7^2-: 2(x) + 7(-2) = -2  =>  2x - 14 = -2  =>  2x = +12  =>  x = +6.
+     * Example for Mn in KMnO4: (+1) + x + 4(-2) = 0  =>  1 + x - 8 = 0  =>  x - 7 = 0  =>  x = +7.
+   - Step 3: Always write the answer with the explicit charge sign (+ or -), e.g., +6, +7.
+
+--------------------------------------------------------------------------------
+RECIPE 2: BALANCING REDOX REACTIONS IN ACIDIC MEDIUM (HALF-REACTION METHOD)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "balance redox reaction in acidic solution", "acidic medium", "using ion-electron half reaction method", "acidified potassium dichromate", "acidified potassium permanganate", "Cr2O7^2- + Fe^2+ -> Cr^3+ + Fe^3+".
+2. FORMULAS & ION BALANCING TOOLS:
+   - Acidic medium supplies: H2O (for Oxygen) and H+ (for Hydrogen), and e- (for Charge).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Split the unbalanced skeleton equation into two half-reactions:
+     * Oxidation Half-Reaction (increase in O.N., loss of e-)
+     * Reduction Half-Reaction (decrease in O.N., gain of e-)
+   - Step 2: Balance all atoms EXCEPT Oxygen and Hydrogen:
+     * (e.g. Cr2O7^2- has 2 Cr atoms on the left, so place a 2 before Cr^3+: Cr2O7^2- -> 2Cr^3+).
+   - Step 3: Balance Oxygen (O) atoms by adding H2O molecules to the oxygen-deficient side:
+     * (e.g. Cr2O7^2- has 7 O atoms on the left, so add 7H2O to the right: Cr2O7^2- -> 2Cr^3+ + 7H2O).
+   - Step 4: Balance Hydrogen (H) atoms by adding H+ ions to the hydrogen-deficient side:
+     * (e.g. Right side has 14 H from 7H2O, so add 14H+ to the left: Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O).
+   - Step 5: Balance net electrical charge by adding electrons (e-) to the more positive side:
+     * Left side charge: (-2) + 14(+1) = +12.
+     * Right side charge: 2(+3) + 7(0) = +6.
+     * Add 6e- to left side: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O.
+     * For oxidation: Fe^2+ -> Fe^3+ + e-.
+   - Step 6: Equalize the number of electrons in both half-reactions using the LCM:
+     * Multiply the Fe half-reaction by 6: 6Fe^2+ -> 6Fe^3+ + 6e-.
+   - Step 7: Add the two half-reactions together and cancel identical species (e- must cancel out completely!):
+     * FINAL BALANCED EQUATION: Cr2O7^2- + 14H+ + 6Fe^2+ -> 2Cr^3+ + 6Fe^3+ + 7H2O.
+   - Step 8: Final Check: verify both mass (atom count) and net charge balance on both sides (Left: -2 + 14 + 12 = +24; Right: 6 + 18 = +24).
+
+--------------------------------------------------------------------------------
+RECIPE 3: BALANCING REDOX REACTIONS IN BASIC / ALKALINE MEDIUM
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "balance redox reaction in basic medium", "alkaline medium / solution", "presence of OH- ions".
+2. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Follow all 7 steps of Recipe 2 to balance the reaction completely under ACIDIC conditions first.
+   - Step 2: Note the number of H+ ions present in the balanced acidic equation.
+   - Step 3: Add an EQUAL NUMBER of OH- ions to BOTH the left-hand side and the right-hand side.
+   - Step 4: On the side containing both H+ and OH-, combine them to form H2O: (H+ + OH- -> H2O).
+   - Step 5: Cancel duplicate H2O molecules appearing on both sides.
+   - Step 6: Verify: A basic redox equation must contain OH- and H2O, and NEVER free H+ ions!
+
+--------------------------------------------------------------------------------
+RECIPE 4: FARADAY'S LAWS & ELECTROLYTIC CALCULATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "mass of substance deposited", "current of I amperes", "passed for t minutes / hours", "quantity of electricity Q", "Faraday constant F = 96,500 C/mol", "volume of gas liberated at STP".
+2. FORMULAS TO USE:
+   - Charge (Coulombs): Q = I * t  (where I is in Amperes, t MUST be in SECONDS)
+   - Mass Deposited (Faraday's Formula):
+     m = (Molar Mass * I * t) / (n * F) = (M * Q) / (n * F)
+     * where M = molar mass (g/mol), n = number of electrons transferred per mole of ion, F = 96,500 C/mol.
+   - Moles of Electrons (Faradays):
+     Number of Faradays = Q / 96,500 = (I * t) / 96,500
+   - Volume of Gas Liberated at STP:
+     Volume = (Moles of gas) × 22.4 dm³ (or 22,400 cm³)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: CONVERT TIME TO SECONDS:
+     * If given in minutes: multiply by 60.
+     * If given in hours: multiply by 3,600.
+   - Step 2: Compute charge: Q = I × t.
+   - Step 3: Identify n (valency / electrons transferred) from cathode half-reaction:
+     * Cu^2+ + 2e- -> Cu  =>  n = 2.
+     * Ag^+ + e- -> Ag  =>  n = 1.
+     * Al^3+ + 3e- -> Al  =>  n = 3.
+     * 2Cl^- -> Cl2 + 2e-  =>  n = 2 moles of e- per mole of Cl2 gas.
+     * 4OH^- -> 2H2O + O2 + 4e-  =>  n = 4 moles of e- per mole of O2 gas.
+   - Step 4: Substitute into m = (M × I × t) / (n × 96,500) and compute mass.
+
+================================================================================
 END OF CHEMISTRY KNOWLEDGE BASE
 ================================================================================
+
 

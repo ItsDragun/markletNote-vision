@@ -1,39 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 BIOLOGY COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: THE DIGESTIVE SYSTEM (WEEKS 1 & 2)
-  - 1.1 Organs of the Alimentary Canal & Associated Glands
-  - 1.2 Mechanical vs. Chemical Digestion
-  - 1.3 Digestive Enzymes, Substrates & Products
-  - 1.4 Absorption, Villi Structure, Assimilation & Egestion
-
-MODULE 2: THE TRANSPORTATION SYSTEM (WEEKS 3 & 4)
-  - 2.1 Transport in Unicellular vs. Multicellular Organisms
-  - 2.2 Physical Processes: Diffusion, Osmosis, Active Transport & Plasmolysis
-  - 2.3 Mammalian Circulatory System: Heart Structure & Cardiac Cycle
-  - 2.4 Blood Vessels (Arteries, Veins, Capillaries) & Blood Composition
-  - 2.5 ABO Blood Grouping & Rhesus Factor Compatibility
-
-MODULE 3: THE RESPIRATORY SYSTEM (WEEKS 6 & 8)
-  - 3.1 Structure of the Mammalian Respiratory Tract
-  - 3.2 Mechanism of Breathing (Inhalation & Exhalation)
-  - 3.3 Aerobic vs. Anaerobic Respiration (Biochemical Pathways & Energy Yield)
-  - 3.4 Respiratory Surfaces & Characteristics in Animals
-
-MODULE 4: THE EXCRETORY SYSTEM (WEEKS 9 & 10)
-  - 4.1 Excretory Organs in Animals & Excretory Products
-  - 4.2 Gross Structure of the Mammalian Kidney
-  - 4.3 Nephron Structure & Urine Formation (Ultrafiltration & Selective Reabsorption)
-  - 4.4 Osmoregulation & Hormonal Control (ADH)
-
-MODULE 5: COMPREHENSIVE BIOLOGY ACRONYMS, ABBREVIATIONS & BIOCHEMICAL CODES
-MODULE 6: COMPLETE CHRONOLOGY OF BIOLOGICAL DISCOVERIES, SCIENTISTS & MILESTONES
-MODULE 7: HIGH-YIELD EXAMINATION DRILLS & SUMMARY TABLES
 
 
 ================================================================================
@@ -339,18 +308,95 @@ MODULE 6: COMPLETE CHRONOLOGY OF BIOLOGICAL DISCOVERIES & MILESTONES
 
 
 ================================================================================
-MODULE 7: HIGH-YIELD EXAMINATION DRILLS & SUMMARY TABLES
+MODULE 7: MASTER IDENTIFICATION KEYWORDS, CALCULATION RECIPES & FORMULAS GUIDE
 ================================================================================
-1. Quick-Check Drill: State the end products of starch digestion in the mouth vs. duodenum.
-   - Mouth: Maltose (via Salivary Amylase / Ptyalin).
-   - Duodenum: Maltose (via Pancreatic Amylase / Amylopsin); later converted to Glucose in the ileum via Maltase.
-2. Quick-Check Drill: Why is blood group O regarded as the Universal Donor?
-   - Red blood cells of group O carry neither A nor B antigens on their surface, so recipient plasma antibodies (anti-A or anti-B) cannot cause agglutination.
-3. Quick-Check Drill: What is the primary function of bile in digestion?
-   - Emulsification of fats (breaks large fat globules into tiny droplets for lipase action) and neutralization of acidic chyme from the stomach. Bile contains NO enzymes.
-4. Quick-Check Drill: Name the exact site of ultrafiltration in the mammalian kidney.
-   - Between the glomerulus and the inner wall of Bowman's capsule in the renal cortex.
+
+--------------------------------------------------------------------------------
+RECIPE 1: IDENTIFYING THE CORRECT DIGESTIVE ENZYME FOR A SUBSTRATE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "which enzyme digests/breaks down", "enzyme acts on starch/protein/fat/lipid/maltose/lactose", "secreted by which gland", "optimum pH", "end product of protein/carbohydrate/fat digestion".
+2. FORMULAS / REFERENCE TABLE TO USE:
+   - CARBOHYDRATE DIGESTION:
+     * Salivary amylase (ptyalin): Mouth (pH ~7) | Starch -> Maltose
+     * Pancreatic amylase (amylopsin): Duodenum (pH ~8) | Starch -> Maltose
+     * Maltase: Ileum | Maltose -> Glucose + Glucose
+     * Sucrase: Ileum | Sucrose -> Glucose + Fructose
+     * Lactase: Ileum | Lactose -> Glucose + Galactose
+   - PROTEIN DIGESTION:
+     * Pepsin (from pepsinogen + HCl): Stomach (pH ~2) | Proteins -> Polypeptides
+     * Trypsin (from trypsinogen + enterokinase): Duodenum (pH ~8) | Polypeptides -> Shorter peptides
+     * Erepsin/Peptidases: Ileum | Peptides -> Amino Acids
+   - FAT / LIPID DIGESTION:
+     * Bile salts: Duodenum | Emulsify fats (NOT enzymatic digestion)
+     * Pancreatic lipase (steapsin): Duodenum | Fats -> Fatty acids + Glycerol
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify the SUBSTRATE (starch/protein/fat/maltose).
+   - Step 2: Note the LOCATION of digestion (mouth, stomach, duodenum, ileum).
+   - Step 3: Match substrate + location to the enzyme in the reference table above.
+   - Step 4: State the correct END PRODUCT.
+4. WATCH OUT / EXAM TRAP:
+   - Bile is NOT an enzyme — it cannot digest fat. It only EMULSIFIES it.
+   - Pepsin only works in acidic conditions (stomach). It is inactive in the duodenum.
+
+--------------------------------------------------------------------------------
+RECIPE 2: OSMOSIS — PREDICTING DIRECTION OF WATER MOVEMENT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "osmosis", "hypotonic / hypertonic / isotonic solution", "cell placed in solution of concentration X", "turgid / flaccid / plasmolysed cell", "water potential", "diffuses into / out of cell".
+2. RULES / FORMULAS TO USE:
+   - Water moves by osmosis from a region of HIGH water potential (dilute / low solute concentration) to a region of LOW water potential (concentrated / high solute concentration) across a partially permeable membrane.
+   - Comparing cell sap to external solution:
+     * If External Solution is MORE DILUTE than cell sap (Hypotonic to cell): Water enters cell -> cell becomes TURGID (swells). RBCs may burst (haemolysis in animals).
+     * If External Solution is MORE CONCENTRATED than cell sap (Hypertonic to cell): Water leaves cell -> cell becomes FLACCID / PLASMOLYSED (shrinks). RBCs crenate in animals.
+     * If External Solution has EQUAL concentration to cell sap (Isotonic): No net movement of water -> cell volume unchanged.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Compare solute concentration of external solution vs. cell sap.
+   - Step 2: Water flows FROM the more dilute solution TOWARD the more concentrated solution.
+   - Step 3: State the expected change (turgid/swelling, flaccid/plasmolysis, or no change).
+
+--------------------------------------------------------------------------------
+RECIPE 3: ABO BLOOD GROUPING & TRANSFUSION COMPATIBILITY
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "blood group / blood type", "antigens on red blood cells", "antibodies in plasma / serum", "compatible blood transfusion", "universal donor / universal recipient", "agglutination".
+2. REFERENCE TABLE TO USE:
+   - Group A: Antigen A on RBC | Antibody anti-B in plasma | Donate to: A, AB | Receive from: A, O
+   - Group B: Antigen B on RBC | Antibody anti-A in plasma | Donate to: B, AB | Receive from: B, O
+   - Group AB: Antigens A & B on RBC | No antibodies in plasma | Donate to: AB only | Receive from: ALL (Universal Recipient)
+   - Group O: No antigens on RBC | Antibodies anti-A & anti-B in plasma | Donate to: ALL (Universal Donor) | Receive from: O only
+   - Rh+ blood can ONLY be given to Rh+ recipients. Rh- recipients must receive Rh- blood.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify the donor's blood group and the recipient's blood group.
+   - Step 2: Check if the recipient's PLASMA ANTIBODIES will react with the donor's RBC ANTIGENS.
+   - Step 3: If recipient anti-A attacks donor A antigens (or anti-B attacks B antigens): INCOMPATIBLE (agglutination occurs - DANGEROUS).
+   - Step 4: If no antibody-antigen clash: COMPATIBLE (transfusion is safe).
+4. WATCH OUT / EXAM TRAP:
+   - Universal Donor = Group O (no antigens, cannot be attacked).
+   - Universal Recipient = Group AB (no antibodies in plasma, cannot attack donors).
+
+--------------------------------------------------------------------------------
+RECIPE 4: AEROBIC vs. ANAEROBIC RESPIRATION — ENERGY YIELD & PRODUCTS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "aerobic respiration", "anaerobic respiration", "energy released from glucose", "ATP molecules produced", "lactic acid fermentation", "yeast fermentation", "ethanol / alcohol produced", "Krebs cycle", "glycolysis", "net ATP yield".
+2. FORMULAS / EQUATIONS TO USE:
+   - AEROBIC RESPIRATION (with oxygen):
+     C6H12O6 + 6O2 -> 6CO2 + 6H2O + 38 ATP (in prokaryotes) / 36-38 ATP (in eukaryotes)
+     Stages: Glycolysis (cytoplasm, 2 ATP net) -> Link Reaction -> Krebs Cycle (mitochondrial matrix) -> Electron Transport Chain/Oxidative Phosphorylation (inner mitochondrial membrane, ~34 ATP)
+   - ANAEROBIC RESPIRATION in animals (without oxygen):
+     C6H12O6 -> 2C3H6O3 (Lactic Acid) + 2 ATP (net)
+   - ANAEROBIC RESPIRATION in yeast / plants (without oxygen):
+     C6H12O6 -> 2C2H5OH (Ethanol) + 2CO2 + 2 ATP (net)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify whether oxygen is present (Aerobic) or absent (Anaerobic).
+   - Step 2: Identify the organism type:
+     * Animals with oxygen: Aerobic -> 38 ATP, products CO2 + H2O.
+     * Animals without oxygen: Anaerobic -> Lactic Acid + 2 ATP (oxygen debt builds up).
+     * Yeast/Plants without oxygen: Anaerobic -> Ethanol + CO2 + 2 ATP.
+   - Step 3: Write the balanced word equation or chemical equation as required.
 
 ================================================================================
 END OF BIOLOGY KNOWLEDGE BASE
 ================================================================================
+

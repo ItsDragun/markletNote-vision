@@ -1,51 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 PHYSICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: GEOMETRICAL OPTICS & LIGHT WAVES I (WEEK 1)
-  - 1.1 Nature of Light & Rectilinear Propagation
-  - 1.2 Pinhole Camera, Shadows (Umbra & Penumbra) & Eclipses
-  - 1.3 Reflection of Light at Plane Surfaces & Multiple Reflections
-  - 1.4 Spherical Curved Mirrors (Concave & Convex) & The Mirror Formula
-
-MODULE 2: LIGHT WAVES II: REFRACTION & DISPERSION (WEEK 2)
-  - 2.1 Refraction of Light & Snell's Law
-  - 2.2 Refractive Index, Real & Apparent Depth
-  - 2.3 Critical Angle, Total Internal Reflection (TIR) & Optical Fibers
-  - 2.4 Refraction through Triangular Prisms & Dispersion into Pure Spectrum
-
-MODULE 3: SOUND WAVES: PRODUCTION, PROPAGATION & CHARACTERISTICS (WEEKS 3 & 6)
-  - 3.1 Nature of Sound as a Mechanical Longitudinal Wave
-  - 3.2 Speed of Sound in Gases, Liquids & Solids
-  - 3.3 Characteristics of Musical Notes: Pitch, Loudness & Quality (Timbre)
-  - 3.4 Reflection of Sound: Echoes, Reverberation & Echo Depth Sounding (SONAR)
-  - 3.5 Stationary Waves, Harmonics in Vibrating Strings & Air Columns (Pipes)
-
-MODULE 4: THE HUMAN EYE & OPTICAL INSTRUMENTS (WEEK 4)
-  - 4.1 Structure & Optical Function of the Human Eye
-  - 4.2 Power of Accommodation (Near Point & Far Point)
-  - 4.3 Defects of Vision & Lens Corrections (Myopia, Hypermetropia, Astigmatism, Presbyopia)
-  - 4.4 Comparison between the Human Eye and the Photographic Camera
-
-MODULE 5: ELECTROSTATICS: ELECTRIC CHARGES & COULOMB'S LAW (WEEK 8)
-  - 5.1 Concept of Electric Charge (Positive & Negative) & Quantization
-  - 5.2 Methods of Charging Bodies: Friction, Conduction & Electrostatic Induction
-  - 5.3 The Gold-Leaf Electroscope: Structure, Testing & Charge Detection
-  - 5.4 Coulomb's Inverse Square Law of Electrostatics
-
-MODULE 6: ELECTRIC FIELDS, CAPACITORS & DIELECTRICS (WEEK 9)
-  - 6.1 Electric Field Lines, Field Intensity (E) & Electric Potential (V)
-  - 6.2 Capacitors, Capacitance (C = Q / V) & Dielectric Materials
-  - 6.3 Factors Governing Capacitance of a Parallel Plate Capacitor
-  - 6.4 Series & Parallel Combinations of Capacitors & Energy Stored
-
-MODULE 7: COMPREHENSIVE PHYSICS ACRONYMS, ABBREVIATIONS & UNIT CODES
-MODULE 8: COMPLETE CHRONOLOGY OF PHYSICAL DISCOVERIES, SCIENTISTS & LAWS
-MODULE 9: HIGH-YIELD FORMULA CHEATSHEET & WORKED EXAMINATION DRILLS
 
 
 ================================================================================
@@ -368,19 +325,145 @@ MODULE 8: COMPLETE CHRONOLOGY OF PHYSICAL DISCOVERIES, SCIENTISTS & LAWS
 
 
 ================================================================================
-MODULE 9: HIGH-YIELD FORMULA CHEATSHEET & WORKED EXAMINATION DRILLS
+MODULE 9: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
 ================================================================================
-1. Worked Refraction Drill: A ray of light in air enters glass of refractive index 1.50 at an angle of incidence of 30°. Find the angle of refraction.
-   - n = sin(i) / sin(r)  =>  1.50 = sin(30°) / sin(r)  =>  sin(r) = 0.500 / 1.50 = 0.3333.
-   - r = arcsin(0.3333) = 19.47° ≈ 19.5°.
 
-2. Worked Echo Sounding Drill: A research ship sends an ultrasonic sound pulse vertically downward into seawater (speed = 1,500 m/s). The reflected echo is detected after 2.4 seconds. What is the depth of the ocean floor?
-   - d = (v * t) / 2 = (1,500 * 2.4) / 2 = 3,600 / 2 = 1,800 meters.
+--------------------------------------------------------------------------------
+RECIPE 1: CURVED MIRRORS & OPTICAL MAGNIFICATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "concave mirror", "convex mirror", "object placed 20 cm from mirror", "real image formed at", "virtual image", "magnification", "focal length", "radius of curvature".
+2. FORMULAS TO USE:
+   - Focal length vs Radius: f = r / 2
+   - Mirror Formula: 1/f = 1/u + 1/v
+   - Linear Magnification: m = v / u = Image Height (h_i) / Object Height (h_o)
+   - SIGN CONVENTION ("Real-Is-Positive"):
+     * Real object distance u: ALWAYS positive (+).
+     * Concave mirror focus: Real focus, so f is POSITIVE (+).
+     * Convex mirror focus: Virtual focus, so f is NEGATIVE (-).
+     * Real image: v is POSITIVE (+).
+     * Virtual image (behind mirror / upright): v is NEGATIVE (-).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify mirror type: Concave (f > 0) or Convex (f < 0).
+   - Step 2: Extract given values: object distance u, image distance v, or magnification m.
+   - Step 3: If image is virtual, assign a negative sign to v (e.g. v = -30 cm).
+   - Step 4: Substitute into 1/f = 1/u + 1/v to solve for the missing variable.
+   - Step 5: If finding magnification: m = |v / u|.
 
-3. Worked Capacitor Drill: Two capacitors of 6 μF and 3 μF are connected in series across a 12 V battery. Find: (i) equivalent capacitance, (ii) total charge.
-   - In series: 1/C_eq = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2  =>  C_eq = 2 μF.
-   - Q = C_eq * V = (2 × 10^(-6) F) * 12 V = 24 μC (2.4 × 10^(-5) C).
+--------------------------------------------------------------------------------
+RECIPE 2: SNELL'S LAW & REFRACTIVE INDEX (n)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "refraction of light", "angle of incidence", "angle of refraction", "refractive index of glass/water", "speed of light in medium", "real depth and apparent depth".
+2. FORMULAS TO USE:
+   - Snell's Law (air to medium): n = sin(i) / sin(r)
+   - Wave Speed / Wavelength Ratio: n = c / v = λ_air / λ_medium (where c = 3.0 × 10^8 m/s)
+   - Depth Ratio: n = Real Depth / Apparent Depth
+   - Apparent Displacement / Upward shift: d_shift = Real Depth × (1 - 1/n)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify whether light travels from Air -> Medium (n = sin i / sin r) or Medium -> Air (1/n = sin r / sin i).
+   - Step 2: For Real & Apparent Depth: identify total thickness of medium (Real Depth) and apparent position.
+   - Step 3: Rearrange formula to isolate the target:
+     * To find apparent depth: Apparent Depth = Real Depth / n.
+     * To find angle of refraction r: sin(r) = sin(i) / n  =>  r = arcsin[sin(i) / n].
+
+--------------------------------------------------------------------------------
+RECIPE 3: CRITICAL ANGLE & TOTAL INTERNAL REFLECTION (TIR)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "critical angle", "total internal reflection", "TIR", "grazing emergence", "light traveling from dense to rare medium", "optical fiber core".
+2. FORMULAS TO USE:
+   - sin(c) = 1 / n   or   n = 1 / sin(c)
+   - Critical angle: c = arcsin(1 / n)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Note the two conditions required for TIR:
+     (a) Light must travel from an optically DENSER medium toward an optically RARER medium (e.g. glass to air, water to air).
+     (b) Angle of incidence i must EXCEED the critical angle c (i > c).
+   - Step 2: Substitute refractive index n into sin(c) = 1 / n.
+   - Step 3: Take the inverse sine (arcsin) to find angle c in degrees. (e.g. for glass n = 1.5, sin c = 1/1.5 = 0.6667 => c = 41.8° ≈ 42°).
+
+--------------------------------------------------------------------------------
+RECIPE 4: SOUND WAVES & ECHO SOUNDING / SONAR
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "echo heard after t seconds", "speed of sound in air / water", "distance to the cliff / wall / obstacle", "depth of the sea", "SONAR", "ultrasonic sound pulse", "man claps between two walls".
+2. FORMULAS TO USE:
+   - Wave equation: v = f * λ
+   - Echo Round-Trip Formula: Total Distance = 2 * d = v * t
+   - One-Way Distance to Obstacle / Sea Depth: d = (v * t) / 2
+   - Reflection between two walls: t1 = 2d1 / v, t2 = 2d2 / v.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Write down speed of sound v (usually 330–340 m/s in air, ~1,500 m/s in seawater).
+   - Step 2: Note the round-trip echo time t (in seconds).
+   - Step 3: Multiply v by t, then DIVIDE BY 2 (because the sound wave travels to the obstacle and bounces back, covering double the distance!).
+4. WATCH OUT / EXAM TRAP:
+   - Forgetting to divide by 2 is the #1 mistake in echo sounding exams. Always use d = (v * t) / 2 for echoes!
+
+--------------------------------------------------------------------------------
+RECIPE 5: DEFECTS OF VISION & CORRECTIVE LENS CALCULATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "short-sighted person / myopia", "cannot see clearly beyond 80 cm", "far point is at d", "long-sighted person / hypermetropia", "cannot read closer than 60 cm", "near point is at d", "focal length of correcting spectacle lens", "power of lens in dioptres".
+2. FORMULAS TO USE:
+   - Lens Power: P = 1 / f(in meters) = 100 / f(in cm)  (Units: Dioptres, D)
+   - MYOPIA (Short-Sightedness):
+     * Corrected with Diverging (Concave) Lens:
+     * To see distant objects (u = ∞): 1/f = 1/∞ + 1/v = 0 - 1/d_far  =>  f = -d_far
+     * Corrective focal length f = -(Far Point). Power is negative (-D).
+   - HYPERMETROPIA (Long-Sightedness):
+     * Corrected with Converging (Convex) Lens:
+     * Standard normal near point D = 25 cm (0.25 m).
+     * Object placed at u = +25 cm; virtual image created at person's defective near point v = -d_near.
+     * Lens Formula: 1/f = 1/25 - 1/d_near. Power is positive (+D).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Diagnose defect:
+     * If cannot see far: Myopia -> use f = -d_far.
+     * If cannot see near (e.g., book at 25 cm): Hypermetropia -> use 1/f = 1/25 - 1/d_near.
+   - Step 2: Compute focal length f.
+   - Step 3: Convert f to meters, then calculate Power P = 1 / f (in m).
+
+--------------------------------------------------------------------------------
+RECIPE 6: ELECTROSTATICS — COULOMB'S INVERSE SQUARE LAW
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "electrostatic force between two charges", "charges of q1 and q2", "separated by a distance of r", "permittivity of free space", "Coulomb constant k = 9.0 × 10^9 N m²/C²".
+2. FORMULAS TO USE:
+   - F = (k * |q1 * q2|) / r²
+   - where k = 1 / (4πε0) = 9.0 × 10^9 N·m²/C², r is distance in meters (m), q1 and q2 in Coulombs (C).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Convert all charges to Coulombs (C): 1 μC = 10^(-6) C, 1 nC = 10^(-9) C.
+   - Step 2: Convert separation distance r to METERS (m): e.g. 5 cm = 0.05 m.
+   - Step 3: Square the distance: r².
+   - Step 4: Multiply charges: |q1 × q2|, multiply by 9.0 × 10^9, and divide by r².
+   - Step 5: Like charges repel; opposite charges attract.
+
+--------------------------------------------------------------------------------
+RECIPE 7: CAPACITANCE OF PARALLEL PLATE CAPACITORS & COMBINATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "parallel plate capacitor", "plate area A", "separation distance d", "dielectric constant ε_r", "capacitors in series", "capacitors in parallel", "energy stored in capacitor".
+2. FORMULAS TO USE:
+   - Single Capacitor: C = (ε0 * εr * A) / d  (where ε0 = 8.85 × 10^(-12) F/m)
+   - Charge & Voltage: Q = C * V
+   - Capacitors in PARALLEL:
+     * C_total = C1 + C2 + C3 + ...
+     * Total charge: Q_total = Q1 + Q2 + ...
+     * Voltage V is the SAME across all parallel branches.
+   - Capacitors in SERIES:
+     * 1 / C_total = 1 / C1 + 1 / C2 + 1 / C3 + ...
+     * For two capacitors: C_total = (C1 * C2) / (C1 + C2)
+     * Charge Q is the SAME across all series capacitors.
+     * Total voltage: V_total = V1 + V2 + ...
+   - Energy Stored in Capacitor (W):
+     * W = 1/2 * Q * V = 1/2 * C * V² = Q² / (2C)   (Units: Joules, J)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Check whether capacitors are in Series or Parallel.
+     * If Parallel: Simply add them up: C1 + C2.
+     * If Series: Use product-over-sum for two capacitors: (C1 × C2) / (C1 + C2).
+   - Step 2: To find total charge Q: Q = C_total × V_battery.
+   - Step 3: To find energy stored: use W = 1/2 * C_total * V².
 
 ================================================================================
 END OF PHYSICS KNOWLEDGE BASE
 ================================================================================
+

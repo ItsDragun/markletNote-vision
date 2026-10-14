@@ -1,42 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 GENERAL MATHEMATICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: NUMBERS, APPROXIMATION & ERROR CALCULATIONS (WEEKS 1 & 2)
-  - 1.1 Significant Figures, Decimal Places & Rounding Rules
-  - 1.2 Standard Form (Scientific Notation) for Numbers > 1 and < 1
-  - 1.3 Absolute Error, Relative Error & Percentage Error Formulas
-
-MODULE 2: LOGARITHMS & FOUR-FIGURE TABLE COMPUTATIONS (WEEK 3)
-  - 2.1 The Fundamental Laws & Identities of Logarithms
-  - 2.2 Characteristics and Mantissas of Common Logarithms (Base 10)
-  - 2.3 Evaluation of Complex Powers, Roots, Multiplications & Divisions
-
-MODULE 3: SEQUENCES AND SERIES: ARITHMETIC PROGRESSION (WEEK 4)
-  - 3.1 Definition of Sequences & Series
-  - 3.2 Arithmetic Progression (AP): First Term (a) & Common Difference (d)
-  - 3.3 The General nth Term Formula (Un = a + (n - 1)d)
-  - 3.4 Sum of the First n Terms of an AP (Sn) & Arithmetic Means
-
-MODULE 4: QUADRATIC EQUATIONS: METHODS & FORMATION (WEEKS 6 & 8)
-  - 4.1 Solution by Factorization, Completing the Square & Quadratic Formula
-  - 4.2 The Discriminant (Δ = b² - 4ac) & Nature of Roots
-  - 4.3 Symmetric Properties: Sum (α + β) & Product (αβ) of Roots
-  - 4.4 Constructing Quadratic Equations from Given Roots or Conditions
-
-MODULE 5: SIMULTANEOUS EQUATIONS & GEOMETRIC PROGRESSION (WEEKS 9 & 10)
-  - 5.1 Simultaneous Linear and Quadratic Equations (Substitution Method)
-  - 5.2 Geometric Progression (GP): First Term (a) & Common Ratio (r)
-  - 5.3 The General nth Term Formula of a GP (Un = a * r^(n-1))
-  - 5.4 Sum of First n Terms (Sn) & Sum to Infinity (S∞ = a / (1 - r))
-
-MODULE 6: COMPREHENSIVE MATHEMATICS ACRONYMS, ABBREVIATIONS & SYMBOLS
-MODULE 7: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
-MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & FORMULA CHEATSHEET
 
 
 ================================================================================
@@ -306,23 +272,199 @@ MODULE 7: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
 
 
 ================================================================================
-MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & FORMULA CHEATSHEET
+MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
 ================================================================================
-1. Worked AP Drill: Find the 18th term and the sum of the first 20 terms of the AP: 4, 9, 14, 19...
-   - First term a = 4; Common difference d = 9 - 4 = 5.
-   - 18th term: U18 = a + (18 - 1)d = 4 + 17(5) = 4 + 85 = 89.
-   - Sum of first 20 terms: S20 = (20 / 2) [2(4) + (20 - 1)(5)] = 10 [8 + 95] = 10 [103] = 1,030.
 
-2. Worked Quadratic Roots Drill: The roots of 2x² - 7x + 3 = 0 are α and β. Find the value of α² + β².
-   - a = 2, b = -7, c = 3.
-   - Sum α + β = -(-7) / 2 = 7/2 = 3.5.
-   - Product αβ = 3/2 = 1.5.
-   - Identity: α² + β² = (α + β)² - 2αβ = (7/2)² - 2(3/2) = 49/4 - 3 = 49/4 - 12/4 = 37/4 = 9.25.
+--------------------------------------------------------------------------------
+RECIPE 1: ERROR CALCULATIONS (ABSOLUTE, RELATIVE & PERCENTAGE ERROR)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "absolute error", "relative error", "percentage error", "measured value", "true value", "actual value", "recorded as", "instead of".
+2. FORMULAS TO USE:
+   - Absolute Error (A.E.) = |Measured Value - Actual Value|
+   - Relative Error (R.E.) = Absolute Error / Actual Value = |Measured Value - Actual Value| / Actual Value
+   - Percentage Error (%E) = Relative Error × 100% = (|Measured Value - Actual Value| / Actual Value) × 100%
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify the "True / Actual Value" (TrueVal) and the "Measured / Recorded Value" (MeasVal).
+   - Step 2: Calculate Absolute Error by finding the positive difference: |MeasVal - TrueVal|.
+   - Step 3: Divide the Absolute Error by the ACTUAL VALUE (never divide by the measured value!).
+   - Step 4: Multiply by 100% to get the Percentage Error.
+4. WATCH OUT / EXAM TRAP:
+   - The denominator is ALWAYS the True/Actual/Original Value, NOT the faulty measured value.
+   - For a measurement rounded to a given unit (e.g. rounded to nearest cm), maximum possible error = ±0.5 of that unit.
 
-3. Worked GP Sum to Infinity Drill: The first term of a GP is 12 and the common ratio is 1/3. Find S∞.
-   - Since |r| = 1/3 < 1, the series converges:
-   - S∞ = a / (1 - r) = 12 / (1 - 1/3) = 12 / (2/3) = 12 × (3/2) = 18.
+--------------------------------------------------------------------------------
+RECIPE 2: ARITHMETIC PROGRESSION (AP) — FINDING THE NTH TERM (Un)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "Arithmetic progression", "AP", "common difference", "linear sequence", "find the 15th term", "nth term", "first term".
+2. FORMULAS TO USE:
+   - Common Difference: d = U2 - U1 = U3 - U2 = Un - U(n-1)
+   - General nth Term: Un = a + (n - 1)d
+     * where a = first term, d = common difference, n = position / number of terms.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Write down the first term a = U1.
+   - Step 2: Compute common difference: d = U2 - U1. (Be careful with negative signs if terms decrease!).
+   - Step 3: Note the requested term number n (e.g., for "20th term", n = 20).
+   - Step 4: Substitute into Un = a + (n - 1)d and compute arithmetic.
+   - Step 5: If the last term L is given and you need number of terms n: set a + (n - 1)d = L, and solve for n: n = [(L - a)/d] + 1.
+
+--------------------------------------------------------------------------------
+RECIPE 3: ARITHMETIC PROGRESSION (AP) — FINDING FIRST TERM (a) & DIFFERENCE (d) FROM TWO TERMS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "The 4th term of an AP is 15 and the 10th term is 39", "two terms given", "find the first term and common difference".
+2. FORMULAS TO USE:
+   - Up = a + (p - 1)d
+   - Uq = a + (q - 1)d
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Set up two linear simultaneous equations:
+     Equation (1): a + (p - 1)d = Up
+     Equation (2): a + (q - 1)d = Uq
+   - Step 2: Subtract Equation (1) from Equation (2) to eliminate 'a':
+     (q - p)d = Uq - Up
+   - Step 3: Solve for d: d = (Uq - Up) / (q - p).
+   - Step 4: Substitute 'd' back into Equation (1) to solve for 'a': a = Up - (p - 1)d.
+
+--------------------------------------------------------------------------------
+RECIPE 4: ARITHMETIC PROGRESSION (AP) — SUM OF FIRST N TERMS (Sn)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "sum of the first n terms", "sum of an AP", "total amount saved after 12 months", "find Sn".
+2. FORMULAS TO USE:
+   - When the last term L is known: Sn = (n / 2)[a + L]
+   - When common difference d is known: Sn = (n / 2)[2a + (n - 1)d]
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify a (first term), d (common difference), and n (number of terms to sum).
+   - Step 2: If the last term L is already given, use the shorter formula Sn = (n/2)(a + L).
+   - Step 3: Otherwise, calculate [2a + (n - 1)d], then multiply by (n / 2).
+4. WATCH OUT / EXAM TRAP:
+   - Do NOT forget the factor of 2 multiplying 'a' inside [2a + (n - 1)d].
+
+--------------------------------------------------------------------------------
+RECIPE 5: QUADRATIC EQUATIONS — DISCRIMINANT & NATURE OF ROOTS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "nature of the roots", "real and distinct roots", "equal roots", "repeated roots", "tangent to x-axis", "no real roots", "imaginary / complex roots", "for what value of k will the equation have equal roots".
+2. FORMULAS TO USE:
+   - For ax² + bx + c = 0:
+   - Discriminant: Δ = b² - 4ac
+   - Rules:
+     * If b² - 4ac > 0: Roots are REAL and DISTINCT (two different real roots). If b² - 4ac is a perfect square, roots are rational; if not, irrational.
+     * If b² - 4ac = 0: Roots are REAL and EQUAL (one repeated real root).
+     * If b² - 4ac < 0: Roots are NOT REAL (complex / imaginary conjugate roots).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Rearrange the equation into standard form: ax² + bx + c = 0.
+   - Step 2: Identify the coefficients a, b, and c (include their signs!).
+   - Step 3: Substitute into Δ = b² - 4ac.
+   - Step 4: If asked to "find k for equal roots", set b² - 4ac = 0 and solve for the unknown parameter k.
+
+--------------------------------------------------------------------------------
+RECIPE 6: QUADRATIC EQUATIONS — SYMMETRIC FUNCTIONS OF ROOTS (α AND β)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "roots are α and β", "without solving the equation", "find the value of α² + β²", "find 1/α + 1/β", "form the equation whose roots are...".
+2. FORMULAS TO USE:
+   - Sum of roots: α + β = -b / a
+   - Product of roots: αβ = c / a
+   - Master Symmetric Identities:
+     * α² + β² = (α + β)² - 2αβ
+     * 1/α + 1/β = (α + β) / (αβ)
+     * (α - β)² = (α + β)² - 4αβ  =>  α - β = ±√[(α + β)² - 4αβ]
+     * α/β + β/α = (α² + β²) / (αβ) = [(α + β)² - 2αβ] / (αβ)
+   - Constructing a new equation with new roots R1 and R2:
+     x² - (Sum of new roots)x + (Product of new roots) = 0
+     x² - (R1 + R2)x + (R1 × R2) = 0
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Extract a, b, c from given equation.
+   - Step 2: Compute α + β = -b/a and αβ = c/a immediately.
+   - Step 3: Rewrite the required expression purely in terms of (α + β) and (αβ).
+   - Step 4: Substitute the values and simplify the fraction.
+
+--------------------------------------------------------------------------------
+RECIPE 7: GEOMETRIC PROGRESSION (GP) — NTH TERM & COMMON RATIO
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "Geometric progression", "GP", "common ratio", "exponential sequence", "find the 8th term of GP".
+2. FORMULAS TO USE:
+   - Common Ratio: r = U2 / U1 = U3 / U2 = Un / U(n-1)
+   - General nth Term: Un = a * r^(n - 1)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify first term a = U1.
+   - Step 2: Find common ratio: r = U2 / U1. (Take care if signs alternate: r will be negative).
+   - Step 3: Substitute a, r, and n into Un = a * r^(n-1).
+   - Step 4: Compute r^(n-1), then multiply by a.
+
+--------------------------------------------------------------------------------
+RECIPE 8: GEOMETRIC PROGRESSION (GP) — SUM TO INFINITY (S∞)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "sum to infinity", "infinite geometric series", "convergent series", "find S∞", "recurring decimal as a fraction".
+2. FORMULAS TO USE:
+   - S∞ = a / (1 - r)
+   - CONDITION FOR CONVERGENCE: |r| < 1  (i.e., -1 < r < 1).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Identify first term a and common ratio r = U2 / U1.
+   - Step 2: CHECK CONVERGENCE: Verify that -1 < r < 1. If |r| ≥ 1, state: "The series diverges; sum to infinity does not exist."
+   - Step 3: Compute denominator (1 - r).
+   - Step 4: Divide a by (1 - r): a / (1 - r).
+4. WATCH OUT / EXAM TRAP:
+   - If r is negative (e.g. r = -1/2), 1 - r = 1 - (-1/2) = 1 + 1/2 = 3/2. Do not drop the double negative!
+
+
+--------------------------------------------------------------------------------
+RECIPE 9: LOGARITHMS -- EVALUATING EXPRESSIONS USING LOG LAWS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "evaluate using logarithm tables", "express in standard form", "simplify log expression", "find log of", "antilog", "log of a product / quotient / power / root", "four-figure table", "characteristic", "mantissa".
+2. FORMULAS (LOG LAWS) TO USE:
+   - Product Rule: log(A x B) = log A + log B
+   - Quotient Rule: log(A / B) = log A - log B
+   - Power Rule: log(A^n) = n x log A
+   - Root Rule: log(nth root of A) = (1/n) x log A
+   - Change of Base: log_b(A) = log A / log b
+   - Special Values: log 1 = 0;  log 10 = 1;  log_b(b) = 1
+   - Antilog: If log x = y, then x = antilog(y) = 10^y
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Convert number to Standard Form: N = a x 10^n (1 <= a < 10).
+   - Step 2: Find CHARACTERISTIC = the power n.
+     * For numbers >= 1: Characteristic = (number of digits before decimal) - 1.
+       E.g. 345.6 has 3 digits before decimal => characteristic = 2.
+     * For numbers < 1: Count leading zeros after decimal point;
+       Characteristic = -(leading zeros + 1). E.g. 0.00047 has 3 leading zeros => characteristic = -4 (written as 4-bar).
+   - Step 3: Find MANTISSA from 4-figure log table. Look up first 2 significant digits in the row, 3rd digit in the column, add the mean-difference for the 4th digit.
+   - Step 4: Apply log laws to convert the calculation: x becomes +, / becomes -, powers multiply, roots divide.
+   - Step 5: Combine characteristic and mantissa of all parts; take antilog at the end.
+4. WATCH OUT / EXAM TRAP:
+   - Bar notation (e.g. 2-bar) means NEGATIVE characteristic but POSITIVE mantissa. When adding, handle them separately: mantissas add normally; characteristics add with their signs.
+   - E.g. 2-bar + 3-bar is NOT -5; it is -(2+3) = -5 ONLY when no mantissa carry occurs.
+
+--------------------------------------------------------------------------------
+RECIPE 10: SIMULTANEOUS EQUATIONS -- LINEAR & QUADRATIC
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "solve the simultaneous equations", "find x and y satisfying both equations", "where does the line meet the curve", "intersection of line y=mx+c and curve", "two equations and two unknowns".
+2. METHODS TO USE:
+   - Two linear equations: Use Elimination or Substitution.
+   - One linear + one quadratic (or higher): ALWAYS use Substitution (never elimination for mixed types).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - LINEAR + QUADRATIC (most common exam type):
+   - Step 1: From the LINEAR equation, make one variable the subject:
+     e.g. if line is x + y = 5, write y = 5 - x.
+   - Step 2: Substitute this expression into the QUADRATIC, replacing every occurrence of that variable.
+   - Step 3: Expand all brackets, collect all terms to one side: ax^2 + bx + c = 0.
+   - Step 4: Factorize or use the quadratic formula to get two x-values (x1 and x2).
+   - Step 5: Substitute each x-value back into the LINEAR equation to find y1 and y2.
+   - Step 6: State BOTH solution pairs: (x1, y1) and (x2, y2).
+   - TWO LINEAR EQUATIONS (elimination):
+   - Step 1: Multiply one or both equations so one variable has equal coefficients.
+   - Step 2: Add or subtract equations to eliminate that variable.
+   - Step 3: Solve for the remaining variable; back-substitute to find the other.
+4. WATCH OUT / EXAM TRAP:
+   - Do NOT try elimination on linear + quadratic; only substitution works correctly.
+   - There are ALWAYS two solutions for linear + quadratic. You must state BOTH pairs!
 
 ================================================================================
 END OF GENERAL MATHEMATICS KNOWLEDGE BASE
 ================================================================================
+

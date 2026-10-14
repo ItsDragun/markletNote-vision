@@ -662,6 +662,73 @@ MODULE 7: COMPLETE CHRONOLOGY OF AQUACULTURE & LIVESTOCK MILESTONES
 
 
 ================================================================================
+MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+================================================================================
+
+--------------------------------------------------------------------------------
+RECIPE 1: FEED CONVERSION RATIO (FCR) & FEED EFFICIENCY
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "feed conversion ratio", "FCR", "total weight gained by fish/livestock", "total feed consumed", "feed efficiency".
+2. FORMULAS TO USE:
+   - Feed Conversion Ratio:
+     FCR = Total Feed Consumed (kg) / Total Weight Gained (kg)
+   - Feed Efficiency (%):
+     FE = (Total Weight Gained / Total Feed Consumed) × 100% = (1 / FCR) × 100%
+   - GOLDEN BENCHMARK: A LOWER FCR indicates BETTER feed utilization and higher profitability (e.g. FCR = 1.1 is superior to FCR = 1.8).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Note total quantity of feed given over the culture period in kg.
+   - Step 2: Calculate Total Weight Gain: Final Biomass (kg) - Initial Biomass (kg).
+   - Step 3: Divide Total Feed by Total Weight Gain: FCR = Feed / Gain.
+   - Example: If 1,500 kg of feed produces 1,000 kg weight gain:
+     FCR = 1500 / 1000 = 1.5.
+
+--------------------------------------------------------------------------------
+RECIPE 2: PEARSON'S SQUARE METHOD FOR BALANCED FEED FORMULATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "Pearson square method", "formulate feed with target Crude Protein (CP)", "mix two ingredients to get x% CP", "fish meal (60% CP) and maize (10% CP)".
+2. FORMULAS & RULES TO USE:
+   - Place Target Crude Protein % in the CENTER of the square.
+   - Place High-Protein Source CP% at Top-Left, Low-Protein Source CP% at Bottom-Left.
+   - Subtract diagonally (IGNORING NEGATIVE SIGNS):
+     * Top-Right Parts = |Bottom-Left CP - Target CP| = Parts of High-Protein ingredient.
+     * Bottom-Right Parts = |Top-Left CP - Target CP| = Parts of Low-Protein ingredient.
+   - Total Parts = Top-Right Parts + Bottom-Right Parts.
+   - Percentage of High Ingredient = (Top-Right Parts / Total Parts) × 100%.
+   - Percentage of Low Ingredient = (Bottom-Right Parts / Total Parts) × 100%.
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Draw square; write Target CP (e.g. 35%) in center.
+   - Step 2: Write Fish Meal (60%) at top-left, Maize (10%) at bottom-left.
+   - Step 3: Subtract diagonally:
+     * Parts of Fish Meal = |10 - 35| = 25 parts.
+     * Parts of Maize = |60 - 35| = 25 parts.
+   - Step 4: Total parts = 25 + 25 = 50 parts.
+   - Step 5: Fish Meal % = (25 / 50) × 100% = 50%; Maize % = (25 / 50) × 100% = 50%.
+
+--------------------------------------------------------------------------------
+RECIPE 3: DAILY FEEDING RATE (% BODY WEIGHT)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "daily feed ration", "feed at 3% or 5% of body weight", "average body weight of fish", "total pond biomass".
+2. FORMULAS TO USE:
+   - Total Pond Biomass (kg) = Number of Fish × Average Weight per Fish (kg)
+   - Daily Feed Ration (kg/day) = Total Pond Biomass (kg) × (Feeding Rate % / 100)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Multiply fish population by average individual weight to determine total biomass in kg.
+   - Step 2: Multiply biomass by the recommended feeding percentage (e.g. 3% = 0.03 for grow-out; 5% = 0.05 for juveniles).
+   - Step 3: Divide daily ration into 2 or 3 split feedings (morning and evening).
+
+--------------------------------------------------------------------------------
+RECIPE 4: SURVIVAL RATE & MORTALITY RATE (%)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "survival rate of fingerlings", "mortality rate", "stocked N fish and harvested H fish".
+2. FORMULAS TO USE:
+   - Survival Rate (%) = (Number of Fish Harvested / Number of Fish Stocked) × 100%
+   - Mortality Rate (%) = 100% - Survival Rate (%) = (Number of Dead Fish / Stocked) × 100%
+
+================================================================================
 END OF LIVESTOCK FARMING & AQUACULTURE KNOWLEDGE BASE
 ================================================================================
 

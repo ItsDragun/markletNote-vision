@@ -1,58 +1,8 @@
 # ================================================================================
 # SS2 / YEAR 11 DIGITAL TECHNOLOGIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
 # Unified National Curriculum & NERDC Scheme of Work
 # ================================================================================
-
-================================================================================
-TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
-================================================================================
-MODULE 1: REVIEW OF DIGITAL FOUNDATIONS & SYSTEM ARCHITECTURE (WEEK 1)
-  - 1.1 Computer System Hierarchy: Hardware, Software & Firmware
-  - 1.2 Von Neumann Architecture & CPU Execution (Fetch-Decode-Execute Cycle)
-  - 1.3 Memory Hierarchy: Registers, Cache, RAM, ROM & Secondary Storage
-
-MODULE 2: ADVANCED WORD PROCESSING TECHNIQUES (WEEK 2)
-  - 2.1 Mail Merge: Data Source, Main Document & Merged Fields
-  - 2.2 Macros (VBA) for Workflow Automation
-  - 2.3 Templates, Paragraph Styles, Citations & Dynamic Table of Contents
-  - 2.4 Document Security: Encryption, Passwords & Track Changes Collaboration
-
-MODULE 3: ADVANCED SPREADSHEET MODELING I (WEEK 3)
-  - 3.1 Lookup & Reference Functions: VLOOKUP, HLOOKUP, XLOOKUP & INDEX-MATCH
-  - 3.2 Logical & Conditional Functions: IF, Nested IF, AND, OR, SUMIF(S), COUNTIF(S)
-  - 3.3 Pivot Tables & Pivot Charts: Data Aggregation & Dynamic Filtering
-
-MODULE 4: ADVANCED SPREADSHEET MODELING II (WEEK 4)
-  - 4.1 Financial Functions: PMT (Loan Payment), PV, FV, RATE & NPER
-  - 4.2 What-If Analysis Tools: Goal Seek & Scenario Manager
-  - 4.3 Data Validation, Error Checking (#N/A, #VALUE!, #REF!, #DIV/0!) & Auditing
-
-MODULE 5: ADVANCED PRESENTATION & MULTIMEDIA DESIGN (WEEK 6)
-  - 5.1 Slide Master Customization: Global Formatting & Layout Templates
-  - 5.2 Multimedia Integration: Audio, Video, Screen Recordings & Codecs
-  - 5.3 Interactive Action Buttons, Non-Linear Hyperlinks & Kiosk Delivery
-
-MODULE 6: WEB DESIGN I: HYPERTEXT MARKUP LANGUAGE (HTML5) (WEEK 8)
-  - 6.1 Principles of the World Wide Web & Client-Server Architecture
-  - 6.2 HTML5 Document Anatomy (DOCTYPE, html, head, body)
-  - 6.3 Semantic Elements: header, nav, main, section, article, aside, footer
-  - 6.4 Text Structuring, Hyperlinks, Images, Lists, Tables & Forms
-
-MODULE 7: WEB DESIGN II: CASCADING STYLE SHEETS (CSS3) (WEEK 9)
-  - 7.1 Methods of Applying CSS: Inline, Internal & External Stylesheets
-  - 7.2 CSS Selectors: Element, Class (.), ID (#), Pseudo-classes & Specificity
-  - 7.3 The CSS Box Model: Content, Padding, Border & Margin
-  - 7.4 Modern Layouts: CSS Flexbox & Responsive Media Queries
-
-MODULE 8: WEB PUBLISHING, HOSTING & DOMAIN MANAGEMENT (WEEK 10)
-  - 8.1 Domain Names, Top-Level Domains (TLDs) & DNS Resolution
-  - 8.2 Web Hosting Architectures: Shared, VPS, Dedicated & Cloud Hosting
-  - 8.3 File Transfer Protocol (FTP / SFTP) & Deployment
-  - 8.4 Web Security: SSL/TLS Encryption & HTTPS
-
-MODULE 9: COMPREHENSIVE DIGITAL TECHNOLOGIES ACRONYMS, ABBREVIATIONS & PROTOCOLS
-MODULE 10: COMPLETE CHRONOLOGY OF COMPUTING, INTERNET & WEB MILESTONES
-MODULE 11: HIGH-YIELD WORKED EXAMINATION DRILLS & CODE CHEATSHEET
 
 
 ================================================================================
@@ -300,18 +250,75 @@ MODULE 10: COMPLETE CHRONOLOGY OF COMPUTING, INTERNET & WEB MILESTONES
 
 
 ================================================================================
-MODULE 11: HIGH-YIELD WORKED EXAMINATION DRILLS & CODE CHEATSHEET
+MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
 ================================================================================
-1. Quick Drill: Write the exact formula to calculate the monthly repayment on a loan of ₦1,200,000 borrowed at an annual interest rate of 12% over 3 years in Excel.
-   - =PMT(12%/12, 3*12, -1200000)   =>   =PMT(0.01, 36, -1200000).
 
-2. Quick Drill: Differentiate between a Relative cell reference and an Absolute cell reference in spreadsheets.
-   - Relative (e.g., A1): Changes dynamically when a formula is copied across columns or rows.
-   - Absolute (e.g., $A$1): Remains locked to the exact fixed cell coordinates regardless of where the formula is pasted.
+--------------------------------------------------------------------------------
+RECIPE 1: CSS BOX MODEL — TOTAL ELEMENT WIDTH & HEIGHT CALCULATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "CSS box model", "total space occupied by element", "calculate rendered width", "padding, border, margin dimensions".
+2. FORMULAS TO USE:
+   - Standard Box Model (box-sizing: content-box):
+     * Total Rendered Width = Width + Left Padding + Right Padding + Left Border + Right Border + Left Margin + Right Margin
+       Formula: W_total = Width + 2(Padding) + 2(Border) + 2(Margin)  [if equal on all sides]
+     * Total Rendered Height = Height + Top Padding + Bottom Padding + Top Border + Bottom Border + Top Margin + Bottom Margin
+       Formula: H_total = Height + 2(Padding) + 2(Border) + 2(Margin)
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Note the given content width and height.
+   - Step 2: Add left and right padding to width (or top and bottom to height).
+   - Step 3: Add left and right border thicknesses.
+   - Step 4: Add left and right margin widths.
+   - Step 5: Sum all values to get total width/height.
+   - Example: Width = 300px, padding = 20px, border = 5px, margin = 15px:
+     W_total = 300 + 2(20) + 2(5) + 2(15) = 300 + 40 + 10 + 30 = 380px.
 
-3. Quick Drill: In the CSS Box Model, calculate the total rendered space of an element with width 300px, padding 20px on all sides, border 5px, and margin 15px.
-   - Total Width = 300 + 2(20) + 2(5) + 2(15) = 300 + 40 + 10 + 30 = 380px.
+--------------------------------------------------------------------------------
+RECIPE 2: SPREADSHEET FINANCIAL FUNCTIONS — PMT LOAN CALCULATION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "calculate monthly loan repayment in Excel", "PMT function syntax", "interest rate per annum", "loan tenure in years".
+2. FORMULAS TO USE:
+   - Excel PMT Syntax: =PMT(rate, nper, pv, [fv], [type])
+   - Periodic Rate (monthly): r = Annual Interest Rate / 12
+   - Number of Periods (months): nper = Years * 12
+   - Present Value (loan principal): -Principal (input as negative so repayment outputs as positive).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Divide annual interest rate by 12 (e.g. 12% p.a. -> 12% / 12 = 1% or 0.01 per month).
+   - Step 2: Multiply loan duration in years by 12 (e.g. 3 years -> 3 * 12 = 36 periods).
+   - Step 3: Enter loan principal as negative: -1200000.
+   - Step 4: Write formula: =PMT(12%/12, 3*12, -1200000).
 
+--------------------------------------------------------------------------------
+RECIPE 3: DATA STORAGE CONVERSIONS & FILE DOWNLOAD TIME
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "how long will it take to download a file of size S", "bandwidth / connection speed in Mbps", "convert bytes to bits", "storage units (KB, MB, GB, TB)".
+2. FORMULAS TO USE:
+   - 1 Byte (B) = 8 bits (b)
+   - 1 Kilobyte (KB) = 1,024 Bytes (or 1,000 Bytes in decimal SI)
+   - 1 Megabyte (MB) = 1,024 KB; 1 Gigabyte (GB) = 1,024 MB
+   - Download / Transfer Time Formula:
+     * Time (seconds) = Total File Size in BITS / Network Bandwidth in BITS PER SECOND
+     * t = (File Size in Megabytes * 8) / Bandwidth in Mbps
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Step 1: Check unit of bandwidth: if in Mbps (megabits per second), file size must be converted from MB (Megabytes) to Mb (Megabits) by MULTIPLYING BY 8!
+   - Step 2: Multiply File Size (MB) by 8.
+   - Step 3: Divide by connection speed in Mbps to get transfer time in seconds.
+   - Step 4: Divide seconds by 60 for minutes if required.
+
+--------------------------------------------------------------------------------
+RECIPE 4: NUMBER BASE CONVERSIONS — DECIMAL, BINARY & HEXADECIMAL
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "convert decimal to binary", "convert binary to hex", "find hex representation of IP/MAC address", "binary addition".
+2. FORMULAS & MAPPING RULES:
+   - Hexadecimal symbols: 0-9, A=10, B=11, C=12, D=13, E=14, F=15.
+   - 1 Hex digit = exactly 4 binary bits (nibble).
+3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
+   - Decimal to Binary: Repeated division by 2; record remainders from bottom to top.
+   - Binary to Decimal: Multiply each bit by 2^(position index from right starting at 0) and sum up.
+   - Binary to Hexadecimal: Group binary bits into sets of 4 from right to left; convert each 4-bit group to its hex equivalent (e.g., 1101_2 = 13 = D_16).
 ================================================================================
 END OF DIGITAL TECHNOLOGIES KNOWLEDGE BASE
 ================================================================================
