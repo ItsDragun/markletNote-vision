@@ -1,0 +1,275 @@
+# ================================================================================
+# SS2 / YEAR 11 ENGLISH STUDIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: NOMINALIZATION & CONSONANT PHONOLOGY (WEEK 1)
+  - 1.1 Nominalization: Converting Adjectives & Verbs into Nouns
+  - 1.2 Phonetics: Voiced vs. Voiceless Consonant Sounds
+  - 1.3 High-Yield Academic Vocabulary (Weekly Diagnostic Lists)
+
+MODULE 2: CONSONANT CLUSTERS & EXPOSITORY WRITING (WEEK 2)
+  - 2.1 Phonology: Consonant Clusters (Two-, Three-, and Four-Cluster Formations)
+  - 2.2 Expository Essay Writing: Structure, Objective Tone & Paragraph Development
+  - 2.3 Registers & Vocabulary of Human Anatomy & Physiology
+
+MODULE 3: NOUNS, NOUN PHRASES & NOUN CLAUSES (WEEK 3)
+  - 3.1 Noun Classification & Structural Properties
+  - 3.2 Structure and Functions of Noun Phrases (NP)
+  - 3.3 Structure and Grammatical Functions of Noun Clauses
+  - 3.4 Syllabification & Word Stress Placement
+
+MODULE 4: PRONOUNS & ARGUMENTATIVE WRITING (WEEK 4)
+  - 4.1 Pronoun Taxonomy & Rules of Pronoun-Antecedent Agreement
+  - 4.2 Argumentative Writing: Thesis Construction, Persuasion & Counter-Arguments
+
+MODULE 5: ADJECTIVES & THE ROYAL ORDER OF ADJECTIVES (WEEK 6)
+  - 5.1 Adjective Classes & Degrees of Comparison
+  - 5.2 The Master OSASCOMP Order of Cumulative Adjectives
+  - 5.3 Adjectival Phrases & Relative Clauses
+
+MODULE 6: VERB PHRASE, TENSE, ASPECT & VOICE (WEEK 8)
+  - 6.1 Finite vs. Non-Finite Verbs (Infinitives, Gerunds & Participles)
+  - 6.2 Sequence of Tenses & Modal Auxiliaries
+  - 6.3 Active Voice vs. Passive Voice Transformations
+
+MODULE 7: ADVERBS & ADVERBIAL CLAUSES (WEEK 9)
+  - 7.1 Adverbial Categories & Syntactic Positions
+  - 7.2 Subordinate Adverbial Clauses: Types, Conjunctions & Functions
+
+MODULE 8: LITERARY DEVICES, FIGURES OF SPEECH & SUMMARY TECHNIQUES (WEEK 10)
+  - 8.1 Figures of Speech: Metaphor, Simile, Irony, Synecdoche, Metonymy, etc.
+  - 8.2 Summary Writing: Rules, Distinguishing Major from Minor Ideas
+
+MODULE 9: COMPREHENSIVE GRAMMATICAL ACRONYMS, ABBREVIATIONS & LINGUISTIC CODES
+MODULE 10: COMPLETE CHRONOLOGY OF THE ENGLISH LANGUAGE & LITERARY MILESTONES
+MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION DRILLS & CORRECTION KEYS
+
+
+================================================================================
+MODULE 1: NOMINALIZATION & CONSONANT PHONOLOGY (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 NOMINALIZATION (FORMING NOUNS)
+--------------------------------------------------------------------------------
+Nominalization is the morphological process of creating a noun from a verb, an adjective, or another part of speech. It is an essential feature of formal, academic, and scientific English.
+
+1. Nominalization of Verbs (Deverbal Nouns):
+   - Suffix -tion / -ation / -sion:
+     * inform -> information; decide -> decision; expand -> expansion; pollute -> pollution.
+   - Suffix -ment:
+     * govern -> government; develop -> development; judge -> judgment.
+   - Suffix -al:
+     * refuse -> refusal; dismiss -> dismissal; approve -> approval.
+   - Suffix -ance / -ence:
+     * perform -> performance; differ -> difference; exist -> existence.
+   - Suffix -age:
+     * drain -> drainage; spill -> spillage; pack -> package.
+   - Suffix -ure:
+     * fail -> failure; depart -> departure; close -> closure.
+   - Suffix -ing (Gerunds):
+     * build -> building; write -> writing; read -> reading.
+   - Zero-derivation (Conversion without change):
+     * run -> run; love -> love; hope -> hope; jump -> jump.
+
+2. Nominalization of Adjectives (Deadjectival Nouns):
+   - Suffix -ness:
+     * kind -> kindness; dark -> darkness; happy -> happiness.
+   - Suffix -ity / -ty:
+     * active -> activity; pure -> purity; capable -> capability; loyal -> loyalty.
+   - Suffix -ance / -ence:
+     * arrogant -> arrogance; confident -> confidence; patient -> patience.
+   - Suffix -th:
+     * wide -> width; deep -> depth; strong -> strength; long -> length.
+
+--------------------------------------------------------------------------------
+### 1.2 VOICED VS. VOICELESS CONSONANTS
+--------------------------------------------------------------------------------
+In English phonology, consonants are categorized by vocal cord vibration during production:
+1. Voiced Consonants (Vocal cords vibrate):
+   - /b/ (boy), /d/ (dog), /ɡ/ (go), /v/ (van), /ð/ (this, mother), /z/ (zoo), /ʒ/ (measure, vision), /dʒ/ (judge, joy), /m/ (man), /n/ (no), /ŋ/ (sing), /l/ (love), /r/ (red), /w/ (win), /j/ (yes).
+2. Voiceless Consonants (Vocal cords do NOT vibrate):
+   - /p/ (pen), /t/ (top), /k/ (cat), /f/ (fish), /θ/ (think, thin), /s/ (sun), /ʃ/ (shoe), /tʃ/ (church, chair), /h/ (hat).
+
+
+================================================================================
+MODULE 2: CONSONANT CLUSTERS & EXPOSITORY WRITING (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 CONSONANT CLUSTERS
+--------------------------------------------------------------------------------
+A consonant cluster is a sequence of two or more consonant sounds occurring consecutively in a single syllable without an intervening vowel sound.
+1. Initial Position (at the beginning of a syllable):
+   - Two consonants: /pl-/ (play), /br-/ (bread), /st-/ (stop), /fl-/ (fly).
+   - Three consonants: /spl-/ (splash), /str-/ (street), /spr-/ (spring), /skr-/ (scream).
+2. Final Position (at the end of a syllable):
+   - Two consonants: /-nd/ (hand), /-st/ (fast), /-lt/ (belt), /-mp/ (jump).
+   - Three consonants: /-sks/ (desks), /-mps/ (jumps), /-lpt/ (helped), /-nts/ (plants).
+   - Four consonants: /-ksts/ (texts: /t-e-k-s-t-s/), /-mpsts/ (glimpsed: /ɡ-l-ɪ-m-p-s-t/).
+
+
+================================================================================
+MODULE 3: NOUNS, NOUN PHRASES & NOUN CLAUSES (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 GRAMMATICAL FUNCTIONS OF NOUNS & NOUN PHRASES
+--------------------------------------------------------------------------------
+A Noun Phrase (NP) consists of a noun (the headword) and its modifiers (determiners, adjectives, prepositional phrases).
+Noun Phrases and Noun Clauses perform five universal syntactic functions in a sentence:
+
+1. Subject of the Verb:
+   - Example (NP): [The brilliant young scientist] won the national award.
+   - Example (Noun Clause): [What he said during the press conference] surprised everyone.
+   - Grammatical Function: Subject of the verb "won" / "surprised".
+
+2. Direct Object of the Transitive Verb:
+   - Example (NP): The committee submitted [a comprehensive annual report].
+   - Example (Noun Clause): The judge revealed [that the suspect was innocent].
+   - Grammatical Function: Direct object of the verb "submitted" / "revealed".
+
+3. Subject Complement:
+   - Follows a linking/copular verb (is, was, became, seemed) to re-identify the subject:
+   - Example (NP): Festus is [an accomplished software engineer].
+   - Example (Noun Clause): The truth is [that she never received the official letter].
+   - Grammatical Function: Subject complement of the linking verb "is".
+
+4. Object of a Preposition:
+   - Follows a preposition directly:
+   - Example (NP): She listened attentively to [the principal's speech].
+   - Example (Noun Clause): We were extremely pleased with [what we achieved].
+   - Grammatical Function: Object of the preposition "to" / "with".
+
+5. Appositive to a Noun (in Apposition):
+   - Placed beside another noun to rename or describe it:
+   - Example: Abuja, [the federal capital of Nigeria], is a well-planned city.
+   - Grammatical Function: Noun phrase in apposition to the proper noun "Abuja".
+
+
+================================================================================
+MODULE 5: ADJECTIVES & THE ROYAL ORDER OF ADJECTIVES (WEEK 6)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 THE OSASCOMP RULE FOR MULTIPLE ADJECTIVES
+--------------------------------------------------------------------------------
+When multiple cumulative adjectives modify a single noun, they must appear in this strictly prescribed syntactic order:
+
+| Code Letter | Adjective Category | Examples |
+|-------------|-------------------|----------|
+| **O**       | **Opinion** / General Evaluation | Beautiful, exquisite, awful, ugly, charming, delicious |
+| **S**       | **Size** / Measurement | Enormous, huge, tiny, long, tall, short, microscopic |
+| **A**       | **Age** / Era | Ancient, antique, modern, young, Victorian, brand-new |
+| **S**       | **Shape** | Circular, rectangular, oval, triangular, flat, square |
+| **C**       | **Color** | Crimson, golden, jet-black, emerald-green, azure |
+| **O**       | **Origin** / Nationality | Nigerian, British, Italian, Oriental, African |
+| **M**       | **Material** | Wooden, metallic, leather, silk, velvet, porcelain |
+| **P**       | **Purpose** / Function | Dining (table), hunting (knife), sleeping (bag), wedding (dress) |
+
+* Correct WASSCE Example:
+  "She bought an [exquisite] (Opinion) [small] (Size) [antique] (Age) [circular] (Shape) [brown] (Color) [Nigerian] (Origin) [wooden] (Material) [dining] (Purpose) table."
+
+
+================================================================================
+MODULE 6: VERB PHRASE, TENSE, ASPECT & VOICE (WEEK 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 FINITE VS. NON-FINITE VERBS
+--------------------------------------------------------------------------------
+1. Finite Verbs:
+   - Inflected for tense (past/present), person (first/second/third), and number (singular/plural). Can act as the main verb of a clause.
+   - Example: He [writes] code; They [wrote] code.
+
+2. Non-Finite Verbs:
+   - Do NOT show tense or person and cannot stand alone as the main predicate:
+     * Infinitive: With "to" (to run, to see) or bare infinitive (run, see).
+     * Gerund: Ending in -ing and functioning syntactically as a noun (e.g., [Swimming] is healthy).
+     * Participles: Present participle (-ing) or Past participle (-ed, -en) acting as adjectives or aspect markers.
+
+--------------------------------------------------------------------------------
+### 6.2 ACTIVE VS. PASSIVE VOICE
+--------------------------------------------------------------------------------
+- Active Voice: Subject performs the action:
+  The hunter killed the lion.
+- Passive Voice: Subject receives the action (Object + auxiliary "be" + past participle + agent by):
+  The lion was killed by the hunter.
+
+
+================================================================================
+MODULE 7: ADVERBS & ADVERBIAL CLAUSES (WEEK 9)
+================================================================================
+Subordinate Adverbial Clauses:
+1. Adverbial Clause of Time: Introduced by when, while, before, after, since, until.
+   - Example: [When the bell rang], the students entered the examination hall.
+   - Function: Modifies the verb "entered", expressing time.
+2. Adverbial Clause of Reason / Cause: Introduced by because, since, as.
+   - Example: She passed the examination [because she prepared diligently].
+3. Adverbial Clause of Condition: Introduced by if, unless, provided that.
+   - Example: You will excel [if you practice past questions].
+4. Adverbial Clause of Concession: Introduced by although, even though, whereas.
+   - Example: [Although he was exhausted], he completed the marathon.
+
+
+================================================================================
+MODULE 8: FIGURES OF SPEECH & SUMMARY TECHNIQUES (WEEK 10)
+================================================================================
+1. Simile: Direct comparison using "like" or "as" (e.g., He fought like a wounded lion).
+2. Metaphor: Direct equation without "like" or "as" (e.g., The classroom was a zoo).
+3. Personification: Giving human qualities to non-human objects or abstractions (e.g., The wind whispered through the trees).
+4. Hyperbole: Deliberate dramatic exaggeration (e.g., I have told you a million times).
+5. Irony: Contrast between expectation and reality, or literal words and intended meaning.
+6. Oxymoron: Placing two contradictory terms side-by-side (e.g., Deafening silence, bittersweet memory).
+7. Synecdoche: A part represents the whole (e.g., "All hands on deck" where hands = sailors).
+8. Metonymy: Replacing a name with an attribute associated with it (e.g., "The Pen is mightier than the Sword").
+
+
+================================================================================
+MODULE 9: COMPREHENSIVE GRAMMATICAL ACRONYMS & CODES
+================================================================================
+1. OSASCOMP: Order of cumulative adjectives (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose).
+2. SVO: Subject - Verb - Object sentence pattern.
+3. SVOCA: Subject - Verb - Object - Complement - Adverbial.
+4. IPA: International Phonetic Alphabet.
+5. RP: Received Pronunciation (Standard British English reference accent).
+6. EFL: English as a Foreign Language.
+7. ESL: English as a Second Language.
+8. NP: Noun Phrase.
+9. VP: Verb Phrase.
+10. PP: Prepositional Phrase.
+
+
+================================================================================
+MODULE 10: COMPLETE CHRONOLOGY OF THE ENGLISH LANGUAGE & LITERATURE
+================================================================================
+- c. 450–1100 AD: Old English (Anglo-Saxon period); composition of the epic poem Beowulf.
+- 1066: The Norman Conquest introduces thousands of Anglo-Norman French loanwords into Old English.
+- c. 1100–1500: Middle English period; Geoffrey Chaucer writes The Canterbury Tales.
+- c. 1400–1600: The Great Vowel Shift fundamentally transforms English pronunciation of long vowels.
+- 1476: William Caxton introduces the printing press to Westminster, launching standard English spelling.
+- 1564–1616: William Shakespeare writes 37 plays and 154 sonnets, coining over 1,700 new English words.
+- 1611: King James Version (KJV) of the Holy Bible published, permanently shaping English idiom and syntax.
+- 1755: Samuel Johnson publishes A Dictionary of the English Language, standardizing English lexicography.
+- 1928: The Oxford English Dictionary (OED) first edition completed after 70 years of research.
+
+
+================================================================================
+MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION DRILLS
+================================================================================
+1. Grammar Identification Drill: Identify the grammatical name and function of the bracketed expression:
+   "The committee rejected [what the contractor proposed]."
+   - Grammatical Name: Noun Clause.
+   - Grammatical Function: Direct object of the transitive verb "rejected".
+
+2. Adjective Order Drill: Arrange in correct order: table / mahogany / circular / handsome / large.
+   - handsome (Opinion) -> large (Size) -> circular (Shape) -> mahogany (Material) -> table (Noun).
+   - Answer: A handsome, large, circular mahogany table.
+
+================================================================================
+END OF ENGLISH STUDIES KNOWLEDGE BASE
+================================================================================

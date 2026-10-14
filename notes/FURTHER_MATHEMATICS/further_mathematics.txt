@@ -1,0 +1,271 @@
+# ================================================================================
+# SS2 / YEAR 11 FURTHER MATHEMATICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: ADVANCED QUADRATIC EQUATIONS & SYMMETRIC FUNCTIONS (WEEK 1)
+  - 1.1 Review of Quadratic Theory & Methods
+  - 1.2 Symmetric Functions of Roots (α and β): Sum, Difference & Powers
+  - 1.3 Transformation of Quadratic Equations
+
+MODULE 2: CALCULUS: TANGENTS AND NORMALS TO CURVES (WEEK 2)
+  - 2.1 The Derivative as a Gradient Function (dy/dx)
+  - 2.2 Equation of a Tangent Line to a Curve
+  - 2.3 Equation of a Normal Line to a Curve
+
+MODULE 3: POLYNOMIALS I & II: ALGEBRA & THEOREMS (WEEKS 3 & 4)
+  - 3.1 Definition, Degree & Standard Form of Polynomials
+  - 3.2 Polynomial Operations & Long Division Algorithm
+  - 3.3 The Remainder Theorem (P(c) = R) & Applications
+  - 3.4 The Factor Theorem & Root Determination
+
+MODULE 4: CUBIC EQUATIONS & FACTORIZATION (WEEKS 6 & 8)
+  - 4.1 Factorizing Cubic Expressions Completely
+  - 4.2 Roots of Cubic Equations: Relations between Roots & Coefficients
+  - 4.3 Solving Higher-Degree Polynomial Equations
+
+MODULE 5: MATHEMATICAL LOGIC & FORMAL REASONING (WEEKS 9 & 10)
+  - 5.1 Simple & Compound Statements, Truth Values
+  - 5.2 Logical Connectives: Negation (~), Conjunction (∧), Disjunction (∨)
+  - 5.3 Conditional (⇒) & Biconditional (⇔) Propositions
+  - 5.4 Converse, Inverse & Contrapositive
+  - 5.5 Tautologies, Contradictions & Valid Deductive Inferences
+
+MODULE 6: COMPREHENSIVE FURTHER MATHEMATICS ACRONYMS & SYMBOLIC CODES
+MODULE 7: COMPLETE CHRONOLOGY OF ADVANCED ALGEBRAIC & LOGICAL MILESTONES
+MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & PROOFS
+
+
+================================================================================
+MODULE 1: ADVANCED QUADRATIC EQUATIONS & SYMMETRIC FUNCTIONS (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 ROOTS AND COEFFICIENTS RELATIONSHIP
+--------------------------------------------------------------------------------
+For any general quadratic equation ax² + bx + c = 0 with roots α and β:
+- Sum of Roots: α + β = -b / a
+- Product of Roots: αβ = c / a
+
+--------------------------------------------------------------------------------
+### 1.2 SYMMETRIC FUNCTIONS OF ROOTS (THE MASTER IDENTITIES)
+--------------------------------------------------------------------------------
+A function f(α, β) is symmetric if exchanging α and β leaves the expression unchanged. Every symmetric rational function can be expressed purely in terms of (α + β) and (αβ):
+
+1. Sum of Squares:
+   α² + β² = (α + β)² - 2αβ
+
+2. Difference of Roots:
+   (α - β)² = (α + β)² - 4αβ   =>   |α - β| = √[(α + β)² - 4αβ]
+
+3. Sum of Cubes:
+   α³ + β³ = (α + β)³ - 3αβ(α + β)
+
+4. Sum of Reciprocals:
+   1/α + 1/β = (α + β) / (αβ)
+
+5. Sum of Reciprocal Squares:
+   1/α² + 1/β² = (α² + β²) / (αβ)² = [(α + β)² - 2αβ] / (αβ)²
+
+6. Sum of Fourth Powers:
+   α⁴ + β⁴ = (α² + β²)² - 2(αβ)² = [(α + β)² - 2αβ]² - 2(αβ)²
+
+--------------------------------------------------------------------------------
+### 1.3 TRANSFORMATION OF EQUATIONS
+--------------------------------------------------------------------------------
+To form a new quadratic equation whose roots are f(α) and f(β):
+Equation: x² - (New Sum of Roots)x + (New Product of Roots) = 0
+
+
+================================================================================
+MODULE 2: CALCULUS: TANGENTS AND NORMALS TO CURVES (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 THE DERIVATIVE AS GRADIENT
+--------------------------------------------------------------------------------
+- For a smooth continuous curve y = f(x), the first derivative dy/dx gives the exact gradient (slope, m_tangent) of the tangent line to the curve at any point P(x1, y1):
+  m_tangent = [dy / dx] evaluated at (x1, y1).
+
+--------------------------------------------------------------------------------
+### 2.2 EQUATION OF THE TANGENT LINE
+--------------------------------------------------------------------------------
+The tangent is a straight line that touches the curve at P(x1, y1) with slope m = dy/dx:
+y - y1 = m_tangent * (x - x1)
+
+--------------------------------------------------------------------------------
+### 2.3 EQUATION OF THE NORMAL LINE
+--------------------------------------------------------------------------------
+The normal line is perpendicular to the tangent line at the point of contact P(x1, y1).
+Since the product of gradients of two perpendicular lines is -1:
+m_tangent * m_normal = -1   =>   m_normal = -1 / m_tangent
+Equation of the Normal:
+y - y1 = (-1 / m_tangent) * (x - x1)
+
+
+================================================================================
+MODULE 3: POLYNOMIALS I & II: ALGEBRA & THEOREMS (WEEKS 3 & 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 POLYNOMIAL DEFINITIONS & LONG DIVISION
+--------------------------------------------------------------------------------
+1. General Form:
+   P(x) = an*x^n + a(n-1)*x^(n-1) + ... + a1*x + a0  (where an ≠ 0, n is a non-negative integer).
+   - n is the degree of the polynomial.
+   - an is the leading coefficient; a0 is the constant term.
+
+2. Division Algorithm:
+   For any polynomial P(x) divided by a non-zero divisor D(x):
+   P(x) = Q(x) * D(x) + R(x)
+   Where Q(x) is the quotient, and R(x) is the remainder (with degree of R(x) < degree of D(x)).
+
+--------------------------------------------------------------------------------
+### 3.2 THE REMAINDER THEOREM
+--------------------------------------------------------------------------------
+Statement:
+If a polynomial P(x) is divided by a linear divisor (x - c), the remainder R is equal to the value of the polynomial evaluated at x = c:
+Remainder R = P(c)
+
+If divided by (ax - b):
+Remainder R = P(b / a)
+
+--------------------------------------------------------------------------------
+### 3.3 THE FACTOR THEOREM
+--------------------------------------------------------------------------------
+Statement:
+A linear expression (x - c) is an exact factor of a polynomial P(x) IF AND ONLY IF the remainder is zero:
+P(c) = 0   <=>   (x - c) is a factor of P(x).
+Similarly, (ax - b) is a factor of P(x) if and only if P(b / a) = 0.
+
+
+================================================================================
+MODULE 4: CUBIC EQUATIONS & FACTORIZATION (WEEKS 6 & 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 FACTORIZING CUBIC EXPRESSIONS COMPLETELY
+--------------------------------------------------------------------------------
+To factorize P(x) = ax³ + bx² + cx + d:
+1. Use the Rational Root Theorem to test integer factors of the constant term d (±1, ±2, ±3...).
+2. Find a value c such that P(c) = 0. By the Factor Theorem, (x - c) is a factor.
+3. Divide P(x) by (x - c) using polynomial long division or synthetic division to obtain a quadratic quotient Q(x).
+4. Factorize the quadratic quotient Q(x) into two linear factors to obtain the complete product of three linear factors: P(x) = a(x - c)(x - d)(x - e).
+
+--------------------------------------------------------------------------------
+### 4.2 RELATIONS BETWEEN ROOTS AND COEFFICIENTS OF A CUBIC EQUATION
+--------------------------------------------------------------------------------
+Let the roots of ax³ + bx² + cx + d = 0 be α, β, and γ:
+1. Sum of Roots:
+   α + β + γ = -b / a
+2. Sum of Pairwise Products:
+   αβ + βγ + γα = c / a
+3. Product of All Three Roots:
+   αβγ = -d / a
+
+Equation Formation:
+x³ - (α + β + γ)x² + (αβ + βγ + γα)x - (αβγ) = 0
+
+
+================================================================================
+MODULE 5: MATHEMATICAL LOGIC & FORMAL REASONING (WEEKS 9 & 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 PROPOSITIONS & TRUTH TABLES
+--------------------------------------------------------------------------------
+- A Statement (Proposition) is a declarative sentence that is either strictly True (T) or strictly False (F), but not both.
+
+Core Logical Connectives:
+1. Negation (~P or ¬P): "NOT P"
+   - True when P is False; False when P is True.
+2. Conjunction (P ∧ Q): "P AND Q"
+   - True IF AND ONLY IF both P and Q are True simultaneously.
+3. Disjunction (P ∨ Q): "P OR Q" (Inclusive)
+   - True if at least one of P or Q is True; False only when both are False.
+4. Conditional (P ⇒ Q): "IF P THEN Q" (Implication)
+   - False ONLY when the antecedent P is True and the consequent Q is False. In all other cases, it is True.
+5. Biconditional (P ⇔ Q): "P IF AND ONLY IF Q" (Equivalence)
+   - True when P and Q have the SAME truth value (both T or both F).
+
+--------------------------------------------------------------------------------
+### 5.2 CONVERSE, INVERSE & CONTRAPOSITIVE
+--------------------------------------------------------------------------------
+Given the conditional proposition P ⇒ Q:
+- Converse: Q ⇒ P
+- Inverse: ~P ⇒ ~Q
+- Contrapositive: ~Q ⇒ ~P
+
+* FUNDAMENTAL THEOREM OF EQUIVALENCE:
+  A conditional statement is LOGICALLY EQUIVALENT to its CONTRAPOSITIVE:
+  (P ⇒ Q) ≡ (~Q ⇒ ~P)
+  Similarly, the converse is logically equivalent to the inverse:
+  (Q ⇒ P) ≡ (~P ⇒ ~Q)
+
+--------------------------------------------------------------------------------
+### 5.3 TAUTOLOGIES, CONTRADICTIONS & VALID INFERENCES
+--------------------------------------------------------------------------------
+1. Tautology: A compound proposition that is ALWAYS True regardless of the truth values of its constituent variables (e.g., P ∨ ~P).
+2. Contradiction: A compound proposition that is ALWAYS False regardless of truth values (e.g., P ∧ ~P).
+3. Rules of Valid Inference:
+   - Modus Ponens (Law of Detachment): If (P ⇒ Q) is true and P is true, then Q MUST be true.
+   - Modus Tollens (Law of Contraposition): If (P ⇒ Q) is true and ~Q is true, then ~P MUST be true.
+
+
+================================================================================
+MODULE 6: COMPREHENSIVE FURTHER MATHEMATICS ACRONYMS & SYMBOLIC CODES
+================================================================================
+1. iff: If and only if (Biconditional equivalence, ⇔).
+2. Q.E.D.: Quod Erat Demonstrandum (used to conclude a formal proof).
+3. LHS / RHS: Left-Hand Side / Right-Hand Side.
+4. dy/dx: First derivative (Leibniz notation).
+5. d²y/dx²: Second derivative.
+6. ∧: Conjunction (Logical AND).
+7. ∨: Disjunction (Logical OR).
+8. ¬ or ~: Negation (Logical NOT).
+9. ⇒: Material Implication (Conditional IF...THEN).
+10. ⇔: Material Equivalence (Biconditional).
+11. ≡: Logically equivalent to / identically equal to.
+12. ∀: Universal quantifier ("for all", "for every").
+13. ∃: Existential quantifier ("there exists").
+
+
+================================================================================
+MODULE 7: COMPLETE CHRONOLOGY OF ADVANCED ALGEBRAIC & LOGICAL MILESTONES
+================================================================================
+- 1545: Gerolamo Cardano publishes Ars Magna, presenting the algebraic solutions for cubic and quartic equations.
+- 1591: François Viète (France) publishes In Artem Analyticam Isagoge, introducing modern symbolic algebra and the relationships between roots and polynomial coefficients (Viète's Formulas).
+- 1665–1684: Sir Isaac Newton and Gottfried Wilhelm Leibniz independently invent Infinitesimal Calculus, introducing derivatives, tangents, and rates of change.
+- 1847: George Boole (Britain) publishes The Mathematical Analysis of Logic, founding Boolean Algebra and uniting propositional logic with algebraic operations.
+- 1858: Augustus De Morgan formulates De Morgan's Laws: ~(P ∧ Q) ≡ ~P ∨ ~Q and ~(P ∨ Q) ≡ ~P ∧ ~Q.
+- 1879: Gottlob Frege publishes Begriffsschrift, founding modern mathematical logic, quantifiers, and formal proof theory.
+
+
+================================================================================
+MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & PROOFS
+================================================================================
+1. Worked Tangent & Normal Drill: Find the equations of the tangent and normal to the curve y = 2x² - 3x + 1 at the point P(2, 3).
+   - Derivative: dy/dx = 4x - 3.
+   - At x = 2: m_tangent = 4(2) - 3 = 8 - 3 = 5.
+   - Equation of Tangent: y - 3 = 5(x - 2)  =>  y - 3 = 5x - 10  =>  y = 5x - 7 (or 5x - y - 7 = 0).
+   - Normal Gradient: m_normal = -1/5.
+   - Equation of Normal: y - 3 = (-1/5)(x - 2)  =>  5(y - 3) = -x + 2  =>  5y - 15 = -x + 2  =>  x + 5y - 17 = 0.
+
+2. Worked Remainder & Factor Drill: When P(x) = 2x³ + ax² - 5x + 6 is divided by (x - 2), the remainder is 20. Find the value of constant a.
+   - By Remainder Theorem: P(2) = 20.
+   - P(2) = 2(2)³ + a(2)² - 5(2) + 6 = 2(8) + 4a - 10 + 6 = 16 + 4a - 4 = 12 + 4a.
+   - 12 + 4a = 20  =>  4a = 8  =>  a = 2.
+
+3. Worked Truth Table Drill: Prove that P ⇒ Q is logically equivalent to ~P ∨ Q.
+   - When P = T, Q = T: P ⇒ Q = T;  ~P ∨ Q = F ∨ T = T.
+   - When P = T, Q = F: P ⇒ Q = F;  ~P ∨ Q = F ∨ F = F.
+   - When P = F, Q = T: P ⇒ Q = T;  ~P ∨ Q = T ∨ T = T.
+   - When P = F, Q = F: P ⇒ Q = T;  ~P ∨ Q = T ∨ F = T.
+   - Columns are identical in all truth value assignments; therefore (P ⇒ Q) ≡ (~P ∨ Q) (Q.E.D.).
+
+================================================================================
+END OF FURTHER MATHEMATICS KNOWLEDGE BASE
+================================================================================

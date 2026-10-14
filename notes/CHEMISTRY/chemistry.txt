@@ -1,6 +1,8 @@
-# SS1 / G11 CHEMISTRY COMPREHENSIVE STUDY NOTES
-# MODULES: THE PERIODIC TABLE, PERIODIC TRENDS, OXIDATION STATES, AND REDOX REACTIONS
-
+# ================================================================================
+# SS1 & SS2 CHEMISTRY COMPREHENSIVE STUDY NOTES
+# [⭐ TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
+# Modules: The Periodic Table, Periodic Trends, Oxidation States, and Redox Reactions
+# ================================================================================
 
 ================================================================================
 MODULE 1: THE PERIODIC TABLE (WEEK 1)
@@ -1220,6 +1222,48 @@ MODULE 5: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
     - Step 2: For every H+ ion remaining, add an equal number of OH- ions to BOTH sides.
     - Step 3: Combine (H+ + OH-) into H2O, and cancel redundant H2O across sides.
     - The final equation must contain OH- and H2O (never free H+ ions in alkaline medium).
+
+================================================================================
+MODULE 6: COMPREHENSIVE CHEMISTRY ACRONYMS, ABBREVIATIONS & CODES
+================================================================================
+1. IUPAC: International Union of Pure and Applied Chemistry.
+2. STP: Standard Temperature and Pressure (0°C / 273.15 K, 1 atm / 101.325 kPa; molar gas volume = 22.4 dm³/mol).
+3. RTP: Room Temperature and Pressure (25°C / 298.15 K, 1 atm; molar gas volume = 24.0 dm³/mol).
+4. O.N. / O.S.: Oxidation Number / Oxidation State.
+5. OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain of electrons.
+6. LEO GER: Lose Electrons Oxidation, Gain Electrons Reduction.
+7. CFCs: Chlorofluorocarbons (ozone-depleting refrigerants).
+8. VOC: Volatile Organic Compound.
+9. EDTA: Ethylenediaminetetraacetic Acid (hexadentate chelating agent in complexometric titrations).
+10. EMF: Electromotive Force (standard cell potential E°cell).
+11. SHE: Standard Hydrogen Electrode (reference electrode assigned 0.00 V).
+12. BOD: Biochemical Oxygen Demand (indicator of water pollution).
+13. COD: Chemical Oxygen Demand.
+14. ppm: Parts per million (1 mg/L or 1 mg/kg).
+15. amu / u: Atomic Mass Unit (unified atomic mass unit, 1/12th mass of carbon-12).
+16. VSEPR: Valence Shell Electron Pair Repulsion theory.
+17. MO: Molecular Orbital.
+18. LCM: Lowest Common Multiple (used to equalize electrons in redox equations).
+
+
+================================================================================
+MODULE 7: COMPLETE CHRONOLOGY OF CHEMICAL DISCOVERIES, SCIENTISTS & MILESTONES
+================================================================================
+- 1661: Robert Boyle publishes The Sceptical Chymist, defining chemical elements and disproving the classical Greek four-element theory.
+- 1789: Antoine Lavoisier publishes Traité Élémentaire de Chimie, formulating the Law of Conservation of Mass and publishing the first modern list of 33 elements.
+- 1803: John Dalton proposes the Modern Atomic Theory, establishing that all matter consists of indivisible atoms combining in simple whole-number ratios.
+- 1811: Amedeo Avogadro proposes Avogadro's Hypothesis: equal volumes of all gases under identical temperature and pressure contain equal numbers of molecules.
+- 1829: Johann Wolfgang Döbereiner formulates the Law of Triads, grouping elements into threes with the middle element's atomic mass equaling the average of the outer two.
+- 1834: Michael Faraday formulates Faraday's Laws of Electrolysis, linking electrical charge quantity to the mass of substance deposited.
+- 1864: John Newlands proposes the Law of Octaves, observing that every eighth element displays similar chemical properties when arranged by increasing atomic mass.
+- 1869: Dmitri Mendeleev (Russia) and Julius Lothar Meyer (Germany) construct the Periodic Table, with Mendeleev accurately predicting the properties of undiscovered elements (Gallium, Scandium, Germanium).
+- 1909: Søren Peder Lauritz Sørensen introduces the pH scale (negative logarithm of hydrogen ion activity).
+- 1913: Henry Moseley uses characteristic X-ray spectroscopy to prove that Atomic Number (nuclear charge Z), not atomic mass, is the true periodic organizing principle.
+- 1913: Niels Bohr introduces the Bohr Atomic Model with quantized electron orbits.
+- 1916: Gilbert N. Lewis proposes the Octet Rule and covalent electron sharing (Lewis dot structures).
+- 1923: Johannes Brønsted and Thomas Lowry independently define acids as proton (H+) donors and bases as proton acceptors.
+- 1932: Linus Pauling establishes the Pauling Electronegativity Scale, assigning Fluorine the highest value (3.98).
+
 
 ================================================================================
 END OF CHEMISTRY KNOWLEDGE BASE

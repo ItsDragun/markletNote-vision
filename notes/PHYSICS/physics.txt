@@ -1,0 +1,386 @@
+# ================================================================================
+# SS2 / YEAR 11 PHYSICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: GEOMETRICAL OPTICS & LIGHT WAVES I (WEEK 1)
+  - 1.1 Nature of Light & Rectilinear Propagation
+  - 1.2 Pinhole Camera, Shadows (Umbra & Penumbra) & Eclipses
+  - 1.3 Reflection of Light at Plane Surfaces & Multiple Reflections
+  - 1.4 Spherical Curved Mirrors (Concave & Convex) & The Mirror Formula
+
+MODULE 2: LIGHT WAVES II: REFRACTION & DISPERSION (WEEK 2)
+  - 2.1 Refraction of Light & Snell's Law
+  - 2.2 Refractive Index, Real & Apparent Depth
+  - 2.3 Critical Angle, Total Internal Reflection (TIR) & Optical Fibers
+  - 2.4 Refraction through Triangular Prisms & Dispersion into Pure Spectrum
+
+MODULE 3: SOUND WAVES: PRODUCTION, PROPAGATION & CHARACTERISTICS (WEEKS 3 & 6)
+  - 3.1 Nature of Sound as a Mechanical Longitudinal Wave
+  - 3.2 Speed of Sound in Gases, Liquids & Solids
+  - 3.3 Characteristics of Musical Notes: Pitch, Loudness & Quality (Timbre)
+  - 3.4 Reflection of Sound: Echoes, Reverberation & Echo Depth Sounding (SONAR)
+  - 3.5 Stationary Waves, Harmonics in Vibrating Strings & Air Columns (Pipes)
+
+MODULE 4: THE HUMAN EYE & OPTICAL INSTRUMENTS (WEEK 4)
+  - 4.1 Structure & Optical Function of the Human Eye
+  - 4.2 Power of Accommodation (Near Point & Far Point)
+  - 4.3 Defects of Vision & Lens Corrections (Myopia, Hypermetropia, Astigmatism, Presbyopia)
+  - 4.4 Comparison between the Human Eye and the Photographic Camera
+
+MODULE 5: ELECTROSTATICS: ELECTRIC CHARGES & COULOMB'S LAW (WEEK 8)
+  - 5.1 Concept of Electric Charge (Positive & Negative) & Quantization
+  - 5.2 Methods of Charging Bodies: Friction, Conduction & Electrostatic Induction
+  - 5.3 The Gold-Leaf Electroscope: Structure, Testing & Charge Detection
+  - 5.4 Coulomb's Inverse Square Law of Electrostatics
+
+MODULE 6: ELECTRIC FIELDS, CAPACITORS & DIELECTRICS (WEEK 9)
+  - 6.1 Electric Field Lines, Field Intensity (E) & Electric Potential (V)
+  - 6.2 Capacitors, Capacitance (C = Q / V) & Dielectric Materials
+  - 6.3 Factors Governing Capacitance of a Parallel Plate Capacitor
+  - 6.4 Series & Parallel Combinations of Capacitors & Energy Stored
+
+MODULE 7: COMPREHENSIVE PHYSICS ACRONYMS, ABBREVIATIONS & UNIT CODES
+MODULE 8: COMPLETE CHRONOLOGY OF PHYSICAL DISCOVERIES, SCIENTISTS & LAWS
+MODULE 9: HIGH-YIELD FORMULA CHEATSHEET & WORKED EXAMINATION DRILLS
+
+
+================================================================================
+MODULE 1: GEOMETRICAL OPTICS & LIGHT WAVES I (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 NATURE OF LIGHT & RECTILINEAR PROPAGATION
+--------------------------------------------------------------------------------
+1. Nature of Light:
+   - Light is a form of radiant energy that travels as transverse electromagnetic waves with a speed in vacuum/air of c = 3.0 × 10^8 m/s.
+   - It requires no material medium for transmission (can travel through a vacuum).
+
+2. Rectilinear Propagation of Light:
+   - Light travels strictly in straight lines in a homogeneous, isotropic transparent medium.
+   - Evidence / Natural Consequences:
+     * Formation of sharp shadows behind opaque objects.
+     * Operation of the pinhole camera.
+     * Solar and lunar eclipses.
+
+--------------------------------------------------------------------------------
+### 1.2 PINHOLE CAMERA, SHADOWS & ECLIPSES
+--------------------------------------------------------------------------------
+1. Pinhole Camera:
+   - Image Characteristics: Real, inverted, and vertically/horizontally reversed.
+   - Magnification Formula:
+     m = (Image Height / Object Height) = (Image Distance, v / Object Distance, u)
+   - Effect of Pinhole Size:
+     * Small pinhole: Sharp, focused image with dim illumination.
+     * Large pinhole: Multiple overlapping images causing a blurred, bright image.
+
+2. Shadows & Eclipses:
+   - Umbra: The region of total darkness where all direct light rays from the source are completely obstructed.
+   - Penumbra: The surrounding region of partial shadow illuminated by some parts of an extended light source.
+   - Solar Eclipse (Eclipse of the Sun): The Moon passes directly between the Sun and the Earth (Sun -> Moon -> Earth).
+   - Lunar Eclipse (Eclipse of the Moon): The Earth passes directly between the Sun and the Moon (Sun -> Earth -> Moon).
+
+--------------------------------------------------------------------------------
+### 1.3 REFLECTION OF LIGHT AT PLANE SURFACES
+--------------------------------------------------------------------------------
+1. Laws of Reflection:
+   - First Law: The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.
+   - Second Law: The angle of incidence (i) is equal to the angle of reflection (r): i = r.
+
+2. Characteristics of Images Formed by a Plane Mirror:
+   - Virtual (cannot be formed on a screen).
+   - Upright (erect).
+   - Same size as the object (magnification m = 1).
+   - Laterally inverted (left appears right, right appears left).
+   - Image distance behind the mirror equals object distance in front (v = u).
+
+3. Multiple Reflections (Inclined Mirrors):
+   Number of images formed (n) by two plane mirrors inclined at an angle θ:
+   n = (360° / θ) - 1
+
+--------------------------------------------------------------------------------
+### 1.4 SPHERICAL CURVED MIRRORS & THE MIRROR FORMULA
+--------------------------------------------------------------------------------
+1. Types of Curved Mirrors:
+   - Concave (Converging) Mirror: Reflecting surface curves inward. Can form both real and virtual images. Focus is real (f is positive in the real-is-positive convention).
+   - Convex (Diverging) Mirror: Reflecting surface bulges outward. Always forms virtual, erect, and diminished images. Focus is virtual. Used as vehicle rear-view mirrors because of its wide field of view.
+
+2. The Mirror Formula & Linear Magnification:
+   1/f = 1/u + 1/v
+   Where:
+   - f = Focal length (f = r / 2, where r is radius of curvature).
+   - u = Object distance from mirror pole.
+   - v = Image distance from mirror pole.
+   - Linear Magnification: m = Image Height / Object Height = v / u.
+   * Sign Convention (Real is Positive):
+     - Concave mirror: f is positive (+).
+     - Convex mirror: f is negative (-).
+     - Real image: v is positive (+).
+     - Virtual image: v is negative (-).
+
+
+================================================================================
+MODULE 2: LIGHT WAVES II: REFRACTION & DISPERSION (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 REFRACTION OF LIGHT & SNELL'S LAW
+--------------------------------------------------------------------------------
+1. Definition:
+   - Refraction is the bending or change in direction of a light wave as it passes obliquely from one optical medium into another of different optical density, caused by a change in wave speed.
+   - When passing from optically less dense to denser medium (e.g., air to glass): light slows down and bends TOWARDS the normal (i > r).
+   - When passing from denser to less dense medium (e.g., glass to air): light speeds up and bends AWAY from the normal (i < r).
+
+2. Laws of Refraction:
+   - First Law: The incident ray, the refracted ray, and the normal at the point of incidence all lie in the same plane.
+   - Second Law (Snell's Law): The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of media:
+     sin(i) / sin(r) = n  (Refractive Index)
+
+--------------------------------------------------------------------------------
+### 2.2 REFRACTIVE INDEX FORMULAS
+--------------------------------------------------------------------------------
+The refractive index (n) can be calculated using four equivalent relationships:
+1. Snell's Law: n = sin(i) / sin(r)
+2. Wave Speed Ratio: n = (Speed of light in vacuum or air, c) / (Speed of light in medium, v)
+3. Wavelength Ratio: n = λ_air / λ_medium
+4. Apparent Depth Ratio: n = Real Depth / Apparent Depth
+
+--------------------------------------------------------------------------------
+### 2.3 CRITICAL ANGLE, TOTAL INTERNAL REFLECTION (TIR) & OPTICAL FIBERS
+--------------------------------------------------------------------------------
+1. Conditions for Total Internal Reflection (TIR):
+   - Light must be traveling from an OPTICALLY DENSER medium towards an OPTICALLY LESS DENSE medium (e.g., glass to air, water to air).
+   - The angle of incidence in the denser medium must EXCEED the critical angle (i > c).
+
+2. Critical Angle (c):
+   The angle of incidence in the denser medium for which the corresponding angle of refraction in the less dense medium is exactly 90°.
+   Formula:
+   sin(c) = 1 / n   =>   n = 1 / sin(c)
+   - For Crown Glass (n ≈ 1.5): c ≈ 42°.
+   - For Water (n ≈ 1.33): c ≈ 48.6°.
+   - For Diamond (n ≈ 2.42): c ≈ 24.4° (explains diamond's exceptional brilliance and sparkling fire).
+
+3. Technological Applications of TIR:
+   - Fiber Optics (Endoscopes in medicine, ultra-high-speed broadband telecommunications).
+   - Totally reflecting 45°-90°-45° glass prisms in periscopes and binoculars.
+   - Formation of mirages on hot desert or tarmac roads.
+
+--------------------------------------------------------------------------------
+### 2.4 PRISM REFRACTION & DISPERSION
+--------------------------------------------------------------------------------
+- Dispersion of Light: The separation of white light into its constituent spectral colors (Red, Orange, Yellow, Green, Blue, Indigo, Violet — ROYGBIV) when passed through a triangular glass prism.
+- Cause: Each color has a different wavelength and speed in glass; Red light has the longest wavelength and is refracted the LEAST; Violet light has the shortest wavelength and is refracted the MOST.
+
+
+================================================================================
+MODULE 3: SOUND WAVES (WEEKS 3 & 6)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 NATURE OF SOUND & SPEED IN MEDIA
+--------------------------------------------------------------------------------
+1. Nature:
+   - Sound is a mechanical longitudinal wave produced by vibrating bodies.
+   - Consists of alternating compressions (regions of high pressure and density) and rarefactions (regions of low pressure and density).
+   - Sound CANNOT travel through a vacuum (demonstrated by the electric bell in a bell jar experiment).
+
+2. Speed of Sound in Media:
+   - Speed depends on the elasticity (bulk modulus) and density of the medium:
+     v_solids > v_liquids > v_gases.
+   - In dry air at 0°C: ~330 m/s; at 20°C: ~340 m/s (speed increases with temperature: v ∝ √T).
+   - In water: ~1,500 m/s.
+   - In steel: ~5,000 m/s.
+
+--------------------------------------------------------------------------------
+### 3.2 CHARACTERISTICS OF MUSICAL NOTES
+--------------------------------------------------------------------------------
+1. Pitch:
+   - The physiological sensation of highness or lowness of sound.
+   - Directly dependent on the FREQUENCY of the sound wave. Higher frequency = higher pitch.
+
+2. Loudness & Intensity:
+   - Loudness is the subjective sensation of sound volume; Intensity is the objective energy transmitted per unit area per second (W/m²).
+   - Directly proportional to the SQUARE of the AMPLITUDE (I ∝ A²). Larger amplitude = louder sound.
+
+3. Quality (Timbre):
+   - The characteristic that enables the ear to distinguish between two musical notes of the same pitch and loudness produced by different instruments (e.g., violin vs. flute).
+   - Governed by the NUMBER and RELATIVE INTENSITIES of OVERTONES (harmonics) accompanying the fundamental frequency.
+
+--------------------------------------------------------------------------------
+### 3.3 ECHOES & SONAR
+--------------------------------------------------------------------------------
+- Echo: The repetition of a sound produced by the reflection of sound waves from a distant obstacle (cliff, wall, seabed).
+- Persistence of Hearing: The human ear retains a sound sensation for 0.1 seconds. To hear a distinct echo in air (v = 340 m/s):
+  Minimum distance d = (v × t) / 2 = (340 × 0.1) / 2 = 17 meters.
+- Echo Distance Formula:
+  v = (2 * d) / t   =>   d = (v * t) / 2
+  Where:
+  - d = Distance to the reflecting obstacle or seabed.
+  - v = Speed of sound in the medium.
+  - t = Total time elapsed between emission and reception.
+
+
+================================================================================
+MODULE 4: THE HUMAN EYE & OPTICAL INSTRUMENTS (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 EYE STRUCTURE & ACCOMMODATION
+--------------------------------------------------------------------------------
+1. Key Anatomical Components:
+   - Cornea: Front transparent window providing the majority of refractive power.
+   - Iris & Pupil: Regulate the intensity of light entering the eye (aperture control).
+   - Crystalline Eye Lens: Flexible, biconvex protein lens fine-tuning image focus.
+   - Ciliary Muscles: Contract or relax to alter lens curvature (focal length).
+   - Retina: Light-sensitive inner lining containing photoreceptors (rods for night/dim vision; cones for color vision). Real, inverted, diminished image is formed here.
+
+2. Power of Accommodation:
+   - The ability of the eye lens to automatically adjust its focal length using the ciliary muscles to focus objects at varying distances clearly onto the retina.
+   - Near Point: The closest distance at which an object can be clearly viewed without eye strain (~25 cm in healthy human adults).
+   - Far Point: The farthest distance clearly visible (Infinity, ∞).
+
+--------------------------------------------------------------------------------
+### 4.2 DEFECTS OF VISION & LENS CORRECTIONS
+--------------------------------------------------------------------------------
+| Defect of Vision | Meaning / Symptoms | Anatomical Cause | Optical Correction Lens |
+|------------------|-------------------|------------------|------------------------|
+| Myopia (Short-sightedness) | Can see near objects clearly, but distant objects appear blurred. | Eyeball is too long OR lens is too convex (refracts too strongly); image forms in FRONT of the retina. | Diverging (Concave) Lens |
+| Hypermetropia (Long-sightedness) | Can see distant objects clearly, but near objects appear blurred. | Eyeball is too short OR lens is too flat (refracts too weakly); image forms BEHIND the retina. | Converging (Convex) Lens |
+| Astigmatism | Objects in different planes (horizontal vs. vertical) cannot be focused simultaneously. | Non-uniform or uneven curvature of the cornea or lens. | Cylindrical Lens |
+| Presbyopia ("Old-age sight") | Loss of near-focusing ability with advancing age. | Progressive hardening of lens and weakening of ciliary muscles. | Bifocal or Reading (Convex) Glasses |
+
+
+================================================================================
+MODULE 5: ELECTROSTATICS: CHARGES & COULOMB'S LAW (WEEK 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 CHARGES & CHARGING METHODS
+--------------------------------------------------------------------------------
+1. Two Kinds of Charge:
+   - Positive Charge (vitreous, acquired by glass rubbed with silk due to electron loss).
+   - Negative Charge (resinous, acquired by ebonite/polythene rubbed with fur due to electron gain).
+   - Fundamental Law of Electrostatics: Like charges repel; unlike charges attract.
+   - Quantization of Charge: Q = n * e  (where e = 1.6 × 10^(-19) Coulombs).
+
+2. Methods of Charging:
+   - Friction (Triboelectric): Rubbing transfers electrons between insulators.
+   - Conduction (Contact): Direct physical touch transfers identical charge.
+   - Electrostatic Induction: Charging a neutral conductor without contact using a nearby charged body and earthing. Produces an OPPOSITE charge.
+
+--------------------------------------------------------------------------------
+### 5.2 COULOMB'S INVERSE SQUARE LAW
+--------------------------------------------------------------------------------
+Coulomb's Law states that the electrostatic force of attraction or repulsion between two point charges is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them.
+
+Formula:
+F = (k * |q1 * q2|) / r² = (q1 * q2) / (4 * π * ε0 * r²)
+Where:
+- F = Electrostatic force in Newtons (N).
+- q1, q2 = Magnitudes of the two charges in Coulombs (C).
+- r = Separation distance in meters (m).
+- ε0 = Permittivity of free space = 8.85 × 10^(-12) C²/(N·m²).
+- k = 1 / (4πε0) ≈ 9.0 × 10^9 N·m²/C² in vacuum or dry air.
+
+
+================================================================================
+MODULE 6: ELECTRIC FIELDS & CAPACITORS (WEEK 9)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 ELECTRIC FIELD INTENSITY & POTENTIAL
+--------------------------------------------------------------------------------
+1. Electric Field Intensity (E):
+   The electrostatic force exerted per unit positive charge placed at that point:
+   E = F / q = (k * Q) / r²  [Units: N/C or V/m]
+
+2. Electric Potential (V):
+   The work done in bringing a unit positive charge from infinity to that point against the electric field:
+   V = W / q = (k * Q) / r  [Units: Volts, V or J/C]
+   Relationship: E = -dV / dr  (Field intensity equals negative potential gradient).
+
+--------------------------------------------------------------------------------
+### 6.2 CAPACITANCE & PARALLEL PLATE CAPACITORS
+--------------------------------------------------------------------------------
+1. Definition of Capacitance (C):
+   The ratio of the charge (Q) on either conductor plate to the potential difference (V) between them:
+   C = Q / V  [Unit: Farad, F; 1 Farad = 1 Coulomb per Volt]
+
+2. Factors Governing Capacitance of a Parallel Plate Capacitor:
+   C = (ε0 * εr * A) / d = (ε * A) / d
+   - Area of Plates (A): C is directly proportional to overlapping plate area (C ∝ A).
+   - Separation Distance (d): C is inversely proportional to distance between plates (C ∝ 1/d).
+   - Dielectric Permittivity (εr): C is directly proportional to the relative permittivity/dielectric constant of the insulating medium (C ∝ εr).
+
+3. Energy Stored in a Charged Capacitor:
+   W = (1/2) * Q * V = (1/2) * C * V² = Q² / (2 * C)  [Joules, J]
+
+--------------------------------------------------------------------------------
+### 6.3 CAPACITOR COMBINATIONS
+--------------------------------------------------------------------------------
+1. Capacitors in Parallel:
+   - Same voltage across all capacitors: V_total = V1 = V2 = V3.
+   - Total charge sums up: Q_total = Q1 + Q2 + Q3.
+   - Equivalent Capacitance:
+     C_eq = C1 + C2 + C3 + ... + Cn
+
+2. Capacitors in Series:
+   - Same charge on all capacitors: Q_total = Q1 = Q2 = Q3.
+   - Total voltage splits: V_total = V1 + V2 + V3.
+   - Equivalent Capacitance:
+     1 / C_eq = 1 / C1 + 1 / C2 + 1 / C3 + ... + 1 / Cn
+
+
+================================================================================
+MODULE 7: COMPREHENSIVE PHYSICS ACRONYMS, ABBREVIATIONS & UNIT CODES
+================================================================================
+1. AC: Alternating Current.
+2. DC: Direct Current.
+3. EMF: Electromotive Force (measured in Volts).
+4. LASER: Light Amplification by Stimulated Emission of Radiation.
+5. LED: Light Emitting Diode.
+6. RADAR: Radio Detection and Ranging.
+7. SONAR: Sound Navigation and Ranging.
+8. SHM: Simple Harmonic Motion.
+9. STP: Standard Temperature and Pressure (0°C / 273 K, 101.3 kPa).
+10. TIR: Total Internal Reflection.
+11. UV: Ultraviolet.
+12. IR: Infrared.
+13. CRT: Cathode Ray Tube.
+14. eV: Electron Volt (1 eV = 1.6 × 10^(-19) J).
+15. SI Units: Système International d'Unités.
+
+
+================================================================================
+MODULE 8: COMPLETE CHRONOLOGY OF PHYSICAL DISCOVERIES, SCIENTISTS & LAWS
+================================================================================
+- 1621: Willebrord Snellius (Snell) discovers the exact mathematical law of light refraction (Snell's Law: sin i / sin r = constant).
+- 1672: Sir Isaac Newton performs his famous prism experiment, discovering the dispersion of white light into the spectrum.
+- 1687: Sir Isaac Newton publishes Philosophiæ Naturalis Principia Mathematica, establishing the Three Laws of Motion and Universal Gravitation.
+- 1785: Charles-Augustin de Coulomb publishes his experimental verification of the Inverse Square Law of Electrostatics (Coulomb's Law).
+- 1801: Thomas Young conducts the Double-Slit Experiment, proving conclusively that light is a wave through wave interference.
+- 1842: Christian Doppler discovers the Doppler Effect: the perceived frequency shift of sound waves from moving sources.
+- 1887: Heinrich Hertz experimentally generates and detects electromagnetic radio waves, confirming James Clerk Maxwell's 1865 electromagnetic theory.
+- 1905: Albert Einstein explains the Photoelectric Effect using Max Planck's quantum hypothesis (E = hf), establishing the photon nature of light and winning the 1921 Nobel Prize in Physics.
+
+
+================================================================================
+MODULE 9: HIGH-YIELD FORMULA CHEATSHEET & WORKED EXAMINATION DRILLS
+================================================================================
+1. Worked Refraction Drill: A ray of light in air enters glass of refractive index 1.50 at an angle of incidence of 30°. Find the angle of refraction.
+   - n = sin(i) / sin(r)  =>  1.50 = sin(30°) / sin(r)  =>  sin(r) = 0.500 / 1.50 = 0.3333.
+   - r = arcsin(0.3333) = 19.47° ≈ 19.5°.
+
+2. Worked Echo Sounding Drill: A research ship sends an ultrasonic sound pulse vertically downward into seawater (speed = 1,500 m/s). The reflected echo is detected after 2.4 seconds. What is the depth of the ocean floor?
+   - d = (v * t) / 2 = (1,500 * 2.4) / 2 = 3,600 / 2 = 1,800 meters.
+
+3. Worked Capacitor Drill: Two capacitors of 6 μF and 3 μF are connected in series across a 12 V battery. Find: (i) equivalent capacitance, (ii) total charge.
+   - In series: 1/C_eq = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2  =>  C_eq = 2 μF.
+   - Q = C_eq * V = (2 × 10^(-6) F) * 12 V = 24 μC (2.4 × 10^(-5) C).
+
+================================================================================
+END OF PHYSICS KNOWLEDGE BASE
+================================================================================

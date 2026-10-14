@@ -1,0 +1,317 @@
+# ================================================================================
+# SS2 / YEAR 11 DIGITAL TECHNOLOGIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: REVIEW OF DIGITAL FOUNDATIONS & SYSTEM ARCHITECTURE (WEEK 1)
+  - 1.1 Computer System Hierarchy: Hardware, Software & Firmware
+  - 1.2 Von Neumann Architecture & CPU Execution (Fetch-Decode-Execute Cycle)
+  - 1.3 Memory Hierarchy: Registers, Cache, RAM, ROM & Secondary Storage
+
+MODULE 2: ADVANCED WORD PROCESSING TECHNIQUES (WEEK 2)
+  - 2.1 Mail Merge: Data Source, Main Document & Merged Fields
+  - 2.2 Macros (VBA) for Workflow Automation
+  - 2.3 Templates, Paragraph Styles, Citations & Dynamic Table of Contents
+  - 2.4 Document Security: Encryption, Passwords & Track Changes Collaboration
+
+MODULE 3: ADVANCED SPREADSHEET MODELING I (WEEK 3)
+  - 3.1 Lookup & Reference Functions: VLOOKUP, HLOOKUP, XLOOKUP & INDEX-MATCH
+  - 3.2 Logical & Conditional Functions: IF, Nested IF, AND, OR, SUMIF(S), COUNTIF(S)
+  - 3.3 Pivot Tables & Pivot Charts: Data Aggregation & Dynamic Filtering
+
+MODULE 4: ADVANCED SPREADSHEET MODELING II (WEEK 4)
+  - 4.1 Financial Functions: PMT (Loan Payment), PV, FV, RATE & NPER
+  - 4.2 What-If Analysis Tools: Goal Seek & Scenario Manager
+  - 4.3 Data Validation, Error Checking (#N/A, #VALUE!, #REF!, #DIV/0!) & Auditing
+
+MODULE 5: ADVANCED PRESENTATION & MULTIMEDIA DESIGN (WEEK 6)
+  - 5.1 Slide Master Customization: Global Formatting & Layout Templates
+  - 5.2 Multimedia Integration: Audio, Video, Screen Recordings & Codecs
+  - 5.3 Interactive Action Buttons, Non-Linear Hyperlinks & Kiosk Delivery
+
+MODULE 6: WEB DESIGN I: HYPERTEXT MARKUP LANGUAGE (HTML5) (WEEK 8)
+  - 6.1 Principles of the World Wide Web & Client-Server Architecture
+  - 6.2 HTML5 Document Anatomy (DOCTYPE, html, head, body)
+  - 6.3 Semantic Elements: header, nav, main, section, article, aside, footer
+  - 6.4 Text Structuring, Hyperlinks, Images, Lists, Tables & Forms
+
+MODULE 7: WEB DESIGN II: CASCADING STYLE SHEETS (CSS3) (WEEK 9)
+  - 7.1 Methods of Applying CSS: Inline, Internal & External Stylesheets
+  - 7.2 CSS Selectors: Element, Class (.), ID (#), Pseudo-classes & Specificity
+  - 7.3 The CSS Box Model: Content, Padding, Border & Margin
+  - 7.4 Modern Layouts: CSS Flexbox & Responsive Media Queries
+
+MODULE 8: WEB PUBLISHING, HOSTING & DOMAIN MANAGEMENT (WEEK 10)
+  - 8.1 Domain Names, Top-Level Domains (TLDs) & DNS Resolution
+  - 8.2 Web Hosting Architectures: Shared, VPS, Dedicated & Cloud Hosting
+  - 8.3 File Transfer Protocol (FTP / SFTP) & Deployment
+  - 8.4 Web Security: SSL/TLS Encryption & HTTPS
+
+MODULE 9: COMPREHENSIVE DIGITAL TECHNOLOGIES ACRONYMS, ABBREVIATIONS & PROTOCOLS
+MODULE 10: COMPLETE CHRONOLOGY OF COMPUTING, INTERNET & WEB MILESTONES
+MODULE 11: HIGH-YIELD WORKED EXAMINATION DRILLS & CODE CHEATSHEET
+
+
+================================================================================
+MODULE 1: REVIEW OF DIGITAL FOUNDATIONS (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 SYSTEM ARCHITECTURE & THE CPU
+--------------------------------------------------------------------------------
+1. Von Neumann Architecture Components:
+   - Central Processing Unit (CPU): Contains the Arithmetic Logic Unit (ALU), Control Unit (CU), and Registers.
+   - Primary Memory: Stores currently executing program instructions and active data.
+   - Input / Output (I/O) Mechanisms.
+   - System Bus: Data Bus (bi-directional), Address Bus (uni-directional from CPU), Control Bus (transmits timing and control signals).
+
+2. The Fetch-Decode-Execute (FDE) Machine Cycle:
+   - Fetch: The Program Counter (PC) holds the address of the next instruction; this address is copied to the Memory Address Register (MAR); the instruction is retrieved from RAM via the Data Bus into the Memory Data Register (MDR), then transferred to the Current Instruction Register (CIR). PC is incremented by 1.
+   - Decode: The Control Unit decodes the opcode and determines the operand.
+   - Execute: The ALU performs arithmetic/logic computations, and results are written to the Accumulator (ACC) or memory.
+
+3. Storage Hierarchy:
+   - Registers (fastest, smallest, on-chip CPU memory).
+   - Cache Memory (L1, L2, L3 SRAM; buffers frequently accessed instructions).
+   - Random Access Memory (RAM; volatile main working memory).
+   - Read-Only Memory (ROM; non-volatile, holds BIOS/UEFI firmware bootstrap).
+   - Solid State Drives (SSD / NVMe) and Hard Disk Drives (HDD).
+
+
+================================================================================
+MODULE 2: ADVANCED WORD PROCESSING (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 MAIL MERGE AUTOMATION
+--------------------------------------------------------------------------------
+- Definition: A feature that generates multiple personalized documents (letters, certificates, invoices, envelope labels) from a single master document and a structured data source.
+- Three Fundamental Components:
+  1. Main Document: Contains the standard boilerplate text, layout, and merge fields.
+  2. Data Source: The tabular database, spreadsheet, or Outlook contact list containing unique recipient records (fields: First_Name, Last_Name, Address, Email).
+  3. Merged Document: The generated personalized output batch.
+
+--------------------------------------------------------------------------------
+### 2.2 MACROS & AUTOMATION
+--------------------------------------------------------------------------------
+- A Macro is a recorded series of commands, keystrokes, and instructions saved in Visual Basic for Applications (VBA) that can be executed automatically to eliminate repetitive tasks.
+
+
+================================================================================
+MODULE 3: ADVANCED SPREADSHEET MODELING I (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 LOOKUP & REFERENCE FUNCTIONS
+--------------------------------------------------------------------------------
+1. VLOOKUP (Vertical Lookup):
+   Syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
+   - Searches down the FIRST column of a table and returns a value from the specified column in the same row.
+   - [range_lookup]: FALSE or 0 for an EXACT match; TRUE or 1 for an approximate match.
+
+2. XLOOKUP (Modern Universal Replacement):
+   Syntax: =XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode])
+   - Can look to the left, right, vertically, or horizontally without column index numbers.
+
+3. INDEX-MATCH Combo:
+   Syntax: =INDEX(return_range, MATCH(lookup_value, lookup_range, 0))
+   - Overcomes VLOOKUP limitations by enabling backward lookups and dynamic column insertions.
+
+--------------------------------------------------------------------------------
+### 3.2 CONDITIONAL & AGGREGATION FUNCTIONS
+--------------------------------------------------------------------------------
+- Logical IF: =IF(logical_test, value_if_true, value_if_false)
+- SUMIFS: =SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2)
+- COUNTIFS: =COUNTIFS(criteria_range1, criteria1, criteria_range2, criteria2)
+
+--------------------------------------------------------------------------------
+### 3.3 PIVOT TABLES
+--------------------------------------------------------------------------------
+- An interactive data summarization tool that enables users to automatically group, count, sum, average, and cross-tabulate large datasets into multidimensional reports without writing formulas.
+
+
+================================================================================
+MODULE 4: ADVANCED SPREADSHEET MODELING II (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 FINANCIAL MODELING FUNCTIONS
+--------------------------------------------------------------------------------
+1. PMT Function (Periodic Loan Payment):
+   Syntax: =PMT(rate, nper, pv, [fv], [type])
+   - Calculates the constant periodic payment for a loan based on constant interest rate and fixed number of periods.
+   - Important: If payments are monthly, annual interest rate must be divided by 12 (rate/12) and total loan duration in years multiplied by 12 (years*12).
+
+2. Goal Seek:
+   - A what-if analysis tool that determines the exact input value required to achieve a specified goal or target output formula result.
+
+--------------------------------------------------------------------------------
+### 4.2 COMMON SPREADSHEET ERRORS & TROUBLESHOOTING
+--------------------------------------------------------------------------------
+- #DIV/0!: Attempt to divide a number by zero or an empty cell.
+- #N/A: "No value available" (lookup function cannot find the specified target).
+- #VALUE!: Formula contains the wrong data type (e.g., adding text to numbers).
+- #REF!: "Invalid cell reference" (referenced cells have been deleted).
+- #NAME?: Formula name is misspelled or quotation marks around text are omitted.
+- #####: Column is too narrow to display the formatted number, or date is negative.
+
+
+================================================================================
+MODULE 5: ADVANCED PRESENTATION TOOLS (WEEK 6)
+================================================================================
+- Slide Master: The top slide in the slide hierarchy that stores global design specifications including fonts, background color/graphics, logos, placeholder positions, and bullet styles for all slides in the deck.
+
+
+================================================================================
+MODULE 6: WEB DESIGN I: HTML5 FUNDAMENTALS (WEEK 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 HTML5 DOCUMENT STRUCTURE
+--------------------------------------------------------------------------------
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Title</title>
+</head>
+<body>
+    <header>
+        <nav><!-- Navigation links --></nav>
+    </header>
+    <main>
+        <section>
+            <article>
+                <h1>Primary Heading</h1>
+                <p>Content paragraph...</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+```
+
+--------------------------------------------------------------------------------
+### 6.2 ESSENTIAL HTML5 ELEMENTS
+--------------------------------------------------------------------------------
+- Hyperlinks: `<a href="https://example.com" target="_blank">Anchor Text</a>`
+- Images: `<img src="image.jpg" alt="Descriptive text" width="300">`
+- Unordered List: `<ul><li>Item</li></ul>`; Ordered List: `<ol><li>Item</li></ol>`
+- Tables: `<table><tr><th>Header</th></tr><tr><td>Data</td></tr></table>`
+- Forms: `<form action="/submit" method="POST"><input type="text" name="user"><input type="submit" value="Submit"></form>`
+
+
+================================================================================
+MODULE 7: WEB DESIGN II: CSS3 STYLING (WEEK 9)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 THREE METHODS OF APPLYING CSS
+--------------------------------------------------------------------------------
+1. Inline CSS: Applied directly inside an HTML tag using the `style` attribute (e.g., `<p style="color: blue;">`).
+2. Internal (Embedded) CSS: Written inside `<style>` tags within the `<head>` section.
+3. External CSS (Industry Standard): Saved in a separate `.css` file and linked in `<head>` via:
+   `<link rel="stylesheet" href="styles.css">`
+
+--------------------------------------------------------------------------------
+### 7.2 THE CSS BOX MODEL
+--------------------------------------------------------------------------------
+Every HTML element is rendered as a rectangular box consisting of four concentric layers (from inside out):
+1. Content: The actual text, image, or media.
+2. Padding: Transparent space between the content and the border.
+3. Border: The decorative line surrounding the padding.
+4. Margin: Transparent clearing space outside the border separating the element from adjacent elements.
+- Formula for Total Rendered Width:
+  Total Width = Content Width + Left/Right Padding + Left/Right Border + Left/Right Margin.
+
+
+================================================================================
+MODULE 8: WEB PUBLISHING, HOSTING & DOMAIN MANAGEMENT (WEEK 10)
+================================================================================
+1. Domain Name System (DNS):
+   - The internet's "phonebook" that resolves human-readable domain names (e.g., `www.example.com`) into numerical IP addresses (e.g., `192.0.2.1`).
+
+2. Types of Web Hosting:
+   - Shared Hosting: Multiple websites share the physical resources (CPU, RAM, storage) of a single server; cost-effective for small sites.
+   - Virtual Private Server (VPS): A physical server partitioned into dedicated virtual machines with guaranteed resource allocations.
+   - Dedicated Server: An entire physical server leased exclusively to a single client.
+   - Cloud Hosting: Websites hosted on a decentralized network of virtualized servers providing on-demand scaling.
+
+3. Secure Sockets Layer (SSL) / Transport Layer Security (TLS):
+   - Cryptographic protocols providing encrypted end-to-end communication across the internet, transforming unencrypted HTTP into secure HTTPS (port 443).
+
+
+================================================================================
+MODULE 9: COMPREHENSIVE DIGITAL TECHNOLOGIES ACRONYMS & PROTOCOLS
+================================================================================
+1. ALU: Arithmetic Logic Unit.
+2. API: Application Programming Interface.
+3. BIOS: Basic Input/Output System.
+4. CMS: Content Management System (e.g., WordPress).
+5. CPU: Central Processing Unit.
+6. CSS: Cascading Style Sheets.
+7. DNS: Domain Name System.
+8. FTP: File Transfer Protocol (Port 21).
+9. GUI: Graphical User Interface.
+10. HTML: Hypertext Markup Language.
+11. HTTP: Hypertext Transfer Protocol (Port 80).
+12. HTTPS: Hypertext Transfer Protocol Secure (Port 443).
+13. IP: Internet Protocol.
+14. ISP: Internet Service Provider.
+15. MAR: Memory Address Register.
+16. MDR: Memory Data Register.
+17. NVMe: Non-Volatile Memory Express.
+18. PC: Program Counter or Personal Computer.
+19. RAM: Random Access Memory.
+20. ROM: Read-Only Memory.
+21. SFTP: Secure File Transfer Protocol (Port 22).
+22. SSD: Solid State Drive.
+23. SSL: Secure Sockets Layer.
+24. TCP/IP: Transmission Control Protocol / Internet Protocol.
+25. TLD: Top-Level Domain (.com, .org, .edu, .ng).
+26. TLS: Transport Layer Security.
+27. URL: Uniform Resource Locator.
+28. VBA: Visual Basic for Applications.
+29. VPS: Virtual Private Server.
+30. WYSIWYG: What You See Is What You Get.
+
+
+================================================================================
+MODULE 10: COMPLETE CHRONOLOGY OF COMPUTING, INTERNET & WEB MILESTONES
+================================================================================
+- 1837: Charles Babbage designs the Analytical Engine, the conceptual forerunner of general-purpose mechanical digital computers.
+- 1843: Ada Lovelace writes the first computer algorithm for Babbage's Analytical Engine, becoming the world's first computer programmer.
+- 1936: Alan Turing publishes On Computable Numbers, introducing the universal Turing Machine concept foundational to theoretical computer science.
+- 1945: John von Neumann outlines the stored-program computer architecture (Von Neumann Architecture).
+- 1969: ARPANET (Advanced Research Projects Agency Network) transmits its first packet-switched message, founding the internet.
+- 1983: ARPANET formally adopts TCP/IP protocol on January 1, establishing the modern global Internet.
+- 1989–1990: Sir Tim Berners-Lee (CERN, Switzerland) invents the World Wide Web, HTML, HTTP, and the first web browser (WorldWideWeb).
+- 1994: Håkon Wium Lie proposes Cascading Style Sheets (CSS) to standardize web styling.
+- 1995: Brendan Eich creates JavaScript in 10 days at Netscape Communications.
+- 2014: W3C officially releases the HTML5 Recommendation, standardizing semantic elements and native multimedia.
+
+
+================================================================================
+MODULE 11: HIGH-YIELD WORKED EXAMINATION DRILLS & CODE CHEATSHEET
+================================================================================
+1. Quick Drill: Write the exact formula to calculate the monthly repayment on a loan of ₦1,200,000 borrowed at an annual interest rate of 12% over 3 years in Excel.
+   - =PMT(12%/12, 3*12, -1200000)   =>   =PMT(0.01, 36, -1200000).
+
+2. Quick Drill: Differentiate between a Relative cell reference and an Absolute cell reference in spreadsheets.
+   - Relative (e.g., A1): Changes dynamically when a formula is copied across columns or rows.
+   - Absolute (e.g., $A$1): Remains locked to the exact fixed cell coordinates regardless of where the formula is pasted.
+
+3. Quick Drill: In the CSS Box Model, calculate the total rendered space of an element with width 300px, padding 20px on all sides, border 5px, and margin 15px.
+   - Total Width = 300 + 2(20) + 2(5) + 2(15) = 300 + 40 + 10 + 30 = 380px.
+
+================================================================================
+END OF DIGITAL TECHNOLOGIES KNOWLEDGE BASE
+================================================================================

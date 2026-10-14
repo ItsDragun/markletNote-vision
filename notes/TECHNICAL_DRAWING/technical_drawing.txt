@@ -1,0 +1,277 @@
+# ================================================================================
+# SS2 / YEAR 11 TECHNICAL DRAWING COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: DRAWING OFFICE PRACTICE & INSTRUMENTAL STANDARDS (WEEK 1)
+  - 1.1 Drawing Equipment, Maintenance & Standard Paper Sizes (ISO A-Series)
+  - 1.2 BS 8888 & ISO Line Types, Applications & Standard Conventions
+  - 1.3 Rules of Engineering Dimensioning & Lettering
+
+MODULE 2: PLANE GEOMETRY: ANGLES & BISECTIONS (WEEK 2)
+  - 2.1 Bisection of Straight Lines & Arcs
+  - 2.2 Bisection of Angles & Compassing Techniques
+  - 2.3 Geometric Construction of Standard Angles (15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°)
+
+MODULE 3: PLANE GEOMETRY: REGULAR POLYGONS (WEEK 3)
+  - 3.1 Properties of Polygons (Interior & Exterior Angle Formulas)
+  - 3.2 Construction of Regular Pentagons, Hexagons & Octagons (Inscribed & Circumscribed)
+  - 3.3 The General Method for Constructing ANY Regular Polygon on a Given Base
+
+MODULE 4: DIVISION OF LINES & PRINCIPLES OF TANGENCY (WEEK 4)
+  - 4.1 Division of Straight Lines into Equal & Proportional Parts
+  - 4.2 Internal and External Tangents to Two Equal and Unequal Circles
+  - 4.3 Blending Arcs to Straight Lines and Other Arcs
+
+MODULE 5: SCALE DRAWINGS: PLAIN & DIAGONAL SCALES (WEEK 6)
+  - 5.1 Representative Fraction (R.F.) Calculation
+  - 5.2 Construction and Reading of Plain Scales
+  - 5.3 Construction and Reading of Diagonal Scales (Subdivision into Three Units)
+
+MODULE 6: PICTORIAL PROJECTIONS I: OBLIQUE PROJECTION (WEEK 8)
+  - 6.1 Principles & Axes of Oblique Projection (Receding Angles: 30°, 45°, 60°)
+  - 6.2 Cavalier Projection (Full Scale on Receding Axis)
+  - 6.3 Cabinet Projection (Half Scale on Receding Axis)
+
+MODULE 7: PICTORIAL PROJECTIONS II: ISOMETRIC PROJECTION (WEEK 9)
+  - 7.1 Principles of Isometric Projection & Isometric Axes (30° to Horizontal)
+  - 7.2 The Isometric Scale vs. Natural (True) Scale (Ratio = √2 / √3 ≈ 0.816)
+  - 7.3 Isometric Drawing of Box Models & Cylinders (Four-Center Ellipse Method)
+
+MODULE 8: ORTHOGRAPHIC PROJECTION & PROJECTION SYMBOLS (WEEK 10)
+  - 8.1 Principles of Multi-View Orthographic Projection
+  - 8.2 First-Angle Projection System (European / ISO Standard)
+  - 8.3 Third-Angle Projection System (American Standard)
+  - 8.4 International First-Angle and Third-Angle Projection Symbols
+
+MODULE 9: COMPREHENSIVE TECHNICAL DRAWING ACRONYMS, ABBREVIATIONS & CODES
+MODULE 10: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
+MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION CONSTRUCTION DRILLS
+
+
+================================================================================
+MODULE 1: DRAWING OFFICE PRACTICE & INSTRUMENTAL STANDARDS (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 DRAWING EQUIPMENT & ISO PAPER SIZES
+--------------------------------------------------------------------------------
+1. Essential Drawing Equipment:
+   - Drawing Board: Smooth, flat wooden board (usually made of seasoned pine or battened plywood).
+   - T-Square: Used with the drawing board edge to draw horizontal parallel lines and support set squares.
+   - Set Squares: 45° set square (45°-45°-90°) and 30°/60° set square (30°-60°-90°); combined to draw angles at multiples of 15°.
+   - Compasses & Dividers: For drawing circles/arcs and transferring dimensions accurately.
+   - Pencils: Hard pencils (2H, 3H) for light construction lines; Medium/Soft pencils (HB, B) for outlines, lettering, and borders.
+
+2. ISO 'A' Series Paper Sizes (Ratio = 1 : √2):
+   - A0: 841 mm × 1189 mm (Area = 1 m²).
+   - A1: 594 mm × 841 mm (Half of A0).
+   - A2: 420 mm × 594 mm (Half of A1).
+   - A3: 297 mm × 420 mm (Standard school drawing sheet).
+   - A4: 210 mm × 297 mm (Standard letter/note size).
+
+--------------------------------------------------------------------------------
+### 1.2 STANDARD LINE TYPES (BS 8888 & ISO 128)
+--------------------------------------------------------------------------------
+| Line Type | Description / Appearance | Typical Technical Applications |
+|-----------|-------------------------|--------------------------------|
+| Type A    | Continuous Thick (0.5–0.7 mm) | Visible outlines, prominent edges of parts |
+| Type B    | Continuous Thin (0.25–0.35 mm) | Dimension lines, extension lines, leader lines, hatching/cross-sectioning lines |
+| Type C    | Continuous Thin Freehand | Break lines for partial views or broken sections |
+| Type E    | Dashed Thin (Short even dashes) | Hidden outlines and hidden edges |
+| Type G    | Long-and-Short Chain Thin | Center lines, axes of symmetry, pitch circles |
+| Type H    | Chain Thin with Thick Ends | Cutting plane lines indicating section views |
+
+
+================================================================================
+MODULE 2: PLANE GEOMETRY: ANGLES & BISECTIONS (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 GEOMETRIC ANGLE CONSTRUCTIONS (RULER & COMPASSES ONLY)
+--------------------------------------------------------------------------------
+No protractor is permitted in standard technical geometry examinations.
+1. 60° Angle: Draw arc from vertex A cutting line at B; with same radius, strike arc from B cutting first arc at C. Line AC forms 60°.
+2. 30° Angle: Bisect the 60° angle.
+3. 90° Angle: Construct perpendicular bisector of a straight angle (180°) or erect perpendicular at a point using intersecting arcs.
+4. 45° Angle: Bisect the 90° angle.
+5. 75° Angle: Bisect the 30° interval between 60° and 90° (60° + 15° = 75°).
+6. 105° Angle: Bisect the 30° interval between 90° and 120° (90° + 15° = 105°).
+7. 15° Angle: Bisect the 30° angle.
+
+
+================================================================================
+MODULE 3: PLANE GEOMETRY: REGULAR POLYGONS (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 POLYGON FORMULAS
+--------------------------------------------------------------------------------
+For a regular polygon with n sides:
+1. Sum of Interior Angles:
+   Sum = (n - 2) × 180°  or  (2n - 4) × 90°
+2. Each Interior Angle (regular polygon):
+   Interior Angle = [(n - 2) × 180°] / n
+3. Sum of Exterior Angles:
+   Sum = 360° (for ANY convex polygon regardless of number of sides).
+4. Each Exterior Angle (regular polygon):
+   Exterior Angle = 360° / n
+
+--------------------------------------------------------------------------------
+### 3.2 THE GENERAL METHOD TO CONSTRUCT ANY REGULAR POLYGON ON A GIVEN BASE AB
+--------------------------------------------------------------------------------
+1. Draw base line AB of specified length.
+2. Bisect AB perpendicularly, extending the bisector line upwards.
+3. With center A and radius AB, strike an arc above AB cutting the bisector at point '6'.
+4. Draw an isosceles right-angled triangle on AB (45° at A and B) to cut the bisector at point '4'.
+5. Bisect the distance between point 4 and point 6 on the perpendicular to locate point '5'.
+6. Step off distance (4-5) along the bisector to locate points 7, 8, 9, 10...
+7. Point 5 is the center of a circle circumscribing a regular PENTAGON on base AB; point 6 for a regular HEXAGON; point 7 for a HEPTAGON; point 8 for an OCTAGON.
+
+
+================================================================================
+MODULE 4: DIVISION OF LINES & TANGENCY (WEEK 4)
+================================================================================
+1. Division of a Line into n Equal Parts:
+   - From end A of line AB, draw an auxiliary ray AC at an acute angle (~30°).
+   - Using dividers, step off n equal increments along AC (1, 2, 3... n).
+   - Join point n to B.
+   - Draw lines parallel to nB from points 1, 2, 3... to intersect AB, dividing AB into n equal segments.
+
+2. Common Tangents to Two Circles:
+   - External Common Tangent: Uses an auxiliary concentric circle with radius R - r.
+   - Internal Common Tangent: Uses an auxiliary concentric circle with radius R + r.
+
+
+================================================================================
+MODULE 5: SCALE DRAWINGS (WEEK 6)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 REPRESENTATIVE FRACTION (R.F.)
+--------------------------------------------------------------------------------
+The ratio of the linear dimension on the drawing to the corresponding actual dimension of the real object, expressed in identical units:
+R.F. = Length on Drawing / Actual Length of Object
+
+* Example: A room measuring 6 meters long is drawn as 12 cm on paper.
+  - Length on drawing = 12 cm.
+  - Actual length = 6 m = 600 cm.
+  - R.F. = 12 / 600 = 1 / 50 (or 1 : 50).
+
+--------------------------------------------------------------------------------
+### 5.2 PLAIN SCALES VS. DIAGONAL SCALES
+--------------------------------------------------------------------------------
+1. Plain Scale: Measures two consecutive units (e.g., meters and decimeters; kilometers and hectometers) or a unit and its tenths.
+2. Diagonal Scale: Measures three consecutive units (e.g., meters, decimeters, and centimeters) or a unit to two decimal places (e.g., 4.76 m) based on the principle of similar triangles.
+
+
+================================================================================
+MODULE 6: OBLIQUE PROJECTION (WEEK 8)
+================================================================================
+- A pictorial projection where the front face of the object is placed parallel to the projection plane (shown in true shape and size), while the receding axis is inclined (usually at 45°).
+1. Cavalier Oblique:
+   - Receding axis drawn at 45° to the horizontal.
+   - Dimensions along the receding axis are drawn to FULL TRUE SCALE (1:1). Tends to look distortedly elongated.
+2. Cabinet Oblique:
+   - Receding axis drawn at 45° to the horizontal.
+   - Dimensions along the receding axis are REDUCED TO HALF-SCALE (1:2). Produces a more natural, realistic appearance.
+
+
+================================================================================
+MODULE 7: ISOMETRIC PROJECTION (WEEK 9)
+================================================================================
+1. Principles:
+   - The three isometric axes meet at a common point, mutually inclined at 120° to each other (two axes at 30° to the horizontal ground line, one vertical axis at 90°).
+   - All lines parallel to the isometric axes are called isometric lines and are measured along these axes. Non-isometric lines cannot be measured directly.
+
+2. Isometric Projection vs. Isometric Drawing:
+   - Isometric Projection uses the Isometric Scale:
+     Isometric Length = True Length × √(2/3) ≈ 0.816 × True Length (an 18.4% foreshortening).
+   - Isometric Drawing uses Natural Full Scale (1:1) along the 30° axes for convenience.
+
+3. Four-Center Ellipse Method (Isometric Circles):
+   - In isometric views, a circle appears as an ellipse.
+   - Constructed by drawing an isometric rhombus of side equal to circle diameter, drawing diagonals and lines from obtuse corners to opposite midpoints, and using 4 intersecting arcs from the obtuse vertices and intersection points.
+
+
+================================================================================
+MODULE 8: ORTHOGRAPHIC PROJECTION & PROJECTION SYMBOLS (WEEK 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 8.1 FIRST-ANGLE VS. THIRD-ANGLE PROJECTION
+--------------------------------------------------------------------------------
+Orthographic projection represents a 3D object using two or more 2D view planes (Front Elevation, Side/End Elevation, Plan).
+
+1. First-Angle Projection (European / ISO Standard):
+   - The object is placed in the First Quadrant between the observer and the projection plane.
+   - Golden Rule: Views are projected THROUGH the object onto the plane BEHIND:
+     * Plan (top view) is drawn BELOW the Front Elevation.
+     * Left-side view is drawn on the RIGHT of the Front Elevation.
+     * Right-side view is drawn on the LEFT of the Front Elevation.
+
+2. Third-Angle Projection (American Standard):
+   - The object is placed in the Third Quadrant behind transparent projection planes.
+   - Golden Rule: The projection plane is BETWEEN the observer and the object:
+     * Plan (top view) is drawn ABOVE the Front Elevation.
+     * Left-side view is drawn on the LEFT of the Front Elevation.
+     * Right-side view is drawn on the RIGHT of the Front Elevation.
+
+--------------------------------------------------------------------------------
+### 8.2 PROJECTION SYMBOLS (THE TRUNCATED CONE)
+--------------------------------------------------------------------------------
+Represented by a truncated cone (frustum of a cone):
+- First-Angle Symbol: The small circle and large circle of the view are placed on the FAR side (right) of the trapezoid frustum.
+- Third-Angle Symbol: The circular view is placed on the NEAR side (between observer and trapezoid).
+
+
+================================================================================
+MODULE 9: COMPREHENSIVE TECHNICAL DRAWING ACRONYMS & CODES
+================================================================================
+1. ANSI: American National Standards Institute.
+2. BS: British Standard (e.g., BS 8888 for technical product documentation).
+3. CAD: Computer-Aided Design.
+4. CAM: Computer-Aided Manufacturing.
+5. ISO: International Organization for Standardization.
+6. R.F.: Representative Fraction.
+7. PCD: Pitch Circle Diameter.
+8. AF: Across Flats (dimension of a hexagonal nut/bolt).
+9. AC: Across Corners (maximum dimension of a polygon).
+10. VP: Vertical Plane (in orthographic projection).
+11. HP: Horizontal Plane (in orthographic projection).
+12. CL: Center Line.
+13. R: Radius (e.g., R25 = 25 mm radius).
+14. Ø: Diameter symbol (e.g., Ø50 = 50 mm diameter).
+
+
+================================================================================
+MODULE 10: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
+================================================================================
+- c. 30 BC: Vitruvius (Rome) writes De Architectura, establishing the earliest principles of architectural elevation and ground plan drawings.
+- 1500: Leonardo da Vinci creates master engineering sketches, exploded assembly views, and mechanical orthographic drawings in the Codex Madrid.
+- 1795: Gaspard Monge (France) publishes Géométrie Descriptive, inventing the mathematical foundation of modern multi-view Orthographic Projection.
+- 1822: William Farish (Cambridge University) formalizes the rules and mathematical angles of Isometric Projection.
+- 1963: Ivan Sutherland (MIT) creates Sketchpad, the world's first interactive Graphical User Interface Computer-Aided Design (CAD) program.
+- 1982: John Walker and Autodesk launch AutoCAD version 1.0, democratizing computerized 2D drafting worldwide.
+
+
+================================================================================
+MODULE 11: HIGH-YIELD WORKED WASSCE EXAMINATION CONSTRUCTION DRILLS
+================================================================================
+1. Calculation Drill: Calculate the interior angle of a regular octagon (8 sides).
+   - Interior Angle = [(8 - 2) × 180°] / 8 = (6 × 180°) / 8 = 1080° / 8 = 135°.
+   - Each exterior angle = 360° / 8 = 45°. (Check: 135° + 45° = 180°).
+
+2. Scale Calculation Drill: A scale is to be drawn with R.F. = 1:25 to read up to 4 meters. Calculate the length of the scale on paper.
+   - Maximum length to be measured = 4 m = 400 cm.
+   - Length of scale = R.F. × Max Length = (1 / 25) × 400 cm = 16 cm.
+
+3. Projection Rule Drill: In First-Angle orthographic projection, where is the plan drawn relative to the front elevation?
+   - In First-Angle projection, the plan (view from above) is drawn strictly BELOW the front elevation.
+
+================================================================================
+END OF TECHNICAL DRAWING KNOWLEDGE BASE
+================================================================================

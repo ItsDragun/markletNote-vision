@@ -1,0 +1,356 @@
+# ================================================================================
+# SS2 / YEAR 11 BIOLOGY COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: THE DIGESTIVE SYSTEM (WEEKS 1 & 2)
+  - 1.1 Organs of the Alimentary Canal & Associated Glands
+  - 1.2 Mechanical vs. Chemical Digestion
+  - 1.3 Digestive Enzymes, Substrates & Products
+  - 1.4 Absorption, Villi Structure, Assimilation & Egestion
+
+MODULE 2: THE TRANSPORTATION SYSTEM (WEEKS 3 & 4)
+  - 2.1 Transport in Unicellular vs. Multicellular Organisms
+  - 2.2 Physical Processes: Diffusion, Osmosis, Active Transport & Plasmolysis
+  - 2.3 Mammalian Circulatory System: Heart Structure & Cardiac Cycle
+  - 2.4 Blood Vessels (Arteries, Veins, Capillaries) & Blood Composition
+  - 2.5 ABO Blood Grouping & Rhesus Factor Compatibility
+
+MODULE 3: THE RESPIRATORY SYSTEM (WEEKS 6 & 8)
+  - 3.1 Structure of the Mammalian Respiratory Tract
+  - 3.2 Mechanism of Breathing (Inhalation & Exhalation)
+  - 3.3 Aerobic vs. Anaerobic Respiration (Biochemical Pathways & Energy Yield)
+  - 3.4 Respiratory Surfaces & Characteristics in Animals
+
+MODULE 4: THE EXCRETORY SYSTEM (WEEKS 9 & 10)
+  - 4.1 Excretory Organs in Animals & Excretory Products
+  - 4.2 Gross Structure of the Mammalian Kidney
+  - 4.3 Nephron Structure & Urine Formation (Ultrafiltration & Selective Reabsorption)
+  - 4.4 Osmoregulation & Hormonal Control (ADH)
+
+MODULE 5: COMPREHENSIVE BIOLOGY ACRONYMS, ABBREVIATIONS & BIOCHEMICAL CODES
+MODULE 6: COMPLETE CHRONOLOGY OF BIOLOGICAL DISCOVERIES, SCIENTISTS & MILESTONES
+MODULE 7: HIGH-YIELD EXAMINATION DRILLS & SUMMARY TABLES
+
+
+================================================================================
+MODULE 1: THE DIGESTIVE SYSTEM (WEEKS 1 & 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 ORGANS OF THE ALIMENTARY CANAL & ASSOCIATED GLANDS
+--------------------------------------------------------------------------------
+1. The Alimentary Canal:
+   - A continuous muscular tube running from the mouth to the anus, specialized for ingestion, propulsion, digestion, absorption, and defecation.
+   - Organs in sequence: Mouth (buccal cavity) -> Pharynx -> Esophagus (gullet) -> Stomach -> Small Intestine (Duodenum, Jejunum, Ileum) -> Large Intestine (Caecum, Appendix, Colon, Rectum) -> Anus.
+
+2. Associated Digestive Glands:
+   - Salivary Glands: Parotid, submandibular, and sublingual glands; secrete saliva containing salivary amylase (ptyalin), mucus, and water at neutral to slightly alkaline pH (6.8–7.2).
+   - Liver: The largest internal metabolic organ; produces alkaline, golden-green bile containing bile salts (sodium glycocholate and sodium taurocholate) and bile pigments (bilirubin and biliverdin). Bile contains NO enzymes.
+   - Gallbladder: Stores and concentrates bile before releasing it into the duodenum via the common bile duct.
+   - Pancreas: A heterocrine (dual) gland that secretes pancreatic juice containing digestive enzymes (pancreatic amylase, trypsinogen, pancreatic lipase) and sodium hydrogen carbonate (NaHCO3) to neutralize acidic chyme.
+   - Gastric Glands: Located in the stomach mucosa; secrete gastric juice containing hydrochloric acid (HCl), pepsinogen, prorennin, and protective mucus.
+   - Intestinal Glands (Crypts of Lieberkuhn): Located in the intestinal mucosa; secrete succus entericus containing erepsin (peptidases), maltase, sucrase, lactase, and enterokinase.
+
+--------------------------------------------------------------------------------
+### 1.2 MECHANICAL VS. CHEMICAL DIGESTION
+--------------------------------------------------------------------------------
+1. Mechanical (Physical) Digestion:
+   - Physical breakdown of large food pieces into smaller particles to increase surface area for enzymatic attack without altering chemical bonds.
+   - Includes:
+     * Mastication (chewing) by teeth in the mouth.
+     * Churning and peristalsis by smooth muscles in the stomach wall.
+     * Emulsification of lipids by bile salts in the duodenum (breaking large fat globules into microscopic droplets).
+
+2. Chemical Digestion:
+   - Enzymatic hydrolysis of complex, non-diffusible macromolecular food substances into simple, diffusible, soluble molecules that can pass across cell membranes.
+   - Requires specific organic biocatalysts (digestive enzymes) operating at optimal temperatures (~37°C) and specific pH environments.
+
+--------------------------------------------------------------------------------
+### 1.3 DIGESTIVE ENZYMES, SUBSTRATES & PRODUCTS
+--------------------------------------------------------------------------------
+| Region / Secretion | Enzyme Present | Substrate (Food acted upon) | Optimal pH | End Products Formed |
+|--------------------|----------------|----------------------------|------------|---------------------|
+| Mouth (Saliva)     | Salivary Amylase (Ptyalin) | Cooked Starch | Neutral (6.8-7.2) | Maltose (disaccharide) |
+| Stomach (Gastric Juice) | Pepsin (activated by HCl) | Proteins | Strongly Acidic (1.5-2.0) | Peptones and Polypeptides |
+| Stomach (Gastric Juice) | Rennin (in infants) | Soluble Caseinogen | Acidic (1.5-2.0) | Insoluble Casein (curdled milk) |
+| Duodenum (Pancreatic Juice) | Pancreatic Amylase (Amylopsin) | Undigested Starch | Alkaline (7.5-8.5) | Maltose |
+| Duodenum (Pancreatic Juice) | Trypsin (activated by enterokinase) | Proteins, Peptones | Alkaline (7.5-8.5) | Polypeptides and Peptides |
+| Duodenum (Pancreatic Juice) | Pancreatic Lipase (Steapsin) | Emulsified Fats | Alkaline (7.5-8.5) | Fatty Acids and Glycerol |
+| Ileum (Succus Entericus) | Maltase | Maltose | Alkaline (7.5-8.0) | Glucose + Glucose |
+| Ileum (Succus Entericus) | Sucrase (Invertase) | Sucrose (Cane sugar) | Alkaline (7.5-8.0) | Glucose + Fructose |
+| Ileum (Succus Entericus) | Lactase | Lactose (Milk sugar) | Alkaline (7.5-8.0) | Glucose + Galactose |
+| Ileum (Succus Entericus) | Erepsin (Peptidases) | Peptides | Alkaline (7.5-8.0) | Amino Acids |
+
+--------------------------------------------------------------------------------
+### 1.4 ABSORPTION, VILLI STRUCTURE, ASSIMILATION & EGESTION
+--------------------------------------------------------------------------------
+1. Adaptations of the Ileum for Absorption:
+   - Extreme length (~6 meters in humans) provides extensive transit time and surface area.
+   - Internal mucosal lining is folded into millions of microscopic finger-like projections called villi (singular: villus), with microvilli forming a brush border.
+   - Extremely thin epithelial lining (one cell thick) enables rapid diffusion.
+   - Rich network of blood capillaries and a central lymphatic vessel (lacteal).
+
+2. Pathways of Absorption:
+   - Water-soluble nutrients (Glucose, Fructose, Galactose, Amino Acids, Water-soluble Vitamins B & C, Mineral salts) enter the blood capillaries via active transport and facilitated diffusion, travelling directly to the liver via the Hepatic Portal Vein.
+   - Lipid-soluble nutrients (Fatty acids and Glycerol) enter the central lacteal, travel through the lymphatic system via the thoracic duct, and enter the bloodstream at the left subclavian vein.
+
+3. Assimilation:
+   - The incorporation of absorbed nutrient molecules into the cells and tissues of the body for structural building, repair, enzyme synthesis, and energy production.
+   - Excess glucose is converted to glycogen in the liver under the influence of insulin.
+   - Excess amino acids cannot be stored and undergo deamination in the liver (amino group converted to urea).
+
+4. Egestion (Defecation):
+   - The elimination of indigestible and unabsorbed food residues (dietary fiber/roughage, dead bacteria, bile pigments) through the anus as feces.
+
+
+================================================================================
+MODULE 2: THE TRANSPORTATION SYSTEM (WEEKS 3 & 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 TRANSPORT IN UNICELLULAR VS. MULTICELLULAR ORGANISMS
+--------------------------------------------------------------------------------
+1. Unicellular Organisms (e.g., Amoeba, Paramecium, Chlamydomonas):
+   - High Surface Area to Volume (SA:V) ratio.
+   - Diffusion distance is minuscule (less than a few micrometers).
+   - Simple diffusion and cytoplasmic streaming (cyclosis) are entirely sufficient for nutrient uptake, gas exchange, and waste expulsion.
+
+2. Multicellular Organisms (e.g., Mammals, Flowering Plants):
+   - Low Surface Area to Volume (SA:V) ratio.
+   - Deeply buried internal tissues are far from the external environment.
+   - Simple diffusion is far too slow; specialized transport systems (vascular system in plants, circulatory system in animals) and transport media (blood, lymph, sap) are mandatory.
+
+--------------------------------------------------------------------------------
+### 2.2 PHYSICAL PROCESSES: DIFFUSION, OSMOSIS & ACTIVE TRANSPORT
+--------------------------------------------------------------------------------
+1. Diffusion:
+   - The net movement of particles (atoms, ions, molecules) from a region of higher concentration to a region of lower concentration down a concentration gradient until evenly distributed. Passive (requires no metabolic ATP).
+
+2. Osmosis:
+   - The special case of diffusion involving the net movement of water molecules from a region of higher water potential (dilute solution) to a region of lower water potential (concentrated solution) across a semi-permeable (selectively permeable) membrane.
+   - Plasmolysis: The shrinkage of the protoplast away from the cell wall when a plant cell is placed in a hypertonic solution.
+   - Turgidity: The state of high internal hydrostatic pressure (turgor pressure) when a plant cell absorbs water in a hypotonic solution.
+
+3. Active Transport:
+   - The movement of ions or molecules across a cellular membrane from a region of lower concentration to a region of higher concentration AGAINST a concentration gradient. Requires carrier proteins and cellular energy in the form of ATP.
+
+--------------------------------------------------------------------------------
+### 2.3 MAMMALIAN CIRCULATORY SYSTEM: HEART STRUCTURE & CARDIAC CYCLE
+--------------------------------------------------------------------------------
+1. Heart Anatomy:
+   - A four-chambered muscular pump enclosed in a double-layered protective pericardium.
+   - Right Atrium & Right Ventricle: Receive and pump deoxygenated blood to the lungs (Pulmonary Circulation). Separated by the Tricuspid Valve.
+   - Left Atrium & Left Ventricle: Receive and pump oxygenated blood to the rest of the body (Systemic Circulation). Separated by the Bicuspid (Mitral) Valve.
+   - The left ventricular wall is roughly three times thicker than the right ventricular wall because it must generate high hydrostatic pressure to pump blood throughout the entire systemic body circuit.
+   - Semilunar Valves: Located at the bases of the Pulmonary Artery and Aorta to prevent backflow during ventricular relaxation.
+
+2. Double Circulation:
+   - Blood passes through the heart twice during one complete circuit of the body:
+     * Pulmonary Circulation: Heart (Right Ventricle) -> Pulmonary Artery -> Lungs -> Pulmonary Veins -> Heart (Left Atrium).
+     * Systemic Circulation: Heart (Left Ventricle) -> Aorta -> Body Tissues -> Vena Cava -> Heart (Right Atrium).
+
+--------------------------------------------------------------------------------
+### 2.4 BLOOD VESSELS & BLOOD COMPOSITION
+--------------------------------------------------------------------------------
+1. Comparison of Blood Vessels:
+   - Arteries: Carry blood AWAY from the heart under high, pulsating pressure. Thick, elastic muscular walls; narrow lumen; no valves (except at the base of the aorta/pulmonary artery).
+   - Veins: Carry blood TOWARDS the heart under low pressure. Thin, less muscular walls; wide lumen; contain semilunar valves to prevent backflow.
+   - Capillaries: Microscopic vessels linking arterioles to venules. Wall is one endothelial cell thick; site of gas and nutrient exchange with tissues.
+
+2. Blood Components:
+   - Plasma (55% of blood volume): Pale yellow liquid composed of 90% water, plasma proteins (albumin, globulins, fibrinogen), dissolved glucose, amino acids, urea, hormones, and mineral electrolytes.
+   - Red Blood Cells (Erythrocytes): Biconcave discs lacking a nucleus; packed with iron-containing hemoglobin for oxygen transport (oxyhemoglobin). Lifespan ~120 days.
+   - White Blood Cells (Leukocytes): Nucleated cells for immune defense:
+     * Phagocytes (Neutrophils, Monocytes): Engulf and digest foreign pathogens by phagocytosis.
+     * Lymphocytes: Produce specific antibodies and antitoxins.
+   - Platelets (Thrombocytes): Non-nucleated cellular fragments essential for blood clotting (hemostasis) via thromboplastin -> prothrombin to thrombin -> fibrinogen to insoluble fibrin meshwork.
+
+--------------------------------------------------------------------------------
+### 2.5 ABO BLOOD GROUPING & RHESUS FACTOR
+--------------------------------------------------------------------------------
+| Blood Group | Antigens on Red Blood Cell Surface | Antibodies Present in Plasma | Can Donate Blood To | Can Receive Blood From |
+|-------------|------------------------------------|------------------------------|---------------------|------------------------|
+| A           | Antigen A                          | Anti-B                       | A, AB               | A, O                   |
+| B           | Antigen B                          | Anti-A                       | B, AB               | B, O                   |
+| AB          | Both Antigen A and Antigen B       | Neither Anti-A nor Anti-B    | AB only             | A, B, AB, O (Universal Recipient) |
+| O           | Neither Antigen A nor Antigen B    | Both Anti-A and Anti-B       | A, B, AB, O (Universal Donor) | O only     |
+
+* Rhesus Factor (Rh):
+  - Individuals with the D-antigen are Rh-positive (Rh+); those without are Rh-negative (Rh-).
+  - Erythroblastosis Fetalis (Hemolytic Disease of the Newborn): Occurs when an Rh-negative mother carries an Rh-positive fetus. Maternal anti-Rh antibodies cross the placenta in subsequent Rh-positive pregnancies and destroy fetal red blood cells. Prevented by administering anti-D immunoglobulin (RhoGAM) within 72 hours of birth.
+
+
+================================================================================
+MODULE 3: THE RESPIRATORY SYSTEM (WEEKS 6 & 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 STRUCTURE OF THE MAMMALIAN RESPIRATORY TRACT
+--------------------------------------------------------------------------------
+- Pathway of air: External nares (nostrils) -> Nasal cavity (lined with ciliated epithelium, mucus glands, and capillaries for warming, moistening, and filtering air) -> Pharynx -> Glottis (covered by the epiglottis during swallowing) -> Larynx (voice box) -> Trachea (windpipe supported by C-shaped cartilage rings to prevent collapse) -> Right and Left Bronchi -> Bronchioles -> Alveolar Ducts -> Alveoli (air sacs).
+
+--------------------------------------------------------------------------------
+### 3.2 MECHANISM OF BREATHING (VENTILATION)
+--------------------------------------------------------------------------------
+1. Inhalation (Inspiration):
+   - External intercostal muscles contract; internal intercostal muscles relax.
+   - Rib cage moves upward and outward.
+   - Diaphragm muscles contract, pulling the diaphragm downward and flattening it.
+   - Volume of the thoracic cavity increases.
+   - Intra-thoracic pressure decreases below atmospheric pressure.
+   - Air rushes into the lungs from the atmosphere.
+
+2. Exhalation (Expiration):
+   - External intercostal muscles relax; internal intercostal muscles contract.
+   - Rib cage moves downward and inward by gravity.
+   - Diaphragm muscles relax, returning to its dome-shaped resting position.
+   - Volume of the thoracic cavity decreases.
+   - Intra-thoracic pressure increases above atmospheric pressure.
+   - Air is forced out of the lungs into the atmosphere.
+
+--------------------------------------------------------------------------------
+### 3.3 AEROBIC VS. ANAEROBIC RESPIRATION
+--------------------------------------------------------------------------------
+1. Aerobic Respiration:
+   - Complete oxidation of glucose in the presence of oxygen to release energy, carbon dioxide, and water.
+   - Chemical Equation: C6H12O6 + 6O2 -> 6CO2 + 6H2O + 36 to 38 ATP.
+   - Stages:
+     * Glycolysis (in cytoplasm): Glucose (6C) broken down into 2 Pyruvate (3C); net yield = 2 ATP, 2 NADH.
+     * Link Reaction & Krebs Cycle (in mitochondrial matrix): Pyruvate converted to Acetyl-CoA, producing CO2, ATP, NADH, FADH2.
+     * Electron Transport Chain / Oxidative Phosphorylation (on inner mitochondrial cristae): Electrons passed through cytochromes; generates 32–34 ATP with oxygen acting as the final electron acceptor.
+
+2. Anaerobic Respiration (Fermentation):
+   - Incomplete breakdown of glucose in the absence of oxygen, yielding far less energy (net 2 ATP).
+   - In Yeast (Alcoholic Fermentation): C6H12O6 -> 2C2H5OH (Ethanol) + 2CO2 + 2 ATP.
+   - In Mammalian Muscle Cells (Lactic Acid Fermentation): C6H12O6 -> 2CH3CH(OH)COOH (Lactic Acid) + 2 ATP. (Causes muscle fatigue and oxygen debt).
+
+
+================================================================================
+MODULE 4: THE EXCRETORY SYSTEM (WEEKS 9 & 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 EXCRETORY ORGANS IN ANIMALS & EXCRETORY PRODUCTS
+--------------------------------------------------------------------------------
+| Organism Group | Specialized Excretory Organ | Major Excretory Product |
+|----------------|----------------------------|-------------------------|
+| Protozoa (Amoeba) | Contractile Vacuole | Water, Ammonia |
+| Platyhelminthes (Tapeworm, Planaria) | Flame Cells (Protonephridia) | Water, Urea |
+| Annelids (Earthworm) | Nephridia | Urea, Ammonia |
+| Insects (Cockroach, Grasshopper) | Malpighian Tubules | Uric Acid crystals |
+| Crustaceans (Crayfish) | Green Glands (Antennal Glands) | Ammonia |
+| Mammals (Man) | Kidneys, Skin, Lungs, Liver | Urea, Salts, CO2, Bile pigments |
+
+--------------------------------------------------------------------------------
+### 4.2 GROSS STRUCTURE OF THE MAMMALIAN KIDNEY
+--------------------------------------------------------------------------------
+- Bean-shaped organs situated against the dorsal abdominal wall, retroperitoneally.
+- Three Distinct Regions:
+  1. Renal Cortex: Outer dark-red granular layer containing Bowman's capsules, glomeruli, and convoluted tubules.
+  2. Renal Medulla: Inner paler striated layer containing Loops of Henle and collecting ducts arranged in conical pyramids.
+  3. Renal Pelvis: Funnel-shaped central cavity collecting urine and directing it into the ureter.
+
+--------------------------------------------------------------------------------
+### 4.3 NEPHRON STRUCTURE & URINE FORMATION
+--------------------------------------------------------------------------------
+The nephron is the functional microscopic unit of the kidney (~1 million per kidney).
+
+Three Sequential Stages of Urine Formation:
+1. Ultrafiltration (in Bowman's Capsule & Glomerulus):
+   - High hydrostatic pressure generated because the afferent arteriole is significantly wider in diameter than the efferent arteriole.
+   - Blood fluids, water, glucose, amino acids, urea, and salts are forced across the basement membrane into Bowman's capsule as glomerular filtrate.
+   - Blood cells and large plasma proteins (albumin) are retained in the bloodstream.
+
+2. Selective Reabsorption (in Proximal Convoluted Tubule & Loop of Henle):
+   - Proximal Convoluted Tubule (PCT): 100% of useful glucose, 100% of amino acids, and ~80% of water and sodium ions are reabsorbed back into peritubular capillaries by active transport and osmosis.
+   - Loop of Henle: Creates a hypertonic medullary gradient using a counter-current multiplier mechanism to conserve water.
+
+3. Tubular Secretion (in Distal Convoluted Tubule):
+   - Active elimination of surplus potassium ions (K+), hydrogen ions (H+), and drugs from blood into the tubular filtrate to regulate blood pH.
+
+--------------------------------------------------------------------------------
+### 4.4 OSMOREGULATION & HORMONAL REGULATION (ADH)
+--------------------------------------------------------------------------------
+- Osmoregulation is the maintenance of optimal water and electrolyte balance in bodily fluids.
+- When blood water potential is low (dehydration/sweating):
+  * Hypothalamic osmoreceptors detect increased osmotic pressure.
+  * Posterior Pituitary gland secretes Antidiuretic Hormone (ADH / Vasopressin).
+  * ADH increases permeability of the collecting ducts to water.
+  * More water is reabsorbed into blood, producing a low volume of concentrated, hypertonic urine.
+- In Diabetes Insipidus: Deficiency of ADH leads to failure of water reabsorption, producing copious amounts of dilute urine (polyuria) and intense thirst (polydipsia).
+
+
+================================================================================
+MODULE 5: COMPREHENSIVE BIOLOGY ACRONYMS, ABBREVIATIONS & BIOCHEMICAL CODES
+================================================================================
+1. ABO: Human blood grouping system based on A and B antigens.
+2. ACTH: Adrenocorticotropic Hormone.
+3. ADH: Antidiuretic Hormone (Vasopressin).
+4. ADP: Adenosine Diphosphate.
+5. AIDS: Acquired Immune Deficiency Syndrome.
+6. ATP: Adenosine Triphosphate (the universal intracellular energy currency).
+7. AV Valve: Atrioventricular Valve (Tricuspid and Bicuspid/Mitral).
+8. BMI: Body Mass Index.
+9. BP: Blood Pressure.
+10. CNS: Central Nervous System.
+11. CO2: Carbon Dioxide.
+12. DNA: Deoxyribonucleic Acid.
+13. ECG / EKG: Electrocardiogram.
+14. EDTA: Ethylenediaminetetraacetic Acid (anticoagulant).
+15. FAD / FADH2: Flavin Adenine Dinucleotide (coenzyme in respiration).
+16. GFR: Glomerular Filtration Rate (~125 mL/min in healthy human adults).
+17. Hb: Hemoglobin.
+18. HbA: Normal adult hemoglobin.
+19. HbS: Sickle-cell hemoglobin.
+20. HCl: Hydrochloric Acid.
+21. HIV: Human Immunodeficiency Virus.
+22. NAD / NADH: Nicotinamide Adenine Dinucleotide (electron carrier).
+23. NaHCO3: Sodium Hydrogen Carbonate.
+24. PCT: Proximal Convoluted Tubule.
+25. DCT: Distal Convoluted Tubule.
+26. RBC: Red Blood Cell (Erythrocyte).
+27. Rh: Rhesus Factor (D-antigen).
+28. RNA: Ribonucleic Acid.
+29. SA:V: Surface Area to Volume Ratio.
+30. SAN: Sinoatrial Node (the heart's natural pacemaker).
+31. AVN: Atrioventricular Node.
+32. STP: Standard Temperature and Pressure.
+33. WBC: White Blood Cell (Leukocyte).
+34. WHO: World Health Organization.
+
+
+================================================================================
+MODULE 6: COMPLETE CHRONOLOGY OF BIOLOGICAL DISCOVERIES & MILESTONES
+================================================================================
+- 1628: William Harvey (England) demonstrates the systemic circulation of blood, proving that the heart acts as a pump circulating blood in a closed loop through arteries and veins.
+- 1665: Robert Hooke (England) observes cork cells under a compound microscope and coins the term "cell" in his book Micrographia.
+- 1674: Anton van Leeuwenhoek (Netherlands) discovers living microorganisms ("animalcules"), red blood cells, and human spermatozoa using single-lens microscopes.
+- 1838–1839: Matthias Schleiden (botanist) and Theodor Schwann (zoologist) formulate the classical Cell Theory: all living organisms are composed of one or more cells.
+- 1855: Rudolf Virchow introduces the principle "Omnis cellula e cellula" (all cells arise from pre-existing cells).
+- 1865: Gregor Johann Mendel discovers the fundamental laws of inheritance (Segregation and Independent Assortment) through garden pea experiments.
+- 1900: Karl Landsteiner (Austria) discovers the human ABO blood groups, enabling safe blood transfusions and earning the 1930 Nobel Prize in Physiology or Medicine.
+- 1937: Sir Hans Krebs (Germany/UK) elucidates the Citric Acid Cycle (Krebs Cycle / Tricarboxylic Acid Cycle) of aerobic cellular respiration.
+- 1940: Karl Landsteiner and Alexander Wiener discover the Rhesus (Rh) blood factor in Rhesus monkeys.
+- 1953: James Watson, Francis Crick, Rosalind Franklin, and Maurice Wilkins discover the double-helix structure of DNA.
+
+
+================================================================================
+MODULE 7: HIGH-YIELD EXAMINATION DRILLS & SUMMARY TABLES
+================================================================================
+1. Quick-Check Drill: State the end products of starch digestion in the mouth vs. duodenum.
+   - Mouth: Maltose (via Salivary Amylase / Ptyalin).
+   - Duodenum: Maltose (via Pancreatic Amylase / Amylopsin); later converted to Glucose in the ileum via Maltase.
+2. Quick-Check Drill: Why is blood group O regarded as the Universal Donor?
+   - Red blood cells of group O carry neither A nor B antigens on their surface, so recipient plasma antibodies (anti-A or anti-B) cannot cause agglutination.
+3. Quick-Check Drill: What is the primary function of bile in digestion?
+   - Emulsification of fats (breaks large fat globules into tiny droplets for lipase action) and neutralization of acidic chyme from the stomach. Bile contains NO enzymes.
+4. Quick-Check Drill: Name the exact site of ultrafiltration in the mammalian kidney.
+   - Between the glomerulus and the inner wall of Bowman's capsule in the renal cortex.
+
+================================================================================
+END OF BIOLOGY KNOWLEDGE BASE
+================================================================================

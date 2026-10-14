@@ -1,0 +1,328 @@
+# ================================================================================
+# SS2 / YEAR 11 GENERAL MATHEMATICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# Unified National Curriculum & NERDC Scheme of Work
+# ================================================================================
+
+================================================================================
+TABLE OF CONTENTS (FIRST TERM SCHEME OF WORK)
+================================================================================
+MODULE 1: NUMBERS, APPROXIMATION & ERROR CALCULATIONS (WEEKS 1 & 2)
+  - 1.1 Significant Figures, Decimal Places & Rounding Rules
+  - 1.2 Standard Form (Scientific Notation) for Numbers > 1 and < 1
+  - 1.3 Absolute Error, Relative Error & Percentage Error Formulas
+
+MODULE 2: LOGARITHMS & FOUR-FIGURE TABLE COMPUTATIONS (WEEK 3)
+  - 2.1 The Fundamental Laws & Identities of Logarithms
+  - 2.2 Characteristics and Mantissas of Common Logarithms (Base 10)
+  - 2.3 Evaluation of Complex Powers, Roots, Multiplications & Divisions
+
+MODULE 3: SEQUENCES AND SERIES: ARITHMETIC PROGRESSION (WEEK 4)
+  - 3.1 Definition of Sequences & Series
+  - 3.2 Arithmetic Progression (AP): First Term (a) & Common Difference (d)
+  - 3.3 The General nth Term Formula (Un = a + (n - 1)d)
+  - 3.4 Sum of the First n Terms of an AP (Sn) & Arithmetic Means
+
+MODULE 4: QUADRATIC EQUATIONS: METHODS & FORMATION (WEEKS 6 & 8)
+  - 4.1 Solution by Factorization, Completing the Square & Quadratic Formula
+  - 4.2 The Discriminant (Δ = b² - 4ac) & Nature of Roots
+  - 4.3 Symmetric Properties: Sum (α + β) & Product (αβ) of Roots
+  - 4.4 Constructing Quadratic Equations from Given Roots or Conditions
+
+MODULE 5: SIMULTANEOUS EQUATIONS & GEOMETRIC PROGRESSION (WEEKS 9 & 10)
+  - 5.1 Simultaneous Linear and Quadratic Equations (Substitution Method)
+  - 5.2 Geometric Progression (GP): First Term (a) & Common Ratio (r)
+  - 5.3 The General nth Term Formula of a GP (Un = a * r^(n-1))
+  - 5.4 Sum of First n Terms (Sn) & Sum to Infinity (S∞ = a / (1 - r))
+
+MODULE 6: COMPREHENSIVE MATHEMATICS ACRONYMS, ABBREVIATIONS & SYMBOLS
+MODULE 7: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
+MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & FORMULA CHEATSHEET
+
+
+================================================================================
+MODULE 1: NUMBERS, APPROXIMATION & ERROR CALCULATIONS (WEEKS 1 & 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 SIGNIFICANT FIGURES, DECIMAL PLACES & ROUNDING RULES
+--------------------------------------------------------------------------------
+1. Rules for Significant Figures (s.f.):
+   - All non-zero digits are significant (e.g., 4,782 has 4 s.f.).
+   - Zeros between non-zero digits are significant (e.g., 50.08 has 4 s.f.; 3,005 has 4 s.f.).
+   - Leading zeros (zeros to the left of the first non-zero digit) are NEVER significant; they merely locate the decimal point (e.g., 0.0072 has 2 s.f.).
+   - Trailing zeros in a number containing a decimal point are significant (e.g., 45.00 has 4 s.f.; 0.050 has 2 s.f.).
+   - Trailing zeros in a whole number without a decimal point are ambiguous and generally non-significant unless specified (e.g., 4,500 has 2 s.f., or 4.50 × 10^3 for 3 s.f.).
+
+2. Rounding Convention:
+   - If the digit following the desired rounding position is 5 or greater, round UP (+1).
+   - If the digit is less than 5 (0, 1, 2, 3, 4), leave the digit unchanged (round DOWN).
+
+--------------------------------------------------------------------------------
+### 1.2 STANDARD FORM (SCIENTIFIC NOTATION)
+--------------------------------------------------------------------------------
+Every real number can be uniquely expressed in standard form as:
+A × 10^n
+Where:
+- 1 ≤ A < 10 (A is a decimal number between 1 and 10, including 1 but strictly less than 10).
+- n is an integer (positive, negative, or zero).
+Examples:
+- Numbers greater than 1: 456,000 = 4.56 × 10^5 (n = +5).
+- Numbers less than 1: 0.000328 = 3.28 × 10^(-4) (n = -4).
+
+--------------------------------------------------------------------------------
+### 1.3 ERROR CALCULATIONS: ABSOLUTE, RELATIVE & PERCENTAGE ERROR
+--------------------------------------------------------------------------------
+When measurements or approximations are made:
+1. Absolute Error:
+   The magnitude of the difference between the true (actual) value and the measured (approximated) value:
+   Absolute Error = |Actual Value - Measured Value|
+
+2. Relative Error:
+   The ratio of the absolute error to the true actual value:
+   Relative Error = Absolute Error / Actual Value = |Actual - Measured| / Actual
+
+3. Percentage Error:
+   The relative error expressed as a percentage:
+   Percentage Error = (Absolute Error / Actual Value) × 100%
+   Formula:
+   Percentage Error = (|Actual - Measured| / Actual) × 100%
+
+* Worked Drill: A student measures the length of a desk as 2.45 m, but the actual manufacturer specification is 2.50 m.
+  - Absolute Error = |2.50 - 2.45| = 0.05 m.
+  - Relative Error = 0.05 / 2.50 = 0.02.
+  - Percentage Error = 0.02 × 100% = 2.0%.
+
+
+================================================================================
+MODULE 2: LOGARITHMS & FOUR-FIGURE TABLE COMPUTATIONS (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 2.1 THE FUNDAMENTAL LAWS & IDENTITIES OF LOGARITHMS
+--------------------------------------------------------------------------------
+If b^y = x (with b > 0, b ≠ 1), then y = log_b(x).
+
+Core Laws of Logarithms:
+1. Product Law: log_b(M × N) = log_b(M) + log_b(N).
+2. Quotient Law: log_b(M / N) = log_b(M) - log_b(N).
+3. Power Law: log_b(M^k) = k × log_b(M).
+4. Root Law: log_b(n√M) = (1/n) × log_b(M).
+5. Identity Laws: log_b(b) = 1;  log_b(1) = 0.
+6. Change of Base Law: log_b(A) = log_c(A) / log_c(b).
+
+--------------------------------------------------------------------------------
+### 2.2 CHARACTERISTICS AND MANTISSAS (COMMON LOGARITHMS: BASE 10)
+--------------------------------------------------------------------------------
+Every common logarithm consists of two parts:
+log10(x) = Characteristic (integer) + Mantissa (positive decimal fraction from table).
+
+1. The Characteristic:
+   - For numbers x ≥ 1: Characteristic = (Number of digits before the decimal point) - 1.
+     * Example: 457.2 has 3 digits before decimal -> Characteristic = 3 - 1 = 2.
+     * Example: 8.94 has 1 digit before decimal -> Characteristic = 1 - 1 = 0.
+   - For numbers 0 < x < 1: Characteristic = -(Number of leading zeros including the one before the decimal point) = bar notation.
+     * Example: 0.0457 has 2 leading zeros -> Characteristic = -2 = bar 2 (2̄).
+     * Example: 0.00063 has 4 leading zeros -> Characteristic = -4 = bar 4 (4̄).
+
+2. The Mantissa:
+   - Found strictly from the Four-Figure Logarithm Table. It is always positive.
+   - Example: log10(457.2) = 2.6601.
+   - Example: log10(0.04572) = 2̄.6601 = -2 + 0.6601 = -1.3399.
+
+* Handling Negative Characteristics in Roots (Division):
+  - When dividing a bar characteristic by n, make the bar characteristic an exact multiple of n:
+    * Example: (3̄.4520) / 2 = (4̄ + 1.4520) / 2 = 2̄ + 0.7260 = 2̄.7260.
+
+
+================================================================================
+MODULE 3: SEQUENCES AND SERIES: ARITHMETIC PROGRESSION (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 DEFINITIONS
+--------------------------------------------------------------------------------
+- A Sequence is an ordered succession of numbers following a definite mathematical rule (e.g., 3, 7, 11, 15...).
+- A Series is the algebraic sum of the terms of a sequence (e.g., 3 + 7 + 11 + 15...).
+
+--------------------------------------------------------------------------------
+### 3.2 ARITHMETIC PROGRESSION (AP) FORMULAS
+--------------------------------------------------------------------------------
+An Arithmetic Progression is a sequence in which each successive term is obtained by adding a constant value called the Common Difference (d) to the preceding term.
+
+1. Common Difference:
+   d = U2 - U1 = U3 - U2 = Un - U(n-1)
+
+2. The General nth Term Formula:
+   Un = a + (n - 1)d
+   Where:
+   - a = First term of the AP.
+   - n = Term position (number of terms).
+   - d = Common difference.
+
+3. Sum of the First n Terms (Sn):
+   When the last term (l) is NOT known:
+   Sn = (n / 2) [2a + (n - 1)d]
+
+   When the first term (a) and last term (l) are both known:
+   Sn = (n / 2) [a + l]    (where l = a + (n - 1)d)
+
+4. Arithmetic Mean:
+   If three numbers a, b, c form an AP:
+   b - a = c - b  =>  2b = a + c  =>  b = (a + c) / 2.
+   The arithmetic mean between two numbers a and c is (a + c) / 2.
+
+
+================================================================================
+MODULE 4: QUADRATIC EQUATIONS: METHODS & FORMATION (WEEKS 6 & 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 METHODS OF SOLVING QUADRATIC EQUATIONS
+--------------------------------------------------------------------------------
+General Form: ax² + bx + c = 0 (where a ≠ 0).
+
+1. Factorization Method:
+   - Applicable when the quadratic trinomial can be resolved into two linear binomial factors: (px + q)(rx + s) = 0.
+
+2. Completing the Square Method:
+   - Divide through by coefficient a: x² + (b/a)x + c/a = 0.
+   - Shift constant to right: x² + (b/a)x = -c/a.
+   - Add the square of half the coefficient of x to BOTH sides: [b / (2a)]².
+   - Factorize left: [x + b / (2a)]² = (b² - 4ac) / (4a²).
+   - Take square root: x + b / (2a) = ±√(b² - 4ac) / (2a).
+
+3. The Quadratic Formula (The "Almighty" Formula):
+   x = [-b ± √(b² - 4ac)] / (2a)
+
+--------------------------------------------------------------------------------
+### 4.2 THE DISCRIMINANT & NATURE OF ROOTS
+--------------------------------------------------------------------------------
+The expression under the radical sign, Δ = b² - 4ac, is called the Discriminant.
+1. If b² - 4ac > 0: The roots are REAL, RATIONAL (if a perfect square) or IRRATIONAL, and UNEQUAL (distinct).
+2. If b² - 4ac = 0: The roots are REAL and EQUAL (repeated / coincident root): x = -b / (2a).
+3. If b² - 4ac < 0: The roots are COMPLEX / IMAGINARY (no real roots).
+
+--------------------------------------------------------------------------------
+### 4.3 SYMMETRIC PROPERTIES: SUM & PRODUCT OF ROOTS
+--------------------------------------------------------------------------------
+Let α and β be the two roots of ax² + bx + c = 0.
+1. Sum of Roots:
+   α + β = -b / a
+2. Product of Roots:
+   αβ = c / a
+
+Important Symmetric Algebraic Identities:
+- α² + β² = (α + β)² - 2αβ
+- (α - β)² = (α + β)² - 4αβ
+- α³ + β³ = (α + β)³ - 3αβ(α + β)
+- 1/α + 1/β = (α + β) / (αβ)
+
+--------------------------------------------------------------------------------
+### 4.4 FORMING QUADRATIC EQUATIONS FROM ROOTS
+--------------------------------------------------------------------------------
+Given roots α and β:
+Equation: x² - (Sum of Roots)x + (Product of Roots) = 0
+Formula:
+x² - (α + β)x + αβ = 0
+
+
+================================================================================
+MODULE 5: SIMULTANEOUS EQUATIONS & GEOMETRIC PROGRESSION (WEEKS 9 & 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS
+--------------------------------------------------------------------------------
+System consisting of one linear equation and one quadratic equation:
+1. Make one variable the subject of the formula in the LINEAR equation.
+2. Substitute this expression into the QUADRATIC equation to produce a single-variable quadratic.
+3. Solve the quadratic equation to obtain two values for that variable.
+4. Substitute back into the linear expression to find the two corresponding paired values.
+
+--------------------------------------------------------------------------------
+### 5.2 GEOMETRIC PROGRESSION (GP) FORMULAS
+--------------------------------------------------------------------------------
+A Geometric Progression is a sequence in which each successive term is obtained by multiplying the preceding term by a constant value called the Common Ratio (r).
+
+1. Common Ratio:
+   r = U2 / U1 = U3 / U2 = Un / U(n-1)
+
+2. The General nth Term Formula:
+   Un = a * r^(n - 1)
+
+3. Sum of the First n Terms (Sn):
+   - When |r| < 1 (i.e., -1 < r < 1):
+     Sn = a(1 - r^n) / (1 - r)
+   - When |r| > 1 (i.e., r > 1 or r < -1):
+     Sn = a(r^n - 1) / (r - 1)
+
+4. Sum to Infinity (S∞):
+   A geometric series converges to a finite sum to infinity IF AND ONLY IF the common ratio satisfies |r| < 1:
+   S∞ = a / (1 - r)
+   If |r| ≥ 1, the series diverges and has no finite sum to infinity.
+
+5. Geometric Mean:
+   If three numbers a, b, c form a GP:
+   b / a = c / b  =>  b² = ac  =>  b = ±√(ac).
+
+
+================================================================================
+MODULE 6: COMPREHENSIVE MATHEMATICS ACRONYMS, ABBREVIATIONS & SYMBOLS
+================================================================================
+1. AP: Arithmetic Progression.
+2. GP: Geometric Progression.
+3. s.f.: Significant Figures.
+4. d.p.: Decimal Places.
+5. LCM: Lowest Common Multiple.
+6. HCF: Highest Common Factor (Greatest Common Divisor).
+7. LHS: Left-Hand Side (of an equation).
+8. RHS: Right-Hand Side (of an equation).
+9. Q.E.D.: Quod Erat Demonstrandum ("which was to be demonstrated / proven").
+10. BODMAS: Brackets, Orders (powers/roots), Division, Multiplication, Addition, Subtraction.
+11. PEMDAS: Parentheses, Exponents, Multiplication, Division, Addition, Subtraction.
+12. iff: If and only if (biconditional).
+13. Δ (Delta): Discriminant of a quadratic equation (b² - 4ac).
+14. Σ (Sigma): Summation operator.
+15. Π (Pi): Product operator or circle ratio (3.14159...).
+16. ∞ (Infinity): Unbounded numerical quantity.
+17. ∈: Element of (membership in a set).
+18. ⊂: Proper subset.
+19. ∪: Union of sets.
+20. ∩: Intersection of sets.
+
+
+================================================================================
+MODULE 7: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
+================================================================================
+- c. 500 BC: Pythagoras of Samos and the Pythagoreans formulate the Pythagorean Theorem (a² + b² = c²) and discover irrational numbers.
+- c. 300 BC: Euclid of Alexandria publishes The Elements, establishing the axiomatic foundations of Euclidean geometry, prime numbers, and number theory.
+- c. 820 AD: Muhammad ibn Musa al-Khwarizmi (Baghdad) writes The Compendious Book on Calculation by Completion and Balancing (Al-Jabr wa'l-Muqabala), founding modern Algebra and introducing systematic methods for solving linear and quadratic equations.
+- 1202: Leonardo of Pisa (Fibonacci) introduces the Hindu-Arabic numeral system (0–9) to Europe in Liber Abaci and publishes the Fibonacci sequence.
+- 1545: Gerolamo Cardano publishes Ars Magna, revealing the general algebraic solution for cubic equations (discovered by Scipione del Ferro and Niccolò Tartaglia).
+- 1614: John Napier (Scotland) invents Logarithms in Mirifici Logarithmorum Canonis Descriptio, simplifying astronomical and trigonometric calculations into additions and subtractions.
+- 1617: Henry Briggs collaborates with Napier to create Common Logarithms (Base 10) and constructs the first four-figure tables.
+- 1637: René Descartes introduces Cartesian Coordinate Geometry (linking algebra and geometry) and exponential notation.
+- 1799: Carl Friedrich Gauss proves the Fundamental Theorem of Algebra: every non-zero single-variable polynomial of degree n with complex coefficients has exactly n complex roots.
+
+
+================================================================================
+MODULE 8: HIGH-YIELD WORKED EXAMINATION DRILLS & FORMULA CHEATSHEET
+================================================================================
+1. Worked AP Drill: Find the 18th term and the sum of the first 20 terms of the AP: 4, 9, 14, 19...
+   - First term a = 4; Common difference d = 9 - 4 = 5.
+   - 18th term: U18 = a + (18 - 1)d = 4 + 17(5) = 4 + 85 = 89.
+   - Sum of first 20 terms: S20 = (20 / 2) [2(4) + (20 - 1)(5)] = 10 [8 + 95] = 10 [103] = 1,030.
+
+2. Worked Quadratic Roots Drill: The roots of 2x² - 7x + 3 = 0 are α and β. Find the value of α² + β².
+   - a = 2, b = -7, c = 3.
+   - Sum α + β = -(-7) / 2 = 7/2 = 3.5.
+   - Product αβ = 3/2 = 1.5.
+   - Identity: α² + β² = (α + β)² - 2αβ = (7/2)² - 2(3/2) = 49/4 - 3 = 49/4 - 12/4 = 37/4 = 9.25.
+
+3. Worked GP Sum to Infinity Drill: The first term of a GP is 12 and the common ratio is 1/3. Find S∞.
+   - Since |r| = 1/3 < 1, the series converges:
+   - S∞ = a / (1 - r) = 12 / (1 - 1/3) = 12 / (2/3) = 12 × (3/2) = 18.
+
+================================================================================
+END OF GENERAL MATHEMATICS KNOWLEDGE BASE
+================================================================================
