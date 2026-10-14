@@ -1,119 +1,144 @@
-# markletNote — Study & Question Practice Assistant
+# ⚡ MarkletNote — Offline Study & Question Practice Assistant
 
-A lightweight, offline assistant for studying and practicing questions. It reads your screen, finds relevant notes from your study material, and asks a local AI to answer and explain questions — all offline, no internet needed.
+[![GitHub Repository](https://img.shields.io/badge/GitHub-ItsDragun%2FmarkletNote-blue?logo=github)](https://github.com/ItsDragun/markletNote)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776ab?logo=python)](https://www.python.org/)
+[![Local AI](https://img.shields.io/badge/llama.cpp-Offline%20GGUF-green)](https://github.com/ggerganov/llama.cpp)
+[![GPU Acceleration](https://img.shields.io/badge/NVIDIA%20CUDA-Auto--Offload-76b900?logo=nvidia)](https://developer.nvidia.com/cuda-zone)
+
+**MarkletNote** is a lightweight, privacy-first, fully offline desktop assistant for studying, exam preparation, and question practice. It captures your screen, extracts question text using Windows OCR, retrieves relevant study notes via local RAG (Retrieval-Augmented Generation), and answers questions using a local quantized GGUF language model — **100% offline, with zero internet connection required**.
 
 ---
 
-## How It Works (Pipeline)
+## 🚀 Key Features
+
+* **100% Local & Private**: All OCR extraction, notes retrieval, and model inference run on your device. No API keys, no telemetry, no cloud servers.
+* **Instant Screen Answering (`Ctrl + Shift + Z`)**: Reads questions on screen and displays crisp, high-accuracy answers on a draggable stealth overlay.
+* **Smart RAG (Retrieval-Augmented Generation)**: Searches your local subject notes directory (`notes/`) and injects keyword-matched context into the model's prompt.
+* **GPU & CPU Acceleration**: Automatically offloads neural network layers to NVIDIA GPUs (CUDA) for rapid ~1–3s inference, with optimized multi-threaded fallback for standard CPUs.
+* **Theory & 2-Line Sequential Pagination**: For long theory, essay, or multi-point answers, MarkletNote automatically pages through 2 lines at a time (`theory_page_secs`) to keep text readable without screen crowding.
+* **Auto-Copy to Clipboard**: Automatically copies generated answers straight to the Windows clipboard for instant pasting (`Ctrl + V`).
+* **Settings & Model Manager (`settings.bat`)**: A modern dark-themed GUI to customize hotkeys, inference rules, prompts, and browse/download from a curated catalog of **50 Top GGUF Models**.
+* **Interactive Practice CBT Tests**: Includes built-in simulated exam environments for multiple-choice (`test.html`) and structured theory questions (`theory_test.html`).
+
+---
+
+## 🔄 How It Works (Pipeline)
 
 ```
-Screen Capture  →  OCR (text extract)  →  RAG (find relevant notes)  →  notes + question → AI  →  Answer displayed
+[Screen Capture] ──► [Windows OCR] ──► [Local RAG Search] ──► [Llama.cpp GGUF] ──► [Overlay / Clipboard]
+  Primary Display       Extracts text      Matches 'notes/'      Local AI Inference     2-line pagination
 ```
 
-1. **Screen Capture** — Takes a screenshot of your primary monitor
-2. **OCR / Text Extract** — Windows OCR reads all visible text on screen
-3. **RAG** — Scans your `notes/` folder and retrieves only the paragraphs most relevant to the question
-4. **AI Query** — Sends the retrieved notes + screen text to the local AI model with the instruction: *"answer this question"*
-5. **Answer** — The AI's answer is displayed on the tiny overlay for 10 seconds
-
-> **No custom model is built or trained.** The original downloaded model is used as-is. Your subject notes are fed in at query time via RAG.
+1. **Screen Capture**: Takes a silent screenshot of your active desktop screen.
+2. **Windows OCR**: Built-in Windows OCR engine scans and parses all visible question text.
+3. **Local RAG Retrieval**: Scans `.txt` files in `notes/` by subject, ranking paragraphs by relevance to the question.
+4. **Local AI Inference**: Feeds the question and matching study notes into the active GGUF model with precise answering rules.
+5. **Answer Delivery**: The answer is displayed on the lightweight overlay and optionally copied to your Windows clipboard.
 
 ---
 
-## Quick Start (Fresh Laptop)
+## 🛠️ Quick Start
 
-The only requirement on any new laptop is **64-bit Python**!
+The only requirement on any Windows laptop is **64-bit Python**!
 
-### Step 1 — Copy Project Files
-Copy or unzip the entire `markletNote` folder onto the new laptop (e.g. `C:\Users\<Name>\markletNote` or on Desktop).
+### 1. Clone or Download Project
+```bash
+git clone https://github.com/ItsDragun/markletNote.git
+cd markletNote
+```
+*(Or download and unzip the folder to your preferred directory).*
 
-### Step 2 — Install Python
-1. Download **Python 3.11 or 3.12 (64-bit)** from [python.org/downloads](https://www.python.org/downloads/).
-2. Run the installer.
-3. ⚠️ **IMPORTANT: Check the box "Add python.exe to PATH"** on the first installer screen.
-4. Click **Install Now**.
+### 2. Install Python (If not already installed)
+1. Download **Python 3.11 or 3.12 (64-bit)** from [python.org](https://www.python.org/downloads/).
+2. ⚠️ **IMPORTANT: Check "Add python.exe to PATH"** on the first installer window.
+3. Click **Install Now**.
 
-### Step 3 — Run `start.bat` or any `.bat` file
-- Double-click **`start.bat`** in the main folder (or **`utility\install_dependencies.bat`**).
-- All dependencies (including `llama-cpp-python` and OCR) install automatically in seconds using the pre-compiled offline wheels included in `utility\wheels\`.
-- An isolated project virtual environment (`.venv`) is created automatically — no permissions issues, no version conflicts.
+### 3. Setup Dependencies
+Double-click **`start.bat`** (or **`utility\install_dependencies.bat`**).
+* An isolated virtual environment (`.venv`) is created automatically.
+* All dependencies (including `llama-cpp-python` and OCR components) install using pre-compiled wheels in `utility\wheels\`.
+* NVIDIA CUDA acceleration is configured automatically if a compatible GPU is detected.
 
-*(Even if you forget Step 3 and immediately double-click `run.bat` or `chat.bat`, they will detect missing dependencies and set them up automatically!)*
-
-### Step 4 — Download the AI Model (If not already present)
-If `models/qwen3-4b-instruct-q4_k_m.gguf` is already in your `models/` folder, you're all set!
-If not, double-click **`utility\download_model.bat`** (or select option `[4]` in `start.bat`).
-
----
-
-## Tools Included
-
-- **Main Menu**: Double-click **`start.bat`**
-- **Settings & Model Manager**: Double-click **`settings.bat`** (Browse Top 50 models, download & switch models, hotkeys, prompt)
-- **Screen Practice Assistant**: Double-click **`utility\run.bat`** (Press `Ctrl+Shift+Z` to capture and answer)
-- **Direct AI Chat**: Double-click **`utility\chat.bat`** (Pure AI conversation in CMD)
-- **Practice Question Query**: Double-click **`utility\test_chat.bat`** (Test RAG answering with study notes)
+### 4. Download / Verify Model
+Double-click **`settings.bat`** to browse the **Models Hub** and 1-click download any model, or run **`utility\download_model.bat`** to download the default recommended model:
+* Default: `qwen3-4b-instruct-q4_k_m.gguf` (stored in `models/`)
 
 ---
 
-## Running the Assistant
+## 🎮 Tools & Shortcuts
 
-1. Double-click **`utility\run.bat`** (or run it from Command Prompt)
-2. A tiny draggable indicator (`:`) appears on screen — drag it anywhere you want
-3. When a question is on screen, press:
+| Tool / Launcher | Purpose |
+|---|---|
+| **`start.bat`** | Main interactive launcher menu |
+| **`settings.bat`** | Settings & Model Manager GUI |
+| **`utility\run.bat`** | Starts the Screen Practice Assistant overlay |
+| **`utility\chat.bat`** | Interactive direct terminal chat with the AI model |
+| **`utility\test_chat.bat`** | Test terminal question answering against notes |
+| **`theory_test.bat`** | Launches the offline Theory CBT practice test in browser |
+| **`push.bat`** | Helper script to push and sync updates to GitHub |
 
-   **`Ctrl + Shift + Z`** — Capture & answer
-
-4. Watch the indicator:
-   - `cap` → taking screenshot + running OCR
-   - `...` → RAG searching notes + querying AI
-   - answer text → displayed for 10 seconds then hides
-
-5. To clear the answer early or replay it after it disappears: **`Ctrl + Shift + X`** (Hides if visible, replays if already gone)
-6. To close entirely: close the Command Prompt window running `run.bat`
+### Keyboard Shortcuts
+* **`Ctrl + Shift + Z`**: Trigger screen capture, match study notes, and display answer.
+* **`Ctrl + Shift + X`**: Dismiss visible answer immediately, or replay the last answer if it has hidden.
 
 ---
 
-## Notes Folder Structure
+## 📁 Subject Notes Structure
 
-Subject notes live in `notes/` and are used by the RAG system at query time:
+Place your subject study notes in the `notes/` directory as `.txt` files:
 ```
 notes/
-├── BIOLOGY/          biology.txt
-├── CHEMISTRY/        chemistry.txt
-├── PHYSICS/          physics.txt
-├── MATHEMATICS/      mathematics.txt
-├── CIVIC_EDUCATION/  civic_education.txt
-└── ...
+├── AGRICULTURAL_SCIENCE/  agricultural_science.txt
+├── BIOLOGY/               biology.txt
+├── CHEMISTRY/             chemistry.txt
+├── CIVIC_EDUCATION/       civic_education.txt
+├── ENGLISH_STUDIES/       english_studies.txt
+├── FURTHER_MATHEMATICS/   further_mathematics.txt
+├── MATHEMATICS/           mathematics.txt
+└── PHYSICS/               physics.txt
 ```
-Add or update `.txt` files in any subject folder — they are read automatically on the next query with no restart needed.
+> **Tip**: You can add any custom subject folder or edit existing `.txt` files at any time — changes are read live on the next question capture without needing a restart!
 
 ---
 
-## Configuration & Settings Window
+## ⚙️ Configuration Reference
 
-You can configure all settings visually by launching **`settings.bat`** (or editing `config.json` directly):
+Edit visually in **`settings.bat`** or via `config.json`:
 
-| Setting | Default | Description |
+| Key | Default | Description |
 |---|---|---|
-| `active_model` | `qwen3-4b-instruct-q4_k_m.gguf` | Selected active model (choose from 50 models in Settings) |
-| `hotkey` | `ctrl+shift+z` | Trigger screen capture & answer hotkey |
-| `dismiss_hotkey` | `ctrl+shift+x` | Dismiss visible answer / replay last answer hotkey |
-| `auto_hide_secs` | `10` | Seconds before answer hides automatically |
-| `n_threads` | `4` | CPU cores used for local model inference |
-| `n_ctx` | `2048` | Context window size (question + notes) |
-| `n_gpu_layers` | `-1` | GPU offload layers (-1 = auto offload all layers to dedicated GPU; 0 = CPU only) |
-| `temperature` | `0.0` | 0.0 for exact/deterministic answers |
-| `max_tokens` | `60` | Maximum response token limit |
-| `rag_max_chars` | `3500` | Max notes context characters injected into query |
-| `custom_system_prompt` | `""` | Optional custom instructions for AI answering behavior |
+| `active_model` | `qwen3-4b-instruct-q4_k_m.gguf` | Filename of the active GGUF model in `models/` |
+| `n_gpu_layers` | `-1` | GPU offload layers (`-1` = Auto / all layers to GPU; `0` = CPU only) |
+| `n_threads` | `4` | CPU cores allocated for local model inference |
+| `n_ctx` | `2048` | Context window size in tokens (question + notes) |
+| `temperature` | `0.0` | Sampling temperature (`0.0` for exact, deterministic exam answers) |
+| `max_tokens` | `220` | Maximum token limit generated for answers |
+| `rag_max_chars` | `3500` | Maximum characters of matched notes injected into prompt |
+| `hotkey` | `ctrl+shift+z` | Global keyboard shortcut to capture screen and answer |
+| `dismiss_hotkey` | `ctrl+shift+x` | Global keyboard shortcut to hide or replay answer |
+| `auto_hide_secs` | `10` | Seconds before direct answer overlay auto-hides |
+| `theory_page_secs`| `6` | Duration (seconds) each 2-line page of a theory answer stays on screen |
+| `answer_mode` | `direct` | `direct` (exact option) or `short_explanation` (with 1-sentence note reasoning) |
+| `auto_copy_clipboard`| `true` | Automatically copies generated answer to Windows clipboard (`Ctrl+V`) |
+| `custom_system_prompt`| `""` | Optional custom instructions overriding default AI answering rules |
 
-### Model Manager (Top 50 Models)
-The built-in **Settings & Model Manager** (`settings.bat`) includes a curated catalog of **50 top-tier GGUF models** from Hugging Face:
-- **Ultra-Lightweight** (<1.5 GB): Qwen 2.5 0.5B/1.5B, SmolLM2 135M/360M/1.7B, Llama 3.2 1B, Danube3.
-- **Reasoning Models**: DeepSeek R1 Distill Qwen 1.5B, 7B, 14B, DeepSeek R1 Distill Llama 8B.
-- **Balanced & Popular** (2–4 GB): Qwen3 4B (default), Qwen 2.5 3B, Llama 3.2 3B, Gemma 2 2B, Phi-3.5 Mini.
-- **Coding & STEM**: Qwen 2.5 Coder 1.5B/3B/7B, DeepSeek Coder, CodeLlama.
-- **High Accuracy** (4–9 GB): Qwen 2.5 7B, Llama 3.1 8B, Gemma 2 9B, Mistral 7B, Granite 3.0 8B.
+---
 
-Select any model, click **Download**, and set it as active with one click. MarkletNote immediately switches to using the new model across all tools with zero manual file copying!
+## 📦 Models Hub (Top 50 Curated GGUF Models)
+
+The built-in **Settings & Model Manager** (`settings.bat`) includes a one-click catalog of **50 curated GGUF models** from Hugging Face:
+
+* **Ultra-Lightweight (<1.5 GB)**: Qwen 2.5 0.5B/1.5B, SmolLM2 135M/360M/1.7B, Llama 3.2 1B, Danube3.
+* **Reasoning Models**: DeepSeek R1 Distill Qwen 1.5B/7B/14B, DeepSeek R1 Distill Llama 8B.
+* **Balanced & Edge (2–4 GB)**: Qwen3 4B (Default), Qwen 2.5 3B, Llama 3.2 3B, Gemma 2 2B, Phi-3.5 Mini.
+* **Coding & STEM**: Qwen 2.5 Coder 1.5B/3B/7B, DeepSeek Coder, CodeLlama.
+* **High Accuracy (4–9 GB)**: Qwen 2.5 7B, Llama 3.1 8B, Gemma 2 9B, Mistral 7B, Granite 3.0 8B.
+
+You can also import any custom `.gguf` file using the **"＋ Import Custom .gguf"** button in Settings.
+
+---
+
+## 📄 License & Attribution
+
+Distributed under the MIT License. Built for offline study, practice, and personal research.
+Model weights are subject to their respective upstream licenses (e.g., Apache 2.0, Llama 3 Community License, Qwen Research License).
