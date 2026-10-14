@@ -1,5 +1,5 @@
 # SS1 / G11 CIVIC EDUCATION COMPREHENSIVE STUDY NOTES
-# MODULES: THE NIGERIAN CONSTITUTION, FUNDAMENTAL OBJECTIVES & DIRECTIVE PRINCIPLES, SEPARATION OF POWERS & CHECKS AND BALANCES, PUBLIC SERVICE & CITIZENSHIP, NIGERIAN CULTURAL HERITAGE & TRADITIONAL INSTITUTIONS, COLONIAL HERITAGE & PRESERVATION OF HISTORICAL RECORDS
+# MODULES: THE NIGERIAN CONSTITUTION, FUNDAMENTAL OBJECTIVES & DIRECTIVE PRINCIPLES, SEPARATION OF POWERS & CHECKS AND BALANCES, PUBLIC SERVICE & CITIZENSHIP, NIGERIAN CULTURAL HERITAGE & TRADITIONAL INSTITUTIONS, COLONIAL HERITAGE & PRESERVATION OF HISTORICAL RECORDS, CONTEMPORARY GOVERNMENT LEADERSHIP & KEY CONSTITUTIONAL BODIES
 
 
 ================================================================================
@@ -545,3 +545,137 @@ MODULE 6: COLONIAL HERITAGE & PRESERVATION OF HISTORICAL RECORDS (WEEKS 9 & 10)
    - Indispensable for Academic and Policy Research: Provides raw historical and socio-economic data for historians, social scientists, and government policy formulators.
    - Promotes Tourism, Education, and Cultural Patriotism.
    - Prevents Historical Revisionism, misinformation, and the loss of ancestral technological and artistic accomplishments.
+
+
+
+================================================================================
+MODULE 7: CONTEMPORARY NIGERIAN GOVERNMENT LEADERSHIP & KEY CONSTITUTIONAL BODIES
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 CURRENT LEGISLATIVE LEADERSHIP (NATIONAL ASSEMBLY & STATE HOUSES OF ASSEMBLY)
+--------------------------------------------------------------------------------
+1. The National Assembly of Nigeria (10th National Assembly, Inaugurated June 2023):
+   The legislative branch at the federal level is bicameral, comprising the Senate (Upper House) and the House of Representatives (Lower House).
+   - The Senate (Upper Chamber):
+     * Total Membership: 109 Senators (3 Senators representing the 3 senatorial districts in each of the 36 states = 108, plus 1 Senator representing the Federal Capital Territory, Abuja).
+     * President of the Senate & Chairman of the National Assembly: Senator Godswill Obot Akpabio (CON).
+       - Note: The Senate President presides over joint sittings of the National Assembly.
+     * Deputy President of the Senate: Senator Barau Jibrin.
+     * Senate Majority Leader: Senator Michael Opeyemi Bamidele.
+     * Senate Minority Leader: Senator Patrick Abba Moro.
+   - The House of Representatives (Lower Chamber):
+     * Total Membership: 360 Members representing 360 federal constituencies across Nigeria based on population.
+     * Speaker of the House of Representatives: Rt. Hon. Abbas Tajudeen (PhD).
+       - Note: The Speaker presides over the House of Representatives and ranks next to the Senate President in the National Assembly hierarchy.
+     * Deputy Speaker of the House of Representatives: Rt. Hon. Benjamin Okezie Kalu.
+     * House Majority Leader: Hon. Julius Ihonvbere.
+     * House Minority Leader: Hon. Kingsley Chinda.
+
+2. State Houses of Assembly:
+   - Structure: Unicameral legislature in each of the 36 states of the Federation.
+   - Presiding Officer: Headed by the Speaker of the State House of Assembly, assisted by the Deputy Speaker.
+   - Constitutional Roles & Powers:
+     * Law-making for the peace, order, and good governance of the state regarding matters on the Concurrent and Residual legislative lists.
+     * Approving the annual state budget and financial appropriation bills presented by the State Governor.
+     * Screening and confirming executive appointments of State Commissioners, Special Advisers, and Chairpersons of state statutory boards.
+     * Special Constitutional Amendment Role: At least two-thirds (2/3) of all the 36 State Houses of Assembly (at least 24 states) must pass resolutions approving any federal constitutional amendment bill passed by the National Assembly before it can receive Presidential assent.
+
+
+--------------------------------------------------------------------------------
+### 7.2 CURRENT JUDICIAL LEADERSHIP & APEX COURTS
+--------------------------------------------------------------------------------
+1. Supreme Court of Nigeria:
+   - Apex court and highest judicial authority in Nigeria, situated in the Three Arms Zone, Abuja.
+   - Chief Justice of Nigeria (CJN) & Head of the Judiciary: Hon. Justice Kudirat Motonmori Olatokunbo Kekere-Ekun (GCON).
+     * Appointed by the President upon recommendation of the National Judicial Council (NJC) and confirmed by the Senate.
+     * Succeeded Hon. Justice Olukayode Ariwoola.
+     * The CJN serves simultaneously as the Chairman of the National Judicial Council (NJC) and Chairman of the Federal Judicial Service Commission (FJSC).
+   - Functions of the Supreme Court: Final court of appeal on all civil and criminal matters; original jurisdiction in disputes between the Federation and States, or between States.
+
+2. Court of Appeal:
+   - Second highest court in Nigeria, with judicial divisions across all geopolitical zones.
+   - President of the Court of Appeal (PCA): Hon. Justice Monica Dongban-Mensem.
+   - Key Jurisdiction: Court of first instance for Presidential Election Petitions; final appellate authority for National and State House of Assembly election petitions.
+
+3. Federal High Court:
+   - Chief Judge of the Federal High Court: Hon. Justice John Terhemba Tsoho.
+   - Exclusive jurisdiction over federal government revenue, taxation, company regulation, customs, banking, copyright, admiralty/shipping, and pre-election party disputes.
+
+4. National Industrial Court of Nigeria (NICN):
+   - President of the National Industrial Court: Hon. Justice Benedict Bakwaph Kanyip (PhD).
+   - Specialized constitutional court with exclusive jurisdiction over civil matters relating to labor, trade unions, employment, industrial relations, and workplace safety.
+
+5. Key Regulatory Judicial Bodies:
+   - National Judicial Council (NJC): Independent executive body that screens, interviews, recommends appointments of judicial officers, and exercises disciplinary control (suspension/dismissal) over corrupt or errant judges.
+   - Legal Practitioners Privileges Committee (LPPC): Confers the prestigious rank of Senior Advocate of Nigeria (SAN) on distinguished legal practitioners.
+
+
+--------------------------------------------------------------------------------
+### 7.3 CURRENT EXECUTIVE LEADERSHIP & MINISTERIAL ADMINISTRATION
+--------------------------------------------------------------------------------
+1. Presidency of the Federal Republic of Nigeria:
+   - President, Head of State, Head of Government & Commander-in-Chief of the Armed Forces: His Excellency Asiwaju Bola Ahmed Tinubu (GCFR).
+   - Vice President: His Excellency Senator Kashim Shettima (GCON).
+   - Chief of Staff to the President: Rt. Hon. Femi Gbajabiamila.
+
+2. Key Cabinet & Administrative Officials:
+   - Secretary to the Government of the Federation (SGF): Senator George Akume.
+     * Administrative coordinator of all federal cabinet ministries, policy monitoring, and cabinet secretariat.
+   - Head of the Civil Service of the Federation (HCSF): Mrs. Didi Esther Walson-Jack (OON).
+     * Career head of the entire federal civil service machinery, overseeing permanent secretaries, civil service reforms, training, and ethics. (Succeeded Dr. Folasade Yemi-Esan).
+   - Attorney-General of the Federation (AGF) & Minister of Justice: Prince Lateef Olasunkanmi Fagbemi (SAN).
+     * The Chief Law Officer of the Federal Republic of Nigeria, responsible for federal prosecutions, advising the President on constitutional law, and representing the federal government in domestic and international legal disputes.
+   - National Security Adviser (NSA): Mallam Nuhu Ribadu.
+     * Coordinates the intelligence, internal security, counter-terrorism, and defense agencies for the President.
+
+
+--------------------------------------------------------------------------------
+### 7.4 INDEPENDENT CONSTITUTIONAL BODIES & ANTI-CORRUPTION COMMISSIONS
+--------------------------------------------------------------------------------
+1. Electoral & Accountability Commissions:
+   - Independent National Electoral Commission (INEC):
+     * National Chairman: Prof. Mahmood Yakubu.
+     * Constitutional mandate: Conducts and monitors presidential, governorship, and legislative elections across Nigeria; registers political parties.
+   - Economic and Financial Crimes Commission (EFCC):
+     * Executive Chairman: Mr. Ola Olukoyede.
+     * Core Mandate: Investigates and prosecutes financial crimes, money laundering, cybercrimes, advance fee fraud (419), and public fund embezzlement.
+   - Independent Corrupt Practices and Other Related Offences Commission (ICPC):
+     * Chairman: Dr. Musa Adamu Aliyu (SAN).
+     * Core Mandate: Investigates and prosecutes bribery, kickbacks, gratification, and institutional corruption across government ministries, departments, and agencies (MDAs).
+   - Code of Conduct Bureau (CCB) & Code of Conduct Tribunal (CCT):
+     * CCB Chairman: Dr. Abdullahi Usman Bello.
+     * Enforces high standards of morality in the public service and receives mandatory asset declaration forms from all public officers before and after office.
+   - Federal Character Commission (FCC):
+     * Executive Chairman: Dr. Muheeba Farida Dankaka (OON).
+     * Enforces the constitutional principle of fair, equitable, and proportional representation of all 36 states and ethnic groups in federal appointments, recruitments, and infrastructure projects.
+   - Police Service Commission (PSC):
+     * Chairman: DIG Hashimu Argungu (rtd).
+     * Oversees appointment, promotion, and discipline of all police officers (excluding the Inspector-General of Police).
+
+
+--------------------------------------------------------------------------------
+### 7.5 ESSENTIAL EXAM QUICK-REFERENCE TABLE
+--------------------------------------------------------------------------------
+| Constitutional Office / Institution | Current Office Holder / Leader | Key Constitutional Role / Exam Fact |
+|---|---|---|
+| President of Nigeria | Bola Ahmed Tinubu (GCFR) | Head of State, Head of Government, Commander-in-Chief |
+| Vice President | Kashim Shettima (GCON) | Deputy Head of Executive, Chairman of National Economic Council |
+| Senate President | Godswill Obot Akpabio (CON) | Chairman of the National Assembly; presides over Senate (109 Senators) |
+| Deputy Senate President | Barau Jibrin | Presides over Senate in the absence of the Senate President |
+| Speaker of House of Reps | Tajudeen Abbas (PhD) | Presides over House of Representatives (360 Members) |
+| Deputy Speaker of House of Reps | Benjamin Kalu | Deputy Presiding Officer of the House of Representatives |
+| Chief Justice of Nigeria (CJN) | Hon. Justice Kudirat Kekere-Ekun (GCON) | Head of the Judiciary, Chief Justice, Chairman of NJC |
+| President of Court of Appeal | Hon. Justice Monica Dongban-Mensem | Heads the Court of Appeal; presides over presidential election petitions |
+| Chief Judge of Federal High Court | Hon. Justice John Terhemba Tsoho | Heads Federal High Court (exclusive federal revenue/customs/tax jurisdiction) |
+| Attorney-General & Minister of Justice | Prince Lateef Fagbemi (SAN) | Chief Law Officer of the Federation |
+| Secretary to the Government (SGF) | George Akume | Administrative coordinator of Federal Cabinet & Ministries |
+| Head of Civil Service (HCSF) | Didi Esther Walson-Jack (OON) | Career administrative leader of the Federal Civil Service |
+| Chairman of INEC | Prof. Mahmood Yakubu | National electoral umpire conducting federal/state elections |
+| Executive Chairman of EFCC | Ola Olukoyede | Financial crimes, cybercrimes, and anti-graft law enforcement |
+| Chairman of ICPC | Dr. Musa Adamu Aliyu (SAN) | Investigates and prosecutes bribery and corruption across public MDAs |
+| Inspector-General of Police (IGP) | Kayode Egbetokun | Operational command of the Nigeria Police Force (NPF) |
+| Chief of Defence Staff (CDS) | General Christopher Gwabin Musa | Operational command of the Armed Forces (Army, Navy, Air Force) |
+| Governor of Central Bank of Nigeria | Olayemi Cardoso | Formulates monetary policy, manages currency and foreign reserves |
+| Speaker of State House of Assembly | Respective State Speaker | Heads unicameral state legislature in each of the 36 states |
+
