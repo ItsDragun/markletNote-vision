@@ -16,7 +16,7 @@ echo   [4] Download / Check AI Model  (Active GGUF model)
 echo   [5] Install / Verify Deps      (Setup environment)
 echo   [6] Settings & Model Manager   (Top 50 models, hotkeys, prompt)
 echo   [7] Open Theory CBT Simulator  (Livestock & Aquaculture Exam)
-echo   [8] Open Multiple-Choice CBT   (Biology & Chemistry Exam)
+echo   [8] Open Multiple-Choice CBT   (Livestock & Chemistry Exam)
 echo   [0] Exit
 echo.
 echo =======================================================

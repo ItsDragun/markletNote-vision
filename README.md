@@ -74,6 +74,7 @@ Double-click **`settings.bat`** to browse the **Models Hub** and 1-click downloa
 | **`utility\run.bat`** | Starts the Screen Practice Assistant overlay |
 | **`utility\chat.bat`** | Interactive direct terminal chat with the AI model |
 | **`utility\test_chat.bat`** | Test terminal question answering against notes |
+| **`test\test.bat`** | Launches the Multiple-Choice CBT Exam (Livestock & Chemistry) |
 | **`test\theory_test.bat`** | Launches the offline Theory CBT practice test in browser |
 
 ### Keyboard Shortcuts
