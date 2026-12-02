@@ -1,470 +1,1450 @@
 # ================================================================================
 # SS2 / YEAR 11 GENERAL MATHEMATICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
-# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
-# Unified National Curriculum & NERDC Scheme of Work
+# [* TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
+# Source: Mathematics Master Note (14 Pages, Date Signed: 15/09/2026 - Marked "Seen")
+# Modules: Log (>1), Log (<1), Approximation & Error, Sequences & Series (AP & GP),
+#          Co-ordinate Geometry, Equations (Quadratic & Simultaneous), CBT Drills,
+#          Acronyms & Symbols, Chronology, Master Formula Module, Master Recipes
 # ================================================================================
 
-
 ================================================================================
-MODULE 1: NUMBERS, APPROXIMATION & ERROR CALCULATIONS (WEEKS 1 & 2)
-================================================================================
-
---------------------------------------------------------------------------------
-### 1.1 SIGNIFICANT FIGURES, DECIMAL PLACES & ROUNDING RULES
---------------------------------------------------------------------------------
-1. Rules for Significant Figures (s.f.):
-   - All non-zero digits are significant (e.g., 4,782 has 4 s.f.).
-   - Zeros between non-zero digits are significant (e.g., 50.08 has 4 s.f.; 3,005 has 4 s.f.).
-   - Leading zeros (zeros to the left of the first non-zero digit) are NEVER significant; they merely locate the decimal point (e.g., 0.0072 has 2 s.f.).
-   - Trailing zeros in a number containing a decimal point are significant (e.g., 45.00 has 4 s.f.; 0.050 has 2 s.f.).
-   - Trailing zeros in a whole number without a decimal point are ambiguous and generally non-significant unless specified (e.g., 4,500 has 2 s.f., or 4.50 × 10^3 for 3 s.f.).
-
-2. Rounding Convention:
-   - If the digit following the desired rounding position is 5 or greater, round UP (+1).
-   - If the digit is less than 5 (0, 1, 2, 3, 4), leave the digit unchanged (round DOWN).
-
---------------------------------------------------------------------------------
-### 1.2 STANDARD FORM (SCIENTIFIC NOTATION)
---------------------------------------------------------------------------------
-Every real number can be uniquely expressed in standard form as:
-A × 10^n
-Where:
-- 1 ≤ A < 10 (A is a decimal number between 1 and 10, including 1 but strictly less than 10).
-- n is an integer (positive, negative, or zero).
-Examples:
-- Numbers greater than 1: 456,000 = 4.56 × 10^5 (n = +5).
-- Numbers less than 1: 0.000328 = 3.28 × 10^(-4) (n = -4).
-
---------------------------------------------------------------------------------
-### 1.3 ERROR CALCULATIONS: ABSOLUTE, RELATIVE & PERCENTAGE ERROR
---------------------------------------------------------------------------------
-When measurements or approximations are made:
-1. Absolute Error:
-   The magnitude of the difference between the true (actual) value and the measured (approximated) value:
-   Absolute Error = |Actual Value - Measured Value|
-
-2. Relative Error:
-   The ratio of the absolute error to the true actual value:
-   Relative Error = Absolute Error / Actual Value = |Actual - Measured| / Actual
-
-3. Percentage Error:
-   The relative error expressed as a percentage:
-   Percentage Error = (Absolute Error / Actual Value) × 100%
-   Formula:
-   Percentage Error = (|Actual - Measured| / Actual) × 100%
-
-* Worked Drill: A student measures the length of a desk as 2.45 m, but the actual manufacturer specification is 2.50 m.
-  - Absolute Error = |2.50 - 2.45| = 0.05 m.
-  - Relative Error = 0.05 / 2.50 = 0.02.
-  - Percentage Error = 0.02 × 100% = 2.0%.
-
-
-================================================================================
-MODULE 2: LOGARITHMS & FOUR-FIGURE TABLE COMPUTATIONS (WEEK 3)
+MODULE 1: LOGARITHMS OF NUMBERS GREATER THAN 1 (WEEK 1)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 2.1 THE FUNDAMENTAL LAWS & IDENTITIES OF LOGARITHMS
+### 1.1 CORE RULES & FOUR-FIGURE LOG/ANTILOG TABLES
 --------------------------------------------------------------------------------
-If b^y = x (with b > 0, b ≠ 1), then y = log_b(x).
+1. Definition [SUPPLEMENT]:
+   If b^y = x (with b > 0, b != 1), then y = log_b(x). For Common Logarithms, the
+   base is 10: log10(x).
 
-Core Laws of Logarithms:
-1. Product Law: log_b(M × N) = log_b(M) + log_b(N).
-2. Quotient Law: log_b(M / N) = log_b(M) - log_b(N).
-3. Power Law: log_b(M^k) = k × log_b(M).
-4. Root Law: log_b(n√M) = (1/n) × log_b(M).
-5. Identity Laws: log_b(b) = 1;  log_b(1) = 0.
-6. Change of Base Law: log_b(A) = log_c(A) / log_c(b).
+2. Core Rules (Four-Figure Log & Antilog Tables):
+   - Product Law:   log(A x B) = log A + log B
+   - Quotient Law:  log(A / B) = log A - log B
+   - Power Law:     log(A^n) = n x log A
+   - Root Law:      log(n-th root of A) = (log A) / n
+   - Identity Laws [SUPPLEMENT]: log_b(b) = 1;  log_b(1) = 0
+   - Change of Base [SUPPLEMENT]: log_b(A) = log_c(A) / log_c(b)
 
---------------------------------------------------------------------------------
-### 2.2 CHARACTERISTICS AND MANTISSAS (COMMON LOGARITHMS: BASE 10)
---------------------------------------------------------------------------------
-Every common logarithm consists of two parts:
-log10(x) = Characteristic (integer) + Mantissa (positive decimal fraction from table).
-
-1. The Characteristic:
-   - For numbers x ≥ 1: Characteristic = (Number of digits before the decimal point) - 1.
+3. Characteristics and Mantissas (Common Logarithms: Base 10) [SUPPLEMENT]:
+   Every common logarithm consists of two parts:
+   log10(x) = Characteristic (integer) + Mantissa (positive decimal from table).
+   - For numbers x >= 1:
+     Characteristic = (Number of digits before the decimal point) - 1.
      * Example: 457.2 has 3 digits before decimal -> Characteristic = 3 - 1 = 2.
      * Example: 8.94 has 1 digit before decimal -> Characteristic = 1 - 1 = 0.
-   - For numbers 0 < x < 1: Characteristic = -(Number of leading zeros including the one before the decimal point) = bar notation.
-     * Example: 0.0457 has 2 leading zeros -> Characteristic = -2 = bar 2 (2̄).
-     * Example: 0.00063 has 4 leading zeros -> Characteristic = -4 = bar 4 (4̄).
+   - Mantissa: Found strictly from the Four-Figure Logarithm Table (always positive).
+     * Example: log10(457.2) = 2.6601.
 
-2. The Mantissa:
-   - Found strictly from the Four-Figure Logarithm Table. It is always positive.
-   - Example: log10(457.2) = 2.6601.
-   - Example: log10(0.04572) = 2̄.6601 = -2 + 0.6601 = -1.3399.
+--------------------------------------------------------------------------------
+### 1.2 WORKED EXAMPLES FROM CLASS (LOGARITHMS > 1)
+--------------------------------------------------------------------------------
+1. Fourth Root Evaluation:
+   Evaluate: 4th root of [(72.8 x 148.2) / 39.6]
 
-* Handling Negative Characteristics in Roots (Division):
-  - When dividing a bar characteristic by n, make the bar characteristic an exact multiple of n:
-    * Example: (3̄.4520) / 2 = (4̄ + 1.4520) / 2 = 2̄ + 0.7260 = 2̄.7260.
+   +---------------+---------+------------------------+
+   | No.           | Log     | Operation              |
+   +---------------+---------+------------------------+
+   | 72.8          | 1.8621  |                        |
+   | 148.2         | 2.1708  | +                      |
+   |               | 4.0329  | Sum                    |
+   | 39.6          | 1.5977  | -                      |
+   |               | 2.4352  | / 4                    |
+   | Antilog:4.063 | 0.6088  | Result = 4.063         |
+   +---------------+---------+------------------------+
+   Verification: (72.8 x 148.2 / 39.6)^(1/4) = (272.448)^(1/4) = 4.0628 ~ 4.063.
+
+2. Cube Root Evaluation (Score: 9/10):
+   Evaluate: (3) cube root of (18.7 x 80.5)
+
+   +----------------+---------+------------------------+
+   | No.            | Log     | Operation              |
+   +----------------+---------+------------------------+
+   | 18.7           | 1.2718  |                        |
+   | 80.5           | 1.9058  | +                      |
+   |                | 3.1776  | / 3                    |
+   | Antilog: 24.69 | 1.3925  | Result = 24.69         |
+   +----------------+---------+------------------------+
+   NOTE: Student's notebook log column shows 2.2718 + 1.9058 = 4.1776 / 3 = 1.3925
+   -> Antilog 24.69.
+   CHECK: The characteristic of 18.7 is 1 (not 2), so log(18.7) = 1.2718.
+   1.2718 + 1.9058 = 3.1776; 3.1776 / 3 = 1.0592 (not 1.3925).
+   Corrected form: Antilog(1.0592) = 11.46.
+
+3. Squared Rational Example:
+   Evaluate: [(42.87 x 782.3) / (256.4 x 11.8)]^2
+
+   +----------------+---------+------------------------+
+   | No.            | Log     | Working                |
+   +----------------+---------+------------------------+
+   | 42.87          | 1.6322  |                        |
+   | 782.3          | 2.8934  | + -> 4.5256            |
+   | 256.4          | 2.4089  |                        |
+   | 11.8           | 1.0719  | + -> 3.4808            |
+   | Diff           |         | 4.5256 - 3.4808 = 1.0448 x 2 |
+   | Antilog: 122.9 | 2.0896  | Result = 122.9         |
+   +----------------+---------+------------------------+
+   Verification: (33537.201 / 3025.52)^2 = (11.0848)^2 = 122.87 ~ 122.9.
+
+--------------------------------------------------------------------------------
+### 1.3 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 1)
+--------------------------------------------------------------------------------
+* CLASS WORK (4) (Score: 5/5):
+  Evaluate: [(496.2 x 18.9) / (76.4 x 196.6)]^3
+
+  +-----------------+-----------------+----------------------------+
+  | No.             | Log             | Working                    |
+  +-----------------+-----------------+----------------------------+
+  | 496.2           | 2.6957          |                            |
+  | 18.9            | 1.2765          | + -> 3.9722                |
+  | 76.4            | 1.8831          |                            |
+  | 196.6           | 2.2936          | + -> 4.1767                |
+  | Diff            | 3.9722 - 4.1767 | = -0.2045 x 3 = -0.614     |
+  | Antilog: 0.2432 |                 | Result = 0.2432            |
+  +-----------------+-----------------+----------------------------+
+  NOTE: -0.6135 in bar notation is 1-bar.3865 -> Antilog = 0.2435 (notebook
+  rounded -0.6135 to -0.614 -> 1-bar.3860 -> 0.2432).
+
+* ASSIGNMENT: Exercise 1B (Nos 7, 19, 20):
+  1. Ex 1B No. 7: Evaluate (86.9 x 50.6) / 64.5
+     +----------------+---------+------------------------+
+     | No.            | Log     | Working                |
+     +----------------+---------+------------------------+
+     | 86.9           | 1.9390  |                        |
+     | 50.6           | 1.7042  | + -> 3.6432            |
+     | 64.5           | 1.8062  | -                      |
+     | Antilog: 68.71 | 1.8370  | Result = 68.71         |
+     +----------------+---------+------------------------+
+     CHECK: log10(64.5) = 1.8096 (1.8062 is log10(64.0)).
+     Corrected form: 3.6432 - 1.8096 = 1.8336 -> Antilog = 68.17.
+
+  2. Ex 1B No. 19: Evaluate (970.2 / 8.7)^4
+     +-----------------------+---------+------------------------+
+     | No.                   | Log     | Working                |
+     +-----------------------+---------+------------------------+
+     | 970.2                 | 2.9869  |                        |
+     | 8.7                   | 0.9395  | -                      |
+     | Diff                  | 2.0474  | x 4                    |
+     | Antilog: 1.547 x 10^8 | 8.1896  | Result = 1.547 x 10^8  |
+     +-----------------------+---------+------------------------+
+     Verification: (970.2 / 8.7)^4 = (111.517)^4 = 1.5466 x 10^8 ~ 1.547 x 10^8.
+
+  3. Ex 1B No. 20:
+     NOTE: Listed in the assignment header "Exercise 1B (Nos 7, 19, 20)", but no
+     question or working for No. 20 was recorded in the notebook.
 
 
 ================================================================================
-MODULE 3: SEQUENCES AND SERIES: ARITHMETIC PROGRESSION (WEEK 4)
+MODULE 2: LOGARITHMS OF NUMBERS LESS THAN 1 & BAR NOTATION (WEEK 2)
+================================================================================
+Date: 21st Sept, 2026
+
+--------------------------------------------------------------------------------
+### 2.1 OBJECTIVES & WRITING LOGARITHMS USING BAR NOTATION
+--------------------------------------------------------------------------------
+Objectives:
+(1) Write down the logarithm of numbers less than one using bar notation.
+(2) Perform addition, subtraction, multiplication & division of numbers with bar
+    notation.
+(3) Use log and antilog tables to solve problems.
+
+1. Writing Logarithms Using Bar Notation:
+   - For numbers 0 < x < 1: write in standard form A x 10^(-k). The
+     characteristic is negative (-k), written as bar-k (k-bar), while the
+     mantissa remains POSITIVE.
+   - Example: 0.5284 = 5.284 x 10^(-1) -> bar one (1-bar) -> 1-bar.7230.
+
+   Class Examples:
+   +------+------------+-----------+
+   | ITEM | NUMBER     | LOGARITHM |
+   +------+------------+-----------+
+   | (i)  | 0.5284     | 1-bar.7230|
+   | (ii) | 0.00693    | 3-bar.8407|
+   | (iii)| 0.0846     | 2-bar.9274|
+   | (iv) | 0.000625   | 4-bar.7959|
+   | (v)  | 0.0009673  | 4-bar.9856|
+   | (vi) | 0.08372    | 2-bar.9228|
+   +------+------------+-----------+
+
+--------------------------------------------------------------------------------
+### 2.2 OPERATIONS WITH BAR NOTATION (ADDITION, SUBTRACTION, MULT, DIV)
+--------------------------------------------------------------------------------
+1. Addition (Classwork & Homework):
+   (1) 2-bar.46 + 1-bar.87 = 2-bar.33   (since -2 + -1 + 1 carry = -2)
+   (2) 4-bar.756 + 2-bar.362 = 5-bar.118
+   (3) 1-bar.462 + 2.643 = 2.105        (since -1 + 2 + 1 carry = 2)
+   (4) 3-bar.562 + 1.685 = 1-bar.247    (since -3 + 1 + 1 carry = -1)
+   (5) 2-bar.634 + 4-bar.897 = 5-bar.531 (since -2 + -4 + 1 carry = -5)
+   HW (11) 2-bar.7050 + 3-bar.2836 = 5-bar.9886
+   HW (12) 1-bar.723 + 5-bar.609 = 5-bar.332
+
+2. Subtraction (Classwork & Homework):
+   (1) 2-bar.453 - 3-bar.737 = 1.726
+       CHECK: 0.453 - 0.737 requires borrowing 1 from -2 (leaving -3):
+       1.453 - 0.737 = 0.716, and -3 - (-3) = 0.
+       Corrected form: 0.716.
+   (2) 6-bar.458 - 3-bar.849 = 4-bar.609
+   (3) 5-bar.268 - 1-bar.782 = 5-bar.486
+   (4) 7-bar.358 - 4-bar.691 = 4-bar.667
+   (5) 1-bar.564 - 4-bar.637 = 2.927
+   HW (13) 7-bar.4256 - 5-bar.7690 = 3-bar.6566
+   HW (14) 5-bar.3368 (only final result recorded in notebook)
+   HW (15) 7-bar.4602 - 5-bar.7634 = 3-bar.6968
+
+3. Multiplication (Score: 22/23 combined with Division):
+   (1) 2-bar.462 x 3 = 5-bar.386
+   (2) 3-bar.485 x 2 = 6-bar.970
+   HW (16) 2-bar.823 x 3 = 4-bar.469
+   (17) 1-bar.6042 x 4 = 2-bar.4168
+   (21) 2-bar.98 x 3 = 4-bar.94
+   (22) 2-bar.863 x 4 = 5-bar.452
+
+4. Division (Decomposition Method):
+   When dividing a bar characteristic by n, rewrite the bar characteristic as
+   the next lower multiple of n plus a positive integer added to the mantissa:
+   (1) 1-bar.886 / 2 = (2-bar / 2) + (1.886 / 2) = 1-bar.943
+   (2) 7-bar.365 / 5 = (10-bar / 5) + (3.365 / 5) = 2-bar.673
+   (3) 2-bar.674 / 3 = (3-bar / 3) + (1.674 / 3) = 1-bar.558
+   (4) 1-bar.688 / 2 = (2-bar / 2) + (1.688 / 2) = 1-bar.844
+   (18) 2-bar.5738 / 5 = (5-bar / 5) + (3.5738 / 5) = 1-bar.7148
+   (19) 3-bar.1284 / 2 = (4-bar / 2) + (1.1284 / 2) = 2-bar.5642
+   (20) 6-bar.905 / 5 = (10-bar / 5) + (4.905 / 5) = 2-bar.9810
+   (23) 4-bar.3217 / 3 = (6-bar / 3) + (2.3217 / 3) = 2-bar.7739
+
+--------------------------------------------------------------------------------
+### 2.3 USING LOG & ANTILOG TABLES FOR NUMBERS LESS THAN 1
+--------------------------------------------------------------------------------
+(1) Fourth Root: 4th root of 0.0768
+    +----------------+------------+------------------------------+
+    | No.            | Log        | Working                      |
+    +----------------+------------+------------------------------+
+    | 0.0768         | 2-bar.8854 | / 4 = (4-bar/4) + (2.8854/4) |
+    | Antilog: 5.265 | 1-bar.7214 | Result = 0.5265              |
+    +----------------+------------+------------------------------+
+
+(2) Product Fourth Root: 4th root of (0.784 x 0.938)
+    +----------------+------------+------------------------------+
+    | No.            | Log        | Working                      |
+    +----------------+------------+------------------------------+
+    | 0.784          | 1-bar.8943 |                              |
+    | 0.938          | 1-bar.9722 | + -> 1-bar.8665 / 4          |
+    | Antilog: 9.260 | 1-bar.9666 | Result = 0.9260              |
+    +----------------+------------+------------------------------+
+
+(3) Rational Fourth Root: 4th root of [256.7 / (0.084 x 59.68 x 0.652)]
+    +-----------------------+----------------------------+-----------------+
+    | No.                   | Log                        | Working         |
+    +-----------------------+----------------------------+-----------------+
+    | 256.7                 | 2.4094                     | Numerator       |
+    | 0.084 / 59.68 / 0.652 | 2-bar.9243+1.7758+1-bar.8142 | = 0.5143      |
+    | Diff / 4              | 2.4094 - 0.5143 = 1.8951/4 | = 0.4738        |
+    | Antilog: 2.9771       | 0.4738                     | Result = 2.977  |
+    +-----------------------+----------------------------+-----------------+
+
+(4) Additional Practice (1) & (2):
+    - (1) 5th root of [71.8 / (9.28 x 0.845 x 0.264)]:
+      Num = 1.8561, Denom = 0.3160 -> Diff = 1.5401 / 5 = 0.3080
+      -> Antilog = 2.0324
+    - (2) 4th root of [(0.849 x 0.762) / 7.42] (Score: 4/4):
+      Num = 1-bar.8109, Denom = 0.8704 -> Diff = 2-bar.9405 / 4
+      = (4-bar + 2.9405) / 4 = 1-bar.7351 -> Antilog = 0.5433
+
+(5) Problem (2): Fourth Root (Score: 8/8):
+    4th root of [0.078 / (0.652 x 0.841)]
+    Num: 2-bar.8921; Denom: 1-bar.8142 + 1-bar.9248 = 1-bar.7390.
+    Diff = 1-bar.1531 / 4 = (4-bar + 3.1531) / 4 = 1-bar.7883 -> 0.6142.
+
+(6) Problem (3a) & (3b):
+    - (3a) 4th root of [7.28 / (0.746 x 136.9)]:
+      0.8621 - 2.0091 = 2-bar.8530 / 4 = 1-bar.7133 -> 0.5168
+    - (3b) 5th root of [(0.786 x 0.348) / 0.969]:
+      1-bar.4370 - 1-bar.9863 = 1-bar.4507 / 5 = 1-bar.8901 -> 0.7764
+
+(7) Mid-Term Test Revision (Logarithm):
+    (0.089 x 0.03456 x 2.894)^2
+    Logs: 2-bar.9494 + 2-bar.5386 + 0.4615 = 3-bar.9495 x 2 = 5-bar.8990
+    -> Antilog 7.925 -> 0.00007925 (or 7.925 x 10^(-5))
+
+--------------------------------------------------------------------------------
+### 2.4 CLASS WORK, HOMEWORK & ASSIGNMENT SOLUTIONS (WEEK 2)
+--------------------------------------------------------------------------------
+* HOMEWORK (1-10): Writing Logarithms Using Bar Notation
+  +------+---------------+------------------------------+
+  | NO.  | NUMBER        | LOGARITHM                    |
+  +------+---------------+------------------------------+
+  | (1)  | 0.567         | 1-bar.7536                   |
+  | (2)  | 0.00708       | 3-bar.8500                   |
+  | (3)  | 0.0000386     | 5-bar.5866                   |
+  | (4)  | 0.9461        | 1-bar.9762                   |
+  | (5)  | 0.021         | 2-bar.3222                   |
+  | (6)  | 0.09          | 2-bar.9542                   |
+  | (7)  | 0.0000231     | 5-bar.3636                   |
+  | (8)  | 0.00000000567 | 9-bar.7536                   |
+  | (9)  | 9.05          | 0.9566 (Characteristic = 0)  |
+  | (10) | 7.57          | 0.8791 (Characteristic = 0)  |
+  +------+---------------+------------------------------+
+  NOTE: (9) and (10) were listed as characteristic exercises (0-bar / 0).
+
+* C/W (23/09/26) (Score: 4/4): 5th root of (0.987 x 0.468)
+  +----------------+------------+---------------------------------+
+  | No.            | Log        | Working                         |
+  +----------------+------------+---------------------------------+
+  | 0.987          | 1-bar.9943 |                                 |
+  | 0.468          | 1-bar.6702 | + -> 1-bar.6645 / 5             |
+  |                |            | (5-bar/5)+(4.6645/5)=1-bar.9329 |
+  | Antilog: 8.568 | 1-bar.9329 | Result = 0.8568                 |
+  +----------------+------------+---------------------------------+
+
+* CLASSWORK (1) (Score: 6/8): 5th root of [608.7 / (0.967 x 46.3 x 0.976)]
+  +-------------+------------------------------------+-------------------------+
+  | No.         | Log                                | Working                 |
+  +-------------+------------------------------------+-------------------------+
+  | 608.7       | 2.7844                             |                         |
+  | Denom (sum) | 1-bar.9854 + 1.6656 + 1-bar.9894   | = 1.6404                |
+  | Diff / 5    | 1.1440 / 5 = 0.2288                | Antilog = 1.694         |
+  +-------------+------------------------------------+-------------------------+
+
+* CLASSWORK (2): (0.842 x 672.8 x 0.0726)^3
+  +------------------------+------------------------------------+----------------------+
+  | No.                    | Log                                | Working              |
+  +------------------------+------------------------------------+----------------------+
+  | 0.842 / 672.8 / 0.0726 | 1-bar.9253 + 2.8279 + 2-bar.8609   | = 1-bar.6141         |
+  | x 3                    | 1-bar.6141 x 3 = 2-bar.8423        | 0.06955 -> 0.070     |
+  +------------------------+------------------------------------+----------------------+
+  TEACHER NOTE: "We don't write 69558 but we write 69560"
+  CHECK: In the sum 1-bar.9253 + 2.8279 + 2-bar.8609, the mantissas add to
+  0.9253 + 0.8279 + 0.8609 = 2.6141 (carry +2). Adding characteristics:
+  -1 + 2 + (-2) + 2 (carry) = +1 (NOT -1).
+  Corrected form: Sum = 1.6141; 1.6141 x 3 = 4.8423 -> Antilog = 69,550 / 69,560
+  (matching the teacher's verbal note "69560"!).
+
+* Ex 1.8 p.10 No. 23 & Revision Test (Score: 15/16, Corrected 23/11/26):
+  3rd root of [(65.91 x 0.0741) / 567.2]
+  Num: 1.8190 + 2-bar.8698 = 1-bar.6888; - 2.7537 = 3-bar.9351 / 3 = 1-bar.3117
+  -> Antilog = 0.2050.
+
+
+================================================================================
+MODULE 3: APPROXIMATION, LIMITS OF ACCURACY & PERCENTAGE ERROR (WEEK 3)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 3.1 DEFINITIONS
+### 3.1 OBJECTIVES, ROUNDING, SIGNIFICANT FIGURES & STANDARD FORM
 --------------------------------------------------------------------------------
-- A Sequence is an ordered succession of numbers following a definite mathematical rule (e.g., 3, 7, 11, 15...).
-- A Series is the algebraic sum of the terms of a sequence (e.g., 3 + 7 + 11 + 15...).
+Objectives:
+(1) Approximate numbers to nearest ten, hundred, thousand, million, etc.
+(2) Round off to decimal places (d.p.) or significant figures (s.f.).
+(3) Understand limits of accuracy (upper & lower bounds).
+(4) Solve problems on percentage error.
+(5) Apply approximation to everyday life.
+
+1. Rules for Significant Figures (s.f.) [SUPPLEMENT]:
+   - All non-zero digits are significant (e.g., 4,782 has 4 s.f.).
+   - Zeros between non-zero digits are significant (e.g., 50.08 has 4 s.f.).
+   - Leading zeros are NEVER significant (e.g., 0.0072 has 2 s.f.).
+   - Trailing zeros in a decimal number are significant (e.g., 45.00 has 4 s.f.).
+   - Trailing zeros in a whole number without a decimal point are ambiguous
+     unless specified (e.g., 4,500 has 2 s.f., or 4.50 x 10^3 for 3 s.f.).
+
+2. Standard Form (Scientific Notation) [SUPPLEMENT]:
+   A x 10^n where 1 <= A < 10 and n is an integer.
+   - 456,000 = 4.56 x 10^5;  0.000328 = 3.28 x 10^(-4).
+
+3. Rounding Off Exercises (Class Table):
+   +----+-----------+----------------------------------------+
+   | NO | NUMBER    | INSTRUCTION & RESULT                   |
+   +----+-----------+----------------------------------------+
+   | 1  | 6784      | Nearest hundred (-> 6800)              |
+   | 2  | 42863.5   | Nearest thousand (-> 43000)            |
+   | 3  | 164288647 | Nearest million (-> 164000000)         |
+   | 4  | 628.73268 | 3 dec. places (-> 628.733)             |
+   | 5  | 768.5621  | 2 sig. fig. (-> 770)                   |
+   | 6  | 0.0052843 | 3 sig. fig. (-> 0.00528)               |
+   | 7  | 762843    | Nearest thousand (-> 763000)           |
+   | 8  | 4635.32438| 2 dec. places (-> 4635.32)             |
+   | 9  | 738256    | 3 sig. fig. (-> 738000)                |
+   +----+-----------+----------------------------------------+
 
 --------------------------------------------------------------------------------
-### 3.2 ARITHMETIC PROGRESSION (AP) FORMULAS
+### 3.2 LIMITS OF ACCURACY (UPPER & LOWER BOUNDS)
 --------------------------------------------------------------------------------
-An Arithmetic Progression is a sequence in which each successive term is obtained by adding a constant value called the Common Difference (d) to the preceding term.
+1. Limits of Accuracy Table (Working: +- 1/2 unit):
+   +----+-------------+-------------+------------------------+---------------------+
+   | NO | MEASUREMENT | PRECISION   | WORKING (+- 1/2 unit)  | LIMITS OF ACCURACY  |
+   +----+-------------+-------------+------------------------+---------------------+
+   | 1  | 67 cm       | Nearest cm  | 67 - 0.5 to 67 + 0.5   | 66.5 to 67.5 cm     |
+   | 2  | 384 g       | Nearest g   | 384 - 0.5 to 384 + 0.5 | 383.5 to 384.5 g    |
+   | 3  | 1.58 m      | Nearest cm  | 158 - 0.5 to 158 + 0.5 | 157.5 to 158.5 cm   |
+   | 4  | 1.728 kg    | Nearest g   | 1728 - 0.5 to 1728+0.5 | 1727.5 to 1728.5 g  |
+   | 5  | 5.8 cm      | Nearest 0.1 | 5.8 - 0.05 to 5.8+0.05 | 5.75 to 5.85 cm     |
+   | 6  | 13.4 m      | Nearest 0.1 | 13.4-0.05 to 13.4+0.05 | 13.35 to 13.45 m    |
+   | 7  | 4.6852 kg   | Nearest 0.1g| 4685.2-0.05 to +0.05   | 4685.15 to 4685.25g |
+   +----+-------------+-------------+------------------------+---------------------+
 
-1. Common Difference:
-   d = U2 - U1 = U3 - U2 = Un - U(n-1)
+2. Bounds for Derived Calculations [SUPPLEMENT]:
+   - Addition (Perimeter): LB(A + B) = LB(A) + LB(B); UB(A + B) = UB(A) + UB(B).
+   - Multiplication (Area / Cube Volume):
+     LB(A x B) = LB(A) x LB(B);  UB(A x B) = UB(A) x UB(B).
+   - Division (Quotient):
+     Max(UB) = UB(Num) / LB(Denom);  Min(LB) = LB(Num) / UB(Denom).
+   - Subtraction:
+     Max(UB) = UB(A) - LB(B);  Min(LB) = LB(A) - UB(B).
 
-2. The General nth Term Formula:
-   Un = a + (n - 1)d
-   Where:
-   - a = First term of the AP.
-   - n = Term position (number of terms).
-   - d = Common difference.
+3. Bounds in Geometric Problems:
+   - Rectangle Example (8.6 cm x 7.2 cm, nearest 0.1 cm):
+     Length: 8.55 to 8.65 cm; Breadth: 7.15 to 7.25 cm.
+     (a) Lower bounds: 8.55 cm, 7.15 cm
+     (b) Upper bounds: 8.65 cm, 7.25 cm
+     (c) Lower bound of perimeter = 2(8.55 + 7.15) = 31.4 cm
+     (d) Upper bound of area = 8.65 x 7.25 = 62.7125 cm^2
+   - Revision Cubes:
+     * Cube (8.2 cm, 1 d.p.): [8.15, 8.25]
+       -> Min Vol = 8.15^3 = 541.843375 cm^3; Max S.A. = 6(8.25^2) = 408.375 cm^2
+     * Cube (16.8 cm, 1 d.p.): [16.75, 16.85]
+       -> Upper Vol = 16.85^3 = 4784.094 cm^3; Lower S.A. = 6(16.75^2) = 1683.375 cm^2
+     * Cube (12.8 cm, 0.1 cm): [12.75, 12.85]
+       -> Upper S.A. = 6(12.85^2) = 990.735 cm^2
+   - Mid-Term Triangle & Cube (12.4 cm):
+     * Triangle: base = 10.4 cm [10.35, 10.45], height = 7.2 cm [7.15, 7.25].
+       Lower Area = (1/2)(7.15)(10.35) = 37.00125 cm^2
+       Upper Area = (1/2)(7.25)(10.45) = 37.88125 cm^2
+     * Cube (12.4 cm = 124 mm to nearest 1 mm): [123.5, 124.5 mm]
+       (a) Lower Vol = 123.5^3 = 1,883,652.875 mm^3
+       (b) Upper Vol = 124.5^3 = 1,929,781.125 mm^3
 
-3. Sum of the First n Terms (Sn):
-   When the last term (l) is NOT known:
-   Sn = (n / 2) [2a + (n - 1)d]
+--------------------------------------------------------------------------------
+### 3.3 PERCENTAGE ERROR & REVERSE PERCENTAGE
+--------------------------------------------------------------------------------
+1. Formula:
+   % error = (|l2 - l1| / l1) x 100   (where l1 = actual value, l2 = measured value)
+   [SUPPLEMENT] Absolute Error = |Actual - Measured|;
+                Relative Error = Absolute Error / Actual.
 
-   When the first term (a) and last term (l) are both known:
-   Sn = (n / 2) [a + l]    (where l = a + (n - 1)d)
+2. Worked Problems from Class:
+   - Table Length: Measured 1.62 m instead of 1.5 m
+     -> [(1.62 - 1.5) / 1.5] x 100 = 8%
+   - Pole Height (20% longer): Measured 2.84 m
+     -> 20 = [(2.84 - x) / x] x 100 => 120x = 284 => x = 2.37 m
+   - Boy & Pole (10% shorter): Measured 9 m
+     -> x / 9 = 100 / (100 - 10) => x = 10 m
+   - Boy & Box (16% shorter): Measured 8.4 cm
+     -> x / 8.4 = 100 / (100 - 16) => x = 10 cm
 
-4. Arithmetic Mean:
-   If three numbers a, b, c form an AP:
-   b - a = c - b  =>  2b = a + c  =>  b = (a + c) / 2.
-   The arithmetic mean between two numbers a and c is (a + c) / 2.
+--------------------------------------------------------------------------------
+### 3.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 3)
+--------------------------------------------------------------------------------
+* CLASS ACTIVITY (30/09/26) (Score: 10/10):
+  1. Rectangle 12.6 cm x 10.2 cm (1 d.p.): L in [12.55, 12.65], B in [10.15, 10.25].
+     (a) Upper bound of perimeter = 2(12.65 + 10.25) = 45.8 cm
+     (b) Lower bound of area = 12.55 x 10.15 = 127.3825 cm^2
+  2. Square side 15.6 cm (nearest 0.1 cm): L in [15.55, 15.65].
+     Max area = 15.65^2 = 244.9225 cm^2
+
+* PG 19 NO. 2 (Score: 10/10):
+  Length = 3.2 cm [3.15, 3.25], Width = 2.6 cm [2.55, 2.65].
+  Upper perimeter = 2(3.25 + 2.65) = 11.8 cm; Upper area = 3.25 x 2.65 = 8.6125 cm^2.
+
+* C/W (05/10/26) (Score: 6/6):
+  Measured 4.6 m, 15% error -> 15x = (4.6 - x)100 => 115x = 460 => x = 4 m.
 
 
 ================================================================================
-MODULE 4: QUADRATIC EQUATIONS: METHODS & FORMATION (WEEKS 6 & 8)
+MODULE 4: SEQUENCES & SERIES: ARITHMETIC & GEOMETRIC PROGRESSIONS (WEEKS 4-5)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 4.1 METHODS OF SOLVING QUADRATIC EQUATIONS
+### 4.1 DEFINITIONS & ARITHMETIC PROGRESSION (A.P.) FORMULAS
 --------------------------------------------------------------------------------
-General Form: ax² + bx + c = 0 (where a ≠ 0).
+1. Definitions [SUPPLEMENT]:
+   - A SEQUENCE is an ordered succession of numbers following a definite rule.
+   - A SERIES is the algebraic sum of the terms of a sequence.
 
-1. Factorization Method:
-   - Applicable when the quadratic trinomial can be resolved into two linear binomial factors: (px + q)(rx + s) = 0.
+2. Part A: Arithmetic Progression (A.P.) Formulas:
+   - Common Difference:  d = T2 - T1 = T3 - T2
+   - General nth Term:   Tn = l = a + (n - 1)d
+   - Sum of n Terms:     Sn = (n / 2)[2a + (n - 1)d] = (n / 2)(a + l)
+   - Arithmetic Mean [SUPPLEMENT]: If a, b, c are in AP, b = (a + c) / 2.
 
-2. Completing the Square Method:
-   - Divide through by coefficient a: x² + (b/a)x + c/a = 0.
-   - Shift constant to right: x² + (b/a)x = -c/a.
-   - Add the square of half the coefficient of x to BOTH sides: [b / (2a)]².
-   - Factorize left: [x + b / (2a)]² = (b² - 4ac) / (4a²).
-   - Take square root: x + b / (2a) = ±√(b² - 4ac) / (2a).
-
-3. The Quadratic Formula (The "Almighty" Formula):
-   x = [-b ± √(b² - 4ac)] / (2a)
-
---------------------------------------------------------------------------------
-### 4.2 THE DISCRIMINANT & NATURE OF ROOTS
---------------------------------------------------------------------------------
-The expression under the radical sign, Δ = b² - 4ac, is called the Discriminant.
-1. If b² - 4ac > 0: The roots are REAL, RATIONAL (if a perfect square) or IRRATIONAL, and UNEQUAL (distinct).
-2. If b² - 4ac = 0: The roots are REAL and EQUAL (repeated / coincident root): x = -b / (2a).
-3. If b² - 4ac < 0: The roots are COMPLEX / IMAGINARY (no real roots).
+3. Identifying A.P.s & Number of Terms (Class Examples):
+   - 5, 8, 11, 14 -> AP (d = 3)
+   - 15, 20, 25, 30 -> AP (d = 5)
+   - 120, 105, 90 -> AP (d = -15)
+   - 90, 80, 60, 45 -> Not AP (no constant d)
+   - -10, -18, -26 -> AP (d = -8)
+   - 5, 9, 13, 17, ..., 89: 89 = 5 + (n - 1)4 => n = 22
+   - 120, 115, 110, ..., -25: -25 = 120 + (n - 1)(-5) => n = 30
+   - 5, 31, 57, 83, ..., 837: 837 = 5 + (n - 1)26 => n = 33
+   - 250, 230, 210, ..., -210: -210 = 250 + (n - 1)(-20) => n = 24
 
 --------------------------------------------------------------------------------
-### 4.3 SYMMETRIC PROPERTIES: SUM & PRODUCT OF ROOTS
+### 4.2 INSERTING ARITHMETIC MEANS & ALGEBRAIC CONSECUTIVE TERMS
 --------------------------------------------------------------------------------
-Let α and β be the two roots of ax² + bx + c = 0.
-1. Sum of Roots:
-   α + β = -b / a
-2. Product of Roots:
-   αβ = c / a
+1. Inserting Arithmetic Means:
+   - 13, x, y, z, 57: 57 = 13 + 4d => d = 11 => 24, 35, 46
+   - 15, x, y, z, 67: 4d = 52 => d = 13 => 28, 41, 54
+   - 70, p, q, r, -42: 4d = -112 => d = -28 => 42, 14, -14
+   - 7, p, q, r, s, 83: 5d = 76 => d = 15.2 => 22.2, 37.4, 52.6, 67.8
+   - 4, p, q, r, s, t, 58: 6d = 54 => d = 9 => 13, 22, 31, 40, 49
+   - 80, p, q, r, s, t, -28: 6d = -108 => d = -18 => 62, 44, 26, 8, -10
 
-Important Symmetric Algebraic Identities:
-- α² + β² = (α + β)² - 2αβ
-- (α - β)² = (α + β)² - 4αβ
-- α³ + β³ = (α + β)³ - 3αβ(α + β)
-- 1/α + 1/β = (α + β) / (αβ)
+2. Algebraic Consecutive Terms & Sum of A.P. Word Problems:
+   - 5, 2x + 1, 5x - 11 (5th Oct 2026):
+     (2x + 1) - 5 = (5x - 11) - (2x + 1) => 2x - 4 = 3x - 12 => x = 8, d = 12
+   - Boxes & Balls (3, 5, 7, ... for 16 boxes):
+     S16 = 8(6 + 30) = 8 x 36 = 288 balls
+   - Man's Salary ($100 first month, +$15/month for 24 months):
+     S24 = 12(200 + 345) = 12(545) = $6,540
+   - Multiples of 7 between 10 & 200:
+     a = 14, l = 196, n = 27 -> S27 = (27/2)(28 + 26 x 7) = 2835
+   - Multiples of 3 between 20 & 200 (Score: 6/6):
+     a = 21, l = 198, n = 60 -> S60 = 30(42 + 177) = 6570
+   - Lady's Salary ($5000 first yr, +$300/yr for 10 yrs):
+     S10 = 5(10000 + 2700) = $63,500
+   - Multiples of 7 between 50 & 400 (26/10/26, Score: 9/9):
+     a = 56, l = 399, n = 50 -> S50 = 25(455) = 11,375
 
 --------------------------------------------------------------------------------
-### 4.4 FORMING QUADRATIC EQUATIONS FROM ROOTS
+### 4.3 PATTERN MATCHSTICK DIAGRAMS (A.P. APPLICATIONS)
 --------------------------------------------------------------------------------
-Given roots α and β:
-Equation: x² - (Sum of Roots)x + (Product of Roots) = 0
-Formula:
-x² - (α + β)x + αβ = 0
+1. Triangle Matchsticks:
+   Pattern 1: /\ (3)    Pattern 2: /  \ (6)    Pattern 3: /    \ (9)
+             /__\                 /____\                 /______\
+   Question: "The triangle has 3, 6, 9 matchsticks & so on. Which pattern will
+   have 78 matchsticks?"
+   Solution: a = 3, d = 3, l = 78 => 78 = 3 + (n - 1)3 = 3n => n = 26.
+
+2. Parallelogram Matchstick Sequence (Assignment Pg 35 No. 15):
+     ___         ___ ___         ___ ___ ___
+    /  /        /  /   /        /  /   /   /
+   /__/        /__/___/        /__/___/___/
+   1st (4 sticks)  2nd (7 sticks)  3rd (10 sticks)
+   Sequence: 4, 7, 10, ... (a = 4, d = 3 => Tn = 4 + (n - 1)3 = 3n + 1).
+
+--------------------------------------------------------------------------------
+### 4.4 GEOMETRIC PROGRESSION (G.P.) FORMULAS, MEANS & SUM TO INFINITY
+--------------------------------------------------------------------------------
+1. Part B: Geometric Progression (G.P.) Formulas:
+   - Common Ratio:     r = T2 / T1 = T3 / T2
+   - General nth Term: Tn = a * r^(n - 1)
+   - Sum of n Terms [SUPPLEMENT]:
+     * For |r| < 1: Sn = a(1 - r^n) / (1 - r)
+     * For |r| > 1: Sn = a(r^n - 1) / (r - 1)
+   - Sum to Infinity:  S_inf = a / (1 - r)   (for |r| < 1)
+   - Geometric Mean [SUPPLEMENT]: If a, b, c in GP, b^2 = ac => b = +-sqrt(ac).
+
+2. Terms & Geometric Means (Class Examples):
+   - 10, 20, 40 -> r = 2; T5 = 10 x 2^4 = 160
+   - 5, 15, 45 -> r = 3
+   - 15th term of 5, 10, 20 (Score: 6/7): T15 = 5 x 2^14 = 81,920
+   - 5, x, y, z, 80: 80 = 5r^4 => r = 2 => 10, 20, 40
+   - -10, p, q, 270 (Score: 3/3): 270 = -10r^3 => r = -3 => p = 30, q = -90
+   - x + 3, x + 8, x + 18: (x + 8)^2 = (x + 3)(x + 18) => 5x = 10 => x = 2, r = 2
+
+3. Simultaneous G.P. & Sum to Infinity:
+   - T3 = 60, T7 = 960: 60r^4 = 960 => r = 2, a = 15, T13 = 61,440
+   - 200 + 160 + 128 + ...: r = 4/5 => S_inf = 200 / (1 - 4/5) = 1000
+   - (19/20) + (19/20)^2 + ...: S_inf = (19/20) / (1 - 19/20) = 19
+   - 1 - 3/4 + 9/16 - ...: a = 1, r = -3/4 => S_inf = 1 / (1 + 3/4) = 4/7
+
+--------------------------------------------------------------------------------
+### 4.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEKS 4-5)
+--------------------------------------------------------------------------------
+* C/W (AP): 12, 19, 26, 33, ..., 222: 222 = 12 + (n - 1)7 => n = 31.
+* C/W (06/10/26, Score: 4/4): 60, p, q, r, -40: d = -25 => 35, 10, -15.
+* Pg 34 No. 16: (8, x, y, -4): d = -4 => 4, 0.
+* Pg 34 No. 17: (-10, p, q, 20): d = 10 => 0, 10.
+* Pg 34 No. 21: (18, p, q, r, s, t, -12): d = -5 => 13, 8, 3, -2, -7.
+* Pg 37 No. 15a: (x, 3x + 1, 7x - 4): 2x + 1 = 4x - 5 => x = 3, d = 7, T10 = 66.
+* Pg 35 No. 16: a = 180,000, d = 2000, n = 20 -> T20 = 218,000 (2.18 x 10^5),
+                S20 = 3,980,000 (3.98 x 10^6).
+* Pg 35 No. 17: 3, 5, 7, 9 (30 terms) -> S30 = 15(6 + 58) = 960.
+* Pg 35 No. 18 (Score: 10/10): 600 students, +5/yr for 10 yrs
+                -> S10 = 5(1200 + 45) = 6225.
+* Pg 35 No. 20: 50, 70, 90 (n = 12) -> T8 = 50 + 7(20) = 190;
+                T12 = 50 + 11(20) = 270; S12 = 6(100 + 220) = 1920.
+* Pg 37 No. 13: (p - 6, 2p, 8p + 20): 4p^2 - 28p - 120 = 0
+                => p = -3 (r = 2/3) or p = 10 (r = 5).
+* Pg 37 No. 14 (Score: 4/4 & 10/10): (k + 1, 2k - 1, 3k + 1): k^2 - 8k = 0
+                => k = 8 (r = 5/3) or k = 0 (r = -1).
+* Pg 37 No. 4: (T3 = 45, T5 = 405): r^2 = 9 => r = 3, a = 5 -> 5, 15, 45, 135, 405.
+* Pg 37 No. 15b: (T3 = 9/2, T5 = 81/8): r^2 = 9/4 => r = 3/2, a = 2.
+* Pg 40 (7a): 16 + 8 + 4 + 2 + ...: r = 1/2 => S_inf = 32.
+* Pg 40 (7b): 48 + 12 + 3 + 0.75 + ...: r = 1/4 => S_inf = 64.
+* Pg 40 (7c): 4 1/2 + 1 1/2 + 1/2 + ...: r = 1/3 => S_inf = 6.75.
+* Pg 40 (10): 1 + 9/10 + (9/10)^2 + ...: r = 9/10 => S_inf = 10.
 
 
 ================================================================================
-MODULE 5: SIMULTANEOUS EQUATIONS & GEOMETRIC PROGRESSION (WEEKS 9 & 10)
+MODULE 5: CO-ORDINATE GEOMETRY (WEEK 6)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 5.1 SIMULTANEOUS LINEAR AND QUADRATIC EQUATIONS
+### 5.1 LEARNING OBJECTIVES & CORE FORMULAS
 --------------------------------------------------------------------------------
-System consisting of one linear equation and one quadratic equation:
-1. Make one variable the subject of the formula in the LINEAR equation.
-2. Substitute this expression into the QUADRATIC equation to produce a single-variable quadratic.
-3. Solve the quadratic equation to obtain two values for that variable.
-4. Substitute back into the linear expression to find the two corresponding paired values.
+Learning Objectives:
+(1) Determine gradient of a line.
+(2) Obtain equations of a line under any given condition.
+(3) Sketch straight line graph.
+(4) Parallel & perpendicular lines.
 
---------------------------------------------------------------------------------
-### 5.2 GEOMETRIC PROGRESSION (GP) FORMULAS
---------------------------------------------------------------------------------
-A Geometric Progression is a sequence in which each successive term is obtained by multiplying the preceding term by a constant value called the Common Ratio (r).
-
-1. Common Ratio:
-   r = U2 / U1 = U3 / U2 = Un / U(n-1)
-
-2. The General nth Term Formula:
-   Un = a * r^(n - 1)
-
-3. Sum of the First n Terms (Sn):
-   - When |r| < 1 (i.e., -1 < r < 1):
-     Sn = a(1 - r^n) / (1 - r)
-   - When |r| > 1 (i.e., r > 1 or r < -1):
-     Sn = a(r^n - 1) / (r - 1)
-
-4. Sum to Infinity (S∞):
-   A geometric series converges to a finite sum to infinity IF AND ONLY IF the common ratio satisfies |r| < 1:
-   S∞ = a / (1 - r)
-   If |r| ≥ 1, the series diverges and has no finite sum to infinity.
-
-5. Geometric Mean:
-   If three numbers a, b, c form a GP:
-   b / a = c / b  =>  b² = ac  =>  b = ±√(ac).
-
-
-================================================================================
-MODULE 6: COMPREHENSIVE MATHEMATICS ACRONYMS, ABBREVIATIONS & SYMBOLS
-================================================================================
-1. AP: Arithmetic Progression.
-2. GP: Geometric Progression.
-3. s.f.: Significant Figures.
-4. d.p.: Decimal Places.
-5. LCM: Lowest Common Multiple.
-6. HCF: Highest Common Factor (Greatest Common Divisor).
-7. LHS: Left-Hand Side (of an equation).
-8. RHS: Right-Hand Side (of an equation).
-9. Q.E.D.: Quod Erat Demonstrandum ("which was to be demonstrated / proven").
-10. BODMAS: Brackets, Orders (powers/roots), Division, Multiplication, Addition, Subtraction.
-11. PEMDAS: Parentheses, Exponents, Multiplication, Division, Addition, Subtraction.
-12. iff: If and only if (biconditional).
-13. Δ (Delta): Discriminant of a quadratic equation (b² - 4ac).
-14. Σ (Sigma): Summation operator.
-15. Π (Pi): Product operator or circle ratio (3.14159...).
-16. ∞ (Infinity): Unbounded numerical quantity.
-17. ∈: Element of (membership in a set).
-18. ⊂: Proper subset.
-19. ∪: Union of sets.
-20. ∩: Intersection of sets.
-
-
-================================================================================
-MODULE 7: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
-================================================================================
-- c. 500 BC: Pythagoras of Samos and the Pythagoreans formulate the Pythagorean Theorem (a² + b² = c²) and discover irrational numbers.
-- c. 300 BC: Euclid of Alexandria publishes The Elements, establishing the axiomatic foundations of Euclidean geometry, prime numbers, and number theory.
-- c. 820 AD: Muhammad ibn Musa al-Khwarizmi (Baghdad) writes The Compendious Book on Calculation by Completion and Balancing (Al-Jabr wa'l-Muqabala), founding modern Algebra and introducing systematic methods for solving linear and quadratic equations.
-- 1202: Leonardo of Pisa (Fibonacci) introduces the Hindu-Arabic numeral system (0–9) to Europe in Liber Abaci and publishes the Fibonacci sequence.
-- 1545: Gerolamo Cardano publishes Ars Magna, revealing the general algebraic solution for cubic equations (discovered by Scipione del Ferro and Niccolò Tartaglia).
-- 1614: John Napier (Scotland) invents Logarithms in Mirifici Logarithmorum Canonis Descriptio, simplifying astronomical and trigonometric calculations into additions and subtractions.
-- 1617: Henry Briggs collaborates with Napier to create Common Logarithms (Base 10) and constructs the first four-figure tables.
-- 1637: René Descartes introduces Cartesian Coordinate Geometry (linking algebra and geometry) and exponential notation.
-- 1799: Carl Friedrich Gauss proves the Fundamental Theorem of Algebra: every non-zero single-variable polynomial of degree n with complex coefficients has exactly n complex roots.
-
-
-================================================================================
-MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
-================================================================================
+Core Formulas:
+- Gradient:             m = (y2 - y1) / (x2 - x1)
+- Slope-Intercept Form: y = mx + c   (m = gradient, c = y-intercept)
+- Point-Gradient Form:  (y - y1) / (x - x1) = m
+- Parallel Lines:       m1 = m2
+- Perpendicular Lines:  m_perp = -1 / m   (or m1 x m2 = -1)
 
 --------------------------------------------------------------------------------
-RECIPE 1: ERROR CALCULATIONS (ABSOLUTE, RELATIVE & PERCENTAGE ERROR)
+### 5.2 GRADIENT FROM POINTS & REARRANGING EQUATIONS
+--------------------------------------------------------------------------------
+1. From Two Points:
+   - (2, 1) & (6, 21) -> m = (21 - 1) / (6 - 2) = 5
+   - (-1, -3) & (5, -33) -> m = (-33 + 3) / (5 + 1) = -5
+
+2. From Equations (Rearrange to y = mx + c):
+   - 3y = 12x + 1 -> y = 4x + 1/3 => m = 4
+   - 4y - 9x = 5 -> y = (9/4)x + 5/4 => m = 9/4
+   - 5y - 7x = 10 -> y = (7/5)x + 2 => m = 7/5
+   - 2y + 5x = -1 -> y = (-5/2)x - 1/2 => m = -5/2
+   - x/5 + y/8 = 1 -> 5y = -8x + 40 => m = -8/5 = -1.6 ("Excellent")
+   - x/2 + y/4 = 1/2 -> y = -2x + 2 => m = -2
+
+--------------------------------------------------------------------------------
+### 5.3 EQUATIONS OF LINES (TWO POINTS, PARALLEL & PERPENDICULAR)
+--------------------------------------------------------------------------------
+1. Point & Gradient:
+   - Through (5, -2), m = -8 => (y + 2)/(x - 5) = -8 => y = -8x + 38
+
+2. Parallel Line:
+   - Through (1, 3), parallel to 2y = 6x + 4 (m = 3) => y - 3 = 3(x - 1) => y = 3x
+
+3. Perpendicular Line (16th Nov 2026):
+   - Through (-3, -2), perpendicular to 2y + 3x = 8 (m = -3/2, m_perp = 2/3)
+     => y + 2 = (2/3)(x + 3) => y = 2x/3
+
+4. Math Test:
+   - (1) Gradient of (-5, -2) & (7, 6): m = 8/12 = 2/3 ~ 0.67
+   - (2) Equation of (-5, -2) & (7, 4): m = 6/12 = 1/2 => y = (1/2)x + 1/2
+
+--------------------------------------------------------------------------------
+### 5.4 STRAIGHT LINE GRAPHS (INTERCEPT METHOD — ALL 8 DIAGRAMS)
+--------------------------------------------------------------------------------
+To sketch a straight line ax + by = c using intercepts:
+- Set y = 0 to find the x-intercept (x, 0).
+- Set x = 0 to find the y-intercept (0, y).
+- Plot both intercepts on the axes and draw a straight line through them.
+
++----+------------------+--------------+--------------+---------------------------+
+| NO | EQUATION         | X-INTERCEPT  | Y-INTERCEPT  | SOURCE / LABEL            |
++----+------------------+--------------+--------------+---------------------------+
+| 1  | 7x - 5y = 35     | x = 5        | y = -7       | Class Example (1)         |
+| 2  | -2x + 3y = 12    | x = -6       | y = 4        | Class Example (2)         |
+| 3  | 5x - 2y = 16     | x = 3.2      | y = -8       | Class Example (3)         |
+| 4  | 5y + 4x = 40     | x = 10       | y = 8        | Class Example (4)         |
+| 5  | 3x + 5y = 15     | x = 5        | y = 3        | Ex 6.2 No. 3f             |
+| 6  | 3x - 2y = 6      | x = 2        | y = -3       | Ex 6.2 No. 3g (4/4)       |
+| 7  | 2y - 3x = 12     | x = -4       | y = 6        | Test Q4a                  |
+| 8  | 4x + 7y = 14     | x = 3.5      | y = 2        | Test Q4b                  |
++----+------------------+--------------+--------------+---------------------------+
+
+--------------------------------------------------------------------------------
+### 5.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 6)
+--------------------------------------------------------------------------------
+* Ex 6.1:
+  - (2a) (2, 5), (-2, -5) -> m = (-5 - 5)/(-2 - 2) = -10/-4 = 5/2
+  - (2b) (-3, 6), (4, 1) -> m = (1 - 6)/(4 + 3) = -5/7
+  - (2c) (0, -5), (6, 3) -> m = (3 + 5)/(6 - 0) = 8/6 = 4/3
+  - (2e) (2, 9), (-5, -5) -> m = (-5 - 9)/(-5 - 2) = -14/-7 = 2
+
+* Pg 80 No. 5a-5c:
+  - 5a: (6, -3), (2, 1) -> m = (1 + 3)/(2 - 6) = -1 => y = -x + 3
+  - 5b: (-2, 1), (3, -9) -> m = (-9 - 1)/(3 + 2) = -2 => y = -2x - 3
+  - 5c (Score: 8/8): (-1, 7), (3, -1) -> m = (-1 - 7)/(3 + 1) = -2 => y = -2x + 5
+
+* C/W Perpendicular:
+  Through (5, 8), perpendicular to 10y + 3x = 2 (m = -0.3 = -3/10, m_perp = 10/3)
+  => y - 8 = (10/3)(x - 5) => y = (10/3)x - 26/3.
+
+
+================================================================================
+MODULE 6: EQUATIONS: QUADRATIC & SIMULTANEOUS (WEEK 9)
+================================================================================
+Date: 16th Nov 2026 & 19/11/26
+
+--------------------------------------------------------------------------------
+### 6.1 OBJECTIVES & METHODS OF SOLVING QUADRATIC EQUATIONS
+--------------------------------------------------------------------------------
+Objectives:
+(1) Use the roots of an equation to form the quadratic equation:
+    x^2 - (sum)x + (product) = 0.
+(2) Solve special quadratic equations.
+(3) Solve real-life applications of quadratic & simultaneous equations.
+
+Methods of Solving ax^2 + bx + c = 0 (a != 0) [SUPPLEMENT]:
+1. Factorization: Resolve into (px + q)(rx + s) = 0.
+2. Completing the Square: [x + b/(2a)]^2 = (b^2 - 4ac) / (4a^2).
+3. Quadratic Formula ("Almighty" Formula): x = [-b +- sqrt(b^2 - 4ac)] / (2a).
+4. Discriminant (Delta = b^2 - 4ac):
+   - Delta > 0: Real and unequal (distinct) roots.
+   - Delta = 0: Real and equal (repeated) roots: x = -b / (2a).
+   - Delta < 0: Complex / imaginary (no real) roots.
+
+--------------------------------------------------------------------------------
+### 6.2 FORMING QUADRATIC EQUATIONS FROM ROOTS & SYMMETRIC PROPERTIES
+--------------------------------------------------------------------------------
+Formula: x^2 - (Sum of Roots)x + (Product of Roots) = 0
+
+1. Class Examples:
+   - Roots 2 & 5:
+     sum = 7, prod = 10 => x^2 - 7x + 10 = 0
+   - Roots 2/5 & 1/4:
+     sum = 13/20, prod = 1/10 => x^2 - (13/20)x + 1/10 = 0
+   - Roots sqrt(3) + 1 & sqrt(3) - 1:
+     sum = 2*sqrt(3), prod = 3 - 1 = 2 => x^2 - 2*sqrt(3)x + 2 = 0
+   - Roots 3 - sqrt(2) & 3 + sqrt(2):
+     sum = 6, prod = 9 - 2 = 7 => x^2 - 6x + 7 = 0
+
+2. Symmetric Properties of Roots (alpha and beta) [SUPPLEMENT]:
+   - Sum: alpha + beta = -b / a;   Product: alpha * beta = c / a
+   - alpha^2 + beta^2 = (alpha + beta)^2 - 2(alpha * beta)
+   - (alpha - beta)^2 = (alpha + beta)^2 - 4(alpha * beta)
+   - alpha^3 + beta^3 = (alpha + beta)^3 - 3(alpha * beta)(alpha + beta)
+   - 1/alpha + 1/beta = (alpha + beta) / (alpha * beta)
+
+--------------------------------------------------------------------------------
+### 6.3 SPECIAL QUADRATIC & SIMULTANEOUS EQUATIONS
+--------------------------------------------------------------------------------
+1. Special Quadratic (1) (Marked "Checked"):
+   (2x - 7)^2 = 2 1/4 = 9/4
+   Take square root of both sides:
+   2x - 7 = +-3/2 = +-1.5
+   => 2x = 7 + 1.5 = 8.5 => x = 4.25   OR   2x = 7 - 1.5 = 5.5 => x = 2.75.
+
+2. Special Quadratic (2):
+   sqrt((2x - 11)^2) = sqrt(9/4)
+   2x - 11 = +-3/2
+   => x = 25/4 (6.25)   OR   x = 19/4 (4.75).
+
+3. Simultaneous Equations (4):
+   1.2x + 1.4y = 9.4  ...(i)  x 1.6
+   1.6x + 0.8y = 7.2  ...(ii) x 1.2
+   -> 1.92x + 2.24y = 15.04
+   -> 1.92x + 0.96y = 8.64
+   Subtract: 1.28y = 6.4 => y = 5
+   Substitute y = 5 into (i): 1.2x + 1.4(5) = 9.4 => 1.2x + 7 = 9.4 => 1.2x = 2.4 => x = 2.
+
+4. Simultaneous Linear & Quadratic System [SUPPLEMENT]:
+   Make one variable the subject in the linear equation, substitute into the
+   quadratic, solve for two roots, then back-substitute for two paired (x, y)
+   solutions.
+
+--------------------------------------------------------------------------------
+### 6.4 REAL-LIFE APPLICATIONS (PYTHAGOREAN GEOMETRY DIAGRAMS)
+--------------------------------------------------------------------------------
+1. Rectangular Field Problem (Marked "Checked"):
+   The length and width of a rectangular field are (x + 3) m and (x - 2) m.
+   If the diagonal is (x + 8) m, calculate: (a) value of x, (b) area of field.
+
+     +---(x + 3) m---+
+     | .             |               |\
+     |   . (x + 8) m | (x - 2) m     |  \  c = (x + 8) m
+     |     .         |          a =  |    \
+     +-------.-------+       (x - 2) |_____\
+                                     b = (x + 3) m
+
+   Working:
+   a^2 + b^2 = c^2 => (x - 2)^2 + (x + 3)^2 = (x + 8)^2
+   (x^2 - 4x + 4) + (x^2 + 6x + 9) = x^2 + 16x + 64
+   2x^2 + 2x + 13 = x^2 + 16x + 64 => x^2 - 14x - 51 = 0 => (x - 17)(x + 3) = 0
+   Since x cannot be negative:
+   (a) x = 17.
+   (b) Length = 17 + 3 = 20 m, Width = 17 - 2 = 15 m => Area = 20 x 15 = 300 m^2.
+
+--------------------------------------------------------------------------------
+### 6.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 9)
+--------------------------------------------------------------------------------
+* CLASS ACTIVITY (Score: 10/10): Form quadratic equations from roots:
+  (1) 3/8 & 3/5: sum = 39/40, prod = 9/40 => 40x^2 - 39x + 9 = 0
+  (2) 4 - sqrt(3) & 4 + sqrt(3): sum = 8, prod = 16 - 3 = 13 => x^2 - 8x + 13 = 0
+  (3) 2 - sqrt(5) & 2 + sqrt(5): sum = 4, prod = 4 - 5 = -1 => x^2 - 4x - 1 = 0
+
+* TEST (3): Form quadratic equation from roots 7 + sqrt(5) & 7 - sqrt(5):
+  sum = 14, prod = 49 - 5 = 44 => x^2 - 14x + 44 = 0.
+
+* PAGE 55 NO. 10: Rectangle with Diagonal
+  Sides: a = (x - 2), b = (x + 5), diagonal c = (x + 6).
+  a^2 + b^2 = c^2 => (x - 2)^2 + (x + 5)^2 = (x + 6)^2
+  (x^2 - 4x + 4) + (x^2 + 10x + 25) = x^2 + 12x + 36
+  (Notebook entry marked "Incomplete" at expansion stage.)
+  Completed solution:
+  2x^2 + 6x + 29 = x^2 + 12x + 36 => x^2 - 6x - 7 = 0 => (x - 7)(x + 1) = 0
+  Since side a = x - 2 > 0, x = 7 (giving a = 5, b = 12, c = 13).
+
+
+================================================================================
+MODULE 7: HIGH-YIELD MATHEMATICS CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 QUICK REFERENCE: CORE CONCEPTS (20 CBT DRILLS)
+--------------------------------------------------------------------------------
+1. What is the characteristic of log10(0.000625)?
+   4-bar (-4). Because 0.000625 = 6.25 x 10^(-4), or 4 leading zeros including
+   the zero before the decimal point.
+
+2. Evaluate 2-bar.46 + 1-bar.87 in bar notation.
+   2-bar.33. Mantissas: 0.46 + 0.87 = 1.33 (carry +1); characteristics:
+   -2 + (-1) + 1 = -2 (2-bar).
+
+3. Evaluate 7-bar.365 / 5 using the decomposition method.
+   2-bar.673. Rewrite 7-bar.365 = 10-bar + 3.365, then divide both by 5.
+
+4. Express 0.000328 in standard form.
+   3.28 x 10^(-4). Move decimal 4 places right to get 1 <= A < 10.
+
+5. Round 0.0052843 to 3 significant figures.
+   0.00528. Leading zeros are not significant; first 3 sig. figs are 5, 2, 8.
+
+6. A length is measured as 5.8 cm to the nearest 0.1 cm. State its limits of accuracy.
+   5.75 cm <= L < 5.85 cm. Tolerance = 0.1 / 2 = +-0.05 cm.
+
+7. A rectangle is 12.6 cm by 10.2 cm (1 d.p.). Find the upper bound of its perimeter.
+   45.8 cm. Use UB(L) = 12.65 and UB(B) = 10.25 -> 2(12.65 + 10.25) = 45.8 cm.
+
+8. A table's actual length is 1.5 m, but a student measures 1.62 m. Find % error.
+   8%. % error = (|1.62 - 1.5| / 1.5) x 100 = (0.12 / 1.5) x 100 = 8%.
+
+9. A pole is measured as 2.84 m, which is 20% longer than actual. Find actual height.
+   2.37 m. 2.84 / 1.20 = 2.3667 ~ 2.37 m.
+
+10. Which pattern of triangles (3, 6, 9, ... matchsticks) has 78 matchsticks?
+    26th pattern. 78 = 3 + (n - 1)3 = 3n => n = 26.
+
+11. Find x if 5, 2x + 1, 5x - 11 are consecutive terms of an AP.
+    x = 8. Equate common differences: (2x + 1) - 5 = (5x - 11) - (2x + 1).
+
+12. Insert 3 arithmetic means between -10 and 20? (Wait: 2 means in -10, p, q, 20).
+    p = 0, q = 10. 20 = -10 + 3d => 3d = 30 => d = 10.
+
+13. Find the sum to infinity of 200 + 160 + 128 + ...
+    1000. a = 200, r = 160/200 = 4/5 (|r| < 1), S_inf = 200 / (1 - 4/5) = 1000.
+
+14. For what condition does a geometric series have a finite sum to infinity?
+    |r| < 1 (i.e., -1 < r < 1). Otherwise the series diverges.
+
+15. Find the gradient of the line 2y + 5x = -1.
+    -5/2. Rearrange to y = (-5/2)x - 1/2.
+
+16. Find the gradient of a line perpendicular to 2y + 3x = 8.
+    2/3. Line has m = -3/2, so m_perp = -1 / (-3/2) = 2/3.
+
+17. Find the x- and y-intercepts of 7x - 5y = 35.
+    x-intercept = 5, y-intercept = -7. Set y = 0 for x, and x = 0 for y.
+
+18. Form the quadratic equation whose roots are 4 - sqrt(3) and 4 + sqrt(3).
+    x^2 - 8x + 13 = 0. Sum = 8, Product = 16 - 3 = 13.
+
+19. Solve (2x - 7)^2 = 9/4.
+    x = 4.25 or 2.75. Take +-square root: 2x - 7 = +-1.5.
+
+20. A rectangular field has sides (x + 3) m, (x - 2) m, and diagonal (x + 8) m. Find x.
+    x = 17. By Pythagoras: (x - 2)^2 + (x + 3)^2 = (x + 8)^2 => x^2 - 14x - 51 = 0.
+
+
+================================================================================
+MODULE 8: COMPREHENSIVE MATHEMATICS ACRONYMS, ABBREVIATIONS & SYMBOLS
+================================================================================
+1. AP / A.P.: Arithmetic Progression.
+2. GP / G.P.: Geometric Progression.
+3. s.f. / sig. fig.: Significant Figures.
+4. d.p. / dec. places: Decimal Places.
+5. C/W: Classwork.
+6. H/W (HW): Homework.
+7. Ex: Exercise.
+8. LB: Lower Bound (Measured Value - 0.5 x precision).
+9. UB: Upper Bound (Measured Value + 0.5 x precision).
+10. S.A.: Surface Area (e.g., Cube S.A. = 6s^2).
+11. S_inf: Sum to Infinity of a convergent GP.
+12. m_perp: Gradient of a perpendicular line (-1 / m).
+13. LCM: Lowest Common Multiple.
+14. HCF: Highest Common Factor (Greatest Common Divisor).
+15. LHS / RHS: Left-Hand Side / Right-Hand Side (of an equation).
+16. Q.E.D.: Quod Erat Demonstrandum ("which was to be demonstrated").
+17. BODMAS: Brackets, Orders (powers/roots), Division, Multiplication, Addition, Subtraction.
+18. Delta: Discriminant of a quadratic equation (b^2 - 4ac).
+19. Sigma: Summation operator.
+20. iff: If and only if.
+21. in (∈): Element of (e.g. L in [12.55, 12.65]).
+22. |x|: Absolute value / magnitude of x.
+
+
+================================================================================
+MODULE 9: COMPLETE CHRONOLOGY OF MATHEMATICAL DISCOVERIES & THEOREMS
+================================================================================
+- c. 500 BC: Pythagoras of Samos and the Pythagoreans formulate the Pythagorean
+  Theorem (a^2 + b^2 = c^2) and discover irrational numbers.
+- c. 300 BC: Euclid of Alexandria publishes The Elements, establishing the
+  axiomatic foundations of Euclidean geometry and number theory.
+- c. 820 AD: Muhammad ibn Musa al-Khwarizmi writes Al-Jabr wa'l-Muqabala,
+  founding modern Algebra and systematic methods for quadratic equations.
+- 1202: Leonardo of Pisa (Fibonacci) introduces Hindu-Arabic numerals (0-9) to
+  Europe in Liber Abaci.
+- 1545: Gerolamo Cardano publishes Ars Magna, revealing algebraic solutions for
+  cubic equations.
+- 1614: John Napier (Scotland) invents Logarithms in Mirifici Logarithmorum
+  Canonis Descriptio, turning multiplications/divisions into additions/subtractions.
+- 1617: Henry Briggs collaborates with Napier to create Common Logarithms
+  (Base 10) and the first four-figure tables.
+- 1637: Rene Descartes introduces Cartesian Coordinate Geometry (linking algebra
+  and geometry) and exponential notation.
+- 1799: Carl Friedrich Gauss proves the Fundamental Theorem of Algebra.
+
+
+================================================================================
+MODULE 10: MASTER MATHEMATICS FORMULAS, LAWS & IDENTITIES MODULE
+================================================================================
+
+--------------------------------------------------------------------------------
+### 10.1 LOGARITHM LAWS & BAR NOTATION RULES
+--------------------------------------------------------------------------------
++----------------------------+---------------------------------------------+
+| CONCEPT / LAW              | FORMULA / RULE                              |
++----------------------------+---------------------------------------------+
+| Definition [SUPPLEMENT]    | b^y = x  <=>  y = log_b(x)   (b > 0, b != 1)|
+| Product Law                | log(A x B) = log A + log B                  |
+| Quotient Law               | log(A / B) = log A - log B                  |
+| Power Law                  | log(A^n) = n x log A                        |
+| Root Law                   | log(n-th root of A) = (log A) / n           |
+| Identity Laws [SUPPLEMENT] | log_b(b) = 1;   log_b(1) = 0                |
+| Change of Base [SUPPLEMENT]| log_b(A) = log_c(A) / log_c(b)              |
+| Characteristic (x >= 1)    | (Digits before decimal point) - 1           |
+| Characteristic (0 < x < 1) | -(Number of leading zeros incl. before dec.)|
+| Bar Division Decomposition | k-bar.m / n = (-mn_mult)/n + (rem + 0.m)/n  |
++----------------------------+---------------------------------------------+
+
+--------------------------------------------------------------------------------
+### 10.2 APPROXIMATION, BOUNDS & PERCENTAGE ERROR FORMULAS
+--------------------------------------------------------------------------------
++----------------------------+---------------------------------------------+
+| CONCEPT                    | FORMULA                                     |
++----------------------------+---------------------------------------------+
+| Standard Form              | A x 10^n   (1 <= A < 10, n is an integer)   |
+| Tolerance (Half-Unit Rule) | Tolerance = (Degree of Accuracy) / 2        |
+| Lower Bound (LB)           | LB = Measured Value - Tolerance             |
+| Upper Bound (UB)           | UB = Measured Value + Tolerance             |
+| Bounds Interval            | LB <= True Value < UB                       |
+| Bounds: Addition           | LB(A+B)=LB(A)+LB(B); UB(A+B)=UB(A)+UB(B)    |
+| Bounds: Multiplication     | LB(AxB)=LB(A)xLB(B); UB(AxB)=UB(A)xUB(B)    |
+| Bounds: Subtraction        | Max = UB(A)-LB(B);   Min = LB(A)-UB(B)      |
+| Bounds: Division           | Max = UB(A)/LB(B);   Min = LB(A)/UB(B)      |
+| Cube Volume Bounds         | LB(V) = LB(s)^3;     UB(V) = UB(s)^3        |
+| Cube Surface Area Bounds   | LB(SA) = 6 x LB(s)^2; UB(SA) = 6 x UB(s)^2  |
+| Triangle Area Bounds       | Area = (1/2) x base x height                |
+| Absolute Error             | A.E. = |l2 - l1|  (l1=actual, l2=measured)  |
+| Percentage Error           | % error = (|l2 - l1| / l1) x 100            |
+| Reverse % (P% longer)      | x / l2 = 100 / (100 + P)                    |
+| Reverse % (P% shorter)     | x / l2 = 100 / (100 - P)                    |
++----------------------------+---------------------------------------------+
+
+--------------------------------------------------------------------------------
+### 10.3 SEQUENCES & SERIES (A.P. & G.P.) FORMULAS
+--------------------------------------------------------------------------------
++----------------------------+---------------------------------------------+
+| PROGRESSION / QUANTITY     | FORMULA                                     |
++----------------------------+---------------------------------------------+
+| AP: Common Difference      | d = T2 - T1 = T3 - T2                       |
+| AP: nth Term / Last Term   | Tn = l = a + (n - 1)d                       |
+| AP: Number of Terms        | n = [(l - a) / d] + 1                       |
+| AP: Sum of n Terms (d)     | Sn = (n / 2)[2a + (n - 1)d]                 |
+| AP: Sum of n Terms (a, l)  | Sn = (n / 2)(a + l)                         |
+| AP: Arithmetic Mean        | b = (a + c) / 2   (if a, b, c in AP)        |
+| GP: Common Ratio           | r = T2 / T1 = T3 / T2                       |
+| GP: nth Term               | Tn = a x r^(n - 1)                          |
+| GP: Sum of n Terms (|r|<1) | Sn = a(1 - r^n) / (1 - r)                   |
+| GP: Sum of n Terms (|r|>1) | Sn = a(r^n - 1) / (r - 1)                   |
+| GP: Sum to Infinity        | S_inf = a / (1 - r)   (iff |r| < 1)         |
+| GP: Geometric Mean         | b^2 = ac => b = +-sqrt(ac)                  |
++----------------------------+---------------------------------------------+
+
+--------------------------------------------------------------------------------
+### 10.4 CO-ORDINATE GEOMETRY FORMULAS
+--------------------------------------------------------------------------------
++----------------------------+---------------------------------------------+
+| CONCEPT                    | FORMULA                                     |
++----------------------------+---------------------------------------------+
+| Gradient from Two Points   | m = (y2 - y1) / (x2 - x1)                   |
+| Slope-Intercept Form       | y = mx + c                                  |
+| Point-Gradient Form        | (y - y1) / (x - x1) = m   => y-y1 = m(x-x1) |
+| Parallel Lines Condition   | m1 = m2                                     |
+| Perpendicular Lines Cond.    | m_perp = -1 / m   (or m1 x m2 = -1)         |
+| x-intercept                | Set y = 0 and solve for x                   |
+| y-intercept                | Set x = 0 and solve for y                   |
++----------------------------+---------------------------------------------+
+
+--------------------------------------------------------------------------------
+### 10.5 QUADRATIC, SIMULTANEOUS & GEOMETRY FORMULAS
+--------------------------------------------------------------------------------
++----------------------------+---------------------------------------------+
+| CONCEPT                    | FORMULA                                     |
++----------------------------+---------------------------------------------+
+| Quadratic Standard Form    | ax^2 + bx + c = 0   (a != 0)                |
+| Quadratic Formula          | x = [-b +- sqrt(b^2 - 4ac)] / (2a)          |
+| Discriminant               | Delta = b^2 - 4ac                           |
+| Sum & Product of Roots     | alpha + beta = -b/a;  alpha x beta = c/a    |
+| Forming Quadratic Eq.      | x^2 - (Sum of Roots)x + (Product) = 0       |
+| Symmetric Identity 1       | alpha^2 + beta^2 = (alpha + beta)^2 - 2ab   |
+| Symmetric Identity 2       | (alpha - beta)^2 = (alpha + beta)^2 - 4ab   |
+| Symmetric Identity 3       | 1/alpha + 1/beta = (alpha + beta) / (ab)    |
+| Conjugate Surd Product     | (p + sqrt(q))(p - sqrt(q)) = p^2 - q        |
+| Pythagoras Theorem         | a^2 + b^2 = c^2   (c = diagonal/hypotenuse) |
+| Rectangle Area & Perimeter | Area = L x W;   Perimeter = 2(L + W)        |
++----------------------------+---------------------------------------------+
+
+
+================================================================================
+MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+[* COVERS WEEKS 1-9: Logarithms (>1 & <1), Approximation & Error, AP & GP,
+   Co-ordinate Geometry, Equations (Quadratic & Simultaneous)]
+================================================================================
+
+HOW TO USE THIS MODULE:
+  1. Read the question and spot the TRIGGER KEYWORDS (Section 11.0 is a lookup).
+  2. Jump to the matching RECIPE.
+  3. Follow the steps in order, show every line of working, finish with the
+     correct UNIT / SIGN / EXAM-STYLE CLOSING SENTENCE.
+  4. Do the FINAL CHECK at the end of each recipe before moving on.
+
+--------------------------------------------------------------------------------
+### 11.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+--------------------------------------------------------------------------------
+IF THE QUESTION SAYS...                                            USE
+-----------------------------------------------------------------  -------------
+"evaluate using log tables", "antilog", "numbers > 1"              RECIPE 1
+"bar notation", "numbers less than 1", "0.0...", "decompose"       RECIPE 2
+"round off", "nearest hundred", "sig. fig.", "dec. places"         RECIPE 3
+"limits of accuracy", "upper bound", "lower bound", "max area"     RECIPE 4
+"percentage error", "measured instead of", "15% shorter/longer"    RECIPE 5
+"arithmetic progression", "AP", "nth term", "matchsticks"          RECIPE 6
+"insert arithmetic means", "consecutive terms of AP", "find d"     RECIPE 7
+"sum of AP", "multiples of k between A and B", "salary/balls"      RECIPE 8
+"geometric progression", "GP", "common ratio", "geometric means"   RECIPE 9
+"sum to infinity", "S_inf", "convergent", "recurring series"       RECIPE 10
+"gradient", "slope", "equation of line", "parallel/perpendicular"  RECIPE 11
+"sketch straight line", "intercept method", "x-intercept"          RECIPE 12
+"form quadratic equation", "whose roots are", "alpha and beta"     RECIPE 13
+"discriminant", "nature of roots", "equal roots", "special quad"   RECIPE 14
+"simultaneous equations", "rectangular field", "diagonal"          RECIPE 15
+
+--------------------------------------------------------------------------------
+### 11.1 MASTER CONSTANTS, FORMULAS & KEY FACTS SHEET (MEMORIZE)
+--------------------------------------------------------------------------------
+KEY FACTS:
+  - Bar notation: 2-bar.7536 means -2 + 0.7536 (mantissa is ALWAYS positive).
+  - Tolerance = Half of the unit of precision (+- 0.5 x precision).
+  - % error denominator is ALWAYS the actual/true value, never the measured one.
+  - S_inf exists ONLY when |r| < 1.
+  - Perpendicular gradients satisfy m1 x m2 = -1 (m_perp = -1/m).
+  - Quadratic from roots: x^2 - (Sum)x + (Product) = 0 (note the MINUS on Sum!).
+
+--------------------------------------------------------------------------------
+RECIPE 1: FOUR-FIGURE LOG & ANTILOG TABLE EVALUATION (NUMBERS > 1)
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "absolute error", "relative error", "percentage error", "measured value", "true value", "actual value", "recorded as", "instead of".
-2. FORMULAS TO USE:
-   - Absolute Error (A.E.) = |Measured Value - Actual Value|
-   - Relative Error (R.E.) = Absolute Error / Actual Value = |Measured Value - Actual Value| / Actual Value
-   - Percentage Error (%E) = Relative Error × 100% = (|Measured Value - Actual Value| / Actual Value) × 100%
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify the "True / Actual Value" (TrueVal) and the "Measured / Recorded Value" (MeasVal).
-   - Step 2: Calculate Absolute Error by finding the positive difference: |MeasVal - TrueVal|.
-   - Step 3: Divide the Absolute Error by the ACTUAL VALUE (never divide by the measured value!).
-   - Step 4: Multiply by 100% to get the Percentage Error.
-4. WATCH OUT / EXAM TRAP:
-   - The denominator is ALWAYS the True/Actual/Original Value, NOT the faulty measured value.
-   - For a measurement rounded to a given unit (e.g. rounded to nearest cm), maximum possible error = ±0.5 of that unit.
+   - "evaluate using logarithm tables", "antilog", "4th root", "cube root".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - log(A x B) = log A + log B;  log(A / B) = log A - log B
+   - log(A^n) = n log A;  log(n-th root of A) = (log A) / n
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Set up a 3-column table: No. | Log | Working.
+   - Step 2: Write characteristic = (digits before decimal) - 1, then look up
+     the 4-figure mantissa.
+   - Step 3: Add numerator logs; add denominator logs; subtract (Num - Denom).
+   - Step 4: Multiply by power n or divide by root index n.
+   - Step 5: Look up Antilog of the mantissa and place decimal using
+     characteristic + 1 digits.
+4. WORKED EXAMPLE (Week 1, Ex 1B No. 19):
+   * Evaluate (970.2 / 8.7)^4
+   * log(970.2) = 2.9869;  log(8.7) = 0.9395
+   * Diff = 2.9869 - 0.9395 = 2.0474
+   * Multiply by 4: 2.0474 x 4 = 8.1896
+   * ANSWER: Antilog(8.1896) = 1.547 x 10^8.
+5. SHORTCUT: Group all numerator items first, then all denominator items.
+6. COMMON MISTAKES: Subtracting before summing the denominator; miscounting the
+   characteristic (e.g., writing 2 instead of 1 for 18.7).
+7. FINAL CHECK: Estimate the rough magnitude mentally to verify the power of 10.
 
 --------------------------------------------------------------------------------
-RECIPE 2: ARITHMETIC PROGRESSION (AP) — FINDING THE NTH TERM (Un)
+RECIPE 2: BAR NOTATION & LOGARITHM TABLES FOR NUMBERS LESS THAN 1
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "Arithmetic progression", "AP", "common difference", "linear sequence", "find the 15th term", "nth term", "first term".
-2. FORMULAS TO USE:
-   - Common Difference: d = U2 - U1 = U3 - U2 = Un - U(n-1)
-   - General nth Term: Un = a + (n - 1)d
-     * where a = first term, d = common difference, n = position / number of terms.
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Write down the first term a = U1.
-   - Step 2: Compute common difference: d = U2 - U1. (Be careful with negative signs if terms decrease!).
-   - Step 3: Note the requested term number n (e.g., for "20th term", n = 20).
-   - Step 4: Substitute into Un = a + (n - 1)d and compute arithmetic.
-   - Step 5: If the last term L is given and you need number of terms n: set a + (n - 1)d = L, and solve for n: n = [(L - a)/d] + 1.
+   - "bar notation", "numbers less than 1", "0.0...", "decomposition method".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Characteristic = -(leading zeros including the zero before decimal point).
+   - Division Decomposition: Make the negative bar characteristic a multiple of
+     the divisor n by borrowing from it and adding to the positive mantissa.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Convert each number < 1 to bar notation (e.g. 0.0768 = 2-bar.8854).
+   - Step 2: Add/subtract mantissas normally; carry/borrow (+1 or -1) to the
+     characteristics.
+   - Step 3: For division by n, rewrite bar-k as bar-(mn) + (mn - k) so bar-(mn)
+     divides cleanly by n.
+   - Step 4: Take Antilog of final mantissa and position decimal using final bar
+     characteristic.
+4. WORKED EXAMPLE (Week 2, C/W 23/09/26):
+   * Evaluate 5th root of (0.987 x 0.468)
+   * log(0.987) = 1-bar.9943;  log(0.468) = 1-bar.6702
+   * Sum: 0.9943 + 0.6702 = 1.6645 (carry +1); -1 + (-1) + 1 = -1 => 1-bar.6645
+   * Divide by 5: (5-bar / 5) + (4.6645 / 5) = 1-bar + 0.9329 = 1-bar.9329
+   * ANSWER: Antilog(1-bar.9329) = 0.8568.
+5. SHORTCUT: Check carry carefully: adding two mantissas > 1 adds +1 to the
+   negative characteristic (e.g., 1-bar + 1-bar + 1 = 1-bar, NOT 2-bar!).
+6. COMMON MISTAKES: Treating bar-k.m as -k.m (wrong! Mantissa is positive).
+7. FINAL CHECK: Verify root of numbers between 0 and 1 stays between 0 and 1.
 
 --------------------------------------------------------------------------------
-RECIPE 3: ARITHMETIC PROGRESSION (AP) — FINDING FIRST TERM (a) & DIFFERENCE (d) FROM TWO TERMS
+RECIPE 3: APPROXIMATION, ROUNDING & SIGNIFICANT FIGURES
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "The 4th term of an AP is 15 and the 10th term is 39", "two terms given", "find the first term and common difference".
-2. FORMULAS TO USE:
-   - Up = a + (p - 1)d
-   - Uq = a + (q - 1)d
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Set up two linear simultaneous equations:
-     Equation (1): a + (p - 1)d = Up
-     Equation (2): a + (q - 1)d = Uq
-   - Step 2: Subtract Equation (1) from Equation (2) to eliminate 'a':
-     (q - p)d = Uq - Up
-   - Step 3: Solve for d: d = (Uq - Up) / (q - p).
-   - Step 4: Substitute 'd' back into Equation (1) to solve for 'a': a = Up - (p - 1)d.
+   - "round off", "nearest hundred/thousand/million", "d.p.", "s.f.".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Next digit >= 5: round UP (+1). Next digit < 5: round DOWN (keep).
+   - Leading zeros in decimals are NOT significant.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Locate the target place value or count significant digits from the
+     first non-zero digit.
+   - Step 2: Inspect the immediately following digit (5 or more -> round up).
+   - Step 3: Replace dropped whole-number digits with zeros; drop trailing digits
+     after decimal places.
+4. WORKED EXAMPLE (Week 3, Rounding Exercise 5 & 6):
+   * 768.5621 to 2 s.f. -> 3rd digit is 8 (>=5) -> ANSWER: 770.
+   * 0.0052843 to 3 s.f. -> first 3 s.f. are 5, 2, 8; next is 4 -> ANSWER: 0.00528.
+5. SHORTCUT: Draw a vertical cut line right after the target digit before rounding.
+6. COMMON MISTAKES: Counting leading zeros in 0.0052843 as significant figures.
+7. FINAL CHECK: Count the non-zero/significant digits in your final answer.
 
 --------------------------------------------------------------------------------
-RECIPE 4: ARITHMETIC PROGRESSION (AP) — SUM OF FIRST N TERMS (Sn)
+RECIPE 4: LIMITS OF ACCURACY (UPPER & LOWER BOUNDS)
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "sum of the first n terms", "sum of an AP", "total amount saved after 12 months", "find Sn".
-2. FORMULAS TO USE:
-   - When the last term L is known: Sn = (n / 2)[a + L]
-   - When common difference d is known: Sn = (n / 2)[2a + (n - 1)d]
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify a (first term), d (common difference), and n (number of terms to sum).
-   - Step 2: If the last term L is already given, use the shorter formula Sn = (n/2)(a + L).
-   - Step 3: Otherwise, calculate [2a + (n - 1)d], then multiply by (n / 2).
-4. WATCH OUT / EXAM TRAP:
-   - Do NOT forget the factor of 2 multiplying 'a' inside [2a + (n - 1)d].
+   - "limits of accuracy", "upper bound", "lower bound", "nearest 0.1 cm",
+     "maximum area", "minimum volume", "upper perimeter".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Tolerance = 0.5 x (precision unit).
+   - LB = Measured - Tolerance;  UB = Measured + Tolerance.
+   - Perimeter/Area/Volume Max uses UB; Min uses LB.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify precision (e.g., 1 d.p. = 0.1 -> tolerance = 0.05).
+   - Step 2: Compute [LB, UB] for every dimension (convert units if mixed, e.g.
+     12.4 cm = 124 mm to nearest 1 mm -> [123.5, 124.5 mm]).
+   - Step 3: Substitute UB for maximums and LB for minimums (for quotients A/B,
+     Max = UB(A)/LB(B) and Min = LB(A)/UB(B)).
+4. WORKED EXAMPLE (Week 3, Class Activity 30/09/26):
+   * Rectangle 12.6 cm x 10.2 cm (1 d.p.): L in [12.55, 12.65], B in [10.15, 10.25].
+   * Upper bound of perimeter = 2(12.65 + 10.25) = 2(22.90) = 45.8 cm.
+   * Lower bound of area = 12.55 x 10.15 = 127.3825 cm^2.
+   * ANSWER: 45.8 cm; 127.3825 cm^2.
+5. SHORTCUT: Always write [LB, UB] in brackets beside each given dimension first.
+6. COMMON MISTAKES: Rounding the measured value first or using 0.5 for 1 d.p.
+7. FINAL CHECK: Confirm LB < Measured < UB and units match (cm, cm^2, cm^3).
 
 --------------------------------------------------------------------------------
-RECIPE 5: QUADRATIC EQUATIONS — DISCRIMINANT & NATURE OF ROOTS
+RECIPE 5: PERCENTAGE ERROR & REVERSE PERCENTAGE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "nature of the roots", "real and distinct roots", "equal roots", "repeated roots", "tangent to x-axis", "no real roots", "imaginary / complex roots", "for what value of k will the equation have equal roots".
-2. FORMULAS TO USE:
-   - For ax² + bx + c = 0:
-   - Discriminant: Δ = b² - 4ac
-   - Rules:
-     * If b² - 4ac > 0: Roots are REAL and DISTINCT (two different real roots). If b² - 4ac is a perfect square, roots are rational; if not, irrational.
-     * If b² - 4ac = 0: Roots are REAL and EQUAL (one repeated real root).
-     * If b² - 4ac < 0: Roots are NOT REAL (complex / imaginary conjugate roots).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Rearrange the equation into standard form: ax² + bx + c = 0.
-   - Step 2: Identify the coefficients a, b, and c (include their signs!).
-   - Step 3: Substitute into Δ = b² - 4ac.
-   - Step 4: If asked to "find k for equal roots", set b² - 4ac = 0 and solve for the unknown parameter k.
+   - "percentage error", "measured instead of", "% longer", "% shorter".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - % error = (|l2 - l1| / l1) x 100   (l1 = actual, l2 = measured)
+   - P% longer:  x / l2 = 100 / (100 + P)
+   - P% shorter: x / l2 = 100 / (100 - P)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify actual value (l1) and measured value (l2).
+   - Step 2: If finding % error, compute |l2 - l1|, divide by l1, multiply by 100.
+   - Step 3: If finding actual value x given % error, set up proportion with
+     100 +- P in the denominator.
+4. WORKED EXAMPLE (Week 3, C/W 05/10/26):
+   * Measured 4.6 m (longer), 15% error. Find actual length x.
+   * 15 = [(4.6 - x) / x] x 100 => 15x = 460 - 100x => 115x = 460
+   * ANSWER: x = 4 m.
+5. SHORTCUT: Actual = Measured / (1 +- P/100). E.g., 4.6 / 1.15 = 4 m.
+6. COMMON MISTAKES: Dividing by the measured value instead of the actual value.
+7. FINAL CHECK: Compute % error of your found x against measured value to verify.
 
 --------------------------------------------------------------------------------
-RECIPE 6: QUADRATIC EQUATIONS — SYMMETRIC FUNCTIONS OF ROOTS (α AND β)
+RECIPE 6: ARITHMETIC PROGRESSION (AP) — NTH TERM & MATCHSTICK PATTERNS
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "roots are α and β", "without solving the equation", "find the value of α² + β²", "find 1/α + 1/β", "form the equation whose roots are...".
-2. FORMULAS TO USE:
-   - Sum of roots: α + β = -b / a
-   - Product of roots: αβ = c / a
-   - Master Symmetric Identities:
-     * α² + β² = (α + β)² - 2αβ
-     * 1/α + 1/β = (α + β) / (αβ)
-     * (α - β)² = (α + β)² - 4αβ  =>  α - β = ±√[(α + β)² - 4αβ]
-     * α/β + β/α = (α² + β²) / (αβ) = [(α + β)² - 2αβ] / (αβ)
-   - Constructing a new equation with new roots R1 and R2:
-     x² - (Sum of new roots)x + (Product of new roots) = 0
-     x² - (R1 + R2)x + (R1 × R2) = 0
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Extract a, b, c from given equation.
-   - Step 2: Compute α + β = -b/a and αβ = c/a immediately.
-   - Step 3: Rewrite the required expression purely in terms of (α + β) and (αβ).
-   - Step 4: Substitute the values and simplify the fraction.
+   - "arithmetic progression", "AP", "which term", "number of terms", "pattern".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - d = T2 - T1;   Tn = l = a + (n - 1)d
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify first term a and common difference d = T2 - T1.
+   - Step 2: Substitute into Tn = a + (n - 1)d.
+   - Step 3: If finding n given last term l, solve (n - 1) = (l - a) / d, then +1.
+4. WORKED EXAMPLE (Week 4-5, Triangle Matchsticks):
+   * Sequence: 3, 6, 9, ... Which pattern has 78 matchsticks?
+   * a = 3, d = 3, l = 78 => 78 = 3 + (n - 1)3 => 78 = 3n => n = 26.
+   * ANSWER: 26th pattern.
+5. SHORTCUT: n = [(l - a) / d] + 1.
+6. COMMON MISTAKES: Forgetting the +1 when counting number of terms.
+7. FINAL CHECK: Plug n back into a + (n - 1)d to confirm it equals l.
 
 --------------------------------------------------------------------------------
-RECIPE 7: GEOMETRIC PROGRESSION (GP) — NTH TERM & COMMON RATIO
+RECIPE 7: INSERTING ARITHMETIC MEANS & CONSECUTIVE ALGEBRAIC TERMS
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "Geometric progression", "GP", "common ratio", "exponential sequence", "find the 8th term of GP".
-2. FORMULAS TO USE:
-   - Common Ratio: r = U2 / U1 = U3 / U2 = Un / U(n-1)
-   - General nth Term: Un = a * r^(n - 1)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify first term a = U1.
-   - Step 2: Find common ratio: r = U2 / U1. (Take care if signs alternate: r will be negative).
-   - Step 3: Substitute a, r, and n into Un = a * r^(n-1).
-   - Step 4: Compute r^(n-1), then multiply by a.
+   - "insert arithmetic means", "p, q, r", "consecutive terms of an AP".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - For consecutive terms A, B, C in AP: B - A = C - B (or 2B = A + C).
+   - For k means between a and l: total terms n = k + 2, so l = a + (k + 1)d.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Count total terms n (including endpoints) to get (n - 1)d = l - a.
+   - Step 2: Solve for d, then add d repeatedly from a to list the means.
+   - Step 3: For algebraic terms, equate T2 - T1 = T3 - T2 and solve for x.
+4. WORKED EXAMPLE (Week 4-5, C/W 06/10/26 & 5th Oct 2026):
+   * (a) 60, p, q, r, -40: n = 5 => -40 = 60 + 4d => 4d = -100 => d = -25.
+     ANSWER: p = 35, q = 10, r = -15.
+   * (b) 5, 2x + 1, 5x - 11: (2x + 1) - 5 = (5x - 11) - (2x + 1)
+     => 2x - 4 = 3x - 12 => x = 8, d = 12.
+5. SHORTCUT: Middle term of 3 equally spaced terms is always (first + last) / 2.
+6. COMMON MISTAKES: Dividing (l - a) by the number of means k instead of k + 1.
+7. FINAL CHECK: Check that consecutive differences are all identical.
 
 --------------------------------------------------------------------------------
-RECIPE 8: GEOMETRIC PROGRESSION (GP) — SUM TO INFINITY (S∞)
+RECIPE 8: SUM OF AN ARITHMETIC PROGRESSION (Sn) & MULTIPLES IN AN INTERVAL
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "sum to infinity", "infinite geometric series", "convergent series", "find S∞", "recurring decimal as a fraction".
-2. FORMULAS TO USE:
-   - S∞ = a / (1 - r)
-   - CONDITION FOR CONVERGENCE: |r| < 1  (i.e., -1 < r < 1).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify first term a and common ratio r = U2 / U1.
-   - Step 2: CHECK CONVERGENCE: Verify that -1 < r < 1. If |r| ≥ 1, state: "The series diverges; sum to infinity does not exist."
-   - Step 3: Compute denominator (1 - r).
-   - Step 4: Divide a by (1 - r): a / (1 - r).
-4. WATCH OUT / EXAM TRAP:
-   - If r is negative (e.g. r = -1/2), 1 - r = 1 - (-1/2) = 1 + 1/2 = 3/2. Do not drop the double negative!
-
+   - "sum of first n terms", "multiples of k between A and B", "salary", "balls".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Sn = (n / 2)(a + l)   or   Sn = (n / 2)[2a + (n - 1)d]
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: For multiples between A and B, find first multiple a > A and last
+     multiple l < B.
+   - Step 2: Find n = [(l - a) / d] + 1.
+   - Step 3: Compute Sn = (n / 2)(a + l).
+4. WORKED EXAMPLE (Week 4-5, C/W 26/10/26):
+   * Multiples of 7 between 50 & 400:
+   * a = 56, l = 399, d = 7 => n = [(399 - 56) / 7] + 1 = 49 + 1 = 50.
+   * S50 = (50 / 2)(56 + 399) = 25 x 455 = 11,375.
+   * ANSWER: 11,375.
+5. SHORTCUT: Use Sn = (n / 2)(a + l) whenever both first and last terms are known.
+6. COMMON MISTAKES: Forgetting the 2 in 2a when using (n/2)[2a + (n-1)d].
+7. FINAL CHECK: Check whether "between A and B" is strict (<, >) or inclusive.
 
 --------------------------------------------------------------------------------
-RECIPE 9: LOGARITHMS -- EVALUATING EXPRESSIONS USING LOG LAWS
+RECIPE 9: GEOMETRIC PROGRESSION (GP) — NTH TERM, MEANS & SIMULTANEOUS GP
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "evaluate using logarithm tables", "express in standard form", "simplify log expression", "find log of", "antilog", "log of a product / quotient / power / root", "four-figure table", "characteristic", "mantissa".
-2. FORMULAS (LOG LAWS) TO USE:
-   - Product Rule: log(A x B) = log A + log B
-   - Quotient Rule: log(A / B) = log A - log B
-   - Power Rule: log(A^n) = n x log A
-   - Root Rule: log(nth root of A) = (1/n) x log A
-   - Change of Base: log_b(A) = log A / log b
-   - Special Values: log 1 = 0;  log 10 = 1;  log_b(b) = 1
-   - Antilog: If log x = y, then x = antilog(y) = 10^y
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Convert number to Standard Form: N = a x 10^n (1 <= a < 10).
-   - Step 2: Find CHARACTERISTIC = the power n.
-     * For numbers >= 1: Characteristic = (number of digits before decimal) - 1.
-       E.g. 345.6 has 3 digits before decimal => characteristic = 2.
-     * For numbers < 1: Count leading zeros after decimal point;
-       Characteristic = -(leading zeros + 1). E.g. 0.00047 has 3 leading zeros => characteristic = -4 (written as 4-bar).
-   - Step 3: Find MANTISSA from 4-figure log table. Look up first 2 significant digits in the row, 3rd digit in the column, add the mean-difference for the 4th digit.
-   - Step 4: Apply log laws to convert the calculation: x becomes +, / becomes -, powers multiply, roots divide.
-   - Step 5: Combine characteristic and mantissa of all parts; take antilog at the end.
-4. WATCH OUT / EXAM TRAP:
-   - Bar notation (e.g. 2-bar) means NEGATIVE characteristic but POSITIVE mantissa. When adding, handle them separately: mantissas add normally; characteristics add with their signs.
-   - E.g. 2-bar + 3-bar is NOT -5; it is -(2+3) = -5 ONLY when no mantissa carry occurs.
+   - "geometric progression", "GP", "common ratio", "geometric means", "T3, T7".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - r = T2 / T1;   Tn = a x r^(n - 1);   Middle term squared: T2^2 = T1 x T3.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: For consecutive terms, set (middle)^2 = (first) x (third).
+   - Step 2: For two given terms Tp and Tq, divide Tq / Tp = r^(q - p) to find r.
+   - Step 3: Back-substitute r to find a, then compute any required Tn.
+4. WORKED EXAMPLE (Week 4-5, Pg 37 No. 14 & Simultaneous GP):
+   * (a) k + 1, 2k - 1, 3k + 1 in GP:
+     (2k - 1)^2 = (k + 1)(3k + 1) => 4k^2 - 4k + 1 = 3k^2 + 4k + 1
+     => k^2 - 8k = 0 => k = 8 (r = 5/3) or k = 0 (r = -1).
+   * (b) T3 = 60, T7 = 960: T7 / T3 = r^4 = 960 / 60 = 16 => r = 2, a = 15.
+5. SHORTCUT: Divide the higher-index term directly by the lower-index term.
+6. COMMON MISTAKES: Subtracting instead of dividing when solving simultaneous GP.
+7. FINAL CHECK: Verify T2/T1 = T3/T2 with your solved values.
 
 --------------------------------------------------------------------------------
-RECIPE 10: SIMULTANEOUS EQUATIONS -- LINEAR & QUADRATIC
+RECIPE 10: GEOMETRIC PROGRESSION (GP) — SUM TO INFINITY (S_inf)
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "solve the simultaneous equations", "find x and y satisfying both equations", "where does the line meet the curve", "intersection of line y=mx+c and curve", "two equations and two unknowns".
-2. METHODS TO USE:
-   - Two linear equations: Use Elimination or Substitution.
-   - One linear + one quadratic (or higher): ALWAYS use Substitution (never elimination for mixed types).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - LINEAR + QUADRATIC (most common exam type):
-   - Step 1: From the LINEAR equation, make one variable the subject:
-     e.g. if line is x + y = 5, write y = 5 - x.
-   - Step 2: Substitute this expression into the QUADRATIC, replacing every occurrence of that variable.
-   - Step 3: Expand all brackets, collect all terms to one side: ax^2 + bx + c = 0.
-   - Step 4: Factorize or use the quadratic formula to get two x-values (x1 and x2).
-   - Step 5: Substitute each x-value back into the LINEAR equation to find y1 and y2.
-   - Step 6: State BOTH solution pairs: (x1, y1) and (x2, y2).
-   - TWO LINEAR EQUATIONS (elimination):
-   - Step 1: Multiply one or both equations so one variable has equal coefficients.
-   - Step 2: Add or subtract equations to eliminate that variable.
-   - Step 3: Solve for the remaining variable; back-substitute to find the other.
-4. WATCH OUT / EXAM TRAP:
-   - Do NOT try elimination on linear + quadratic; only substitution works correctly.
-   - There are ALWAYS two solutions for linear + quadratic. You must state BOTH pairs!
+   - "sum to infinity", "S_inf", "+ ...", "convergent series".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - S_inf = a / (1 - r), valid ONLY when |r| < 1.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify a = T1 and r = T2 / T1.
+   - Step 2: Check |r| < 1. If |r| >= 1, series diverges (no finite sum).
+   - Step 3: Compute a / (1 - r).
+4. WORKED EXAMPLE (Week 4-5, Alternating GP):
+   * 1 - 3/4 + 9/16 - ...
+   * a = 1, r = -3/4 (|r| = 3/4 < 1).
+   * S_inf = 1 / (1 - (-3/4)) = 1 / (7/4) = 4/7.
+   * ANSWER: 4/7.
+5. SHORTCUT: For a negative ratio r = -p/q, denominator becomes 1 + p/q.
+6. COMMON MISTAKES: Dropping the double negative in 1 - (-r).
+7. FINAL CHECK: Confirm |r| < 1 before accepting any finite answer.
+
+--------------------------------------------------------------------------------
+RECIPE 11: CO-ORDINATE GEOMETRY — GRADIENT & EQUATION OF A LINE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "gradient", "equation of a line", "parallel to", "perpendicular to".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - m = (y2 - y1) / (x2 - x1);   (y - y1) / (x - x1) = m;   y = mx + c
+   - Parallel: m1 = m2;   Perpendicular: m_perp = -1 / m
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Find gradient m (from two points, or by rearranging given line to
+     y = mx + c).
+   - Step 2: If parallel, keep m; if perpendicular, take negative reciprocal -1/m.
+   - Step 3: Substitute (x1, y1) and the gradient into (y - y1) = m(x - x1) and
+     simplify to y = mx + c.
+4. WORKED EXAMPLE (Week 6, C/W Perpendicular):
+   * Find equation of line through (5, 8) perpendicular to 10y + 3x = 2.
+   * Rearrange: 10y = -3x + 2 => y = -0.3x + 0.2 => m = -3/10.
+   * Perpendicular gradient: m_perp = 10/3.
+   * y - 8 = (10/3)(x - 5) => y = (10/3)x - 50/3 + 24/3
+   * ANSWER: y = (10/3)x - 26/3.
+5. SHORTCUT: Flip the fraction and change the sign to get m_perp instantly.
+6. COMMON MISTAKES: Forgetting to rearrange ax + by = c into y = mx + c before
+   reading m.
+7. FINAL CHECK: Plug the given point (x1, y1) into your final equation to check.
+
+--------------------------------------------------------------------------------
+RECIPE 12: CO-ORDINATE GEOMETRY — SKETCHING LINES (INTERCEPT METHOD)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "sketch straight line graph", "intercept method", "draw the line".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - x-intercept: set y = 0;   y-intercept: set x = 0.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Substitute y = 0 into ax + by = c to find x-intercept (x, 0).
+   - Step 2: Substitute x = 0 into ax + by = c to find y-intercept (0, y).
+   - Step 3: Plot both points on the x- and y-axes and join with a straight line.
+4. WORKED EXAMPLE (Week 6, Ex 6.2 No. 3g):
+   * Sketch 3x - 2y = 6.
+   * y = 0 => 3x = 6 => x = 2 (plot (2, 0)).
+   * x = 0 => -2y = 6 => y = -3 (plot (0, -3)).
+   * ANSWER: Straight line passing through (2, 0) and (0, -3).
+5. SHORTCUT: Cover up the y-term to read x-intercept; cover up x-term for y.
+6. COMMON MISTAKES: Dropping the minus sign when solving -2y = 6.
+7. FINAL CHECK: Pick one more point on the line to verify it lies on your sketch.
+
+--------------------------------------------------------------------------------
+RECIPE 13: FORMING QUADRATIC EQUATIONS FROM ROOTS & SYMMETRIC FUNCTIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "form the quadratic equation", "whose roots are", "alpha and beta".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - x^2 - (Sum of Roots)x + (Product of Roots) = 0
+   - alpha + beta = -b/a;  alpha x beta = c/a
+   - alpha^2 + beta^2 = (alpha + beta)^2 - 2(alpha x beta)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Compute Sum = R1 + R2 (surds cancel if conjugates!).
+   - Step 2: Compute Product = R1 x R2 (use (p - sqrt(q))(p + sqrt(q)) = p^2 - q).
+   - Step 3: Substitute into x^2 - (Sum)x + (Product) = 0.
+   - Step 4: Clear any fractions by multiplying through by the LCM of denominators.
+4. WORKED EXAMPLE (Week 9, Class Activity 10/10):
+   * Roots: 3/8 and 3/5.
+   * Sum = 3/8 + 3/5 = 39/40;  Product = (3/8)(3/5) = 9/40.
+   * x^2 - (39/40)x + 9/40 = 0 (multiply by 40)
+   * ANSWER: 40x^2 - 39x + 9 = 0.
+5. SHORTCUT: Remember "Minus Sum, Plus Product".
+6. COMMON MISTAKES: Using + instead of - in front of the Sum term.
+7. FINAL CHECK: Factorize or plug one root back in to confirm LHS = 0.
+
+--------------------------------------------------------------------------------
+RECIPE 14: DISCRIMINANT, NATURE OF ROOTS & SPECIAL QUADRATIC EQUATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "nature of roots", "equal roots", "(2x - 7)^2 = 9/4", "sqrt((2x-11)^2)".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Delta = b^2 - 4ac (>0 distinct real; =0 equal real; <0 complex).
+   - Special Quadratic: (ax + b)^2 = k => ax + b = +-sqrt(k).
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: For (ax + b)^2 = k, convert mixed fractions to improper fractions.
+   - Step 2: Take +-square root of both sides (never forget the +-!).
+   - Step 3: Solve the two resulting linear equations for x.
+4. WORKED EXAMPLE (Week 9, Special Quadratic 1):
+   * (2x - 7)^2 = 2 1/4 = 9/4
+   * 2x - 7 = +-3/2 = +-1.5
+   * ANSWER: x = 4.25 or x = 2.75.
+5. SHORTCUT: Taking +-sqrt directly avoids expanding and re-factoring.
+6. COMMON MISTAKES: Taking only the positive square root and losing one solution.
+7. FINAL CHECK: Substitute both x-values back into (2x - 7)^2 to verify 9/4.
+
+--------------------------------------------------------------------------------
+RECIPE 15: SIMULTANEOUS EQUATIONS & PYTHAGOREAN GEOMETRY APPLICATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "simultaneous equations", "rectangular field", "diagonal", "area".
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Two linear equations: Elimination or Substitution.
+   - Linear + Quadratic: Substitution ONLY.
+   - Rectangle diagonal: a^2 + b^2 = c^2 (Pythagoras' Theorem).
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: For two linear decimal equations, multiply to match coefficients of
+     one variable, subtract/add to eliminate, solve, and back-substitute.
+   - Step 2: For rectangle diagonal problems, draw/label length, width, and
+     diagonal c; form a^2 + b^2 = c^2.
+   - Step 3: Expand, simplify to ax^2 + bx + c = 0, factorize, and reject any
+     negative/invalid physical length.
+4. WORKED EXAMPLE (Week 9, Rectangular Field Problem):
+   * Length = (x + 3) m, Width = (x - 2) m, Diagonal = (x + 8) m.
+   * (x - 2)^2 + (x + 3)^2 = (x + 8)^2 => x^2 - 14x - 51 = 0 => (x - 17)(x + 3) = 0
+   * Reject x = -3 -> x = 17. Length = 20 m, Width = 15 m.
+   * ANSWER: x = 17; Area = 20 x 15 = 300 m^2.
+5. SHORTCUT: Check if dimensions form a Pythagorean triple (e.g. 15, 20, 25 =
+   5 x (3, 4, 5); or 5, 12, 13 in Pg 55 No. 10!).
+6. COMMON MISTAKES: Writing (x + 8)^2 = x^2 + 64 (forgetting the middle 16x term).
+7. FINAL CHECK: Verify a^2 + b^2 = c^2 with the final numeric sides.
+
+--------------------------------------------------------------------------------
+### 11.2 REFERENCE TABLES FROM CLASS
+--------------------------------------------------------------------------------
+1. Straight Line Intercepts Summary (Week 6):
+   See Module 5, Section 5.4 for all 8 equations and their exact intercepts.
+2. Rounding Off & Limits of Accuracy Tables (Week 3):
+   See Module 3, Sections 3.1 and 3.2 for all 9 rounding and 7 bounds rows.
+
+--------------------------------------------------------------------------------
+### 11.3 SOLVED PRACTICE: CHECKED ANSWERS FOR FLAGGED / INCOMPLETE NOTEBOOK ITEMS
+--------------------------------------------------------------------------------
+1. Week 1, Example 2 (Cube Root of 18.7 x 80.5):
+   Notebook had 2.2718 -> 24.69.
+   CHECK: log(18.7) = 1.2718 => (1.2718 + 1.9058)/3 = 1.0592 => Antilog = 11.46.
+2. Week 1, Ex 1B No. 7 ((86.9 x 50.6) / 64.5):
+   Notebook used log(64.5) = 1.8062 -> 68.71.
+   CHECK: log(64.5) = 1.8096 => 3.6432 - 1.8096 = 1.8336 => Antilog = 68.17.
+3. Week 1, Ex 1B No. 20:
+   Listed in assignment header, no question/working recorded in notebook.
+4. Week 2, Subtraction (1) (2-bar.453 - 3-bar.737):
+   Notebook wrote 1.726.
+   CHECK: Borrowing 1 from -2 gives -3; 1.453 - 0.737 = 0.716; -3 - (-3) = 0.
+   Corrected answer = 0.716.
+5. Week 2, Classwork (2) ((0.842 x 672.8 x 0.0726)^3):
+   Notebook wrote sum = 1-bar.6141 -> 0.06955 -> 0.070.
+   CHECK: Mantissas sum to 2.6141 (carry +2); -1 + 2 - 2 + 2 = +1 => 1.6141.
+   1.6141 x 3 = 4.8423 -> Antilog = 69,560 (matches teacher's note "69560").
+6. Week 9, Page 55 No. 10 (Rectangle with Diagonal (x-2), (x+5), (x+6)):
+   Notebook stopped at expansion stage.
+   Completed: x^2 - 6x - 7 = 0 => (x - 7)(x + 1) = 0 => x = 7 (sides 5, 12, 13).
+
+--------------------------------------------------------------------------------
+### 11.4 TOP 25 EXAM TRAPS & MISTAKES TO AVOID
+--------------------------------------------------------------------------------
+ 1. Treating bar-k.m as -k.m instead of -k + 0.m (mantissa is ALWAYS positive).
+ 2. Forgetting the +1 or +2 carry from mantissa addition into bar characteristics.
+ 3. Dividing a bar characteristic directly when it is not a multiple of n
+    (always decompose, e.g., 7-bar.365 / 5 = 10-bar/5 + 3.365/5).
+ 4. Counting leading zeros in 0.00528 as significant figures.
+ 5. Using tolerance +-0.5 for 1 d.p. instead of +-0.05 (half of 0.1).
+ 6. Dividing by the measured value instead of the actual value in % error.
+ 7. Using 100 + P instead of 100 - P when the measurement is P% SHORTER.
+ 8. Confusing Upper Bound of a quotient: Max = UB(Num) / LB(Denom), not UB/UB.
+ 9. Forgetting the +1 in n = [(l - a) / d] + 1 when counting AP terms.
+10. Dividing (l - a) by k instead of (k + 1) when inserting k arithmetic means.
+11. Dropping the factor of 2 in Sn = (n / 2)[2a + (n - 1)d].
+12. Subtracting instead of dividing when solving simultaneous GP equations.
+13. Applying S_inf = a / (1 - r) when |r| >= 1 (series diverges!).
+14. Dropping the double negative in 1 - r when r is negative (e.g. 1 - (-3/4)).
+15. Reading m directly from ax + by = c without rearranging to y = mx + c first.
+16. Forgetting to flip AND negate the gradient for perpendicular lines (-1 / m).
+17. Dropping the negative sign on intercepts (e.g. -2y = 6 => y = -3, not +3).
+18. Using + instead of - for the Sum term in x^2 - (Sum)x + (Product) = 0.
+19. Expanding (a + b)^2 as a^2 + b^2 and losing the 2ab middle term.
+20. Forgetting +- when taking square roots in special quadratics (2x - 7)^2 = 9/4.
+21. Keeping a negative x-value that makes a geometric side length negative.
+22. Trying elimination on a linear + quadratic system (must use substitution).
+23. Failing to clear fractions when asked for integer coefficients in quadratics.
+24. Mixing units in bounds problems (e.g. 12.4 cm vs nearest 1 mm -> use 124 mm).
+25. Not showing steps — marks are awarded for formulas, substitutions and units!
 
 ================================================================================
 END OF GENERAL MATHEMATICS KNOWLEDGE BASE
 ================================================================================
-

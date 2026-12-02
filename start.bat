@@ -8,15 +8,22 @@ cls
 echo =======================================================
 echo     MarkletNote - Study & Practice Assistant
 echo =======================================================
+if exist "%~dp0runtime\python.exe" (
+    echo   Status: [READY] Standalone Offline Portable Runtime
+) else (
+    echo   Status: [ONLINE / SYSTEM PYTHON]
+)
+echo =======================================================
 echo.
 echo   [1] Start Screen Assistant     (Select Exam Subject & Launch Overlay)
 echo   [2] Pure AI Chat               (Interactive chat in CMD)
 echo   [3] Test Practice Query with Notes (RAG test)
 echo   [4] Download / Check AI Model  (Active GGUF model)
-echo   [5] Install / Verify Deps      (Setup environment)
+echo   [5] Verify Offline Setup       (Check dependencies & model)
 echo   [6] Settings & Model Manager   (Top 50 models, hotkeys, prompt)
 echo   [7] Open Theory CBT Simulator  (Livestock & Aquaculture Exam)
 echo   [8] Open Multiple-Choice CBT   (Livestock & Chemistry Exam)
+echo   [9] Create Desktop Shortcut    (1-Click Desktop Launcher)
 echo   [0] Exit
 echo.
 echo =======================================================
@@ -29,6 +36,10 @@ if "%choice%"=="7" (
 )
 if "%choice%"=="8" (
     start "" "%~dp0test\test.html"
+    goto :menu
+)
+if "%choice%"=="9" (
+    call "%~dp0Setup.bat" --shortcut-only
     goto :menu
 )
 

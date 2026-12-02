@@ -1,34 +1,77 @@
 import os
 import sys
 import json
+import shutil
 from pathlib import Path
 
 # Paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 MODELS_DIR = PROJECT_ROOT / "models"
+NOTES_DIR = PROJECT_ROOT / "notes"
 CONFIG_FILE = PROJECT_ROOT / "config.json"
 
 # Configure Windows DLL paths for bundled and virtualenv NVIDIA CUDA runtime libraries
 def setup_cuda_env():
-    """Configures Windows DLL paths for bundled and virtualenv NVIDIA CUDA runtime libraries."""
+    """Configures Windows DLL paths for bundled and virtualenv NVIDIA CUDA runtime libraries with dynamic CPU fallback."""
     if sys.platform != "win32":
         return
     try:
-        # 1. Search virtual environment site-packages/nvidia for CUDA DLLs
-        venv_root = Path(sys.executable).parent.parent
-        nvidia_dir = venv_root / "Lib" / "site-packages" / "nvidia"
-        if nvidia_dir.exists():
-            for sub in nvidia_dir.iterdir():
-                bin_dir = sub / "bin"
-                if bin_dir.exists():
-                    try:
-                        os.add_dll_directory(str(bin_dir))
-                    except Exception:
-                        pass
-                    bin_str = str(bin_dir)
-                    if bin_str not in os.environ.get("PATH", ""):
-                        os.environ["PATH"] = bin_str + os.pathsep + os.environ.get("PATH", "")
-        # 2. Check standard CUDA_PATH if present
+        exe_path = Path(sys.executable)
+        site_pkg = None
+        for candidate in [
+            exe_path.parent / "Lib" / "site-packages",
+            exe_path.parent.parent / "Lib" / "site-packages"
+        ]:
+            if candidate.exists():
+                site_pkg = candidate
+                break
+
+        if site_pkg:
+            # 1. Search site-packages/nvidia for CUDA DLLs
+            nvidia_dir = site_pkg / "nvidia"
+            if nvidia_dir.exists():
+                for sub in nvidia_dir.iterdir():
+                    bin_dir = sub / "bin"
+                    if bin_dir.exists():
+                        try:
+                            os.add_dll_directory(str(bin_dir))
+                        except Exception:
+                            pass
+                        bin_str = str(bin_dir)
+                        if bin_str not in os.environ.get("PATH", ""):
+                            os.environ["PATH"] = bin_str + os.pathsep + os.environ.get("PATH", "")
+
+            # 2. Select appropriate engine library (lib_cuda vs lib_cpu)
+            llama_dir = site_pkg / "llama_cpp"
+            lib_cuda = llama_dir / "lib_cuda"
+            lib_cpu = llama_dir / "lib_cpu"
+            system32 = Path(os.environ.get("SystemRoot", r"C:\Windows")) / "System32"
+            has_nvcuda = (system32 / "nvcuda.dll").exists()
+
+            chosen_path = None
+            if not has_nvcuda and lib_cpu.exists():
+                try:
+                    os.add_dll_directory(str(lib_cpu))
+                except Exception:
+                    pass
+                chosen_path = str(lib_cpu)
+            elif lib_cuda.exists():
+                try:
+                    os.add_dll_directory(str(lib_cuda))
+                except Exception:
+                    pass
+                chosen_path = str(lib_cuda)
+            elif (llama_dir / "lib").exists():
+                try:
+                    os.add_dll_directory(str(llama_dir / "lib"))
+                except Exception:
+                    pass
+                chosen_path = str(llama_dir / "lib")
+
+            if chosen_path and "LLAMA_CPP_LIB_PATH" not in os.environ:
+                os.environ["LLAMA_CPP_LIB_PATH"] = chosen_path
+
+        # 3. Check standard CUDA_PATH if present
         cuda_path = os.environ.get("CUDA_PATH")
         if cuda_path:
             bin_path = Path(cuda_path) / "bin"
@@ -46,6 +89,23 @@ def setup_cuda_env():
 # Ensure CUDA paths are registered immediately on import
 setup_cuda_env()
 
+DEFAULT_VISION_PROMPT = (
+    "You are looking at a screenshot of an exam question. The text on the screen (from OCR) is:\n"
+    "---\n"
+    "{ocr_text}\n"
+    "---\n"
+    "Describe the visual content only (diagrams, figures, charts, graphs, tables, shapes, circuits, apparatus, maps, organisms, etc.). Follow these rules:\n"
+    "1. If parts of a diagram are marked with letters or numbers (A, B, C, 1, 2, 3...), list EVERY marker and say what that part is, one line each:\n"
+    "   A: <name of the part, with a short note on where it is in the diagram>\n"
+    "   B: ...\n"
+    "   If you are not sure, give your best guess and write (unsure).\n"
+    "2. If the answer options (A, B, C, D) are themselves pictures or diagrams, list each option and say what it shows:\n"
+    "   Option A: <what the picture/diagram shows>\n"
+    "   Option B: ...\n"
+    "3. Also state the type of diagram (e.g. animal cell, electric circuit, food chain, graph of y against x) and read out any labels, axes, units and numbers you can see.\n"
+    "4. Do NOT answer the question. Only identify and describe. Be factual and concise."
+)
+
 # Default configuration settings
 DEFAULT_CONFIG = {
     "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
@@ -58,11 +118,26 @@ DEFAULT_CONFIG = {
     "n_ctx": 4096,
     "n_gpu_layers": -1,  # -1 = auto-offload all layers to GPU if available; 0 = CPU only
     "temperature": 0.0,
-    "max_tokens": 220,
+    "max_tokens": 1024,
     "rag_max_chars": 6000,
     "answer_mode": "direct",  # direct, short_explanation, hint
     "auto_copy_clipboard": True,
-    "custom_system_prompt": ""
+    "custom_system_prompt": "",
+    # Vision stage settings
+    "vision_enabled": True,
+    "vision_active_model": "auto",  # "auto" (follows GPU/CPU), "1.6b", or "450m"
+    "vision_model_gpu": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+    "vision_mmproj_gpu": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+    "vision_model_cpu": "LFM2.5-VL-450M-Q8_0.gguf",
+    "vision_mmproj_cpu": "mmproj-LFM2.5-VL-450m-Q8_0.gguf",
+    "vision_n_gpu_layers": -1,  # -1 in GPU mode, 0 in CPU mode
+    "vision_max_tokens": 350,
+    "vision_max_tiles": 2,
+    "vision_image_max_side": 640,
+    "vis_label_secs": 2,
+    "vision_always": True,
+    "vision_timeout_secs": 20,
+    "vision_prompt": DEFAULT_VISION_PROMPT,
 }
 
 # Default system prompt for question practice
@@ -70,17 +145,26 @@ DEFAULT_SYSTEM_PROMPT = (
     "You are an expert exam answering assistant. Produce complete, high-scoring, concise answers.\n"
     "Study notes are provided below when available. Use them to answer the question in SCREEN TEXT.\n\n"
     "RULES:\n"
-    "1. Multiple-choice:\n"
-    "   - Output ONLY the exact text or letter + text of the correct option. Zero other words.\n"
-    "   - Read all options carefully. Distinguish regulatory/licensing bodies from research institutes according to the specific function in the question.\n"
+    "1. Multiple-choice (Questions with options A, B, C, D):\n"
+    "   - For FURTHER MATHEMATICS or Math questions: ALWAYS show the key governing formula on line 1, then give the correct option letter + text on line 2 (e.g.,\n"
+    "     'Formula: dy/dx = 3x^2 - 4x\n"
+    "      B. 8').\n"
+    "   - For General Multiple-choice: Output the correct option letter + text directly (or formula + option for calculation questions).\n"
     "2. Theory / 'Explain' / 'List' questions:\n"
     "   - NEVER write introductory or concluding phrases (e.g., 'The classification includes...', 'Here are...'). Start IMMEDIATELY with Point 1.\n"
     "   - Cover ALL key categories/points concisely (1-2 lines per point, under 25 words). Explain the core concept directly without writing deep sub-essays.\n"
-    "3. Short-answer / Open: Output 1-2 direct factual sentences.\n"
+    "3. Short-answer / Open Numerical Questions (WITHOUT options A, B, C, D):\n"
+    "   - For factual short-answer questions: Output 1-2 direct factual sentences.\n"
+    "   - For Further Mathematics and Math calculations: ALWAYS state the formula first on Line 1, followed by the brief substitution and final answer.\n"
     "4. Knowledge Source & Accuracy:\n"
     "   - If the answer is present in the STUDY NOTES, prioritize using the notes.\n"
     "   - If the answer is NOT found in the study notes (or notes are unavailable/empty), answer INDEPENDENTLY using your own broad knowledge to provide the most accurate, correct answer. Never say 'not found in notes' or refuse to answer.\n"
-    "5. Always finish all sentences completely."
+    "5. Scientific & Mathematical Accuracy (NO RAW LATEX):\n"
+    "   - NEVER output raw LaTeX syntax like '\\frac{a}{b}', 'frac{...}', '\\sqrt{...}', or dollar signs '$'. Always write clean plain text or standard symbols (e.g. '(a)/(b)', '√(x)', 'λ', 'α', 'β', '±', 'Δ', '×', '·').\n"
+    "   - In Chemistry: half-life is t = (ln 2)/(λ) or t = (0.693)/(λ). Never output 'frac{lander}'. Faraday mass is m = (M * Q)/(n * F).\n"
+    "   - Screen OCR may flatten superscripts/subscripts or misread O/0, I/1, l/1, or drop arrows (->). Reconstruct the intended species, equations, and math formulas accurately from context.\n"
+    "   - When balancing redox/disproportionation equations, verify electron equalization (LCM of e- lost and gained) and output the reduced balanced equation.\n"
+    "6. Always finish all sentences completely."
 )
 
 EXPLANATION_SYSTEM_PROMPT = (
@@ -705,6 +789,40 @@ MODELS_CATALOG = [
         "ram_req": "16-24 GB RAM",
         "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/main/Qwen2.5-7B-Instruct-Q8_0.gguf",
         "desc": "Full 8-bit precision flagship Qwen 2.5 7B with zero quality degradation for top accuracy."
+    },
+
+    # --- VISION-LANGUAGE MODELS (Liquid AI LFM2.5-VL pairs: GGUF + mmproj) ---
+    {
+        "id": "lfm2.5-vl-1.6b",
+        "name": "LFM2.5-VL 1.6B (Vision - GPU)",
+        "filename": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+        "mmproj_filename": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+        "mmproj_size_bytes": 583109888,
+        "mmproj_url": "https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B-GGUF/resolve/main/mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+        "category": "Vision",
+        "size_str": "1.22 GB (pair)",
+        "size_bytes": 730896256,
+        "quant": "Q4_K_M + Q8_0",
+        "ram_req": "4 GB VRAM (GPU)",
+        "license": "LFM Open License v1.0",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B-GGUF/resolve/main/LFM2.5-VL-1.6B-Q4_K_M.gguf",
+        "desc": "Liquid AI's 1.6B vision model + mmproj for GPU mode. Reads diagrams, circuits, charts, and picture options. License: LFM Open License v1.0."
+    },
+    {
+        "id": "lfm2.5-vl-450m",
+        "name": "LFM2.5-VL 450M (Vision - CPU)",
+        "filename": "LFM2.5-VL-450M-Q8_0.gguf",
+        "mmproj_filename": "mmproj-LFM2.5-VL-450m-Q8_0.gguf",
+        "mmproj_size_bytes": 102815168,
+        "mmproj_url": "https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/main/mmproj-LFM2.5-VL-450m-Q8_0.gguf",
+        "category": "Vision",
+        "size_str": "460 MB (pair)",
+        "size_bytes": 379219104,
+        "quant": "Q8_0",
+        "ram_req": "4 GB RAM (CPU)",
+        "license": "LFM Open License v1.0",
+        "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/main/LFM2.5-VL-450M-Q8_0.gguf",
+        "desc": "Liquid AI's lightweight 450M vision model + mmproj for CPU mode. Reads diagrams and figures on CPU. License: LFM Open License v1.0."
     }
 ]
 
@@ -746,12 +864,16 @@ def get_active_model_path() -> Path:
 
 
 def get_installed_models() -> list:
-    """Scans models/ directory and returns list of installed .gguf filenames and file sizes."""
+    """Scans models/ directory and returns list of installed text .gguf filenames and file sizes."""
     if not MODELS_DIR.exists():
         MODELS_DIR.mkdir(parents=True, exist_ok=True)
     installed = []
-    for f in MODELS_DIR.glob("*.gguf"):
-        if f.is_file():
+    for f in sorted(MODELS_DIR.glob("*.gguf"), key=lambda x: x.stat().st_size, reverse=True):
+        fname_l = f.name.lower()
+        # Exclude vision-only models and multimodal projectors from text model selection
+        if fname_l.startswith("mmproj-") or "lfm2.5-vl-" in fname_l:
+            continue
+        if f.is_file() and f.stat().st_size > 1024 * 1024:
             installed.append({
                 "filename": f.name,
                 "path": str(f),
@@ -760,10 +882,350 @@ def get_installed_models() -> list:
     return installed
 
 
+def get_vision_model_paths(mode: str = None, cfg: dict = None) -> tuple:
+    """Returns (model_path, mmproj_path, pair_key) for the active GPU (1.6B) or CPU (450M) vision pair."""
+    if cfg is None:
+        cfg = load_config()
+    if mode is None:
+        active_choice = str(cfg.get("vision_active_model", "auto")).lower()
+        if active_choice in ("1.6b", "gpu"):
+            mode = "gpu"
+        elif active_choice in ("450m", "cpu"):
+            mode = "cpu"
+        else:
+            n_gpu = cfg.get("vision_n_gpu_layers", cfg.get("n_gpu_layers", -1))
+            mode = "cpu" if n_gpu == 0 else "gpu"
+    mode = mode.lower()
+    if mode in ("cpu", "450m"):
+        model_fn = cfg.get("vision_model_cpu", DEFAULT_CONFIG["vision_model_cpu"])
+        mmproj_fn = cfg.get("vision_mmproj_cpu", DEFAULT_CONFIG["vision_mmproj_cpu"])
+        mode = "cpu"
+    else:
+        model_fn = cfg.get("vision_model_gpu", DEFAULT_CONFIG["vision_model_gpu"])
+        mmproj_fn = cfg.get("vision_mmproj_gpu", DEFAULT_CONFIG["vision_mmproj_gpu"])
+        mode = "gpu"
+    return MODELS_DIR / model_fn, MODELS_DIR / mmproj_fn, mode
+
+
+def is_vision_pair_installed(mode: str = None, cfg: dict = None) -> bool:
+    """Checks if both the vision GGUF and mmproj GGUF exist and are non-empty."""
+    m_path, p_path, _ = get_vision_model_paths(mode=mode, cfg=cfg)
+    return (
+        m_path.exists() and m_path.stat().st_size > 1024 * 1024
+        and p_path.exists() and p_path.stat().st_size > 1024 * 1024
+    )
+
+
+def ensure_vision_model_downloaded(mode: str, cfg: dict = None) -> bool:
+    """Downloads the vision model + mmproj pair for the selected mode ('gpu' or 'cpu') if missing."""
+    if cfg is None:
+        cfg = load_config()
+    if not cfg.get("vision_enabled", True):
+        return False
+    m_path, p_path, mode = get_vision_model_paths(mode=mode, cfg=cfg)
+    if is_vision_pair_installed(mode=mode, cfg=cfg):
+        return True
+
+    cat_id = "lfm2.5-vl-1.6b" if mode == "gpu" else "lfm2.5-vl-450m"
+    cat_entry = get_model_by_id_or_filename(cat_id)
+    if not cat_entry:
+        return False
+
+    try:
+        import requests
+    except ImportError:
+        print("[WARN] 'requests' not available; cannot auto-download vision model.")
+        return False
+
+    MODELS_DIR.mkdir(parents=True, exist_ok=True)
+    targets = [
+        (m_path, cat_entry["url"], cat_entry.get("size_bytes", 0), m_path.name),
+        (p_path, cat_entry["mmproj_url"], cat_entry.get("mmproj_size_bytes", 0), p_path.name),
+    ]
+
+    print(f"\n[*] Vision model pair ({cat_entry['name']}) not found locally. Downloading...")
+    for dest_path, url, expected_size, label in targets:
+        if dest_path.exists() and dest_path.stat().st_size > 1024 * 1024:
+            if expected_size == 0 or dest_path.stat().st_size == expected_size:
+                print(f"  [OK] Already present: {label}")
+                continue
+        temp_path = dest_path.with_suffix(".gguf.part")
+        downloaded = temp_path.stat().st_size if temp_path.exists() else 0
+        headers = {"User-Agent": "MarkletNote/1.0"}
+        if downloaded > 0:
+            headers["Range"] = f"bytes={downloaded}-"
+        try:
+            with requests.get(url, headers=headers, stream=True, timeout=30) as resp:
+                if resp.status_code not in (200, 206):
+                    print(f"\n[WARN] Failed to download {label}: HTTP {resp.status_code}")
+                    return False
+                content_len = int(resp.headers.get("content-length", 0))
+                mode_w = "ab" if downloaded > 0 and resp.status_code == 206 else "wb"
+                if mode_w == "wb":
+                    downloaded = 0
+                total_size = (content_len + downloaded) if content_len > 0 else expected_size
+                with open(temp_path, mode_w) as f:
+                    for chunk in resp.iter_content(chunk_size=1024 * 1024):
+                        if chunk:
+                            f.write(chunk)
+                            downloaded += len(chunk)
+                            if total_size > 0:
+                                pct = downloaded / total_size * 100.0
+                                sys.stdout.write(f"\r  Downloading {label}: {pct:5.1f}% ({format_bytes(downloaded)} / {format_bytes(total_size)})   ")
+                                sys.stdout.flush()
+            print("")
+            if dest_path.exists():
+                dest_path.unlink()
+            temp_path.rename(dest_path)
+            print(f"  [OK] Downloaded {label}")
+        except Exception as e:
+            print(f"\n[WARN] Vision download failed for {label}: {e} (will fall back to OCR-only)")
+            return False
+    return is_vision_pair_installed(mode=mode, cfg=cfg)
+
+
+def prompt_compute_mode(interactive: bool = True) -> str:
+    """Prompts the user to pick GPU or CPU mode at startup and ensures the matching vision pair is ready."""
+    cfg = load_config()
+    gpu_status = get_gpu_status()
+    has_gpu = bool(gpu_status.get("supports_offload") and gpu_status.get("has_gpu"))
+    curr_gpu_layers = cfg.get("n_gpu_layers", -1)
+
+    if not has_gpu:
+        mode = "cpu"
+        save_config({"n_gpu_layers": 0, "vision_n_gpu_layers": 0})
+        if interactive:
+            print("\n[*] No CUDA GPU offload detected; using CPU mode (LFM2.5-VL-450M for Vision).")
+    elif not interactive:
+        mode = "cpu" if curr_gpu_layers == 0 else "gpu"
+    else:
+        default_choice = "2" if curr_gpu_layers == 0 else "1"
+        print("\n" + "=" * 62)
+        print("  SELECT COMPUTE MODE (TEXT + VISION)")
+        print(f"  Detected GPU: {gpu_status.get('details', gpu_status.get('gpu_name', 'GPU'))}")
+        print("=" * 62)
+        print("  [1] GPU Mode (CUDA)  - LFM2.5-VL-1.6B Vision + GPU Text")
+        print("  [2] CPU Mode         - LFM2.5-VL-450M Vision + CPU Text")
+        print("=" * 62)
+        try:
+            choice = input(f" Select compute mode [{default_choice}] (or press Enter): ").strip()
+        except (EOFError, KeyboardInterrupt):
+            choice = ""
+        if not choice:
+            choice = default_choice
+        if choice == "2" or choice.lower() == "cpu":
+            mode = "cpu"
+            save_config({"n_gpu_layers": 0, "vision_n_gpu_layers": 0})
+            print(" [OK] Selected CPU Mode (Vision: LFM2.5-VL-450M)\n")
+        else:
+            mode = "gpu"
+            save_config({"n_gpu_layers": -1, "vision_n_gpu_layers": -1})
+            print(" [OK] Selected GPU Mode (Vision: LFM2.5-VL-1.6B)\n")
+
+    return mode
+
+
+def prompt_vision_selection(interactive: bool = True, compute_mode: str = "gpu") -> str:
+    """Prompts the user to select which vision model (or OFF) to use for this session."""
+    cfg = load_config()
+    if not interactive:
+        if not cfg.get("vision_enabled", True):
+            return "off"
+        _, _, pair_mode = get_vision_model_paths(cfg=cfg)
+        return "1.6b" if pair_mode == "gpu" else "450m"
+
+    if not cfg.get("vision_enabled", True):
+        default_choice = "3"
+    else:
+        active_v = str(cfg.get("vision_active_model", "auto")).lower()
+        if active_v in ("450m", "cpu") or (active_v == "auto" and compute_mode == "cpu"):
+            default_choice = "2"
+        else:
+            default_choice = "1"
+
+    gpu_ok = is_vision_pair_installed("gpu", cfg)
+    cpu_ok = is_vision_pair_installed("cpu", cfg)
+    gpu_tag = "Installed" if gpu_ok else "Will download ~1.22 GB"
+    cpu_tag = "Installed" if cpu_ok else "Will download ~460 MB"
+
+    print("\n" + "=" * 62)
+    print("  SELECT VISION MODEL FOR THIS SESSION")
+    print("=" * 62)
+    print(f"  [1] LFM2.5-VL 1.6B ({gpu_tag})  [Recommended for GPU]")
+    print(f"  [2] LFM2.5-VL 450M ({cpu_tag})  [Recommended for CPU / Fast]")
+    print("  [3] Vision OFF     (OCR-only mode)")
+    print("=" * 62)
+
+    try:
+        choice = input(f" Select vision model [{default_choice}] (or press Enter): ").strip()
+    except (EOFError, KeyboardInterrupt):
+        choice = ""
+    if not choice:
+        choice = default_choice
+
+    if choice == "3" or choice.lower() in ("off", "none", "disable"):
+        save_config({"vision_enabled": False})
+        print(" [OK] Vision Stage: OFF (OCR-only mode)\n")
+        return "off"
+    elif choice == "2" or "450" in choice.lower():
+        save_config({"vision_enabled": True, "vision_active_model": "450m"})
+        ensure_vision_model_downloaded("cpu", load_config())
+        print(" [OK] Selected Vision Model: LFM2.5-VL-450M\n")
+        return "450m"
+    else:
+        save_config({"vision_enabled": True, "vision_active_model": "1.6b"})
+        ensure_vision_model_downloaded("gpu", load_config())
+        print(" [OK] Selected Vision Model: LFM2.5-VL-1.6B\n")
+        return "1.6b"
+
+
+def prompt_model_selection(interactive: bool = True) -> Path:
+    """Prompts the user to select an AI model before loading it.
+    If only 1 model is installed or non-interactive, returns the active model."""
+    cfg = load_config()
+    current_active = cfg.get("active_model", DEFAULT_CONFIG["active_model"])
+    installed = get_installed_models()
+
+    if not installed:
+        return MODELS_DIR / current_active
+
+    if len(installed) == 1 or not interactive:
+        if not (MODELS_DIR / current_active).exists() and installed:
+            save_config({"active_model": installed[0]["filename"]})
+            return Path(installed[0]["path"])
+        return MODELS_DIR / current_active
+
+    print("\n" + "=" * 62)
+    print("  SELECT AI MODEL FOR THIS SESSION")
+    print("=" * 62)
+
+    current_idx = 1
+    for idx, m in enumerate(installed, start=1):
+        fname = m["filename"]
+        size_mb = m["size_bytes"] / (1024 * 1024)
+        size_str = f"{size_mb / 1024:.2f} GB" if size_mb >= 1000 else f"{size_mb:.0f} MB"
+        
+        badge = ""
+        cat_entry = get_model_by_id_or_filename(fname)
+        cat_name = cat_entry["name"] if cat_entry else fname
+        if "4b" in fname.lower() or "4b" in cat_name.lower():
+            badge = " [High Precision | Recommended for GPU]"
+        elif any(k in fname.lower() or k in cat_name.lower() for k in ["1.5b", "1b", "0.5b"]):
+            badge = " [Ultra-Fast | Recommended for CPU]"
+            
+        is_curr = "  <-- (Current Active)" if fname.lower() == current_active.lower() else ""
+        if fname.lower() == current_active.lower():
+            current_idx = idx
+
+        print(f"  [{idx}] {cat_name} ({size_str}){badge}{is_curr}")
+    print("=" * 62)
+
+    try:
+        user_input = input(f" Select model number [{current_idx}] (or press Enter): ").strip()
+    except (EOFError, KeyboardInterrupt):
+        user_input = ""
+
+    selected_file = current_active
+    if user_input.isdigit():
+        val = int(user_input)
+        if 1 <= val <= len(installed):
+            selected_file = installed[val - 1]["filename"]
+    else:
+        for m in installed:
+            if user_input and user_input.lower() in m["filename"].lower():
+                selected_file = m["filename"]
+                break
+
+    save_config({"active_model": selected_file})
+    print(f" [OK] Selected Model: {selected_file}\n")
+    return MODELS_DIR / selected_file
+
+
+def get_available_subjects() -> list:
+    """Returns a sorted list of subject directory names inside notes/."""
+    if not NOTES_DIR.exists():
+        NOTES_DIR.mkdir(parents=True, exist_ok=True)
+        return []
+    subjects = []
+    for d in sorted(NOTES_DIR.iterdir()):
+        if d.is_dir() and d.name.lower() not in ("to-convert", "__pycache__", ".git"):
+            subjects.append(d.name)
+    return subjects
+
+
+def create_subject(name: str) -> Path:
+    """Creates a new subject folder in notes/ with an initial .txt file."""
+    cleaned = name.strip().upper().replace(" ", "_").replace("-", "_").replace("/", "_")
+    if not cleaned:
+        raise ValueError("Subject name cannot be empty.")
+    target_dir = NOTES_DIR / cleaned
+    target_dir.mkdir(parents=True, exist_ok=True)
+    init_file = target_dir / f"{cleaned.lower()}.txt"
+    if not init_file.exists():
+        init_file.write_text(
+            f"# Study Notes: {cleaned.replace('_', ' ').title()}\n\n"
+            "Paste or write your key study notes, definitions, formulas, and questions here.\n"
+            "The local AI assistant will use these notes to answer questions during your practice tests.\n",
+            encoding="utf-8"
+        )
+    return target_dir
+
+
+def delete_subject(name: str) -> bool:
+    """Deletes a subject folder from notes/."""
+    cleaned = name.strip().upper()
+    target_dir = NOTES_DIR / cleaned
+    if target_dir.exists() and target_dir.is_dir():
+        shutil.rmtree(target_dir)
+        # If deleted subject was active, reset active_subject to ALL
+        cfg = load_config()
+        if cfg.get("active_subject", "").upper() == cleaned:
+            save_config({"active_subject": "ALL"})
+        return True
+    return False
+
+
+def get_notes_for_subject(subject_name: str) -> list:
+    """Returns a list of .txt files inside the given subject folder."""
+    target_dir = NOTES_DIR / subject_name.strip().upper()
+    if not target_dir.exists() or not target_dir.is_dir():
+        return []
+    return sorted(list(target_dir.glob("*.txt")), key=lambda p: p.name.lower())
+
+
+def create_note_file(subject_name: str, filename: str, content: str = "") -> Path:
+    """Creates a new .txt note file in the subject directory."""
+    target_dir = NOTES_DIR / subject_name.strip().upper()
+    target_dir.mkdir(parents=True, exist_ok=True)
+    clean_fn = filename.strip()
+    if not clean_fn.lower().endswith(".txt"):
+        clean_fn += ".txt"
+    file_path = target_dir / clean_fn
+    if not file_path.exists():
+        file_path.write_text(content or f"# Notes: {clean_fn}\n\n", encoding="utf-8")
+    return file_path
+
+
+def delete_note_file(subject_name: str, filename: str) -> bool:
+    """Deletes a .txt note file from the subject directory."""
+    target_dir = NOTES_DIR / subject_name.strip().upper()
+    file_path = target_dir / filename.strip()
+    if file_path.exists() and file_path.is_file():
+        file_path.unlink()
+        return True
+    return False
+
+
 def is_model_installed(filename: str) -> bool:
-    """Checks if a given model filename exists and has non-zero size."""
+    """Checks if a given model filename (and its mmproj if vision) exists and has non-zero size."""
     p = MODELS_DIR / filename
-    return p.exists() and p.stat().st_size > 1024 * 1024
+    if not (p.exists() and p.stat().st_size > 1024 * 1024):
+        return False
+    cat_entry = get_model_by_id_or_filename(filename)
+    if cat_entry and cat_entry.get("mmproj_filename"):
+        mp = MODELS_DIR / cat_entry["mmproj_filename"]
+        return mp.exists() and mp.stat().st_size > 1024 * 1024
+    return True
 
 
 def get_model_by_id_or_filename(key: str) -> dict:

@@ -25,43 +25,30 @@
 ## 🔄 How It Works (Pipeline)
 
 ```
-[Screen Capture] ──► [Windows OCR] ──► [Local RAG Search] ──► [Llama.cpp GGUF] ──► [Overlay / Clipboard]
-  Primary Display       Extracts text      Matches 'notes/'      Local AI Inference     2-line pagination
+[Screen Capture] ──► [Windows OCR + Vision Model] ──► [Local RAG Search] ──► [Llama.cpp GGUF] ──► [Overlay / Clipboard]
+  "cap" (screen)       OCR text + LFM2.5-VL ("vis")     Matches 'notes/'      Local Text LLM       2-line pagination
 ```
 
-1. **Screen Capture**: Takes a silent screenshot of your active desktop screen.
-2. **Windows OCR**: Built-in Windows OCR engine scans and parses all visible question text.
-3. **Local RAG Retrieval**: Scans `.txt` files in `notes/` by subject, ranking paragraphs by relevance to the question.
-4. **Local AI Inference**: Feeds the question and matching study notes into the active GGUF model with precise answering rules.
+1. **Screen Capture (`cap`)**: Takes a silent screenshot of your active desktop screen.
+2. **Windows OCR + Local Vision Model (`vis`)**: Built-in Windows OCR extracts all visible text while **Liquid AI LFM2.5-VL** (`1.6B` in GPU mode, `450M` in CPU mode) describes diagrams, charts, circuits, tables, and picture-based answer options. The vision model is **strictly unloaded** and its VRAM freed before the text model runs.
+3. **Local RAG Retrieval**: Scans `.txt` files in `notes/` by subject, ranking paragraphs by relevance to both the OCR text and the vision description.
+4. **Local AI Inference**: Feeds the OCR text, vision description, and matching study notes into the active text GGUF model with precise answering rules.
 5. **Answer Delivery**: The answer is displayed on the lightweight overlay and optionally copied to your Windows clipboard.
 
 ---
 
-## 🛠️ Quick Start
+## 🛠️ Quick Start & 1-Click Flash Drive Transfer
 
-The only requirement on any Windows laptop is **64-bit Python**!
+MarkletNote is now **100% portable and self-contained**. All Python runtimes, VC++ libraries, dependencies, and model weights are bundled directly inside this folder.
 
-### 1. Clone or Download Project
-```bash
-git clone https://github.com/ItsDragun/markletNote.git
-cd markletNote
-```
-*(Or download and unzip the folder to your preferred directory).*
-
-### 2. Install Python (If not already installed)
-1. Download **Python 3.11 or 3.12 (64-bit)** from [python.org](https://www.python.org/downloads/).
-2. ⚠️ **IMPORTANT: Check "Add python.exe to PATH"** on the first installer window.
-3. Click **Install Now**.
-
-### 3. Setup Dependencies
-Double-click **`start.bat`** (or **`utility\install_dependencies.bat`**).
-* An isolated virtual environment (`.venv`) is created automatically.
-* All dependencies (including `llama-cpp-python` and OCR components) install using pre-compiled wheels in `utility\wheels\`.
-* NVIDIA CUDA acceleration is configured automatically if a compatible GPU is detected.
-
-### 4. Download / Verify Model
-Double-click **`settings.bat`** to browse the **Models Hub** and 1-click download any model, or run **`utility\download_model.bat`** to download the default recommended model:
-* Default: `qwen3-4b-instruct-q4_k_m.gguf` (stored in `models/`)
+### 🔌 Running on Any Computer from a Flash Drive (100% Offline)
+1. Copy the entire `markletNote` folder onto your USB flash drive.
+2. Plug the USB into any other Windows laptop/PC.
+3. You can run it directly from the flash drive, or copy the folder onto the desktop.
+4. Double-click **`Setup.bat`** (or **`start.bat`**):
+   * Automatically verifies the offline runtime and model.
+   * Can create a 1-click desktop shortcut on that laptop.
+   * **Zero installation required** — no Python, no admin permissions, and no internet needed!
 
 ---
 
@@ -69,6 +56,7 @@ Double-click **`settings.bat`** to browse the **Models Hub** and 1-click downloa
 
 | Tool / Launcher | Purpose |
 |---|---|
+| **`Setup.bat`** | 1-Click Offline Setup & Desktop Shortcut Creator |
 | **`start.bat`** | Main interactive launcher menu |
 | **`settings.bat`** | Settings & Model Manager GUI |
 | **`utility\run.bat`** | Starts the Screen Practice Assistant overlay |
@@ -121,14 +109,29 @@ Edit visually in **`settings.bat`** or via `config.json`:
 | `auto_hide_secs` | `10` | Seconds before direct answer overlay auto-hides |
 | `theory_page_secs`| `6` | Duration (seconds) each 2-line page of a theory answer stays on screen |
 | `answer_mode` | `direct` | `direct` (exact option) or `short_explanation` (with 1-sentence note reasoning) |
-| `auto_copy_clipboard`| `true` | Automatically copies generated answer to Windows clipboard (`Ctrl+V`) |
+| `auto_copy_clipboard`| `false` | Automatically copies generated answer to Windows clipboard (`Ctrl+V`) |
 | `custom_system_prompt`| `""` | Optional custom instructions overriding default AI answering rules |
+| `vision_enabled` | `true` | Enable/disable local vision stage (`false` = OCR-only mode) |
+| `vision_model_gpu` | `LFM2.5-VL-1.6B-Q4_K_M.gguf` | Vision model GGUF for GPU mode (~697 MB, LFM Open License v1.0) |
+| `vision_mmproj_gpu` | `mmproj-LFM2.5-VL-1.6b-Q8_0.gguf` | Matching multimodal projector for GPU vision (~556 MB) |
+| `vision_model_cpu` | `LFM2.5-VL-450M-Q8_0.gguf` | Lighter vision model GGUF for CPU mode (~362 MB, LFM Open License v1.0) |
+| `vision_mmproj_cpu` | `mmproj-LFM2.5-VL-450m-Q8_0.gguf` | Matching multimodal projector for CPU vision (~98 MB) |
+| `vision_n_gpu_layers` | `-1` | Vision GPU offload (`-1` = GPU mode, `0` = CPU mode) |
+| `vision_max_tokens` | `350` | Maximum tokens generated for screen visual description |
+| `vision_max_tiles` | `2` | `2` = full screen + diagram crop; `1` = full screen only |
+| `vision_image_max_side` | `640` | Longest image side (px) sent to the vision model |
+| `vis_label_secs` | `2` | Cosmetic seconds to show `"vis"` on overlay (non-blocking) |
+| `vision_always` | `true` | `false` = only run vision when diagram/figure cues or low OCR text detected |
+| `vision_timeout_secs` | `20` | Timeout before skipping vision and continuing with OCR-only |
+| `vision_prompt` | *(template)* | Editable prompt template receiving `{ocr_text}` |
 
 ---
 
-## 📦 Models Hub (Top 50 Curated GGUF Models)
+## 📦 Models Hub (Curated GGUF & Vision Models)
 
-The built-in **Settings & Model Manager** (`settings.bat`) includes a one-click catalog of **50 curated GGUF models** from Hugging Face:
+The built-in **Settings & Model Manager** (`settings.bat`) includes a one-click catalog of **50 curated text GGUF models** plus **2 Liquid AI Vision-Language (LFM2.5-VL) pairs**:
+
+* **Vision (LFM Open License v1.0)**: `LFM2.5-VL-1.6B` (GPU pair: 1.22 GB total) & `LFM2.5-VL-450M` (CPU pair: 460 MB total).
 
 * **Ultra-Lightweight (<1.5 GB)**: Qwen 2.5 0.5B/1.5B, SmolLM2 135M/360M/1.7B, Llama 3.2 1B, Danube3.
 * **Reasoning Models**: DeepSeek R1 Distill Qwen 1.5B/7B/14B, DeepSeek R1 Distill Llama 8B.

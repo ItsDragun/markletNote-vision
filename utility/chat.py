@@ -27,9 +27,9 @@ if hasattr(sys.stderr, "reconfigure"):
     sys.stderr.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
 
 try:
-    from config import load_config, get_active_model_path, get_gpu_status
+    from config import load_config, get_active_model_path, get_gpu_status, prompt_model_selection
 except ImportError:
-    from utility.config import load_config, get_active_model_path, get_gpu_status
+    from utility.config import load_config, get_active_model_path, get_gpu_status, prompt_model_selection
 
 try:
     from helper import patch_llama_suppress
@@ -55,7 +55,7 @@ def stream_chat(llm: Llama, messages: list):
     """Streams the model response to stdout and returns the full assistant response."""
     response_stream = llm.create_chat_completion(
         messages=messages,
-        max_tokens=512,
+        max_tokens=1024,
         temperature=0.7,
         stream=True
     )
@@ -89,6 +89,8 @@ def stream_chat(llm: Llama, messages: list):
 
 
 def main():
+    global MODEL_PATH
+    MODEL_PATH = prompt_model_selection(interactive=True)
     if not MODEL_PATH.exists():
         print(f"[ERROR] Model file not found at: {MODEL_PATH}")
         print("Please run utility\\download_model.bat first.")

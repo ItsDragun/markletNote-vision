@@ -28,10 +28,10 @@ if hasattr(sys.stderr, "reconfigure"):
 # Import RAG search and config
 try:
     from helper import find_relevant_context, get_keyword_matches_section, MODEL_PATH, N_CTX, N_THREADS, patch_llama_suppress
-    from config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status
+    from config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status, prompt_model_selection
 except ImportError:
     from utility.helper import find_relevant_context, get_keyword_matches_section, MODEL_PATH, N_CTX, N_THREADS, patch_llama_suppress
-    from utility.config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status
+    from utility.config import load_config, DEFAULT_SYSTEM_PROMPT, get_gpu_status, prompt_model_selection
 
 
 def run_query(llm: Llama, question: str):
@@ -56,7 +56,7 @@ def run_query(llm: Llama, question: str):
 
     custom_prompt = cfg.get("custom_system_prompt", "").strip()
     system_prompt = custom_prompt if custom_prompt else DEFAULT_SYSTEM_PROMPT
-    max_tokens = cfg.get("max_tokens", 220)
+    max_tokens = cfg.get("max_tokens", 1024)
     temp = cfg.get("temperature", 0.0)
     user_prompt = (
         f"KEYWORD MATCHES:\n{keywords_section}\n\n"
@@ -84,6 +84,8 @@ def run_query(llm: Llama, question: str):
 
 
 def main():
+    global MODEL_PATH
+    MODEL_PATH = prompt_model_selection(interactive=True)
     if not MODEL_PATH.exists():
         print(f"[ERROR] Model file not found at: {MODEL_PATH}")
         sys.exit(1)

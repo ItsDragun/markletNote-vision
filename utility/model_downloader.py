@@ -38,81 +38,104 @@ class ModelDownloader(threading.Thread):
         """Signals the download loop to stop."""
         self._is_cancelled = True
 
+    def _download_single(self, url: str, dest_path: Path, expected_size: int, base_downloaded: int, grand_total: int):
+        """Downloads a single file with resume support, updating combined progress."""
+        temp_path = dest_path.with_suffix(".gguf.part")
+
+        if dest_path.exists():
+            curr_size = dest_path.stat().st_size
+            if (expected_size > 0 and curr_size == expected_size) or (expected_size == 0 and curr_size > 1024 * 1024):
+                return curr_size
+            if not temp_path.exists():
+                dest_path.rename(temp_path)
+
+        downloaded = temp_path.stat().st_size if temp_path.exists() else 0
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) MarkletNote/1.0"}
+        if downloaded > 0:
+            headers["Range"] = f"bytes={downloaded}-"
+
+        if requests:
+            resp = requests.get(url, headers=headers, stream=True, timeout=25)
+            if resp.status_code not in (200, 206):
+                raise RuntimeError(f"HTTP {resp.status_code}: Unable to reach model download server.")
+
+            content_length = int(resp.headers.get("content-length", 0))
+            file_total = content_length + downloaded if content_length > 0 else (expected_size or downloaded)
+            total_size = grand_total if grand_total > 0 else file_total
+            mode = "ab" if downloaded > 0 and resp.status_code == 206 else "wb"
+            if mode == "wb":
+                downloaded = 0
+
+            chunk_size = 1024 * 1024  # 1 MB chunk
+            start_time = time.time()
+            last_time = start_time
+            initial_bytes = downloaded
+
+            with open(temp_path, mode) as f:
+                for chunk in resp.iter_content(chunk_size=chunk_size):
+                    if self._is_cancelled:
+                        return downloaded
+                    if chunk:
+                        f.write(chunk)
+                        downloaded += len(chunk)
+                        now = time.time()
+                        combined_dl = base_downloaded + downloaded
+                        if now - last_time >= 0.25 or (file_total > 0 and downloaded >= file_total):
+                            elapsed = now - start_time
+                            speed = (downloaded - initial_bytes) / max(elapsed, 0.001)
+                            pct = (combined_dl / total_size * 100.0) if total_size > 0 else 0.0
+                            rem_bytes = max(0, total_size - combined_dl)
+                            eta_secs = int(rem_bytes / max(speed, 1.0)) if speed > 0 else 0
+                            if self.on_progress:
+                                self.on_progress(combined_dl, total_size, speed, pct, eta_secs)
+                            last_time = now
+
+        if self._is_cancelled:
+            return downloaded
+
+        if temp_path.exists():
+            if dest_path.exists():
+                dest_path.unlink()
+            temp_path.rename(dest_path)
+        return downloaded
+
     def run(self):
         self._is_running = True
         try:
             MODELS_DIR.mkdir(parents=True, exist_ok=True)
-            
+            mmproj_url = self.model_info.get("mmproj_url")
+            mmproj_fn = self.model_info.get("mmproj_filename")
+            mmproj_size = self.model_info.get("mmproj_size_bytes", 0)
+
+            grand_total = (self.expected_size or 0) + (mmproj_size if mmproj_url else 0)
+
             # Check if already complete
-            if self.dest_path.exists():
-                curr_size = self.dest_path.stat().st_size
-                if self.expected_size > 0 and curr_size == self.expected_size:
-                    if self.on_complete:
-                        self.on_complete(self.dest_path, "Model already downloaded")
-                    return
-                elif curr_size > 0 and self.expected_size == 0:
-                    if self.on_complete:
-                        self.on_complete(self.dest_path, "Model already present")
-                    return
-                else:
-                    # Move incomplete destination to temp for resuming
-                    if not self.temp_path.exists():
-                        self.dest_path.rename(self.temp_path)
+            main_ok = self.dest_path.exists() and (
+                (self.expected_size > 0 and self.dest_path.stat().st_size == self.expected_size)
+                or (self.expected_size == 0 and self.dest_path.stat().st_size > 1024 * 1024)
+            )
+            mmproj_ok = True
+            if mmproj_url and mmproj_fn:
+                mp_path = MODELS_DIR / mmproj_fn
+                mmproj_ok = mp_path.exists() and (
+                    (mmproj_size > 0 and mp_path.stat().st_size == mmproj_size)
+                    or (mmproj_size == 0 and mp_path.stat().st_size > 1024 * 1024)
+                )
 
-            downloaded = 0
-            if self.temp_path.exists():
-                downloaded = self.temp_path.stat().st_size
+            if main_ok and mmproj_ok:
+                if self.on_complete:
+                    self.on_complete(self.dest_path, "Model already downloaded")
+                return
 
-            headers = {
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) MarkletNote/1.0"
-            }
-            if downloaded > 0:
-                headers["Range"] = f"bytes={downloaded}-"
-
-            # Connect with streaming
-            if requests:
-                resp = requests.get(self.url, headers=headers, stream=True, timeout=25)
-                if resp.status_code not in (200, 206):
-                    raise RuntimeError(f"HTTP {resp.status_code}: Unable to reach model download server.")
-                
-                content_length = int(resp.headers.get("content-length", 0))
-                total_size = content_length + downloaded if content_length > 0 else (self.expected_size or downloaded)
-                mode = "ab" if downloaded > 0 and resp.status_code == 206 else "wb"
-                if mode == "wb":
-                    downloaded = 0
-
-                chunk_size = 1024 * 1024  # 1 MB chunk
-                start_time = time.time()
-                last_time = start_time
-                initial_bytes = downloaded
-
-                with open(self.temp_path, mode) as f:
-                    for chunk in resp.iter_content(chunk_size=chunk_size):
-                        if self._is_cancelled:
-                            return
-                        if chunk:
-                            f.write(chunk)
-                            downloaded += len(chunk)
-                            now = time.time()
-                            if now - last_time >= 0.25 or (total_size > 0 and downloaded >= total_size):
-                                elapsed = now - start_time
-                                speed = (downloaded - initial_bytes) / max(elapsed, 0.001)
-                                pct = (downloaded / total_size * 100.0) if total_size > 0 else 0.0
-                                rem_bytes = max(0, total_size - downloaded)
-                                eta_secs = int(rem_bytes / max(speed, 1.0)) if speed > 0 else 0
-                                
-                                if self.on_progress:
-                                    self.on_progress(downloaded, total_size, speed, pct, eta_secs)
-                                last_time = now
-
+            dl_main = self._download_single(self.url, self.dest_path, self.expected_size, 0, grand_total)
             if self._is_cancelled:
                 return
 
-            # Finalize file
-            if self.temp_path.exists():
-                if self.dest_path.exists():
-                    self.dest_path.unlink()
-                self.temp_path.rename(self.dest_path)
+            if mmproj_url and mmproj_fn:
+                mp_path = MODELS_DIR / mmproj_fn
+                self._download_single(mmproj_url, mp_path, mmproj_size, dl_main, grand_total)
+                if self._is_cancelled:
+                    return
 
             if self.on_complete:
                 self.on_complete(self.dest_path, "Download finished successfully")

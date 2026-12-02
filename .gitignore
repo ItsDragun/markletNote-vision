@@ -22,3 +22,8 @@ Thumbs.db
 # Editor configs
 .vscode/
 .idea/
+
+# Large portable runtime, installer builds, and analysis media (>100 MB GitHub limit)
+runtime/
+dist/
+pipeline_analysis/

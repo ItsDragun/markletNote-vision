@@ -1,469 +1,2515 @@
 # ================================================================================
-# SS2 / YEAR 11 PHYSICS COMPREHENSIVE STUDY NOTES (FIRST TERM)
-# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
-# Unified National Curriculum & NERDC Scheme of Work
+# GRADE 11 PHYSICS COMPREHENSIVE STUDY NOTES (FIRST TERM 2026/2027)
+# [* TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
+# Modules: Newton's Laws and Momentum (Wk 1), Equations of Motion (Wk 2),
+# Projectiles (Wk 3), Machines (Wk 4), Vectors and Equilibrium (Wk 5), Heat
+# Capacity and Latent Heat (Wk 6), Gas Laws (Wk 8), Kinetic Theory and Vapour
+# Pressure (Wk 10), Drills, Acronyms, Master Calculation Guide
+# NOTE: g = 10 m/s^2 is used wherever a question does not give g.
 # ================================================================================
 
+TEACHER NOTE (COVERAGE): the scheme lists Change of State (melting, boiling,
+evaporation, cooling/heating curves) as Week 7. The master note has no section
+on these beyond latent heat (in Week 6). The contents page and the body also
+number some weeks differently. Week numbers below follow the body headings.
+References given in the master note: New School Physics by M.W. Anyakoha;
+Senior School Physics by P.N. and F.N. Okeke.
 
 ================================================================================
-MODULE 1: GEOMETRICAL OPTICS & LIGHT WAVES I (WEEK 1)
-================================================================================
-
---------------------------------------------------------------------------------
-### 1.1 NATURE OF LIGHT & RECTILINEAR PROPAGATION
---------------------------------------------------------------------------------
-1. Nature of Light:
-   - Light is a form of radiant energy that travels as transverse electromagnetic waves with a speed in vacuum/air of c = 3.0 × 10^8 m/s.
-   - It requires no material medium for transmission (can travel through a vacuum).
-
-2. Rectilinear Propagation of Light:
-   - Light travels strictly in straight lines in a homogeneous, isotropic transparent medium.
-   - Evidence / Natural Consequences:
-     * Formation of sharp shadows behind opaque objects.
-     * Operation of the pinhole camera.
-     * Solar and lunar eclipses.
-
---------------------------------------------------------------------------------
-### 1.2 PINHOLE CAMERA, SHADOWS & ECLIPSES
---------------------------------------------------------------------------------
-1. Pinhole Camera:
-   - Image Characteristics: Real, inverted, and vertically/horizontally reversed.
-   - Magnification Formula:
-     m = (Image Height / Object Height) = (Image Distance, v / Object Distance, u)
-   - Effect of Pinhole Size:
-     * Small pinhole: Sharp, focused image with dim illumination.
-     * Large pinhole: Multiple overlapping images causing a blurred, bright image.
-
-2. Shadows & Eclipses:
-   - Umbra: The region of total darkness where all direct light rays from the source are completely obstructed.
-   - Penumbra: The surrounding region of partial shadow illuminated by some parts of an extended light source.
-   - Solar Eclipse (Eclipse of the Sun): The Moon passes directly between the Sun and the Earth (Sun -> Moon -> Earth).
-   - Lunar Eclipse (Eclipse of the Moon): The Earth passes directly between the Sun and the Moon (Sun -> Earth -> Moon).
-
---------------------------------------------------------------------------------
-### 1.3 REFLECTION OF LIGHT AT PLANE SURFACES
---------------------------------------------------------------------------------
-1. Laws of Reflection:
-   - First Law: The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.
-   - Second Law: The angle of incidence (i) is equal to the angle of reflection (r): i = r.
-
-2. Characteristics of Images Formed by a Plane Mirror:
-   - Virtual (cannot be formed on a screen).
-   - Upright (erect).
-   - Same size as the object (magnification m = 1).
-   - Laterally inverted (left appears right, right appears left).
-   - Image distance behind the mirror equals object distance in front (v = u).
-
-3. Multiple Reflections (Inclined Mirrors):
-   Number of images formed (n) by two plane mirrors inclined at an angle θ:
-   n = (360° / θ) - 1
-
---------------------------------------------------------------------------------
-### 1.4 SPHERICAL CURVED MIRRORS & THE MIRROR FORMULA
---------------------------------------------------------------------------------
-1. Types of Curved Mirrors:
-   - Concave (Converging) Mirror: Reflecting surface curves inward. Can form both real and virtual images. Focus is real (f is positive in the real-is-positive convention).
-   - Convex (Diverging) Mirror: Reflecting surface bulges outward. Always forms virtual, erect, and diminished images. Focus is virtual. Used as vehicle rear-view mirrors because of its wide field of view.
-
-2. The Mirror Formula & Linear Magnification:
-   1/f = 1/u + 1/v
-   Where:
-   - f = Focal length (f = r / 2, where r is radius of curvature).
-   - u = Object distance from mirror pole.
-   - v = Image distance from mirror pole.
-   - Linear Magnification: m = Image Height / Object Height = v / u.
-   * Sign Convention (Real is Positive):
-     - Concave mirror: f is positive (+).
-     - Convex mirror: f is negative (-).
-     - Real image: v is positive (+).
-     - Virtual image: v is negative (-).
-
-
-================================================================================
-MODULE 2: LIGHT WAVES II: REFRACTION & DISPERSION (WEEK 2)
+MODULE 1: NEWTON'S LAWS OF MOTION AND MOMENTUM (WEEK 1)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 2.1 REFRACTION OF LIGHT & SNELL'S LAW
+### 1.1 THE THREE LAWS
 --------------------------------------------------------------------------------
-1. Definition:
-   - Refraction is the bending or change in direction of a light wave as it passes obliquely from one optical medium into another of different optical density, caused by a change in wave speed.
-   - When passing from optically less dense to denser medium (e.g., air to glass): light slows down and bends TOWARDS the normal (i > r).
-   - When passing from denser to less dense medium (e.g., glass to air): light speeds up and bends AWAY from the normal (i < r).
+Key words: force, momentum, impulse, velocity, inertia, collision.
 
-2. Laws of Refraction:
-   - First Law: The incident ray, the refracted ray, and the normal at the point of incidence all lie in the same plane.
-   - Second Law (Snell's Law): The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of media:
-     sin(i) / sin(r) = n  (Refractive Index)
+FIRST LAW: "A body at rest continues in its state of rest, and one in uniform
+motion continues in its state of uniform motion in a straight line unless acted
+upon by an external force."
+  - INERTIA: the reluctance/unwillingness of an object to change its state of
+    rest or of uniform motion.
+  - The MASS of a body (quantity of matter) is a measure of its inertia.
 
---------------------------------------------------------------------------------
-### 2.2 REFRACTIVE INDEX FORMULAS
---------------------------------------------------------------------------------
-The refractive index (n) can be calculated using four equivalent relationships:
-1. Snell's Law: n = sin(i) / sin(r)
-2. Wave Speed Ratio: n = (Speed of light in vacuum or air, c) / (Speed of light in medium, v)
-3. Wavelength Ratio: n = λ_air / λ_medium
-4. Apparent Depth Ratio: n = Real Depth / Apparent Depth
+SECOND LAW: "The rate of change of momentum of a body is proportional to the
+net force acting upon the body and it takes place in the direction of the
+force."
+  - Also: "A body subjected to a net external force acquires an acceleration
+    which is directly proportional to the force and in the same direction."
 
---------------------------------------------------------------------------------
-### 2.3 CRITICAL ANGLE, TOTAL INTERNAL REFLECTION (TIR) & OPTICAL FIBERS
---------------------------------------------------------------------------------
-1. Conditions for Total Internal Reflection (TIR):
-   - Light must be traveling from an OPTICALLY DENSER medium towards an OPTICALLY LESS DENSE medium (e.g., glass to air, water to air).
-   - The angle of incidence in the denser medium must EXCEED the critical angle (i > c).
+  DERIVATION:
+    F is proportional to Delta p / t            (eqn 1)
+    F = k Delta p / t         (k = 1)           (eqn 2)
+    p = mv                                      (eqn 3)
+    Delta p = m(v - u)                          (eqn 4)
+    F = m(v - u) / t                            (eqn 5)
+    a = (v - u) / t
+    => F = ma          (F in N, m in kg, a in m/s^2)
 
-2. Critical Angle (c):
-   The angle of incidence in the denser medium for which the corresponding angle of refraction in the less dense medium is exactly 90°.
-   Formula:
-   sin(c) = 1 / n   =>   n = 1 / sin(c)
-   - For Crown Glass (n ≈ 1.5): c ≈ 42°.
-   - For Water (n ≈ 1.33): c ≈ 48.6°.
-   - For Diamond (n ≈ 2.42): c ≈ 24.4° (explains diamond's exceptional brilliance and sparkling fire).
-
-3. Technological Applications of TIR:
-   - Fiber Optics (Endoscopes in medicine, ultra-high-speed broadband telecommunications).
-   - Totally reflecting 45°-90°-45° glass prisms in periscopes and binoculars.
-   - Formation of mirages on hot desert or tarmac roads.
+THIRD LAW: "For every action, there is an equal and opposite reaction."
 
 --------------------------------------------------------------------------------
-### 2.4 PRISM REFRACTION & DISPERSION
+### 1.2 MOMENTUM AND IMPULSE
 --------------------------------------------------------------------------------
-- Dispersion of Light: The separation of white light into its constituent spectral colors (Red, Orange, Yellow, Green, Blue, Indigo, Violet — ROYGBIV) when passed through a triangular glass prism.
-- Cause: Each color has a different wavelength and speed in glass; Red light has the longest wavelength and is refracted the LEAST; Violet light has the shortest wavelength and is refracted the MOST.
+LINEAR MOMENTUM: the product of the mass of a body and its velocity.
+  - p = mv. Unit: kg m/s. Vector. Dimension: MLT^-1.
+IMPULSE: the product of the large force and the short time taken to bring about
+a change in momentum.
+  - Impulse = force x time (eqn 6). Unit: N s. Vector.
+  - Impulse = change in momentum = m(v - u).
+  - The direction of motion must be taken into consideration.
 
+--------------------------------------------------------------------------------
+### 1.3 CONSERVATION OF LINEAR MOMENTUM
+--------------------------------------------------------------------------------
+Any of these statements:
+  1. In any system of colliding objects, the total momentum is always conserved
+     provided there is no net external force acting on the system.
+  2. The total momentum of an isolated or closed system of colliding bodies
+     remains constant.
+  3. If two or more bodies collide in a closed system, the total momentum after
+     collision equals the total momentum before collision.
+
+CASE 1 (m2 at rest, bodies stick together):
+    m1u1 + m2u2 = (m1 + m2)V      V = (m1u1 + m2u2) / (m1 + m2)
+CASE 2 (head-on, bodies stick together; direction of m1 is positive):
+    m1u1 - m2u2 = (m1 + m2)V      V = (m1u1 - m2u2) / (m1 + m2)
+CASE 3 (head-on, bodies separate):
+    m1u1 + m2(-u2) = m1v1 + m2v2
+    CHECK: this does not match the diagram, which shows v1 pointing backwards.
+    Corrected form: m1u1 - m2u2 = -m1v1 + m2v2 when v1 and v2 are speeds with
+    the directions drawn. (The teacher's form is right if v1 is a signed
+    velocity, so that it comes out negative.)
+
+--------------------------------------------------------------------------------
+### 1.4 TYPES OF COLLISION
+--------------------------------------------------------------------------------
++-----------------+--------------------------------+--------------------------+
+| TYPE            | ENERGY                         | AFTER COLLISION          |
++-----------------+--------------------------------+--------------------------+
+| Elastic         | No energy loss                 | Bodies move separately   |
+| Inelastic       | Energy lost: KE before is      | Bodies move with a       |
+|                 | higher than KE after           | common velocity          |
++-----------------+--------------------------------+--------------------------+
+Momentum is conserved in BOTH types.
+CHECK: "inelastic bodies move with common velocity" is only true for a
+PERFECTLY inelastic collision. Corrected form: inelastic = kinetic energy is
+lost; perfectly inelastic = the bodies also stick together. In the elastic case
+it is KINETIC energy that is conserved.
+
+--------------------------------------------------------------------------------
+### 1.5 APPLICATIONS OF CONSERVATION OF MOMENTUM
+--------------------------------------------------------------------------------
+1. ROCKET PROPULSION: ejection of gases produces the thrust; gases ejected at a
+   very high rate give a great thrust.
+       F = mv / t ; R = m / t  =>  F = Rv       (eqn 7)
+   CHECK: the note calls R "thrust or rate of ejection". Corrected form: R is
+   the rate of ejection of gas (kg/s); F is the thrust (N).
+2. RECOIL OF GUN: momentum of gun (recoil) equals momentum of bullet.
+       -mg vg = mb vb                           (eqn 8)
+   (here mg, vg = mass and velocity of the gun)
+
+--------------------------------------------------------------------------------
+### 1.6 ELEVATORS (LIFTS)
+--------------------------------------------------------------------------------
+An ELEVATOR is an electromechanical device for ascending or descending goods and
+people. R = reaction of the floor, W = mg.
++--------------------------------------+-------------------+
+| CASE                                 | REACTION          |
++--------------------------------------+-------------------+
+| 1. At rest or constant velocity, a=0 | R = W = mg        |
+| 2. Accelerating upwards              | R = m(g + a)      |
+| 3. Accelerating downwards            | R = m(g - a)      |
+| 4. Falling freely (cable cut), a = g | R = 0, weightless |
++--------------------------------------+-------------------+
+  Case 2 working: R - W = ma.     Case 3 working: W - R = ma.
+CHECK: under Case 1 the note says the body "appears to have no weight". This
+does not match R = W = mg. Corrected form: in Case 1 the body feels its normal
+weight. Weightlessness belongs to Case 4 only.
+NOTE: a body in a satellite orbiting close to the earth experiences APPARENT
+WEIGHTLESSNESS, the same as in a freely falling lift:
+    centripetal force = weight  =>  mg = mv^2 / r
+
+--------------------------------------------------------------------------------
+### 1.7 CONNECTED PARTICLES (PULLEYS)
+--------------------------------------------------------------------------------
+A. BOTH MASSES HANGING (m2 > m1)
+     m1:  T - m1g = m1a     (1)
+     m2:  m2g - T = m2a     (2)
+     Add: a(m1 + m2) = g(m2 - m1)
+     a = g(m2 - m1) / (m1 + m2)
+
+              ( pulley )
+              |        |
+            T ^        ^ T
+              |        |
+             [m1]     [m2]
+           up |        | down
+              v m1g    v m2g
+
+B. m2 ON A HORIZONTAL TABLE, m1 HANGING (smooth table)
+     m1:  m1g - T = m1a     (1)
+     m2:  T = m2a           (2)
+     Add: a(m1 + m2) = m1g
+     a = g m1 / (m1 + m2)
+
+           [m2]---> T ----(pulley)
+        ==================  |
+                           [m1]
+                            |
+                            v m1g
+
+[SUPPLEMENT] After finding a, get T by putting a back into equation (1).
+
+--------------------------------------------------------------------------------
+### 1.8 CLASS EXAMPLES
+--------------------------------------------------------------------------------
+EXAMPLE 1: A 4 kg trolley at 10 m/s collides perfectly with a stationary 4 kg
+trolley on a smooth platform. Find the total momentum just after collision.
+    total p after = total p before = (4 x 10) + (4 x 0) = 40 kg m/s (40 N s)
+    CHECK: the note writes "m1v1 + m2v2 = 4 x 10 + 4 x 0", which puts the
+    BEFORE velocities in the AFTER terms. The answer 40 N s is still correct.
+EXAMPLE 2: A 0.05 kg bullet is fired into a free 10 kg block; both then move at
+0.5 m/s. Find the bullet's speed.
+    mb ub + 0 = (mb + mk)V
+    0.05 ub = (0.05 + 10) x 0.5 = 5.025
+    ub = 100.5 m/s
+    Verify: 0.05 x 100.5 = 5.025
+
+--------------------------------------------------------------------------------
+### 1.9 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 1)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Define momentum and impulse  ->  See 1.2.
+  2. State the conservation principle  ->  See 1.3.
+  3. Tractor 5 x 10^3 kg at 3 m/s tows a car of 2.5 x 10^3 kg (initially at
+     rest). Assume both move off together.
+     (i)   5000 x 3 = (5000 + 2500)V  =>  V = 15000 / 7500 = 2 m/s
+     (ii)  KE before = 1/2 x 5000 x 3^2 = 22,500 J
+           KE after  = 1/2 x 7500 x 2^2 = 15,000 J
+           Loss = 7,500 J
+     (iii) Impulse = change in momentum of car = 2500 x (2 - 0) = 5,000 N s
+     Verify: tractor loses 5000 x (3 - 2) = 5,000 N s
+  4. (printed as a second "1") 5 kg at 10 m/s sticks to a stationary 6 kg.
+     V = (5 x 10) / (5 + 6) = 50 / 11 = 4.55 m/s, same direction
+  5. (printed as a second "2") 100 g at 100 m/s and 400 g at 50 m/s, same
+     direction, stick together.
+     V = (0.1 x 100 + 0.4 x 50) / 0.5 = 30 / 0.5 = 60 m/s, same direction
+     (OCR variants: lOOg ; 10ms'1 ; 100ms'1)
+* ASSIGNMENT: none listed.
 
 ================================================================================
-MODULE 3: SOUND WAVES (WEEKS 3 & 6)
-================================================================================
-
---------------------------------------------------------------------------------
-### 3.1 NATURE OF SOUND & SPEED IN MEDIA
---------------------------------------------------------------------------------
-1. Nature:
-   - Sound is a mechanical longitudinal wave produced by vibrating bodies.
-   - Consists of alternating compressions (regions of high pressure and density) and rarefactions (regions of low pressure and density).
-   - Sound CANNOT travel through a vacuum (demonstrated by the electric bell in a bell jar experiment).
-
-2. Speed of Sound in Media:
-   - Speed depends on the elasticity (bulk modulus) and density of the medium:
-     v_solids > v_liquids > v_gases.
-   - In dry air at 0°C: ~330 m/s; at 20°C: ~340 m/s (speed increases with temperature: v ∝ √T).
-   - In water: ~1,500 m/s.
-   - In steel: ~5,000 m/s.
-
---------------------------------------------------------------------------------
-### 3.2 CHARACTERISTICS OF MUSICAL NOTES
---------------------------------------------------------------------------------
-1. Pitch:
-   - The physiological sensation of highness or lowness of sound.
-   - Directly dependent on the FREQUENCY of the sound wave. Higher frequency = higher pitch.
-
-2. Loudness & Intensity:
-   - Loudness is the subjective sensation of sound volume; Intensity is the objective energy transmitted per unit area per second (W/m²).
-   - Directly proportional to the SQUARE of the AMPLITUDE (I ∝ A²). Larger amplitude = louder sound.
-
-3. Quality (Timbre):
-   - The characteristic that enables the ear to distinguish between two musical notes of the same pitch and loudness produced by different instruments (e.g., violin vs. flute).
-   - Governed by the NUMBER and RELATIVE INTENSITIES of OVERTONES (harmonics) accompanying the fundamental frequency.
-
---------------------------------------------------------------------------------
-### 3.3 ECHOES & SONAR
---------------------------------------------------------------------------------
-- Echo: The repetition of a sound produced by the reflection of sound waves from a distant obstacle (cliff, wall, seabed).
-- Persistence of Hearing: The human ear retains a sound sensation for 0.1 seconds. To hear a distinct echo in air (v = 340 m/s):
-  Minimum distance d = (v × t) / 2 = (340 × 0.1) / 2 = 17 meters.
-- Echo Distance Formula:
-  v = (2 * d) / t   =>   d = (v * t) / 2
-  Where:
-  - d = Distance to the reflecting obstacle or seabed.
-  - v = Speed of sound in the medium.
-  - t = Total time elapsed between emission and reception.
-
-
-================================================================================
-MODULE 4: THE HUMAN EYE & OPTICAL INSTRUMENTS (WEEK 4)
-================================================================================
-
---------------------------------------------------------------------------------
-### 4.1 EYE STRUCTURE & ACCOMMODATION
---------------------------------------------------------------------------------
-1. Key Anatomical Components:
-   - Cornea: Front transparent window providing the majority of refractive power.
-   - Iris & Pupil: Regulate the intensity of light entering the eye (aperture control).
-   - Crystalline Eye Lens: Flexible, biconvex protein lens fine-tuning image focus.
-   - Ciliary Muscles: Contract or relax to alter lens curvature (focal length).
-   - Retina: Light-sensitive inner lining containing photoreceptors (rods for night/dim vision; cones for color vision). Real, inverted, diminished image is formed here.
-
-2. Power of Accommodation:
-   - The ability of the eye lens to automatically adjust its focal length using the ciliary muscles to focus objects at varying distances clearly onto the retina.
-   - Near Point: The closest distance at which an object can be clearly viewed without eye strain (~25 cm in healthy human adults).
-   - Far Point: The farthest distance clearly visible (Infinity, ∞).
-
---------------------------------------------------------------------------------
-### 4.2 DEFECTS OF VISION & LENS CORRECTIONS
---------------------------------------------------------------------------------
-| Defect of Vision | Meaning / Symptoms | Anatomical Cause | Optical Correction Lens |
-|------------------|-------------------|------------------|------------------------|
-| Myopia (Short-sightedness) | Can see near objects clearly, but distant objects appear blurred. | Eyeball is too long OR lens is too convex (refracts too strongly); image forms in FRONT of the retina. | Diverging (Concave) Lens |
-| Hypermetropia (Long-sightedness) | Can see distant objects clearly, but near objects appear blurred. | Eyeball is too short OR lens is too flat (refracts too weakly); image forms BEHIND the retina. | Converging (Convex) Lens |
-| Astigmatism | Objects in different planes (horizontal vs. vertical) cannot be focused simultaneously. | Non-uniform or uneven curvature of the cornea or lens. | Cylindrical Lens |
-| Presbyopia ("Old-age sight") | Loss of near-focusing ability with advancing age. | Progressive hardening of lens and weakening of ciliary muscles. | Bifocal or Reading (Convex) Glasses |
-
-
-================================================================================
-MODULE 5: ELECTROSTATICS: CHARGES & COULOMB'S LAW (WEEK 8)
-================================================================================
-
---------------------------------------------------------------------------------
-### 5.1 CHARGES & CHARGING METHODS
---------------------------------------------------------------------------------
-1. Two Kinds of Charge:
-   - Positive Charge (vitreous, acquired by glass rubbed with silk due to electron loss).
-   - Negative Charge (resinous, acquired by ebonite/polythene rubbed with fur due to electron gain).
-   - Fundamental Law of Electrostatics: Like charges repel; unlike charges attract.
-   - Quantization of Charge: Q = n * e  (where e = 1.6 × 10^(-19) Coulombs).
-
-2. Methods of Charging:
-   - Friction (Triboelectric): Rubbing transfers electrons between insulators.
-   - Conduction (Contact): Direct physical touch transfers identical charge.
-   - Electrostatic Induction: Charging a neutral conductor without contact using a nearby charged body and earthing. Produces an OPPOSITE charge.
-
---------------------------------------------------------------------------------
-### 5.2 COULOMB'S INVERSE SQUARE LAW
---------------------------------------------------------------------------------
-Coulomb's Law states that the electrostatic force of attraction or repulsion between two point charges is directly proportional to the product of the magnitudes of the charges and inversely proportional to the square of the distance between them.
-
-Formula:
-F = (k * |q1 * q2|) / r² = (q1 * q2) / (4 * π * ε0 * r²)
-Where:
-- F = Electrostatic force in Newtons (N).
-- q1, q2 = Magnitudes of the two charges in Coulombs (C).
-- r = Separation distance in meters (m).
-- ε0 = Permittivity of free space = 8.85 × 10^(-12) C²/(N·m²).
-- k = 1 / (4πε0) ≈ 9.0 × 10^9 N·m²/C² in vacuum or dry air.
-
-
-================================================================================
-MODULE 6: ELECTRIC FIELDS & CAPACITORS (WEEK 9)
-================================================================================
-
---------------------------------------------------------------------------------
-### 6.1 ELECTRIC FIELD INTENSITY & POTENTIAL
---------------------------------------------------------------------------------
-1. Electric Field Intensity (E):
-   The electrostatic force exerted per unit positive charge placed at that point:
-   E = F / q = (k * Q) / r²  [Units: N/C or V/m]
-
-2. Electric Potential (V):
-   The work done in bringing a unit positive charge from infinity to that point against the electric field:
-   V = W / q = (k * Q) / r  [Units: Volts, V or J/C]
-   Relationship: E = -dV / dr  (Field intensity equals negative potential gradient).
-
---------------------------------------------------------------------------------
-### 6.2 CAPACITANCE & PARALLEL PLATE CAPACITORS
---------------------------------------------------------------------------------
-1. Definition of Capacitance (C):
-   The ratio of the charge (Q) on either conductor plate to the potential difference (V) between them:
-   C = Q / V  [Unit: Farad, F; 1 Farad = 1 Coulomb per Volt]
-
-2. Factors Governing Capacitance of a Parallel Plate Capacitor:
-   C = (ε0 * εr * A) / d = (ε * A) / d
-   - Area of Plates (A): C is directly proportional to overlapping plate area (C ∝ A).
-   - Separation Distance (d): C is inversely proportional to distance between plates (C ∝ 1/d).
-   - Dielectric Permittivity (εr): C is directly proportional to the relative permittivity/dielectric constant of the insulating medium (C ∝ εr).
-
-3. Energy Stored in a Charged Capacitor:
-   W = (1/2) * Q * V = (1/2) * C * V² = Q² / (2 * C)  [Joules, J]
-
---------------------------------------------------------------------------------
-### 6.3 CAPACITOR COMBINATIONS
---------------------------------------------------------------------------------
-1. Capacitors in Parallel:
-   - Same voltage across all capacitors: V_total = V1 = V2 = V3.
-   - Total charge sums up: Q_total = Q1 + Q2 + Q3.
-   - Equivalent Capacitance:
-     C_eq = C1 + C2 + C3 + ... + Cn
-
-2. Capacitors in Series:
-   - Same charge on all capacitors: Q_total = Q1 = Q2 = Q3.
-   - Total voltage splits: V_total = V1 + V2 + V3.
-   - Equivalent Capacitance:
-     1 / C_eq = 1 / C1 + 1 / C2 + 1 / C3 + ... + 1 / Cn
-
-
-================================================================================
-MODULE 7: COMPREHENSIVE PHYSICS ACRONYMS, ABBREVIATIONS & UNIT CODES
-================================================================================
-1. AC: Alternating Current.
-2. DC: Direct Current.
-3. EMF: Electromotive Force (measured in Volts).
-4. LASER: Light Amplification by Stimulated Emission of Radiation.
-5. LED: Light Emitting Diode.
-6. RADAR: Radio Detection and Ranging.
-7. SONAR: Sound Navigation and Ranging.
-8. SHM: Simple Harmonic Motion.
-9. STP: Standard Temperature and Pressure (0°C / 273 K, 101.3 kPa).
-10. TIR: Total Internal Reflection.
-11. UV: Ultraviolet.
-12. IR: Infrared.
-13. CRT: Cathode Ray Tube.
-14. eV: Electron Volt (1 eV = 1.6 × 10^(-19) J).
-15. SI Units: Système International d'Unités.
-
-
-================================================================================
-MODULE 8: COMPLETE CHRONOLOGY OF PHYSICAL DISCOVERIES, SCIENTISTS & LAWS
-================================================================================
-- 1621: Willebrord Snellius (Snell) discovers the exact mathematical law of light refraction (Snell's Law: sin i / sin r = constant).
-- 1672: Sir Isaac Newton performs his famous prism experiment, discovering the dispersion of white light into the spectrum.
-- 1687: Sir Isaac Newton publishes Philosophiæ Naturalis Principia Mathematica, establishing the Three Laws of Motion and Universal Gravitation.
-- 1785: Charles-Augustin de Coulomb publishes his experimental verification of the Inverse Square Law of Electrostatics (Coulomb's Law).
-- 1801: Thomas Young conducts the Double-Slit Experiment, proving conclusively that light is a wave through wave interference.
-- 1842: Christian Doppler discovers the Doppler Effect: the perceived frequency shift of sound waves from moving sources.
-- 1887: Heinrich Hertz experimentally generates and detects electromagnetic radio waves, confirming James Clerk Maxwell's 1865 electromagnetic theory.
-- 1905: Albert Einstein explains the Photoelectric Effect using Max Planck's quantum hypothesis (E = hf), establishing the photon nature of light and winning the 1921 Nobel Prize in Physics.
-
-
-================================================================================
-MODULE 9: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+MODULE 2: EQUATIONS OF MOTION (WEEK 2)
 ================================================================================
 
 --------------------------------------------------------------------------------
-RECIPE 1: CURVED MIRRORS & OPTICAL MAGNIFICATION
+### 2.1 COMPONENTS OF MOTION
+--------------------------------------------------------------------------------
+- DISTANCE: length between two points. Unit m. Scalar.
+- DISPLACEMENT: distance travelled in a specified direction. Vector.
+  e.g. 50 km due east.
+- SPEED: rate of change of distance with time. m/s. Speed = distance / time.
+- VELOCITY: rate of change of displacement with time. m/s.
+  Velocity = displacement / time.
+- ACCELERATION: rate of change of velocity with time. m/s^2.
+- UNIFORM VELOCITY: equal displacements in equal time intervals, however small.
+- INSTANTANEOUS VELOCITY: velocity at any instant of time.
+- UNIFORM ACCELERATION: velocity increases by equal amounts in equal intervals
+  of time, however small.
+- Slope of distance-time graph = speed.
+- Slope of displacement-time graph = velocity.
+- [SUPPLEMENT] Slope of velocity-time graph = acceleration; area under it =
+  distance.
+
+--------------------------------------------------------------------------------
+### 2.2 DERIVATIONS (u = initial, v = final, a, t, s)
+--------------------------------------------------------------------------------
+FIRST:   a = (v - u) / t  =>  at = v - u  =>  v = u + at
+
+SECOND:  average velocity = (u + v) / 2
+         = (u + u + at) / 2 = u + 1/2 at
+         s = average velocity x t  =>  s = ut + 1/2 at^2
+
+THIRD:   v^2 = (u + at)^2 = u^2 + 2uat + a^2 t^2
+             = u^2 + 2a(ut + 1/2 at^2)
+         =>  v^2 = u^2 + 2as
+
+NOTE: objective (i) asks you to deduce these from a velocity-time graph, but the
+note derives them algebraically.
+[SUPPLEMENT] Graph method: on a straight line from u to v over time t,
+gradient = (v - u)/t gives v = u + at; area = ut + 1/2 (v - u)t gives
+s = ut + 1/2 at^2.
+
+--------------------------------------------------------------------------------
+### 2.3 MOTION UNDER GRAVITY
+--------------------------------------------------------------------------------
+Near the Earth's surface g is constant.
++---------------------------+--------------------------+
+| THROWN DOWNWARDS          | THROWN UPWARDS           |
++---------------------------+--------------------------+
+| v = u + gt                | v = u - gt               |
+| y = ut + 1/2 gt^2         | s = ut - 1/2 gt^2        |
+| v^2 = u^2 + 2gy           | v^2 = u^2 - 2gy          |
++---------------------------+--------------------------+
+CHECK: the note says downward is the "negative y axis" but then uses +g.
+Corrected form: take DOWNWARD as positive for the left column.
+
+--------------------------------------------------------------------------------
+### 2.4 CLASS EXAMPLES
+--------------------------------------------------------------------------------
+EXAMPLE 1: u = 30 m/s, a = 10 m/s^2, v = 50 m/s. Find s.
+    s = (v^2 - u^2) / 2a = (2500 - 900) / 20 = 80 m
+    Verify: 30^2 + 2 x 10 x 80 = 2500 = 50^2
+EXAMPLE 2: A train at 54 km/h stops within 225 m. Find the retardation.
+    u = 54 x 5/18 = 15 m/s ; v = 0 ; s = 225 m
+    v^2 = u^2 - 2as  =>  0 = 15^2 - 2 x a x 225
+    450a = 225  =>  a = 0.5 m/s^2
+    Verify: 225 - 2 x 0.5 x 225 = 0
+    CHECK: the note substitutes u = 10 and writes "-450a = 100, a = -1/2".
+    This does not match u = 15. Corrected form is the working above; the final
+    answer 0.5 m/s^2 is right.
+
+--------------------------------------------------------------------------------
+### 2.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 2)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Released from rest, v = 40 m/s. Height?
+     v^2 = u^2 + 2gh  =>  1600 = 0 + 20h  =>  h = 80 m
+  2. u = 20 m/s, stops in 100 m. Retardation?
+     0 = 400 - 2 x a x 100  =>  a = 2 m/s^2
+  3. Mango falls 5 m. Time?
+     h = 1/2 gt^2  =>  5 = 5t^2  =>  t = 1 s
+* ASSIGNMENT:
+  1. Thrown up at 50 m/s. Total time in air?
+     time up = u/g = 50/10 = 5 s  =>  total = 10 s
+     Verify: s = 50 x 10 - 5 x 10^2 = 0 (back at ground)
+  2. (NECO 2009) Rest to 30 m/s in 5 s, uniform for 15 s, rest in 10 s.
+     (i) Velocity-time graph:
+
+       v (m/s)
+        30 |     ______________________
+           |    /                      \__
+           |   /                          \__
+           |  /                              \__
+           | /                                  \
+         0 +----+----------------------+----------+---> t (s)
+           0    5                      20         30
+
+     (ii) a = (30 - 0) / 5 = 6 m/s^2
+          deceleration = (30 - 0) / 10 = 3 m/s^2
+          distance = area = (1/2 x 5 x 30) + (15 x 30) + (1/2 x 10 x 30)
+                   = 75 + 450 + 150 = 675 m
+     Verify (trapezium): 1/2 x (30 + 15) x 30 = 675 m
+
+================================================================================
+MODULE 3: PROJECTILES (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 3.1 MEANING AND EXAMPLES
+--------------------------------------------------------------------------------
+PROJECTILE MOTION: motion of an object projected into the air at an angle theta
+to the ground.
+PROJECTILE: an object launched into space and free to move under gravity.
+TRAJECTORY: the path a projectile follows through space as a function of time.
+Examples: kicked football, javelin, baseball (sports); table tennis ball; ball
+thrown from a building; bullets, grenades, arrows (warfare).
+
+--------------------------------------------------------------------------------
+### 3.2 TERMS AND FORMULAS (no air resistance, level ground)
+--------------------------------------------------------------------------------
+1. TIME TO MAXIMUM HEIGHT (from projection to the highest point; vy = 0):
+       t = u sin(theta) / g
+2. TIME OF FLIGHT (from projection to landing; y = 0):
+       T = 2u sin(theta) / g
+3. MAXIMUM HEIGHT:
+       H = u^2 sin^2(theta) / 2g
+4. RANGE (horizontal distance from projection to landing):
+       R = ux T = uT cos(theta) = u^2 sin(2 theta) / g
+
+            ^ y
+            |        _..---.._
+            |     .-'    |    '-.
+            |   /        | H      \
+            |  / u       |         \
+            | /_) theta  |          \
+            +/-----------+-----------\----> x
+            A <---------- range ----->
+
+Two independent motions: uniform horizontal motion (no acceleration) and free
+vertical motion under gravity.
++------------------------+------------------+-----------------------------+
+| PARAMETER              | HORIZONTAL (x)   | VERTICAL (y)                |
++------------------------+------------------+-----------------------------+
+| Initial velocity       | ux = u cos theta | uy = u sin theta            |
+| Acceleration           | ax = 0           | -g upward, g downward       |
+| Velocity at time t     | vx = ux          | vy = u sin theta - gt       |
+| Distance in time t     | x = ut cos theta | y = ut sin theta - 1/2 gt^2 |
++------------------------+------------------+-----------------------------+
+NOTE: with "up" as positive, ay = -g during the whole flight. "g downward" only
+applies if you choose down as positive.
+
+TRAJECTORY EQUATION:
+    y = x tan(theta) - [g / (2u^2 cos^2(theta))] x^2
+PROOF: substitute t = x / (u cos theta) into y = (u sin theta)t - 1/2 gt^2.
+CHECK: the hint prints "y = (u sin theta)u - 1/2 gt^2". This does not match
+because the first term must contain time. Corrected form: (u sin theta)t.
+
+--------------------------------------------------------------------------------
+### 3.3 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 3)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. 0.6 kg thrown straight up at 20 m/s.
+     H = u^2 / 2g = 400 / 20 = 20 m
+     (i)  PE at top = mgH = 0.6 x 10 x 20 = 120 J
+     (ii) KE just before landing = 120 J (energy conserved)
+     Verify: 1/2 x 0.6 x 20^2 = 120 J
+     (OCR variants: o.6kg)
+  2. Horizontal launch from 30 m at 20 m/s.
+     30 = 1/2 x 10 x t^2  =>  t = sqrt(6) = 2.449 s
+     x = 20 x 2.449 = 49.0 m
+* ASSIGNMENT:
+  1. ux = 50 m/s at 30 degrees.
+     a. u = ux / cos 30 = 50 / 0.8660 = 57.7 m/s
+     b. speed at maximum height = ux = 50 m/s (vy = 0)
+  2. u = 42 m/s, 30 degrees, T = 4.2 s. Maximum height?
+     uy = 42 sin 30 = 21 m/s
+     g from T = 2uy/g: g = 42 / 4.2 = 10 m/s^2
+     H = uy^2 / 2g = 441 / 20 = 22.05 m
+     Verify: H = gT^2 / 8 = 10 x 17.64 / 8 = 22.05 m
+  3. Thrown up at 30 m/s from a 50 m tower.
+     H = h + u^2/2g = 50 + 900/20 = 95 m above the ground
+
+================================================================================
+MODULE 4: MACHINES (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 MEANING AND TERMS
+--------------------------------------------------------------------------------
+MACHINE: any system, device or tool which allows a force (EFFORT) applied at one
+point to overcome a resisting force (LOAD) at another point. Also: any device
+which enables energy to be used to do work in a convenient way.
+e.g. a screw jack lifts a car with little turning.
+Examples: levers, pulleys, inclined plane, screw jack, wedge, hydraulic press,
+gear system, wheel and axle.
+(OCR variants: Wedge hydraulic press)
+Complex machines are made of two or more simple machines.
+
+- LOAD: the force (resistance) the machine overcomes.
+- EFFORT: the applied force used to operate the machine.
+- MECHANICAL ADVANTAGE (M.A, force ratio) = load / effort.
+- VELOCITY RATIO (V.R) = distance moved by effort / distance moved by load.
+  Depends only on geometry; no unit; not affected by friction.
+- EFFICIENCY = (useful work output / work input) x 100%
+             = (load x load distance) / (effort x effort distance) x 100%
+             = (M.A / V.R) x 100%
+- Work done against friction = work input - work output.
+- IDEAL / PERFECT MACHINE: no friction; efficiency 100%; M.A = V.R.
+  Real machines are always below 100% because of friction.
+
+CHECK: the note says M.A < 1 is "mechanical disadvantage, and is due to
+friction". Corrected form: friction lowers M.A, but M.A < 1 can also come from
+design (third order lever).
+CHECK: the note prints "work done by machine (M.A) = work done on machine
+(V.R)". Corrected form: for an ideal machine, work output = work input, and so
+M.A = V.R.
+
+--------------------------------------------------------------------------------
+### 4.2 THE LEVER
+--------------------------------------------------------------------------------
+Parts: effort arm, load arm, pivot (fulcrum). Works on the principle of moments.
+
+            <---- y ----><---- x ---->
+         ================================
+          |              ^            |
+          v E          pivot          v L
+
+    E x y = L x x   =>  L/E = y/x   =>  M.A = V.R   (no friction)
+
++-------+------------------+-------------------------------+------------------+
+| ORDER | IN THE MIDDLE    | EXAMPLES                      | M.A / V.R        |
++-------+------------------+-------------------------------+------------------+
+| First | Fulcrum          | crowbar, scissors, claw       | V.R usually > 1; |
+|       |                  | hammer, see-saw, pliers,      | M.A may be <= 1  |
+|       |                  | pincers                       |                  |
+| Second| Load             | wheelbarrow, nutcrackers      | both > 1         |
+| Third | Effort           | forceps, tongs, forearm       | both < 1         |
++-------+------------------+-------------------------------+------------------+
+MNEMONIC [SUPPLEMENT]: F-L-E for what is in the middle of orders 1-2-3.
+
+--------------------------------------------------------------------------------
+### 4.3 PULLEYS
+--------------------------------------------------------------------------------
+- Single fixed pulley: a wheel with a rope in its groove; used on building
+  sites. Tension is the same throughout, so M.A = V.R = 1.
+  CHECK: the note prints "L <= E". Corrected form: L = E (no friction, no rope
+  weight).
+- BLOCK AND TACKLE: pulleys on the same axle with one continuous rope. V.R is
+  generally equal to the number of pulleys; M.A rises as pulleys increase.
+  If efficiency is 100%, M.A = V.R. With friction, efficiency falls as the
+  number of pulleys increases.
+
+--------------------------------------------------------------------------------
+### 4.4 INCLINED PLANE, WEDGE, SCREW
+--------------------------------------------------------------------------------
+INCLINED PLANE: a sloping plank used to raise heavy loads such as oil drums.
+(OCR variants: slanting/sloping plant)
+    V.R = 1 / sin(theta)
+    No friction: M.A = V.R = 1 / sin(theta). With friction: M.A < V.R.
+
+WEDGE: two inclined planes combined, used to separate bodies held by large
+forces: splitting axe, chisel, knife, cutting tools.
+    M.A = L / E = slant height / thickness (t)
+    A long thin wedge has a higher M.A than a short thick one.
+    CHECK: the note says "t is the effort while L is the load". Corrected form:
+    t and L in the diagram are LENGTHS; their ratio gives the ideal M.A.
+
+SCREW JACK: an inclined plane wrapped round a cylinder (also screwdrivers).
+The wraps are THREADS. PITCH (p) = vertical distance between successive
+threads. One turn: load rises p, effort moves 2 pi r (r = handle length).
+    V.R = 2 pi r / p ; no friction: M.A = V.R
+(OCR variants: the ;load)
+
+--------------------------------------------------------------------------------
+### 4.5 WHEEL AND AXLE, GEARS
+--------------------------------------------------------------------------------
+WHEEL AND AXLE: a wheel (radius R) and an axle (radius r) with ropes wound on
+each; used to draw water from deep wells or raise anchors. Both turn together.
+    V.R = 2 pi R / 2 pi r = R / r
+    Moments about O: E x R = L x r  =>  M.A = L/E = R/r  (no friction)
+
+GEAR WHEELS: toothed wheels that change the direction and rate of rotation;
+used in cars, bicycles, cranes.
+    Belt-connected: V.R = 2 pi a / 2 pi b  (a = large radius, b = small radius)
+    Meshed: V.R = teeth on driven / teeth on driving
+                = angular speed of driving / angular speed of driven
+
+--------------------------------------------------------------------------------
+### 4.6 CLASS EXAMPLES
+--------------------------------------------------------------------------------
+EXAMPLE 1: efficiency 75%, load 1000 N, V.R = 4. Effort?
+    M.A = 0.75 x 4 = 3  =>  E = 1000 / 3 = 333.33 N
+EXAMPLE 2: effort 500 N through 5 m raises 200 kg through 1 m (g = 10).
+    (a) L = 200 x 10 = 2000 N ; M.A = 2000 / 500 = 4
+    (b) V.R = 5 / 1 = 5 ; efficiency = 4/5 x 100 = 80%
+    Verify: (2000 x 1) / (500 x 5) = 80%
+EXAMPLE 3: 70 kg box pulled at uniform speed up a 5 m plane to 2.5 m height;
+friction 100 N; time 50 s; g = 10.
+    Forces: E up the plane; mg sin(theta) and friction F down the plane;
+    weight 700 N downwards; normal reaction R = mg cos(theta) = 606 N.
+    sin(theta) = 2.5/5 = 0.5  =>  theta = 30 degrees
+    a. E = mg sin(theta) + F = 350 + 100 = 450 N
+    b. M.A = 700 / 450 = 1.56
+    c. V.R = 5 / 2.5 = 2
+    d. efficiency = 1.56 / 2 x 100 = 77.8% (teacher rounds to 78%)
+    e. work in = 450 x 5 = 2250 J ; work out = 700 x 2.5 = 1750 J
+       energy lost = 500 J   (Verify: friction 100 x 5 = 500 J)
+    f. teacher: work output = 1750 J
+    g. teacher: power = 1750 / 50 = 35 W
+    CHECK (f, g): the question asks for the work and TOTAL power of the MAN.
+    The man does the work input. Corrected form: work by man = 2250 J and total
+    power = 2250 / 50 = 45 W. 35 W is the USEFUL power. Ask your teacher.
+EXAMPLE 4: block and tackle, 5 pulleys, 100% efficient, load 200 N.
+    M.A = V.R = 5  =>  E = 200 / 5 = 40 N
+EXAMPLE 5: screw jack, pitch 0.5 cm, arm 50 cm, M.A = 250. Efficiency?
+    V.R = 2 pi x 50 / 0.5 = 200 pi
+    efficiency = 250 / (200 pi) x 100 = (125 / pi)%  (about 39.8%)
+EXAMPLE 6: wheel and axle, diameters 40 cm and 8 cm, 80% efficient, load 100 N.
+    V.R = 0.2 / 0.04 = 5 ; M.A = 0.8 x 5 = 4 ; E = 100 / 4 = 25 N
+
+--------------------------------------------------------------------------------
+### 4.7 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 4)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation, printed as number 2):
+  Uniform bar AB, 100 cm, 24 N, strings at C (AC = 30 cm) and at B. 3 N at A,
+  10 N at D (BD = 30 cm).
+     Distances from B: A = 100, C = 70, centre = 50, D = 30 (cm)
+     Moments about B: T1 x 70 = (3 x 100) + (24 x 50) + (10 x 30) = 1800
+     T1 = 25.71 N (at C)
+     T2 = (3 + 24 + 10) - 25.71 = 11.29 N (at B)
+     Verify: matches the teacher's 25.71 N and 11.29 N.
+* ASSIGNMENT:
+  1. Screw jack: p = 4.4 mm, mass 8000 kg, height 20 cm, tommy bar 70 cm,
+     efficiency 80%, g = 10, pi = 22/7.
+     i.   V.R = 2 x 22/7 x 700 mm / 4.4 mm = 1000
+          CHECK: the note prints "(1000N)". V.R has no unit.
+     ii.  M.A = 0.8 x 1000 = 800
+     iii. E = 80,000 / 800 = 100 N
+     iv.  work out = 80,000 x 0.2 = 16,000 J
+          work by effort = 16,000 / 0.8 = 20,000 J = 20 kJ
+  2. A 20-tooth gear drives a 60-tooth gear; smaller turns at 120 rev/s.
+     speed of larger = 120 x 20 / 60 = 40 rev/s
+     (OCR variants: 120 revs-1)
+
+================================================================================
+MODULE 5: SCALARS, VECTORS AND EQUILIBRIUM OF FORCES (WEEK 5)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 SCALAR AND VECTOR QUANTITIES
+--------------------------------------------------------------------------------
+SCALAR: has magnitude only. e.g. length, mass, distance, speed.
+VECTOR: has magnitude and direction. e.g. force, momentum, position.
+Same direction: R = P + Q.   Opposite directions: R = P - Q.
+RESULTANT VECTOR: the single vector with the same effect in magnitude and
+direction as the original vectors acting together.
+
+--------------------------------------------------------------------------------
+### 5.2 PARALLELOGRAM LAW
+--------------------------------------------------------------------------------
+"If two vectors are represented in magnitude and direction by the adjacent sides
+of a parallelogram, the diagonal drawn from the point of intersection of the
+vectors represents the resultant in magnitude and direction."
+
+              A ___________________ B
+              /               _.-' /
+           P /          _.-R-'    /
+            /     _.-'           /
+           /_.-'                /
+          O ------- Q -------- C
+
+    R^2 = P^2 + Q^2 + 2PQ cos(theta)       (theta = angle between P and Q)
+CHECK: the note also prints "OC^2 = OA^2 + OB^2 + 2(OA x OB) cos 45". This does
+not match the diagram. Corrected form:
+    OB^2 = OA^2 + OC^2 + 2(OA x OC) cos(theta)
+[SUPPLEMENT] Direction from Q: tan(alpha) = P sin theta / (Q + P cos theta)
+
+EXAMPLE: 5 and 3 units at 50 degrees.
+    R^2 = 25 + 9 + 2 x 15 x cos 50 = 25 + 9 + 19.28 = 53.28
+    R = 7.30 units
+
+--------------------------------------------------------------------------------
+### 5.3 RESOLUTION OF VECTORS
+--------------------------------------------------------------------------------
+COMPONENT: the effective value of a vector in a given direction.
+    Vx = V cos(theta) (horizontal) ; Vy = V sin(theta) (vertical)
+EXAMPLE: 100 N at 50 degrees.
+    Fx = 100 cos 50 = 64.28 N
+    CHECK: the note prints 62.28 N. This does not match the calculator value.
+    Corrected form: 64.28 N.
+    Fy = 100 sin 50 = 76.60 N
+    Verify: sqrt(64.28^2 + 76.60^2) = 100 N
+
+MORE THAN TWO VECTORS: resolve each, add with signs.
+    X = sum of horizontal parts ; Y = sum of vertical parts
+    R = sqrt(X^2 + Y^2) ; tan(alpha) = Y / X
+    For F1..F4 in quadrants 1 to 4, angles measured from the horizontal:
+    X = F1 cos t1 - F2 cos t2 - F3 cos t3 + F4 cos t4
+    Y = F1 sin t1 + F2 sin t2 - F3 sin t3 - F4 sin t4
+
+EXAMPLE: 10 N along +x; 12 N at 50 degrees above +x; 20 N at 40 degrees above
+-x; 16 N straight down; 15 N at 30 degrees from the downward vertical, on the
+right.
+    X = 10 + 12 cos 50 - 20 cos 40 + 16 cos 90 + 15 cos 60 = 9.89 N
+    Y = 0 + 12 sin 50 + 20 sin 40 - 16 - 15 sin 60 = -6.94 N
+    R = sqrt(9.89^2 + 6.94^2) = 12.09 N
+    tan(alpha) = 6.94 / 9.89  =>  alpha = 35.1 degrees below +x
+    CHECK: the note writes "15 cos 30" in X. This does not match its own answer
+    9.89 or its "15 sin 60" in Y. Corrected form: 15 cos 60. (The note's
+    Y = -6.95 is a rounding difference.)
+
+--------------------------------------------------------------------------------
+### 5.4 EQUILIBRIUM, RESULTANT AND EQUILIBRANT
+--------------------------------------------------------------------------------
+EQUILIBRIUM: the net force on the body in any direction is zero. Notable cases:
+at rest or moving in a straight line at constant speed; not rotating or rotating
+at constant angular velocity.
+RESULTANT (R): the single force with the same effect as two or more forces
+acting together.
+EQUILIBRANT (E): the single force that balances all the other forces taken
+together.
+CHECK: the note says E is "equal in magnitude and direction to the resultant".
+Corrected form: equal in magnitude but OPPOSITE in direction (as the note's own
+diagram shows).
+
+PRINCIPLE OF TRIANGLE OF FORCES: if three forces are in equilibrium, they are
+represented in magnitude and direction by the three sides of a triangle taken
+in order. (OCR variants: taken in other)
+
+EXAMPLE: 2 kg (20 N) hung by cords at 30 and 50 degrees to the vertical.
+    Third angle = 180 - (50 + 30) = 100 degrees
+    P / sin 50 = Q / sin 30 = 20 / sin 100
+    P (cord at 30 degrees) = 15.56 N   (teacher: 15.55 N)
+    Q (cord at 50 degrees) = 10.15 N
+    Verify: P cos 30 + Q cos 50 = 13.47 + 6.53 = 20.0 N
+
+--------------------------------------------------------------------------------
+### 5.5 MOMENTS AND COUPLES
+--------------------------------------------------------------------------------
+MOMENT of a force about a point: its turning effect about the point.
+    Moment = force x perpendicular distance            (unit N m)
+PRINCIPLE OF MOMENTS: for a body in equilibrium, sum of clockwise moments about
+any point = sum of anticlockwise moments about the same point.
+MOMENT OF A COUPLE = one force x perpendicular distance between the two forces
+    = F x d = F x 2r = F x a (a = arm of the couple)
+    Examples: tap head, opening a door using its knob.
+
+EXAMPLE: light beam on supports P (at C) and Q (at D); 10 N load at O, 2 m
+from C and 6 m from D.
+    About C: 10 x 2 = Q x 8  =>  Q = 2.5 N
+    About D: P x 8 = 10 x 6  =>  P = 7.5 N
+    Verify: P + Q = 10 N
+    CHECK: the printed question does not give the 6 m; it appears only in the
+    solution.
+
+--------------------------------------------------------------------------------
+### 5.6 CONDITIONS OF EQUILIBRIUM
+--------------------------------------------------------------------------------
+PARALLEL COPLANAR FORCES:
+  1. Algebraic sum of forces in any direction = 0 (up = down).
+  2. Algebraic sum of moments about any point = 0 (clockwise = anticlockwise).
+NON-PARALLEL COPLANAR FORCES:
+  1. FORCES: the vector sum of all forces = 0.
+  2. MOMENTS: the sum of moments about any axis perpendicular to the plane = 0.
+  For three forces: they lie in one plane; their lines of action meet at a
+  point; their vectors form a triangle.
+
+EXAMPLE: 2 N frame hung by two ropes, each at 60 degrees to the vertical.
+    2T cos 60 = 2  =>  T = 2 N
+
+--------------------------------------------------------------------------------
+### 5.7 CENTRE OF GRAVITY AND STABILITY
+--------------------------------------------------------------------------------
+CENTRE OF GRAVITY (C.G): the point through which the line of action of the
+weight always passes whatever the position; the point where the whole weight
+appears concentrated.
+  - uniform rod: mid-point        - circular plate or ring: centre
+  - square or rectangle: where diagonals meet
+  - triangular plate: where medians meet
+
++----------+---------------------------------+------------------------------+
+| TYPE     | WHEN SLIGHTLY DISPLACED         | EXAMPLE                      |
++----------+---------------------------------+------------------------------+
+| Stable   | returns to original position    | cone on base; racing car     |
+| Unstable | moves further away              | cone on apex; egg on point   |
+| Neutral  | rests in its new position       | ball on smooth level table   |
++----------+---------------------------------+------------------------------+
+Low C.G and wide base = more stable. High C.G and small base = unstable.
+
+--------------------------------------------------------------------------------
+### 5.8 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 5)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. A and B at right angles; resultant 50 N; A + B = 70 N.
+     A^2 + B^2 = 2500 ; 2AB = 70^2 - 2500 = 2400 ; AB = 1200
+     x^2 - 70x + 1200 = 0  =>  x = 30 or 40
+     ANSWER: 30 N and 40 N.  Verify: 30^2 + 40^2 = 50^2
+  2. Uniform 8 m rod, "weighing 5 kg" (W = 50 N), strings at P (2 m) and Q
+     (6 m); 1 kg at 1 m, 1.5 kg at 5 m, 2 kg at 7 m (all from one end).
+     About P: Q x 4 = (50 x 2) + (15 x 3) + (20 x 5) - (10 x 1) = 235
+     Q = 235 / 4 = 58.75 N
+     P = (50 + 10 + 15 + 20) - 58.75 = 36.25 N
+     Verify (about Q): 36.25 x 4 = 145
+                       = (10 x 5) + (50 x 2) + (15 x 1) - (20 x 1)
+  3. Centre of gravity and stability  ->  See 5.7: definition, then "the lower
+     the C.G and the wider the base, the more stable the body".
+* ASSIGNMENT:
+  1. 2.0 kg block; 10 N north and 10 N east.
+     R = sqrt(10^2 + 10^2) = 14.14 N
+     a = R / m = 14.14 / 2 = 7.07 m/s^2 (north-east)
+  2. Rod PQ 1 m, 2 kg (20 N), pivot at P, 14 N at centre; force F up at Q.
+     F x 1 = (20 + 14) x 0.5  =>  F = 17 N
+
+================================================================================
+MODULE 6: HEAT CAPACITY AND LATENT HEAT (WEEK 6)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 HEAT CAPACITY AND SPECIFIC HEAT CAPACITY
+--------------------------------------------------------------------------------
+TEACHER NOTE: "The temperature of a body is proportional to the quantity of heat
+supplied, the mass and the nature of the body."
+CHECK: this does not match H = mc(theta). Corrected form: the temperature RISE
+is proportional to the heat supplied, and depends inversely on mass and on the
+nature of the substance.
+
+HEAT CAPACITY (C): heat required to raise the temperature of a substance by
+1 degree C or 1 K. Unit J/K.      H = C x theta
+SPECIFIC HEAT CAPACITY (c): heat required to raise the temperature of a unit
+mass of the substance by 1 degree C or 1 K. Unit J/kg K.
+    H = mc x theta     (theta = temperature CHANGE)
+    c = H / (m x theta)
+CHECK: the note prints "C = H / m theta" with capital C. Corrected form: small c
+here. Also C = mc.
+
+ELECTRICAL HEATING (power = energy / time):
+    Pt = mc theta ; IVt = mc theta ; I^2 R t = mc theta ;
+    (V^2 / R) t = mc theta
+
+--------------------------------------------------------------------------------
+### 6.2 LATENT HEAT
+--------------------------------------------------------------------------------
+LATENT HEAT: heat supplied or removed which causes a change of state without a
+change in temperature. It is "invisible" (not detected by thermometers) and
+depends on mass and nature of the substance.
+LATENT HEAT OF FUSION: heat to convert a substance from solid to liquid without
+a change in temperature.
+SPECIFIC LATENT HEAT OF FUSION: heat to convert unit mass of solid at its
+melting point to liquid without temperature change. J/kg.   H = ml
+SPECIFIC LATENT HEAT OF VAPORIZATION: heat to change unit mass of liquid at its
+boiling point to vapour without temperature change. J/kg.   H = mL
+
+--------------------------------------------------------------------------------
+### 6.3 CLASS EXAMPLES
+--------------------------------------------------------------------------------
+EXAMPLE 1: heat 300 g aluminium from 30 to 70 degrees C (c = 900 J/kg K).
+    H = mc theta = 0.3 x 900 x 40 = 10,800 J
+EXAMPLE 2: 150 g ice at -10 C to water at 15 C (c ice 2100, c water 4200,
+l = 3.36 x 10^5 J/kg).
+    warm ice:   0.15 x 2100 x 10   =  3,150 J
+    melt:       0.15 x 336,000     = 50,400 J
+    warm water: 0.15 x 4200 x 15   =  9,450 J
+    TOTAL                          = 63,000 J = 6.3 x 10^4 J
+
+--------------------------------------------------------------------------------
+### 6.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 6)
+--------------------------------------------------------------------------------
+* CLASS WORK (class activity):
+  i.   Definitions  ->  See 6.1 and 6.2.
+  ii.  500 W heater, 10 kg block, 30 to 80 C in 6.3 minutes.
+       t = 6.3 x 60 = 378 s ; H = 500 x 378 = 189,000 J
+       c = 189,000 / (10 x 50) = 378 J/kg K
+  iii. L = 214 kJ/kg, 3 kg oxygen: H = 3 x 214,000 = 642,000 J = 642 kJ
+* ASSIGNMENT:
+  i.  Methods of determination [SUPPLEMENT]:
+      - c: METHOD OF MIXTURES (hot solid into water in a lagged calorimeter;
+        heat lost = heat gained) or ELECTRICAL METHOD (IVt = mc theta).
+      - l of fusion: add dried ice to warm water in a calorimeter; heat lost by
+        water and calorimeter = ml + heat to warm the melted ice.
+      - L of vaporization: pass dry steam into cool water; heat gained =
+        mL + heat lost by the condensed water; or boil with an electric heater
+        and use IVt = mL.
+  ii. Heat to completely evaporate 5 kg of "water at -10 C".
+      CHECK: water at -10 C is normally ice. Taken here as ICE at -10 C.
+      Constants: c ice 2100, l = 3.36 x 10^5, c water 4200 (Example 2);
+      L = 2.26 x 10^6 J/kg (Week 10 assignment).
+      warm ice:    5 x 2100 x 10    =    105,000 J
+      melt:        5 x 336,000      =  1,680,000 J
+      warm water:  5 x 4200 x 100   =  2,100,000 J
+      vaporize:    5 x 2,260,000    = 11,300,000 J
+      TOTAL                         = 15,185,000 J (about 15.2 MJ)
+
+================================================================================
+MODULE 7: THE GAS LAWS (WEEK 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 THE LAWS
+--------------------------------------------------------------------------------
+Gas laws are relations between the variables of state: PRESSURE, VOLUME and
+TEMPERATURE. Gases behave similarly under normal conditions but show deviations
+when conditions change.
+
+BOYLE'S LAW: the volume of a fixed mass of gas is inversely proportional to the
+pressure at constant temperature.      P1V1 = P2V2
+CHARLES' LAW: the volume of a fixed mass of gas at constant pressure is directly
+proportional to the absolute temperature.      V1/T1 = V2/T2
+PRESSURE (GAY-LUSSAC'S) LAW: the pressure of a fixed mass of gas at constant
+volume is proportional to its absolute temperature.      P1/T1 = P2/T2
+GENERAL GAS EQUATION:      P1V1/T1 = P2V2/T2
+IDEAL GAS EQUATION:        PV = nRT  (n = mass / molar mass; R a constant)
+STP: T = 273 K, P = 76 cm Hg.
+TEMPERATURE: T (K) = t (degrees C) + 273
+
+GRAPHS:
+   P |.              P |      /         V |      /
+     | .               |    /             |    /
+     |  '.             |  /               |  /
+     |    ''--..       |/                 |/
+     +--------- V      +--------- 1/V     +--------- T (K)
+      Boyle             Boyle              Charles
+V or P against t in degrees C: a straight line that cuts the temperature axis at
+-273.16 degrees C (V0 or P0 is the value at 0 degrees C).
+
+--------------------------------------------------------------------------------
+### 7.2 CLASS EXAMPLES
+--------------------------------------------------------------------------------
+EXAMPLE 1 (Boyle): 960 mm Hg, 3 m^3 -> 4.5 m^3.
+    P2 = 960 x 3 / 4.5 = 640 mm Hg
+EXAMPLE 2 (Charles): 200 cm^3 at 10 C heated to 90 C.
+    V2 = 200 x 363 / 283 = 256.54 cm^3
+EXAMPLE 3 (Pressure): 90 cm Hg at 20 C -> 70 C.
+    P2 = 90 x 343 / 293 = 105.36 cm Hg
+    CHECK: the note prints 105.3. To 1 decimal place it is 105.4 cm Hg.
+
+--------------------------------------------------------------------------------
+### 7.3 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 8)
+--------------------------------------------------------------------------------
+* CLASS WORK (class activity):
+  1. Define Boyle's and Charles' laws  ->  See 7.1.
+  2. 20 cm^3 at 5 C and 760 mm Hg; find V at 30 C and 800 mm Hg.
+     T1 = 278 K ; T2 = 303 K
+     V2 = P1V1T2 / (T1P2) = (760 x 20 x 303) / (278 x 800) = 20.71 cm^3
+* ASSIGNMENT:
+  1. 8 litres at 23 C and 70 cm Hg; volume at s.t.p.?
+     V2 = (70 x 8 x 273) / (296 x 76) = 6.80 litres
+  2. Waves [SUPPLEMENT; not taught in this master note]:
+     A wave is a disturbance that transfers energy through a medium or space
+     without transferring matter. Types: mechanical (needs a medium: sound,
+     water) and electromagnetic (needs none: light, radio). Classes:
+     transverse (vibration at right angles to travel) and longitudinal
+     (vibration along the direction of travel).
+  3. Electromagnetic waves [SUPPLEMENT; not taught in this master note]:
+     Waves of oscillating electric and magnetic fields. Properties: transverse;
+     travel in vacuum at 3 x 10^8 m/s; can be reflected, refracted, diffracted
+     and polarised; carry no charge.
+     +-------------+------------------------+-------------------------------+
+     | COMPONENT   | A USE                  | A DETECTOR                    |
+     +-------------+------------------------+-------------------------------+
+     | Radio       | broadcasting           | aerial with receiver          |
+     | Microwave   | cooking, radar         | microwave receiver (diode)    |
+     | Infrared    | remote controls        | thermopile                    |
+     | Visible     | seeing                 | eye, photographic film        |
+     | Ultraviolet | sterilising            | fluorescent material          |
+     | X-rays      | imaging bones          | photographic film             |
+     | Gamma rays  | treating cancer        | Geiger-Muller tube            |
+     +-------------+------------------------+-------------------------------+
+
+================================================================================
+MODULE 8: KINETIC THEORY OF GASES AND VAPOUR PRESSURE (WEEK 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 8.1 KINETIC THEORY
+--------------------------------------------------------------------------------
+It explains the behaviour and properties of gases by the continuous, random
+motion of their particles (molecules or atoms).
+ASSUMPTIONS:
+  1. A gas has a large number of tiny particles moving randomly in all
+     directions.
+  2. Particles are widely separated; their own volume is negligible compared
+     with the volume of the gas.
+  3. They move in straight lines until they collide with each other or the
+     walls.
+  4. Collisions are perfectly elastic (no kinetic energy lost).
+  5. Forces of attraction or repulsion are negligible except during collisions.
+  6. Average kinetic energy is directly proportional to absolute temperature.
+
+PROPERTIES EXPLAINED:
+  - Pressure: particles collide with the container walls.
+  - Temperature: raising it increases average kinetic energy.
+  - Diffusion: random motion makes gases spread and mix.
+  - Expansion: heated particles move faster and take up more volume at constant
+    pressure.
+
+    Ek = (3/2) kT
+    Ek = average kinetic energy of a molecule ; k = Boltzmann constant ;
+    T = absolute temperature (K)
+    (OCR variants: Ek=32kTE_k=\frac{3}{2}kTEk=23kT ; EkE_kEk ; kkk ; TTT)
+
+APPLICATIONS: a tyre gets harder when heated; perfume smell spreads through a
+room; gases expand when heated; links between P, V and T.
+
+--------------------------------------------------------------------------------
+### 8.2 VAPOUR PRESSURE
+--------------------------------------------------------------------------------
+VAPOUR PRESSURE: the pressure exerted by vapour formed when a liquid evaporates
+in a closed container.
+SATURATED VAPOUR: a vapour in contact with its own liquid in a confined space.
+It is saturated when molecules leaving the liquid per unit time equal those
+returning: DYNAMIC EQUILIBRIUM.
+S.V.P (saturated vapour pressure):
+  - increases with temperature
+  - does not obey Boyle's or Charles' law
+  - is independent of volume at any given temperature
+An UNSATURATED vapour obeys both laws.
+BOILING POINT: temperature at which s.v.p equals atmospheric pressure.
+
+--------------------------------------------------------------------------------
+### 8.3 RELATIVE HUMIDITY AND DEW POINT
+--------------------------------------------------------------------------------
+RELATIVE HUMIDITY (R.H): ratio of the mass of water vapour in a volume of air to
+the mass needed to saturate the same volume at the same temperature, as a
+percentage. Measured with a HYGROMETER.
+    R.H = (water vapour in air / water vapour at saturation) x 100
+    R.H = (s.v.p at dew point / s.v.p at air temperature) x 100
+DEW POINT: temperature at which the water vapour present in the air is just
+enough to saturate it.
+MIST, FOG, CLOUDS form when air is cooled to its dew point. Mist forms at night
+when the ground cools rapidly and vapour condenses on tiny dust particles. Very
+dense mist with low visibility is fog. Clouds are mist formed high in the sky.
+
+--------------------------------------------------------------------------------
+### 8.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 10)
+--------------------------------------------------------------------------------
+* CLASS WORK (class activity):
+  i.   Two assumptions  ->  random motion; perfectly elastic collisions.
+  ii.  S.V.P: pressure of a vapour in dynamic equilibrium with its own liquid.
+       R.H: see 8.3.
+  iii. R.H = (0.05 g / 0.15 g) x 100 = 33.3%
+* ASSIGNMENT:
+  1. 1 kg copper moved from boiling water (100 C) onto ice (0 C).
+     c = 400 J/kg K ; l = 333 x 10^3 J/kg
+     CHECK: the printed value is garbled: "333 x lO'jkg'1". The power 10^3 is
+     assumed (the usual value for ice).
+     (OCR variants: lkg ; courier = copper ; 400Jkg lK'1)
+     heat lost = 1 x 400 x 100 = 40,000 J
+     mass melted = 40,000 / 333,000 = 0.120 kg (120 g)
+  2. 4 kg steam and 4 kg water, both cooled from 100 C to 80 C.
+     L = 2,260,000 J/kg ; c = 4200 J/kg K
+     steam: (4 x 2,260,000) + (4 x 4200 x 20) = 9,040,000 + 336,000
+          = 9,376,000 J
+     water: 336,000 J
+     difference = 9,040,000 J (9.04 MJ), the latent heat of the steam
+     (OCR variants: 2,260,000jkg'\ ; w'ater ; 4200Jkg' K 1)
+
+================================================================================
+MODULE 9: HIGH-YIELD PHYSICS CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 9.1 QUICK REFERENCE: CORE CONCEPTS
+--------------------------------------------------------------------------------
+DRILL 1:  Measure of inertia?                      -> Mass.
+DRILL 2:  Unit of impulse?                         -> N s.
+DRILL 3:  Dimension of momentum?                   -> MLT^-1.
+DRILL 4:  Conserved in all collisions?             -> Momentum.
+DRILL 5:  Lift accelerating upwards, reaction?     -> m(g + a).
+DRILL 6:  Reaction in a freely falling lift?       -> Zero.
+DRILL 7:  Slope of displacement-time graph?        -> Velocity.
+DRILL 8:  Vertical velocity at maximum height?     -> Zero.
+DRILL 9:  Horizontal acceleration of projectile?   -> Zero.
+DRILL 10: Wheelbarrow is which order of lever?     -> Second (load in middle).
+DRILL 11: Unit of velocity ratio?                  -> None.
+DRILL 12: M.A = 3, V.R = 4. Efficiency?            -> 75%.
+DRILL 13: V.R of an inclined plane at 30 degrees?  -> 1/sin 30 = 2.
+DRILL 14: Which is a vector: mass, speed, force?   -> Force.
+DRILL 15: Force that balances all the others?      -> Equilibrant.
+DRILL 16: Ball on a smooth level table?            -> Neutral equilibrium.
+DRILL 17: Unit of specific heat capacity?          -> J/kg K.
+DRILL 18: Temperature during a change of state?    -> Constant.
+DRILL 19: Law with constant temperature?           -> Boyle's.
+DRILL 20: 27 degrees C in kelvin?                  -> 300 K.  [SUPPLEMENT]
+DRILL 21: Pressure at STP?                         -> 76 cm Hg.
+DRILL 22: Instrument for relative humidity?        -> Hygrometer.
+DRILL 23: S.V.P at the boiling point equals?       -> Atmospheric pressure.
+DRILL 24: Ek of a gas molecule is proportional to? -> Absolute temperature.
+
+================================================================================
+MODULE 10: PHYSICS ACRONYMS, SYMBOLS & CODES
+================================================================================
+1.  M.A: Mechanical Advantage (no unit).
+2.  V.R: Velocity Ratio (no unit).
+3.  C.G: Centre of Gravity.
+4.  S.V.P: Saturated Vapour Pressure.
+5.  R.H: Relative Humidity (%).
+6.  STP: Standard Temperature and Pressure (273 K, 76 cm Hg).
+7.  S.I: International System of units [SUPPLEMENT expansion].
+8.  KE: Kinetic Energy (J).
+9.  PE: Potential Energy (J).
+10. s.h.c: specific heat capacity (J/kg K).
+11. s.l.h.f: specific latent heat of fusion (J/kg).
+12. NECO: National Examinations Council [SUPPLEMENT expansion].
+
+================================================================================
+MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+[* COVERS WEEKS 1-6, 8 AND 10]
+================================================================================
+HOW TO USE THIS MODULE:
+  1. Read the question and spot the TRIGGER KEYWORDS (Section 11.0).
+  2. Jump to the matching RECIPE.
+  3. Follow the steps in order, show every line of working, finish with the
+     correct UNIT / SIGN.
+  4. Do the FINAL CHECK before moving on.
+
+--------------------------------------------------------------------------------
+### 11.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+--------------------------------------------------------------------------------
+IF THE QUESTION SAYS...                                  USE
+-------------------------------------------------------  ----------
+"collides", "sticks", "recoil", "fired into"             RECIPE 1
+"impulse", "force for a short time", "thrust"            RECIPE 2
+"lift", "elevator", "reaction of the floor"              RECIPE 3
+"string over a pulley", "connected", "tension"           RECIPE 4
+"accelerates", "brakes", "retardation", "dropped"        RECIPE 5
+"velocity-time graph", "sketch the motion"               RECIPE 6
+"projected at an angle", "range", "time of flight"       RECIPE 7
+"projected horizontally", "from the top of a tower"      RECIPE 8
+"efficiency", "effort", "load", "M.A"                    RECIPE 9
+"screw jack", "wheel and axle", "gear", "inclined"       RECIPE 10
+"resultant of", "resolve", "components"                  RECIPE 11
+"supported by two cords", "hung by ropes"                RECIPE 12
+"uniform rod", "moments", "pivot", "beam"                RECIPE 13
+"heat required", "heater", "specific heat capacity"      RECIPE 14
+"melt", "boil", "evaporate", "ice into hot water"        RECIPE 15
+"fixed mass of gas", "s.t.p"                             RECIPE 16
+"relative humidity", "dew point"                         RECIPE 17
+
+--------------------------------------------------------------------------------
+### 11.1 MASTER CONSTANTS, FORMULAS & KEY FACTS SHEET (MEMORIZE)
+--------------------------------------------------------------------------------
+CONSTANTS / KEY FACTS:
+  - g = 10 m/s^2                       (motion, weight)
+  - 0 degrees C = 273 K                (gas laws)
+  - STP = 273 K, 76 cm Hg
+  - c water = 4200 J/kg K ; c ice = 2100 J/kg K ; c aluminium = 900 J/kg K
+  - c copper = 400 J/kg K
+  - l fusion of ice = 3.36 x 10^5 J/kg (Week 10 uses 3.33 x 10^5)
+  - L vaporization of water = 2.26 x 10^6 J/kg
+FORMULAS:
+  - p = mv ; F = ma ; Impulse = Ft = m(v - u) ; F = Rv (rocket)
+  - v = u + at ; s = ut + 1/2 at^2 ; v^2 = u^2 + 2as ; s = (u + v)t/2
+  - KE = 1/2 mv^2 ; PE = mgh ; Work = F x d ; Power = work / time
+  - T = 2u sin(th)/g ; H = u^2 sin^2(th)/2g ; R = u^2 sin(2 th)/g
+  - M.A = L/E ; V.R = effort distance / load distance
+  - Efficiency = M.A / V.R x 100%
+  - R^2 = P^2 + Q^2 + 2PQ cos(th) ; Moment = F x perpendicular distance
+  - H = mc theta ; H = ml ; H = mL ; Pt = mc theta
+  - P1V1/T1 = P2V2/T2 ; PV = nRT ; Ek = (3/2)kT
+KEY UNITS / CONVERSIONS:
+  - km/h to m/s: x 5/18
+  - 1 kg = 1000 g ; weight (N) = mass (kg) x g
+  - 1 kJ = 1000 J ; 1 MJ = 10^6 J ; 1 minute = 60 s
+  - V.R lengths must be in the SAME unit (mm with mm)
+
+--------------------------------------------------------------------------------
+RECIPE 1: COLLISIONS AND CONSERVATION OF MOMENTUM
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "concave mirror", "convex mirror", "object placed 20 cm from mirror", "real image formed at", "virtual image", "magnification", "focal length", "radius of curvature".
-2. FORMULAS TO USE:
-   - Focal length vs Radius: f = r / 2
-   - Mirror Formula: 1/f = 1/u + 1/v
-   - Linear Magnification: m = v / u = Image Height (h_i) / Object Height (h_o)
-   - SIGN CONVENTION ("Real-Is-Positive"):
-     * Real object distance u: ALWAYS positive (+).
-     * Concave mirror focus: Real focus, so f is POSITIVE (+).
-     * Convex mirror focus: Virtual focus, so f is NEGATIVE (-).
-     * Real image: v is POSITIVE (+).
-     * Virtual image (behind mirror / upright): v is NEGATIVE (-).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify mirror type: Concave (f > 0) or Convex (f < 0).
-   - Step 2: Extract given values: object distance u, image distance v, or magnification m.
-   - Step 3: If image is virtual, assign a negative sign to v (e.g. v = -30 cm).
-   - Step 4: Substitute into 1/f = 1/u + 1/v to solve for the missing variable.
-   - Step 5: If finding magnification: m = |v / u|.
+   - "collides", "stick together", "recoil", "fired into"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - m1u1 + m2u2 = m1v1 + m2v2 ; if stuck: = (m1 + m2)V
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: choose a positive direction.
+   - Step 2: convert g to kg; opposite velocities are negative.
+   - Step 3: equate momentum before and after; solve.
+4. WORKED EXAMPLE (Week 1):
+   * 0.05 ub = 10.05 x 0.5
+   * ANSWER: ub = 100.5 m/s
+5. SHORTCUT: stuck from rest: V = m1u1 / (m1 + m2).
+6. COMMON MISTAKES: grams left unconverted; missing minus sign.
+7. FINAL CHECK: total momentum before = after.
 
 --------------------------------------------------------------------------------
-RECIPE 2: SNELL'S LAW & REFRACTIVE INDEX (n)
+RECIPE 2: IMPULSE AND FORCE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "refraction of light", "angle of incidence", "angle of refraction", "refractive index of glass/water", "speed of light in medium", "real depth and apparent depth".
-2. FORMULAS TO USE:
-   - Snell's Law (air to medium): n = sin(i) / sin(r)
-   - Wave Speed / Wavelength Ratio: n = c / v = λ_air / λ_medium (where c = 3.0 × 10^8 m/s)
-   - Depth Ratio: n = Real Depth / Apparent Depth
-   - Apparent Displacement / Upward shift: d_shift = Real Depth × (1 - 1/n)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify whether light travels from Air -> Medium (n = sin i / sin r) or Medium -> Air (1/n = sin r / sin i).
-   - Step 2: For Real & Apparent Depth: identify total thickness of medium (Real Depth) and apparent position.
-   - Step 3: Rearrange formula to isolate the target:
-     * To find apparent depth: Apparent Depth = Real Depth / n.
-     * To find angle of refraction r: sin(r) = sin(i) / n  =>  r = arcsin[sin(i) / n].
+   - "impulse", "jerk", "thrust", "force acting for t seconds"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Impulse = Ft = m(v - u) ; F = ma
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: pick ONE body.
+   - Step 2: find its change in momentum.
+   - Step 3: divide by t if force is wanted.
+4. WORKED EXAMPLE (Week 1, tow rope):
+   * 2500 x (2 - 0)
+   * ANSWER: 5,000 N s
+5. SHORTCUT: impulse = momentum gained.
+6. COMMON MISTAKES: using the total mass instead of one body.
+7. FINAL CHECK: unit N s; direction stated.
 
 --------------------------------------------------------------------------------
-RECIPE 3: CRITICAL ANGLE & TOTAL INTERNAL REFLECTION (TIR)
+RECIPE 3: LIFTS
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "critical angle", "total internal reflection", "TIR", "grazing emergence", "light traveling from dense to rare medium", "optical fiber core".
-2. FORMULAS TO USE:
-   - sin(c) = 1 / n   or   n = 1 / sin(c)
-   - Critical angle: c = arcsin(1 / n)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Note the two conditions required for TIR:
-     (a) Light must travel from an optically DENSER medium toward an optically RARER medium (e.g. glass to air, water to air).
-     (b) Angle of incidence i must EXCEED the critical angle c (i > c).
-   - Step 2: Substitute refractive index n into sin(c) = 1 / n.
-   - Step 3: Take the inverse sine (arcsin) to find angle c in degrees. (e.g. for glass n = 1.5, sin c = 1/1.5 = 0.6667 => c = 41.8° ≈ 42°).
+   - "lift", "elevator", "reaction", "apparent weight"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - up: R = m(g + a) ; down: R = m(g - a) ; a = 0: R = mg
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: decide the direction of ACCELERATION.
+   - Step 2: pick the formula; substitute.
+4. WORKED EXAMPLE [SUPPLEMENT; no class question]:
+   * 60 kg, accelerating up at 2 m/s^2: R = 60 x (10 + 2)
+   * ANSWER: 720 N.  Verify: 720 - 600 = 60 x 2
+5. SHORTCUT: "up adds, down subtracts".
+6. COMMON MISTAKES: thinking constant velocity changes R.
+7. FINAL CHECK: R > mg only when acceleration is upward.
 
 --------------------------------------------------------------------------------
-RECIPE 4: SOUND WAVES & ECHO SOUNDING / SONAR
+RECIPE 4: CONNECTED PARTICLES
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "echo heard after t seconds", "speed of sound in air / water", "distance to the cliff / wall / obstacle", "depth of the sea", "SONAR", "ultrasonic sound pulse", "man claps between two walls".
-2. FORMULAS TO USE:
-   - Wave equation: v = f * λ
-   - Echo Round-Trip Formula: Total Distance = 2 * d = v * t
-   - One-Way Distance to Obstacle / Sea Depth: d = (v * t) / 2
-   - Reflection between two walls: t1 = 2d1 / v, t2 = 2d2 / v.
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Write down speed of sound v (usually 330–340 m/s in air, ~1,500 m/s in seawater).
-   - Step 2: Note the round-trip echo time t (in seconds).
-   - Step 3: Multiply v by t, then DIVIDE BY 2 (because the sound wave travels to the obstacle and bounces back, covering double the distance!).
-4. WATCH OUT / EXAM TRAP:
-   - Forgetting to divide by 2 is the #1 mistake in echo sounding exams. Always use d = (v * t) / 2 for echoes!
+   - "light string", "smooth pulley", "tension"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - write F = ma for EACH mass, then add.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: draw forces.  Step 2: one equation per mass.
+   - Step 3: add to remove T; find a, then T.
+4. WORKED EXAMPLE [SUPPLEMENT; no class question]:
+   * m1 = 2 kg, m2 = 3 kg both hanging: a = 10 x 1 / 5 = 2 m/s^2
+   * T = m1(g + a) = 2 x 12
+   * ANSWER: a = 2 m/s^2, T = 24 N.  Verify: 30 - 24 = 3 x 2
+5. SHORTCUT: a = (net driving force) / (total mass).
+6. COMMON MISTAKES: giving the table mass a weight term along the table.
+7. FINAL CHECK: for hanging masses, T lies between the two weights.
 
 --------------------------------------------------------------------------------
-RECIPE 5: DEFECTS OF VISION & CORRECTIVE LENS CALCULATIONS
+RECIPE 5: EQUATIONS OF MOTION
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "short-sighted person / myopia", "cannot see clearly beyond 80 cm", "far point is at d", "long-sighted person / hypermetropia", "cannot read closer than 60 cm", "near point is at d", "focal length of correcting spectacle lens", "power of lens in dioptres".
-2. FORMULAS TO USE:
-   - Lens Power: P = 1 / f(in meters) = 100 / f(in cm)  (Units: Dioptres, D)
-   - MYOPIA (Short-Sightedness):
-     * Corrected with Diverging (Concave) Lens:
-     * To see distant objects (u = ∞): 1/f = 1/∞ + 1/v = 0 - 1/d_far  =>  f = -d_far
-     * Corrective focal length f = -(Far Point). Power is negative (-D).
-   - HYPERMETROPIA (Long-Sightedness):
-     * Corrected with Converging (Convex) Lens:
-     * Standard normal near point D = 25 cm (0.25 m).
-     * Object placed at u = +25 cm; virtual image created at person's defective near point v = -d_near.
-     * Lens Formula: 1/f = 1/25 - 1/d_near. Power is positive (+D).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Diagnose defect:
-     * If cannot see far: Myopia -> use f = -d_far.
-     * If cannot see near (e.g., book at 25 cm): Hypermetropia -> use 1/f = 1/25 - 1/d_near.
-   - Step 2: Compute focal length f.
-   - Step 3: Convert f to meters, then calculate Power P = 1 / f (in m).
+   - "from rest", "brakes", "retardation", "dropped", "thrown up"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - v = u + at ; s = ut + 1/2 at^2 ; v^2 = u^2 + 2as
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: list u, v, a, s, t.  Step 2: convert units.
+   - Step 3: choose the equation without the unwanted letter.
+4. WORKED EXAMPLE (Week 2):
+   * 0 = 15^2 - 2 x a x 225
+   * ANSWER: a = 0.5 m/s^2 retardation
+5. SHORTCUT: thrown up and back to start: total time = 2u/g.
+6. COMMON MISTAKES: leaving km/h; wrong sign for g.
+7. FINAL CHECK: substitute into a second equation.
 
 --------------------------------------------------------------------------------
-RECIPE 6: ELECTROSTATICS — COULOMB'S INVERSE SQUARE LAW
+RECIPE 6: VELOCITY-TIME GRAPHS
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "electrostatic force between two charges", "charges of q1 and q2", "separated by a distance of r", "permittivity of free space", "Coulomb constant k = 9.0 × 10^9 N m²/C²".
-2. FORMULAS TO USE:
-   - F = (k * |q1 * q2|) / r²
-   - where k = 1 / (4πε0) = 9.0 × 10^9 N·m²/C², r is distance in meters (m), q1 and q2 in Coulombs (C).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Convert all charges to Coulombs (C): 1 μC = 10^(-6) C, 1 nC = 10^(-9) C.
-   - Step 2: Convert separation distance r to METERS (m): e.g. 5 cm = 0.05 m.
-   - Step 3: Square the distance: r².
-   - Step 4: Multiply charges: |q1 × q2|, multiply by 9.0 × 10^9, and divide by r².
-   - Step 5: Like charges repel; opposite charges attract.
+   - "sketch the graph", "total distance"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - slope = acceleration ; area = distance
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: plot the corner points.  Step 2: slopes.  Step 3: areas.
+4. WORKED EXAMPLE (Week 2 assignment):
+   * 75 + 450 + 150
+   * ANSWER: 675 m
+5. SHORTCUT: trapezium: 1/2 (total time + steady time) x top speed.
+6. COMMON MISTAKES: using clock time instead of duration.
+7. FINAL CHECK: axes labelled with units.
 
 --------------------------------------------------------------------------------
-RECIPE 7: CAPACITANCE OF PARALLEL PLATE CAPACITORS & COMBINATIONS
+RECIPE 7: PROJECTILE AT AN ANGLE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "parallel plate capacitor", "plate area A", "separation distance d", "dielectric constant ε_r", "capacitors in series", "capacitors in parallel", "energy stored in capacitor".
-2. FORMULAS TO USE:
-   - Single Capacitor: C = (ε0 * εr * A) / d  (where ε0 = 8.85 × 10^(-12) F/m)
-   - Charge & Voltage: Q = C * V
-   - Capacitors in PARALLEL:
-     * C_total = C1 + C2 + C3 + ...
-     * Total charge: Q_total = Q1 + Q2 + ...
-     * Voltage V is the SAME across all parallel branches.
-   - Capacitors in SERIES:
-     * 1 / C_total = 1 / C1 + 1 / C2 + 1 / C3 + ...
-     * For two capacitors: C_total = (C1 * C2) / (C1 + C2)
-     * Charge Q is the SAME across all series capacitors.
-     * Total voltage: V_total = V1 + V2 + ...
-   - Energy Stored in Capacitor (W):
-     * W = 1/2 * Q * V = 1/2 * C * V² = Q² / (2C)   (Units: Joules, J)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Check whether capacitors are in Series or Parallel.
-     * If Parallel: Simply add them up: C1 + C2.
-     * If Series: Use product-over-sum for two capacitors: (C1 × C2) / (C1 + C2).
-   - Step 2: To find total charge Q: Q = C_total × V_battery.
-   - Step 3: To find energy stored: use W = 1/2 * C_total * V².
+   - "angle to the horizontal", "range", "maximum height"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - ux = u cos th ; uy = u sin th ; T, H, R formulas
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: split u.  Step 2: vertical for time and height.
+   - Step 3: horizontal for range.
+4. WORKED EXAMPLE (Week 3 assignment):
+   * uy = 42 sin 30 = 21
+   * ANSWER: H = 21^2 / 20 = 22.05 m
+5. SHORTCUT: maximum range at 45 degrees [SUPPLEMENT].
+6. COMMON MISTAKES: speed at the top taken as zero.
+7. FINAL CHECK: T = 2 x time to maximum height.
+
+--------------------------------------------------------------------------------
+RECIPE 8: HORIZONTAL OR VERTICAL LAUNCH FROM A HEIGHT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "projected horizontally from a height", "top of a tower"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - horizontal launch: h = 1/2 gt^2 ; x = ut
+   - upward launch: H = h + u^2 / 2g
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: find t from the vertical motion.  Step 2: x = ut.
+4. WORKED EXAMPLE (Week 3):
+   * t = sqrt(2 x 30 / 10) = 2.449 s
+   * ANSWER: x = 20 x 2.449 = 49.0 m
+5. SHORTCUT: fall time does not depend on horizontal speed.
+6. COMMON MISTAKES: putting the horizontal speed into h = ut + 1/2 gt^2.
+7. FINAL CHECK: did the question ask for height above ground or above tower?
+
+--------------------------------------------------------------------------------
+RECIPE 9: M.A, V.R AND EFFICIENCY
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "efficiency", "effort", "load", "energy lost"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - M.A = L/E ; efficiency = M.A/V.R x 100%
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: change mass to weight.  Step 2: find V.R from distances.
+   - Step 3: M.A = efficiency x V.R.  Step 4: effort or load.
+4. WORKED EXAMPLE (Week 4):
+   * M.A = 0.75 x 4 = 3
+   * ANSWER: E = 1000/3 = 333.33 N
+5. SHORTCUT: E = L / (efficiency x V.R), efficiency as a decimal.
+6. COMMON MISTAKES: using mass (kg) as the load.
+7. FINAL CHECK: efficiency below 100%; M.A not above V.R.
+
+--------------------------------------------------------------------------------
+RECIPE 10: VELOCITY RATIO OF A NAMED MACHINE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "screw jack", "wheel and axle", "gear", "inclined plane"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - screw 2 pi r / p ; wheel R/r ; plane 1/sin th
+   - gears driven teeth / driving teeth
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: same units.  Step 2: V.R.  Step 3: use Recipe 9.
+4. WORKED EXAMPLE (Week 4 assignment):
+   * V.R = 2 x 22/7 x 700 / 4.4
+   * ANSWER: 1000 (no unit)
+5. SHORTCUT: wheel and axle: diameter ratio = radius ratio.
+6. COMMON MISTAKES: mm mixed with cm; giving V.R a unit.
+7. FINAL CHECK: V.R matches the machine's geometry.
+
+--------------------------------------------------------------------------------
+RECIPE 11: RESULTANT AND RESOLUTION
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "resultant", "resolve", "inclined at"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - two forces: cosine rule ; many: X, Y, R = sqrt(X^2 + Y^2)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: measure each angle from the x-axis.
+   - Step 2: add components with signs.  Step 3: R and direction.
+4. WORKED EXAMPLE (Week 5):
+   * R^2 = 25 + 9 + 30 cos 50 = 53.28
+   * ANSWER: R = 7.30 units
+5. SHORTCUT: at 90 degrees use Pythagoras.
+6. COMMON MISTAKES: using an angle from the vertical with cos for x.
+7. FINAL CHECK: R lies between P - Q and P + Q.
+
+--------------------------------------------------------------------------------
+RECIPE 12: THREE FORCES IN EQUILIBRIUM
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "supported by two cords", "tension in each rope"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - P/sin A = Q/sin B = W/sin C ; or sum of Fx = 0, Fy = 0
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: draw the force triangle.  Step 2: find its angles.
+   - Step 3: sine rule.
+4. WORKED EXAMPLE (Week 5):
+   * P = 20 sin 50 / sin 100
+   * ANSWER: P = 15.56 N, Q = 10.15 N
+5. SHORTCUT: equal angles from vertical: T = W / (2 cos th).
+6. COMMON MISTAKES: pairing each cord with its own angle in the sine rule.
+7. FINAL CHECK: vertical parts add to W.
+
+--------------------------------------------------------------------------------
+RECIPE 13: MOMENTS ON A ROD OR BEAM
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "uniform rod", "pivot", "supported at", "beam"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - clockwise moments = anticlockwise ; up forces = down forces
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: draw; put the rod's weight at its centre.
+   - Step 2: mass to newtons.  Step 3: take moments about one support.
+   - Step 4: other force from up = down.
+4. WORKED EXAMPLE (Week 4 evaluation):
+   * T1 x 70 = 1800
+   * ANSWER: T1 = 25.71 N, T2 = 11.29 N
+5. SHORTCUT: pivot at an unknown force removes it from the equation.
+6. COMMON MISTAKES: forgetting the rod's weight; distances from wrong end.
+7. FINAL CHECK: take moments about the other support.
+
+--------------------------------------------------------------------------------
+RECIPE 14: HEATING WITHOUT CHANGE OF STATE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "raise the temperature", "heater of power"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - H = mc theta ; Pt = mc theta
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: kg and seconds.  Step 2: theta = change.  Step 3: solve.
+4. WORKED EXAMPLE (Week 6):
+   * c = 500 x 378 / (10 x 50)
+   * ANSWER: 378 J/kg K
+5. SHORTCUT: a change of 1 degree C equals a change of 1 K.
+6. COMMON MISTAKES: minutes left unconverted; adding 273 to a difference.
+7. FINAL CHECK: unit J or J/kg K.
+
+--------------------------------------------------------------------------------
+RECIPE 15: CHANGE OF STATE AND MIXTURES
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "melt", "evaporate", "steam", "ice at -10"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - H = mc theta for each warming; H = ml or mL for each change of state
+   - heat lost = heat gained
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: list the stages in order.  Step 2: find each.  Step 3: add.
+4. WORKED EXAMPLE (Week 6):
+   * 3,150 + 50,400 + 9,450
+   * ANSWER: 63,000 J
+5. SHORTCUT: sketch the temperature steps first.
+6. COMMON MISTAKES: leaving out the latent heat stage.
+7. FINAL CHECK: every stage counted once.
+
+--------------------------------------------------------------------------------
+RECIPE 16: GAS LAWS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "fixed mass of gas", "constant pressure/volume", "s.t.p"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - P1V1/T1 = P2V2/T2 (cancel whatever is constant)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: temperatures to kelvin.  Step 2: list values.  Step 3: solve.
+4. WORKED EXAMPLE (Week 8):
+   * V2 = 760 x 20 x 303 / (278 x 800)
+   * ANSWER: 20.71 cm^3
+5. SHORTCUT: matching pressure units cancel (mm Hg with mm Hg).
+6. COMMON MISTAKES: using degrees C.
+7. FINAL CHECK: hotter -> bigger V; higher P -> smaller V.
+
+--------------------------------------------------------------------------------
+RECIPE 17: RELATIVE HUMIDITY
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "relative humidity", "dew point"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - R.H = actual / saturation x 100
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: same temperature and volume.  Step 2: divide; x 100.
+4. WORKED EXAMPLE (Week 10):
+   * 0.05 / 0.15 x 100
+   * ANSWER: 33.3%
+5. SHORTCUT: at the dew point R.H = 100%.
+6. COMMON MISTAKES: inverting the ratio.
+7. FINAL CHECK: answer is between 0 and 100%.
+
+--------------------------------------------------------------------------------
+### 11.2 REFERENCE TABLES FROM CLASS
+--------------------------------------------------------------------------------
+Collisions: 1.4 | Lifts: 1.6 | Gravity equations: 2.3 | Projectile: 3.2
+Levers: 4.2 | Equilibrium types: 5.7
+
+--------------------------------------------------------------------------------
+### 11.3 SOLVED PRACTICE: WHERE TO FIND CHECKED ANSWERS
+--------------------------------------------------------------------------------
+Week 1: 1.9 | Week 2: 2.5 | Week 3: 3.3 | Week 4: 4.7 | Week 5: 5.8
+Week 6: 6.4 | Week 8: 7.3 | Week 10: 8.4
+
+--------------------------------------------------------------------------------
+### 11.4 TOP 25 EXAM TRAPS & MISTAKES TO AVOID
+--------------------------------------------------------------------------------
+ 1. Momentum is a vector: opposite directions need opposite signs.
+ 2. Momentum is conserved in a collision; kinetic energy may not be.
+ 3. Convert grams to kilograms before using p = mv.
+ 4. A lift at constant velocity gives R = mg, not weightlessness.
+ 5. Distance is scalar; displacement is vector.
+ 6. Convert km/h to m/s (x 5/18).
+ 7. Retardation is stated as a positive size of negative acceleration.
+ 8. Upward motion uses -g.
+ 9. At the top of a projectile path, only the VERTICAL velocity is zero.
+10. Time of flight is twice the time to maximum height.
+11. Load is a force: multiply mass by g.
+12. V.R and M.A have no units.
+13. Efficiency uses work output over work input, never the reverse.
+14. Third order levers have M.A below 1.
+15. The equilibrant is OPPOSITE to the resultant.
+16. cos goes with the angle's adjacent side; check where it is measured from.
+17. A uniform rod's weight acts at its centre.
+18. Moments use PERPENDICULAR distance.
+19. Specific heat capacity (per kg) is not heat capacity (whole body).
+20. Do not forget latent heat when the state changes.
+21. Gas law temperatures must be in kelvin.
+22. S.V.P does not obey Boyle's law.
+23. Relative humidity is a percentage.
+24. Write the unit on every final answer.
+25. Not showing steps: marks are awarded for formulas, substitutions and units!
 
 ================================================================================
 END OF PHYSICS KNOWLEDGE BASE
 ================================================================================
 
+
+================================================================================
+
+MODULE 0: WAVES
+
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+
+### 0.1 OBJECTIVES & DEFINITION OF A WAVE
+
+--------------------------------------------------------------------------------
+
+1. Objectives:
+
+   - definition of wave
+
+   - list out the types & classes of waves
+
+   - terminologies used in waves
+
+
+
+2. Definition of a WAVE:
+
+   - A wave is a disturbance which transfers energy from one point of a medium to another without causing any permant displacement of the particles of the medium
+
+     (OCR variants: "permant" as written in notebook for "permanent")
+
+
+
+3. Definition of WAVE MOTION:
+
+   - Wave motion is the transfer of energy from one point to another due to the disturbance
+
+
+
+4. PULSE and Ripples:
+
+   - The falling stone creates a disturbance of the calm water surface & produces ripples. Such ripples are called pulses.
+
+   - A pulse consists of a single crest
+
+
+
+--------------------------------------------------------------------------------
+
+### 0.2 TYPES OF WAVES
+
+--------------------------------------------------------------------------------
+
+1. (1) PROGRESSIVE WAVE:
+
+   - A progressive wave is a travelling wave which spreads out continuously from a source point to another point. A progressive wave can be mechanical or electro-magnetic
+
+     (OCR variants: "continuously" as written in notebook for "continuously")
+
+
+
+2. (i) MECHANICAL WAVE:
+
+   - Mechanical wave is a wave that requires a material medium for its propagation
+
+   - [SUPPLEMENT] Examples: Water waves, sound waves, waves on strings or springs.
+
+
+
+3. ELECTROMAGNETIC WAVES:
+
+   - Are waves that doesn't necessarily require a material medium for its propagation. e.g. E.M wave spectrum, radio waves, infrared radiation, microwave
+
+     (OCR variants: "spertium" as written in notebook for "spectrum"; also written in assignment as "Electromagnetic waves are that doesnt require a material medium for its propagation. microwave, gamma wave.")
+
+
+
+4. STATIONARY WAVES:
+
+   - These are waves that occur when two interfering waves with the same amplitude & frequency, travelling in opposite direction or superimpose or overlap each other. Another name for stationary waves in standing waves.
+
+     (OCR variants: "in standing waves" as written in notebook for "is standing waves")
+
+
+
+--------------------------------------------------------------------------------
+
+### 0.3 CLASSES OF WAVES
+
+--------------------------------------------------------------------------------
+
+1. TRANSVERSE WAVES:
+
+   - are waves whose source of vibration & direction of wave travel are perpendicular to each other e.g water waves, all E.M. waves.
+
+
+
+2. LONGITUDINAL WAVES:
+
+   - are waves whose source of vibration & direction of wave travel are parallel to each other. e.g. Sound waves, waves on springs.
+
+
+
+--------------------------------------------------------------------------------
+
+### 0.4 WAVE DIAGRAM & WAVEFRONT
+
+--------------------------------------------------------------------------------
+
+1. Diagram Labels (Waveform on y-x axes):
+
+   - Vertical axis: y
+
+   - Horizontal axis: x
+
+   - CREST: peak of the upward displacement
+
+   - TROUGH: lowest point of the downward displacement
+
+   - AMPLITUDE: vertical distance from the equilibrium x-axis to the crest
+
+   - NODE: point where the wave crosses the equilibrium x-axis
+
+   - WAVELENGTH: horizontal span labeled along the x-axis
+
+     TEACHER NOTE / CHECK: In the notebook sketch, the "wavelength" bracket spans from the start of the wave (x = 0) to the first node (half a cycle, lambda / 2) rather than one full cycle (crest to next crest). By definition in the assignment below, wavelength is the distance between two consecutive points in phase (one full cycle).
+
+
+
+2. WAVEFRONT:
+
+   - Wavefront :- is an imaginary line drawn on a wave such that the line forms all points which have the same phase of vibration.
+
+   - Also written as: A wavefront is an imaginary line drawn on a wave such that the line joins all points which have the same face of vibration
+
+     (OCR variants: "face" as written in notebook for "phase")
+
+   - Note: the direction of wave travel is always perpendicular to the wave front.
+
+
+
+--------------------------------------------------------------------------------
+
+### 0.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 1)
+
+--------------------------------------------------------------------------------
+
+* ASSIGNMENT 1 (Electromagnetic Waves):
+
+  1. Question: explain electromagnetic wave with examples
+
+     -> Teacher-verified Answer: Electromagnetic waves are that doesnt require a material medium for its propagation. microwave, gamma wave.
+
+     -> [SUPPLEMENT] Additional examples from Section 0.2: E.M wave spectrum, radio waves, infrared radiation, microwave.
+
+
+
+* HOMEWORK (H/W - Tank Ripple Experiment):
+
+  1. Question: Briefly describe the tank ripple experiment.
+
+     -> Teacher-verified Answer: If a stone is dropped into a pool of water in a pond or stream, ripples are seen to form, grow quickly & die away. The falling stone creates a disturbance of the calm water surface & produces ripples. Such ripples are called pulses. A pulse consists of a single crest
+
+
+
+================================================================================
+
+MODULE 1: PROPERTIES & TERMINOLOGIES OF WAVES (WEEK 2)
+
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+
+### 1.1 TERMINOLOGIES USED IN WAVES
+
+--------------------------------------------------------------------------------
+
+1. (i) WAVE LENGTH (lambda):
+
+   - the distance between two consecutive points in phase on a wave, such as from one crest to the next.
+
+   - [SUPPLEMENT] SI unit: meter (m).
+
+
+
+2. (ii) FREQUENCY (f):
+
+   - the number of complete wave cycles that pass a given point per second.
+
+   - Also defined as: this is the number of oscillations per second or unit time
+
+   - Formula:
+
+     f = (no of oscillation) / (time taken)
+
+     f = n / t
+
+   - [SUPPLEMENT] SI unit: Hertz (Hz) or s^-1.
+
+
+
+3. (iii) PERIOD (T):
+
+   - The time taken for one complete wave to occur
+
+   - Formula:
+
+     T = (time taken) / (no of oscillation)
+
+     T = t / n
+
+   - Relationship between Period and Frequency:
+
+     t proportional to 1 / f   (written as T proportional to 1 / f)
+
+     T = 1 / f
+
+     f = 1 / T
+
+   - [SUPPLEMENT] SI unit: second (s).
+
+
+
+4. (iv) WAVE VELOCITY (v):
+
+   - The speed & direction at which a wave crest or energy propagates through a medium
+
+   - Formula: v = f x lambda
+
+   - [SUPPLEMENT] SI unit: metre per second (m/s).
+
+
+
+5. (v) NODE:
+
+   - A point along a standing wave where the wave has zero amplitude & no displacement.
+
+
+
+6. (vi) ANTINODE:
+
+   - A point along a standing wave where the wave reaches its maximum amplitude & displacement.
+
+
+
+7. (vii) PHASE DIFFERENCE:
+
+   - the fractional difference in stage or cycle position between two oscillating waves or points on a wave, expressed in degrees or radians.
+
+
+
+8. (viii) PATH DIFFERENCE:
+
+   - the physical difference in distance traveled by two coherent waves from their sources to a specific point.
+
+
+
+--------------------------------------------------------------------------------
+
+### 1.2 PLANE PROGRESSIVE WAVE EQUATION
+
+--------------------------------------------------------------------------------
+
+1. Standard Equation in Notes:
+
+   - y = A sin ( 2 x pi x f x t - (2 x pi x x) / lambda )
+
+   - Where:
+
+     y = vertical displacement of particle [SUPPLEMENT: m]
+
+     A = Amplitude [SUPPLEMENT: m]
+
+     f = frequency (Hz)
+
+     t = time (s)
+
+     x = horizontal distance / position [SUPPLEMENT: m]
+
+     lambda = wavelength [SUPPLEMENT: m]
+
+
+
+--------------------------------------------------------------------------------
+
+### 1.3 WORKED EXAMPLES, CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 2)
+
+--------------------------------------------------------------------------------
+
+* WORKED EXAMPLE 1 (Plane Progressive Wave Equation):
+
+  1. Question: A plane progressive wave is represented by the equation, y = 2 sin ( 2000 * pi * t - 0.5 * x ). Find:
+
+     (i) frequency
+
+     (ii) wavelength
+
+     (iii) velocity
+
+     (iv) Period
+
+     (v) Amplitude
+
+
+
+  2. Teacher's Solution:
+
+     Compare with standard equation:
+
+     y = A sin ( 2 * pi * f * t - (2 * pi * x) / lambda )
+
+     y = 2 sin ( 2000 * pi * t - 0.5 * x )
+
+
+
+     (a) frequency:
+
+         2000 x pi x t = 2 x pi x f x t
+
+         2000 = 2f
+
+         f = 1000 Hz
+
+
+
+     (b) wavelength:
+
+         (2 x pi x x) / lambda = 0.5 x x
+
+         (2 x pi) / 0.5 = lambda
+
+         lambda = 4 x pi   [SUPPLEMENT: = 12.57 m]
+
+
+
+     (c) velocity:
+
+         v = f x lambda
+
+         v = 1000 x 4 x pi
+
+         v = 4000 x pi m/s   [SUPPLEMENT: = 12566.37 m/s]
+
+
+
+     (d) period, T = 1 / f:
+
+         T = (1 / 1000) s
+
+         T = 0.001 s
+
+
+
+     (e) Amplitude:
+
+         A = 2 m
+
+
+
+* ASSIGNMENT 2 (Marked by teacher: "not done? pls complete it."):
+
+  1. Question as written in notes:
+
+     (Top line): Ass: y = 5 sin pi ( 300t - 2.5x )
+
+     (Main line): Given the plane progression equation:
+
+     y = 55 sin pi ( 300t - 2.5x )
+
+     Find: (a) frequency  (b) wavelength  (c) velocity  (d) period  (e) amplitude.
+
+     TEACHER NOTE / CHECK: Two amplitudes appear in the notes ("5" in the first draft line and "55" in the stated question). Below is the complete solution using the stated equation y = 55 sin pi ( 300t - 2.5x ), with a note for A = 5 m.
+
+
+
+  2. [SUPPLEMENT] Complete Solution:
+
+     Expand the bracket:
+
+     y = 55 sin ( 300 x pi x t - 2.5 x pi x x )
+
+     Compare with:
+
+     y = A sin ( 2 x pi x f x t - (2 x pi x x) / lambda )
+
+
+
+     (a) frequency (f):
+
+         2 x pi x f x t = 300 x pi x t
+
+         2f = 300
+
+         f = 300 / 2 = 150 Hz
+
+
+
+     (b) wavelength (lambda):
+
+         (2 x pi x x) / lambda = 2.5 x pi x x
+
+         2 / lambda = 2.5
+
+         lambda = 2 / 2.5 = 0.8 m
+
+
+
+     (c) velocity (v):
+
+         v = f x lambda
+
+         v = 150 x 0.8 = 120 m/s
+
+
+
+     (d) period (T):
+
+         T = 1 / f
+
+         T = 1 / 150 = 0.00667 s  (or 6.67 x 10^-3 s)
+
+
+
+     (e) amplitude (A):
+
+         A = 55 m   (Note: if using the earlier draft line y = 5 sin pi(300t - 2.5x), then A = 5 m).
+
+
+
+* ADDITIONAL WAVE PROBLEMS FOUND IN NOTEBOOK:
+
+  1. Problem 1 (Sinusoidal Wave Motion):
+
+     Question: The time it take a particle to undergo a sinosoidal wave motion and to move equilibrium is 0.345s. find the possible range of frequency.
+
+     (OCR variants: "sinosoidal" as written in notebook for "sinusoidal")
+
+     Teacher's Solution:
+
+     - Sketch shows a sinusoidal wave starting at equilibrium (y = 0), rising to crest (T / 4), returning to equilibrium (T / 2), trough (3T / 4), and full cycle (T).
+
+     - T / 4 = 0.345 s
+
+     - T = 0.345 x 4 = 1.38 s
+
+     - but F = 1 / T
+
+     - F = 1 / 1.38 = 0.72 Hz   [SUPPLEMENT: 1 / 1.38 = 0.7246 Hz]
+
+
+
+  2. Problem 2 (Trampoline / Wave Speed & Time):
+
+     Question: (2) If Chizara were jumping on a trampoline with a speed of 300m/s whereby the distance between each landing point is 5m. Calculate the time taken for her to jump once or bounce once
+
+     Teacher's Working in Notes:
+
+     - v = 300 m/s
+
+     - lambda / 2 = 5 m
+
+     - lambda = 5 x 2 = 10 m
+
+     - [SUPPLEMENT] Completion of final step (time taken for one bounce = Period T):
+
+       Using v = f x lambda  =>  f = v / lambda = 300 / 10 = 30 Hz
+
+       Time taken for one jump/bounce, T = 1 / f = 1 / 30 = 0.0333 s (or T = lambda / v = 10 / 300 = 0.0333 s).
+
+
+
+================================================================================
+
+MODULE 2: HIGH-YIELD PHYSICS CBT EXAM MASTER DRILLS
+
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+
+### 2.1 QUICK REFERENCE: CORE CONCEPTS
+
+--------------------------------------------------------------------------------
+
+1. What is a wave?
+
+   A disturbance which transfers energy from one point of a medium to another without causing any permanent displacement of the particles of the medium.
+
+
+
+2. What is the difference between a mechanical wave and an electromagnetic wave?
+
+   A mechanical wave requires a material medium for its propagation, whereas an electromagnetic wave does not require a material medium for its propagation.
+
+
+
+3. Give four examples of electromagnetic waves mentioned in the notes.
+
+   Radio waves, infrared radiation, microwave, and gamma wave.
+
+
+
+4. How are stationary (standing) waves formed?
+
+   They occur when two interfering waves with the same amplitude and frequency travelling in opposite directions superimpose or overlap each other.
+
+
+
+5. Distinguish between transverse waves and longitudinal waves by vibration direction.
+
+   In transverse waves, the source of vibration and direction of wave travel are perpendicular; in longitudinal waves, they are parallel.
+
+
+
+6. Classify water waves, electromagnetic waves, and sound waves.
+
+   Water waves and all E.M. waves are transverse waves; sound waves and waves on springs are longitudinal waves.
+
+
+
+7. What is a wavefront, and what angle does it make with the direction of wave travel?
+
+   A wavefront is an imaginary line drawn on a wave joining all points that have the same phase of vibration; the direction of wave travel is always perpendicular (90 degrees) to the wavefront.
+
+
+
+8. Define wavelength (lambda).
+
+   The distance between two consecutive points in phase on a wave, such as from one crest to the next.
+
+
+
+9. Define frequency (f) and state its relationship with period (T).
+
+   Frequency is the number of complete wave cycles (oscillations) per second or unit time; f = 1 / T and T = 1 / f.
+
+
+
+10. What is a pulse?
+
+    A single crest ripple created by a single disturbance (such as a falling stone on a calm water surface).
+
+
+
+11. Distinguish between a node and an antinode on a standing wave.
+
+    A node is a point where the wave has zero amplitude and no displacement; an antinode is a point where the wave reaches its maximum amplitude and displacement.
+
+
+
+12. Define phase difference and state its units.
+
+    The fractional difference in stage or cycle position between two oscillating waves or points on a wave, expressed in degrees or radians.
+
+
+
+13. Define path difference.
+
+    The physical difference in distance traveled by two coherent waves from their sources to a specific point.
+
+
+
+14. In y = 2 sin(2000 pi t - 0.5x), what is the amplitude and what is the frequency?
+
+    Amplitude A = 2 m; comparing 2 pi f t = 2000 pi t gives frequency f = 1000 Hz.
+
+
+
+15. If a particle takes 0.345 s to move from equilibrium to maximum displacement (T / 4), what is the period and frequency?
+
+    Period T = 4 x 0.345 = 1.38 s; frequency f = 1 / 1.38 = 0.72 Hz.
+
+
+
+================================================================================
+
+MODULE 3: COMPREHENSIVE PHYSICS ACRONYMS, ABBREVIATIONS & CODES
+
+================================================================================
+
+1. E.M. (or E.M): Electromagnetic (e.g., E.M. waves, E.M wave spectrum).
+
+2. H/W: Homework.
+
+3. Ass: Assignment.
+
+4. Sol: Solution.
+
+5. Wk: Week.
+
+6. Hz: Hertz (unit of frequency, cycles per second).
+
+7. m: Metre (unit of amplitude and wavelength).
+
+8. s: Second (unit of time and period).
+
+9. m/s: Metre per second (unit of wave velocity).
+
+10. A: Amplitude.
+
+11. f (or F): Frequency.
+
+12. T: Period.
+
+13. v: Wave velocity.
+
+14. lambda: Wavelength.
+
+15. n: Number of oscillations.
+
+16. t: Time taken.
+
+17. x: Horizontal distance / displacement along the direction of wave travel.
+
+18. y: Vertical displacement of a wave particle.
+
+
+
+================================================================================
+
+MODULE 4: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+
+[* COVERS WEEKS 1-2: WAVES, PROPERTIES & TERMINOLOGIES OF WAVES]
+
+================================================================================
+
+
+
+HOW TO USE THIS MODULE:
+
+  1. Read the question and spot the TRIGGER KEYWORDS (Section 4.0 is a lookup).
+
+  2. Jump to the matching RECIPE.
+
+  3. Follow the steps in order, show every line of working, finish with the
+
+     correct UNIT / SIGN / EXAM-STYLE CLOSING SENTENCE.
+
+  4. Do the FINAL CHECK at the end of each recipe before moving on.
+
+
+
+--------------------------------------------------------------------------------
+
+### 4.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+
+--------------------------------------------------------------------------------
+
+IF THE QUESTION SAYS...                                            USE
+
+-----------------------------------------------------------------  -----------------
+
+"no of oscillation", "time taken", "oscillations per second",      RECIPE 1
+
+"time taken for one complete wave", "T = 1/f"
+
+"plane progressive wave is represented by the equation",           RECIPE 2
+
+"y = A sin(2 pi f t - 2 pi x / lambda)", "find amplitude,
+
+frequency, wavelength, velocity, period"
+
+"wave velocity", "speed of wave", "v = f lambda",                  RECIPE 3
+
+"distance between each landing point", "bounce once"
+
+"sinusoidal wave motion", "move from equilibrium",                 RECIPE 4
+
+"quarter cycle", "T/4"
+
+"define", "distinguish between", "transverse vs longitudinal",     RECIPE 5
+
+"mechanical vs electromagnetic", "node vs antinode"
+
+
+
+--------------------------------------------------------------------------------
+
+### 4.1 MASTER CONSTANTS, FORMULAS & KEY FACTS SHEET (MEMORIZE)
+
+--------------------------------------------------------------------------------
+
+FORMULAS:
+
+  - Frequency from oscillations:  f = n / t   (n = no of oscillation, t = time taken in s, f in Hz)
+
+  - Period from oscillations:     T = t / n   (T = period in s)
+
+  - Period-Frequency link:        T = 1 / f   and   f = 1 / T
+
+  - Wave velocity:                v = f x lambda   (v in m/s, f in Hz, lambda in m)
+
+  - Plane progressive wave:       y = A sin ( 2 x pi x f x t - (2 x pi x x) / lambda )
+
+  - Quarter-cycle time:           t_quarter = T / 4   =>   T = 4 x t_quarter
+
+  - Distance between consecutive nodes / landing points:   d = lambda / 2   =>   lambda = 2 x d
+
+
+
+KEY UNITS & CONVERSIONS:
+
+  - Frequency (f): Hertz (Hz)
+
+  - Period (T): second (s)
+
+  - Wavelength (lambda): metre (m)
+
+  - Amplitude (A): metre (m)
+
+  - Wave velocity (v): metre per second (m/s)
+
+  - Phase difference: degrees or radians
+
+
+
+--------------------------------------------------------------------------------
+
+RECIPE 1: FREQUENCY (f) AND PERIOD (T) FROM OSCILLATIONS
+
+--------------------------------------------------------------------------------
+
+1. TRIGGER KEYWORDS & EXAM CLUES:
+
+   - "number of oscillations", "time taken", "period", "frequency", "one complete wave"
+
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+
+   - f = n / t
+
+   - T = t / n
+
+   - T = 1 / f   and   f = 1 / T
+
+3. HOW TO FIND IT (STEP-BY-STEP):
+
+   - Step 1: Identify n (number of oscillations) and t (time taken in seconds).
+
+   - Step 2: To find frequency, divide n by t (f = n / t).
+
+   - Step 3: To find period, divide t by n (T = t / n) or take the reciprocal of frequency (T = 1 / f).
+
+4. WORKED EXAMPLE (Week 2 Notes):
+
+   * Given: f = 1000 Hz (from Worked Example 1)
+
+   * Formula: T = 1 / f
+
+   * Substitution: T = 1 / 1000
+
+   * ANSWER: T = 0.001 s
+
+5. SHORTCUT: T and f are reciprocals; multiplying them always gives T x f = 1.
+
+6. COMMON MISTAKES: Inverting the fraction (computing t / n when asked for frequency instead of n / t).
+
+7. FINAL CHECK: Verify that if f > 1 Hz, then T < 1 s, and units are Hz for f and s for T.
+
+
+
+--------------------------------------------------------------------------------
+
+RECIPE 2: EXTRACTING WAVE PARAMETERS FROM THE PLANE PROGRESSIVE WAVE EQUATION
+
+--------------------------------------------------------------------------------
+
+1. TRIGGER KEYWORDS & EXAM CLUES:
+
+   - "plane progressive wave is represented by", "y = A sin(...)", "find frequency, wavelength, velocity, period, amplitude"
+
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+
+   - Standard wave equation: y = A sin ( 2 x pi x f x t - (2 x pi x x) / lambda )
+
+   - Velocity: v = f x lambda
+
+   - Period: T = 1 / f
+
+3. HOW TO FIND IT (STEP-BY-STEP):
+
+   - Step 1: If pi is factored outside the bracket (e.g., y = A sin pi(Bt - Cx)), multiply pi into the bracket first so it becomes y = A sin(B pi t - C pi x).
+
+   - Step 2: Match Amplitude (A) directly to the coefficient in front of "sin".
+
+   - Step 3: Equate the t-term inside sin to 2 x pi x f x t, cancel pi and t, and solve for f.
+
+   - Step 4: Equate the x-term inside sin to (2 x pi x x) / lambda, cancel x, and solve for lambda.
+
+   - Step 5: Compute wave velocity using v = f x lambda and period using T = 1 / f.
+
+4. WORKED EXAMPLE (Week 2 Notes):
+
+   * Given equation: y = 2 sin ( 2000 x pi x t - 0.5 x x )
+
+   * Compare with: y = A sin ( 2 x pi x f x t - (2 x pi x x) / lambda )
+
+   * (e) Amplitude: A = 2 m
+
+   * (a) Frequency: 2000 x pi x t = 2 x pi x f x t  =>  2000 = 2f  =>  f = 1000 Hz
+
+   * (b) Wavelength: (2 x pi x x) / lambda = 0.5 x x  =>  lambda = (2 x pi) / 0.5  =>  lambda = 4 x pi m
+
+   * (c) Velocity: v = f x lambda = 1000 x 4 x pi = 4000 x pi m/s
+
+   * (d) Period: T = 1 / f = 1 / 1000 = 0.001 s
+
+   * ANSWER: f = 1000 Hz, lambda = 4 pi m, v = 4000 pi m/s, T = 0.001 s, A = 2 m.
+
+5. SHORTCUT: Coefficient of t divided by (2 x pi) = f; (2 x pi) divided by coefficient of x = lambda.
+
+6. COMMON MISTAKES: Forgetting to multiply pi inside the bracket when the equation is written as y = 55 sin pi(300t - 2.5x).
+
+7. FINAL CHECK: Check that (f x lambda) equals your calculated velocity v, and that (f x T) = 1.
+
+
+
+--------------------------------------------------------------------------------
+
+RECIPE 3: WAVE VELOCITY, WAVELENGTH & BOUNCE/NODE DISTANCE
+
+--------------------------------------------------------------------------------
+
+1. TRIGGER KEYWORDS & EXAM CLUES:
+
+   - "speed", "wave velocity", "distance between each landing point", "consecutive nodes", "time taken to jump once or bounce once"
+
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+
+   - Distance between two consecutive nodes / landing points = lambda / 2   =>   lambda = 2 x d
+
+   - v = f x lambda
+
+   - T = 1 / f = lambda / v
+
+3. HOW TO FIND IT (STEP-BY-STEP):
+
+   - Step 1: Identify wave speed v and half-wavelength distance d (lambda / 2).
+
+   - Step 2: Multiply d by 2 to find the full wavelength lambda.
+
+   - Step 3: Find frequency f = v / lambda, then find time for one complete oscillation T = 1 / f (or directly T = lambda / v).
+
+4. WORKED EXAMPLE (Notebook Problem 2):
+
+   * Given: v = 300 m/s, distance between landing points (lambda / 2) = 5 m
+
+   * Wavelength: lambda = 5 x 2 = 10 m
+
+   * [SUPPLEMENT] Frequency: f = v / lambda = 300 / 10 = 30 Hz
+
+   * [SUPPLEMENT] Time for one bounce (T): T = 1 / f = 1 / 30 = 0.0333 s
+
+   * ANSWER: lambda = 10 m, T = 0.0333 s
+
+5. SHORTCUT: T = (2 x d) / v = (2 x 5) / 300 = 10 / 300 = 0.0333 s.
+
+6. COMMON MISTAKES: Using d = 5 m directly as lambda instead of lambda / 2.
+
+7. FINAL CHECK: Confirm v = lambda / T = 10 / (1/30) = 300 m/s.
+
+
+
+--------------------------------------------------------------------------------
+
+RECIPE 4: PERIOD & FREQUENCY FROM EQUILIBRIUM-TO-CREST TIME (T / 4)
+
+--------------------------------------------------------------------------------
+
+1. TRIGGER KEYWORDS & EXAM CLUES:
+
+   - "sinusoidal wave motion", "move from equilibrium", "maximum displacement", "possible range of frequency"
+
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+
+   - Time from equilibrium to crest (one-quarter cycle) = T / 4
+
+   - T = 4 x t_quarter
+
+   - f = 1 / T
+
+3. HOW TO FIND IT (STEP-BY-STEP):
+
+   - Step 1: Equate the given equilibrium-to-crest time to T / 4.
+
+   - Step 2: Multiply by 4 to get the full Period T in seconds.
+
+   - Step 3: Calculate frequency using f = 1 / T.
+
+4. WORKED EXAMPLE (Notebook Problem 1):
+
+   * Given: t_quarter = 0.345 s
+
+   * Step 1 & 2: T / 4 = 0.345 s  =>  T = 0.345 x 4 = 1.38 s
+
+   * Step 3: F = 1 / T = 1 / 1.38 = 0.72 Hz
+
+   * ANSWER: T = 1.38 s, F = 0.72 Hz
+
+5. SHORTCUT: f = 1 / (4 x t_quarter).
+
+6. COMMON MISTAKES: Treating the equilibrium-to-crest time as a full period T or half-period T / 2 instead of T / 4.
+
+7. FINAL CHECK: Confirm 4 x 0.345 = 1.38 s and 1 / 1.38 = 0.7246 Hz (0.72 Hz).
+
+
+
+--------------------------------------------------------------------------------
+
+RECIPE 5: THEORY & COMPARISON QUESTIONS (DEFINITIONS & CLASSIFICATIONS)
+
+--------------------------------------------------------------------------------
+
+1. TRIGGER KEYWORDS & EXAM CLUES:
+
+   - "define", "explain", "distinguish between", "list out types and classes", "give examples"
+
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+
+   - Use exact teacher definitions from Modules 0 and 1.
+
+3. HOW TO FIND IT (STEP-BY-STEP):
+
+   - Step 1: State the exact definition (include key phrases: "transfers energy", "without causing any permanent displacement of the particles of the medium").
+
+   - Step 2: For comparisons (Transverse vs Longitudinal; Mechanical vs Electromagnetic; Node vs Antinode), contrast the defining property clearly.
+
+   - Step 3: Always provide at least two examples from the notes (e.g., water waves, E.M. waves for transverse; sound waves, waves on springs for longitudinal).
+
+4. WORKED EXAMPLE (Module 0 Assignment):
+
+   * Question: explain electromagnetic wave with examples
+
+   * ANSWER: Electromagnetic waves are waves that doesn't require a material medium for its propagation. Examples: microwave, gamma wave, radio waves, infrared radiation.
+
+5. SHORTCUT: Remember "Perpendicular = Transverse" and "Parallel = Longitudinal".
+
+6. COMMON MISTAKES: Confusing "Types of waves" (Progressive vs Stationary) with "Classes of waves" (Transverse vs Longitudinal).
+
+7. FINAL CHECK: Did you include both the definition and the teacher's examples?
+
+
+
+--------------------------------------------------------------------------------
+
+### 4.2 REFERENCE TABLES FROM CLASS
+
+--------------------------------------------------------------------------------
+
+1. CLASSIFICATION OF WAVES SUMMARY TABLE (Compiled from Module 0 Notes):
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| CATEGORY             | SUB-TYPE / CLASS                      | KEY FEATURE & EXAMPLES               |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Types of Waves       | Progressive Wave                      | Travelling wave spreading out        |
+
+|                      |                                       | continuously from a source point     |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Types of Waves       | Stationary (Standing) Wave            | Two interfering waves of same        |
+
+|                      |                                       | amplitude & frequency in opposite    |
+
+|                      |                                       | directions superimpose / overlap     |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Medium Requirement   | Mechanical Wave                       | Requires a material medium for       |
+
+|                      |                                       | propagation (e.g., water, sound)     |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Medium Requirement   | Electromagnetic (E.M.) Wave           | Does not require a material medium   |
+
+|                      |                                       | (e.g., radio, infrared, microwave,   |
+
+|                      |                                       | gamma wave)                          |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Vibration Direction  | Transverse Wave                       | Vibration perpendicular to wave      |
+
+|                      |                                       | travel (e.g., water waves, all E.M.) |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Vibration Direction  | Longitudinal Wave                     | Vibration parallel to wave travel    |
+
+|                      |                                       | (e.g., sound waves, waves on springs)|
+
++----------------------+---------------------------------------+--------------------------------------+
+
+
+
+2. STANDING WAVE POINTS TABLE (Compiled from Module 1 Notes):
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| POINT                | AMPLITUDE                             | DISPLACEMENT                         |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Node                 | Zero amplitude                        | No displacement                      |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+| Antinode             | Maximum amplitude                     | Maximum displacement                 |
+
++----------------------+---------------------------------------+--------------------------------------+
+
+
+
+--------------------------------------------------------------------------------
+
+### 4.3 SOLVED PRACTICE: CHECKED ANSWERS FOR THE TEACHER'S PRACTICE QUESTIONS
+
+--------------------------------------------------------------------------------
+
+1. Teacher's Worked Example: y = 2 sin ( 2000 x pi x t - 0.5 x x )
+
+   - f = 1000 Hz [VERIFIED: 2000 pi / 2 pi = 1000 Hz]
+
+   - lambda = 4 pi m [VERIFIED: 2 pi / 0.5 = 4 pi m]
+
+   - v = 4000 pi m/s [VERIFIED: 1000 x 4 pi = 4000 pi m/s]
+
+   - T = 0.001 s [VERIFIED: 1 / 1000 = 0.001 s]
+
+   - A = 2 m [VERIFIED]
+
+
+
+2. Teacher's Unfinished Assignment: y = 55 sin pi ( 300t - 2.5x )
+
+   - CHECK: Notebook shows two lines: "Ass: y = 5 sin pi ( 300t - 2.5x )" and "Given the plane progression equation: y = 55 sin pi ( 300t - 2.5x )".
+
+   - [SUPPLEMENT] Checked Answers (for A = 55 m):
+
+     (a) f = 150 Hz
+
+     (b) lambda = 0.8 m
+
+     (c) v = 120 m/s
+
+     (d) T = 0.00667 s (1 / 150 s)
+
+     (e) A = 55 m (or 5 m if using the line above it).
+
+
+
+3. Notebook Problem 1: Sinusoidal wave motion equilibrium time = 0.345 s
+
+   - T = 1.38 s [VERIFIED: 0.345 x 4 = 1.38 s]
+
+   - F = 0.72 Hz [VERIFIED: 1 / 1.38 = 0.7246 Hz]
+
+
+
+4. Notebook Problem 2: Chizara jumping on a trampoline (v = 300 m/s, d = 5 m)
+
+   - lambda = 10 m [VERIFIED: 5 x 2 = 10 m]
+
+   - [SUPPLEMENT] Time taken to jump/bounce once (T) = 0.0333 s (1 / 30 s).
+
+
+
+--------------------------------------------------------------------------------
+
+### 4.4 TOP 15 EXAM TRAPS & MISTAKES TO AVOID
+
+--------------------------------------------------------------------------------
+
+ 1. Confusing "Types of waves" (Progressive vs Stationary) with "Classes of waves" (Transverse vs Longitudinal).
+
+ 2. Saying waves transfer particles of the medium — waves transfer ENERGY without causing any permanent displacement of the particles.
+
+ 3. Thinking sound waves are transverse — sound waves and waves on springs are LONGITUDINAL.
+
+ 4. Thinking electromagnetic waves require a medium — E.M. waves (radio, infrared, microwave, gamma) do NOT require a material medium.
+
+ 5. Mixing up Node and Antinode — Node = zero amplitude / no displacement; Antinode = maximum amplitude / maximum displacement.
+
+ 6. Forgetting that a wavefront is always PERPENDICULAR (90 degrees) to the direction of wave travel.
+
+ 7. Reading half a cycle (one crest to the next node, lambda / 2) as a full wavelength (lambda).
+
+ 8. Inverting the frequency and period formulas: f = n / t, whereas T = t / n.
+
+ 9. Forgetting to distribute pi inside the bracket when the wave equation is written as y = A sin pi(Bt - Cx).
+
+10. Leaving pi out of the wavelength calculation when comparing (2 x pi x x) / lambda with a number that has no pi (e.g., 0.5x gives lambda = 2 pi / 0.5 = 4 pi, not 4).
+
+11. Dividing instead of multiplying when finding lambda from (2 x pi) / lambda = 0.5.
+
+12. Using the distance between consecutive landing points / nodes (5 m) as lambda instead of lambda / 2 (so lambda = 10 m).
+
+13. Treating equilibrium-to-crest time (0.345 s) as the full period T instead of T / 4.
+
+14. Omitting units (Hz, s, m, m/s) on final answers in theory and calculation questions.
+
+15. Not showing steps — marks are awarded for formulas, substitutions and units!
+
+
+
+================================================================================
+
+END OF PHYSICS KNOWLEDGE BASE
+
+================================================================================

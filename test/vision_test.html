@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarkletNote — Vision Model Sandbox</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --input: #0b1220;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .subtitle { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 18px;
+    }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .dropzone {
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      padding: 24px 16px;
+      text-align: center;
+      cursor: pointer;
+      background: var(--input);
+      transition: border-color 0.15s;
+    }
+    .dropzone.dragover { border-color: var(--accent); }
+    .dropzone p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+    #previewWrap { margin-top: 12px; display: none; text-align: center; }
+    #previewImg {
+      max-width: 100%;
+      max-height: 320px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    label { display: block; font-size: 12px; color: var(--muted); margin: 12px 0 5px; font-weight: 600; }
+    select, input[type="number"], textarea {
+      width: 100%;
+      background: var(--input);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 13px;
+    }
+    textarea { font-family: Consolas, monospace; font-size: 12px; resize: vertical; }
+    .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .checkrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+    .btn-row { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--accent-hover); }
+    button:disabled { opacity: 0.55; cursor: not-allowed; }
+    button.secondary { background: #334155; }
+    button.secondary:hover { background: #475569; }
+    .status {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      min-height: 18px;
+    }
+    .status.ok { color: var(--green); }
+    .status.err { color: var(--red); }
+    pre {
+      background: var(--input);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.5;
+      min-height: 140px;
+      margin: 0;
+    }
+    .meta-bar {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .badge {
+      background: #0b1220;
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>👁️ MarkletNote — Standalone Vision Model Tester</h1>
+    <div class="subtitle">Upload or paste (Ctrl+V) any screenshot/diagram, edit the prompt, and test the picked LFM2.5-VL vision model offline.</div>
+
+    <div class="grid">
+      <!-- Left: Image + Settings -->
+      <div class="card">
+        <h2>1. Image &amp; Vision Settings</h2>
+        <div id="dropzone" class="dropzone">
+          <strong>Click to choose an image</strong>, drag &amp; drop, or press <strong>Ctrl + V</strong> to paste
+          <p>Supports PNG, JPG, WEBP, BMP</p>
+          <input type="file" id="fileInput" accept="image/*" style="display:none" />
+        </div>
+        <div id="previewWrap">
+          <img id="previewImg" alt="Uploaded preview" />
+        </div>
+
+        <label for="visionModel">Picked Vision Model</label>
+        <select id="visionModel">
+          <option value="1.6b">LFM2.5-VL 1.6B (GPU - High Accuracy)</option>
+          <option value="450m">LFM2.5-VL 450M (CPU - Light &amp; Fast)</option>
+        </select>
+
+        <div class="row3">
+          <div>
+            <label for="maxSide">Max Side (px)</label>
+            <input type="number" id="maxSide" value="640" min="256" max="1024" step="64" />
+          </div>
+          <div>
+            <label for="maxTiles">Max Tiles</label>
+            <input type="number" id="maxTiles" value="2" min="1" max="4" />
+          </div>
+          <div>
+            <label for="maxTokens">Max Tokens</label>
+            <input type="number" id="maxTokens" value="350" min="50" max="1024" step="50" />
+          </div>
+        </div>
+
+        <div class="checkrow">
+          <input type="checkbox" id="autoOcr" checked />
+          <label for="autoOcr" style="margin:0; cursor:pointer;">Auto-run Windows OCR on uploaded image (fills {ocr_text})</label>
+        </div>
+
+        <label for="ocrText">OCR Text ({ocr_text}) — editable</label>
+        <textarea id="ocrText" rows="3" placeholder="Auto-filled by Windows OCR if checked, or type/paste question text here..."></textarea>
+      </div>
+
+      <!-- Right: Prompt + Output -->
+      <div class="card">
+        <h2>2. Vision System Prompt &amp; Output</h2>
+        <label for="visionPrompt" style="margin-top:0;">Vision Prompt Template (uses {ocr_text})</label>
+        <textarea id="visionPrompt" rows="11"></textarea>
+
+        <div class="btn-row">
+          <button id="runBtn">▶ Run Vision Model Only</button>
+          <button id="resetPromptBtn" class="secondary" type="button">↺ Reset Default Prompt</button>
+        </div>
+        <div id="status" class="status">Ready.</div>
+
+        <label>Vision Model Output</label>
+        <div class="meta-bar" id="metaBar" style="display:none;">
+          <span class="badge" id="metaModel"></span>
+          <span class="badge" id="metaTime"></span>
+          <span class="badge" id="metaVram"></span>
+        </div>
+        <pre id="outputBox">(Upload an image and click "Run Vision Model Only")</pre>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let imageDataUri = "";
+    let defaultPrompt = "";
+
+    const dropzone = document.getElementById("dropzone");
+    const fileInput = document.getElementById("fileInput");
+    const previewWrap = document.getElementById("previewWrap");
+    const previewImg = document.getElementById("previewImg");
+    const visionModel = document.getElementById("visionModel");
+    const maxSide = document.getElementById("maxSide");
+    const maxTiles = document.getElementById("maxTiles");
+    const maxTokens = document.getElementById("maxTokens");
+    const autoOcr = document.getElementById("autoOcr");
+    const ocrText = document.getElementById("ocrText");
+    const visionPrompt = document.getElementById("visionPrompt");
+    const runBtn = document.getElementById("runBtn");
+    const resetPromptBtn = document.getElementById("resetPromptBtn");
+    const statusEl = document.getElementById("status");
+    const outputBox = document.getElementById("outputBox");
+    const metaBar = document.getElementById("metaBar");
+
+    async function loadDefaults() {
+      try {
+        const res = await fetch("/api/defaults");
+        const data = await res.json();
+        defaultPrompt = data.vision_prompt || "";
+        visionPrompt.value = defaultPrompt;
+        if (data.selected_model) visionModel.value = data.selected_model;
+        if (data.max_side) maxSide.value = data.max_side;
+        if (data.max_tiles) maxTiles.value = data.max_tiles;
+        if (data.max_tokens) maxTokens.value = data.max_tokens;
+      } catch (e) {
+        statusEl.textContent = "Failed to load defaults from local server.";
+        statusEl.className = "status err";
+      }
+    }
+
+    function loadImageFile(file) {
+      if (!file || !file.type.startsWith("image/")) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        imageDataUri = reader.result;
+        previewImg.src = imageDataUri;
+        previewWrap.style.display = "block";
+        statusEl.textContent = "Image loaded (" + file.name + "). Ready to run.";
+        statusEl.className = "status ok";
+      };
+      reader.readAsDataURL(file);
+    }
+
+    dropzone.addEventListener("click", () => fileInput.click());
+    fileInput.addEventListener("change", (e) => loadImageFile(e.target.files[0]));
+    dropzone.addEventListener("dragover", (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
+    dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+    dropzone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropzone.classList.remove("dragover");
+      if (e.dataTransfer.files.length) loadImageFile(e.dataTransfer.files[0]);
+    });
+    window.addEventListener("paste", (e) => {
+      for (const item of (e.clipboardData?.items || [])) {
+        if (item.type.startsWith("image/")) {
+          loadImageFile(item.getAsFile());
+          break;
+        }
+      }
+    });
+
+    resetPromptBtn.addEventListener("click", () => {
+      visionPrompt.value = defaultPrompt;
+    });
+
+    runBtn.addEventListener("click", async () => {
+      if (!imageDataUri) {
+        statusEl.textContent = "Please upload or paste an image first.";
+        statusEl.className = "status err";
+        return;
+      }
+      runBtn.disabled = true;
+      statusEl.textContent = "Running vision model (loading, encoding, describing)...";
+      statusEl.className = "status";
+      outputBox.textContent = "Processing...";
+      metaBar.style.display = "none";
+
+      try {
+        const res = await fetch("/api/describe", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            image_data_uri: imageDataUri,
+            vision_model: visionModel.value,
+            max_side: Number(maxSide.value),
+            max_tiles: Number(maxTiles.value),
+            max_tokens: Number(maxTokens.value),
+            auto_ocr: autoOcr.checked,
+            ocr_text: ocrText.value,
+            vision_prompt: visionPrompt.value
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || data.error) {
+          throw new Error(data.error || "Server error");
+        }
+        if (autoOcr.checked && data.ocr_text !== undefined) {
+          ocrText.value = data.ocr_text;
+        }
+        outputBox.textContent = data.description || "(empty output)";
+        document.getElementById("metaModel").textContent = "Model: " + data.model_label;
+        document.getElementById("metaTime").textContent = "Time: " + data.elapsed_secs.toFixed(2) + "s";
+        document.getElementById("metaVram").textContent = "VRAM after unload: " + data.vram_after;
+        metaBar.style.display = "flex";
+        statusEl.textContent = "Done in " + data.elapsed_secs.toFixed(2) + "s.";
+        statusEl.className = "status ok";
+      } catch (e) {
+        outputBox.textContent = "Error: " + e.message;
+        statusEl.textContent = "Error: " + e.message;
+        statusEl.className = "status err";
+      } finally {
+        runBtn.disabled = false;
+      }
+    });
+
+    loadDefaults();
+  </script>
+</body>
+</html>

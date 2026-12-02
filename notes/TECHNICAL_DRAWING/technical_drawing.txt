@@ -1,292 +1,2010 @@
 # ================================================================================
-# SS2 / YEAR 11 TECHNICAL DRAWING COMPREHENSIVE STUDY NOTES (FIRST TERM)
-# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
-# Unified National Curriculum & NERDC Scheme of Work
+# SS2 / YEAR 11 TECHNICAL DRAWING COMPREHENSIVE MASTER STUDY NOTES
+# FULL CURRICULUM & TEACHER SLIDES INTEGRATION (TERMS 1 & BEYOND)
+# Unified National Curriculum, NERDC Scheme of Work & WAEC Examination Standards
 # ================================================================================
 
-
-================================================================================
-MODULE 1: DRAWING OFFICE PRACTICE & INSTRUMENTAL STANDARDS (WEEK 1)
-================================================================================
-
---------------------------------------------------------------------------------
-### 1.1 DRAWING EQUIPMENT & ISO PAPER SIZES
---------------------------------------------------------------------------------
-1. Essential Drawing Equipment:
-   - Drawing Board: Smooth, flat wooden board (usually made of seasoned pine or battened plywood).
-   - T-Square: Used with the drawing board edge to draw horizontal parallel lines and support set squares.
-   - Set Squares: 45° set square (45°-45°-90°) and 30°/60° set square (30°-60°-90°); combined to draw angles at multiples of 15°.
-   - Compasses & Dividers: For drawing circles/arcs and transferring dimensions accurately.
-   - Pencils: Hard pencils (2H, 3H) for light construction lines; Medium/Soft pencils (HB, B) for outlines, lettering, and borders.
-
-2. ISO 'A' Series Paper Sizes (Ratio = 1 : √2):
-   - A0: 841 mm × 1189 mm (Area = 1 m²).
-   - A1: 594 mm × 841 mm (Half of A0).
-   - A2: 420 mm × 594 mm (Half of A1).
-   - A3: 297 mm × 420 mm (Standard school drawing sheet).
-   - A4: 210 mm × 297 mm (Standard letter/note size).
-
---------------------------------------------------------------------------------
-### 1.2 STANDARD LINE TYPES (BS 8888 & ISO 128)
---------------------------------------------------------------------------------
-| Line Type | Description / Appearance | Typical Technical Applications |
-|-----------|-------------------------|--------------------------------|
-| Type A    | Continuous Thick (0.5–0.7 mm) | Visible outlines, prominent edges of parts |
-| Type B    | Continuous Thin (0.25–0.35 mm) | Dimension lines, extension lines, leader lines, hatching/cross-sectioning lines |
-| Type C    | Continuous Thin Freehand | Break lines for partial views or broken sections |
-| Type E    | Dashed Thin (Short even dashes) | Hidden outlines and hidden edges |
-| Type G    | Long-and-Short Chain Thin | Center lines, axes of symmetry, pitch circles |
-| Type H    | Chain Thin with Thick Ends | Cutting plane lines indicating section views |
+# --------------------------------------------------------------------------------
+# COURSE SYNOPSIS & TERM SCHEME OF WORK (GRADE LEVEL: 11 / SS2)
+# --------------------------------------------------------------------------------
+# Week 1:  BUILDING DESIGN & WORKING DRAWINGS: Blueprints, Plans, Foundations, Floors & Roofs
+# Week 2:  BUILDING CONSTRUCTION: Working Drawings, Floor Plans, Elevations & Specifications
+# Week 3:  BUILDING CONSTRUCTION: Sectioning, Detailed Structural Sections (Foundation-to-Roof)
+# Week 4:  ORTHOGRAPHIC PROJECTION: Principles, Planes, Quadrants & First-Angle Projection
+# Week 5:  ORTHOGRAPHIC PROJECTION: Third-Angle Projection, Complex Solids & Sectional Views
+# Week 6:  CONVERSION OF ORTHOGRAPHIC TO ISOMETRIC PROJECTION: Box Method & Reading Views
+# Week 7:  MID-TERM TEST & MID-TERM BREAK
+# Week 8:  CONVERSION OF ORTHOGRAPHIC TO ISOMETRIC PROJECTION: Castings, Curves & Web Features
+# Week 9:  AUXILIARY VIEWS: Auxiliary Vertical & Inclined Planes, 1st & 2nd Auxiliary Views
+# Week 10: AUXILIARY VIEWS: Full & Truncated Solids (Prisms, Pyramids, Cylinders, Cones)
+# Week 11: LINK MECHANISMS: Constrained Motion, Mechanisms & Plotting Loci of Points
+# Week 12: GENERAL REVISION & EXAMINATION PREPARATION
+# Week 13: COMPREHENSIVE TERM EXAMINATION
 
 
 ================================================================================
-MODULE 2: PLANE GEOMETRY: ANGLES & BISECTIONS (WEEK 2)
+MODULE 1: DRAWING OFFICE PRACTICE & INSTRUMENTAL STANDARDS (WEEK 1 FOUNDATIONS)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 1.1 DRAWING EQUIPMENT, MAINTENANCE & WORKSHOP HYGIENE
+--------------------------------------------------------------------------------
+1. Essential Drafting Equipment:
+   - Drawing Board: Smooth, flat wooden board made of seasoned pine or battened plywood with a perfectly straight ebony working edge on the left side. Must be kept clean, free of cuts, holes, and compass indentations.
+   - T-Square: Comprises a stock (head) and blade fixed at exactly 90°. Held firmly against the working edge of the board to draw horizontal parallel lines and to provide a true horizontal base for set squares. Never use the bottom edge of a T-square for drafting.
+   - Set Squares: 
+     * 45° Set Square (45°-45°-90° isosceles right triangle).
+     * 30°/60° Set Square (30°-60°-90° scalene right triangle).
+     * Combining set squares on the T-square allows direct drafting of angles in steps of 15° (15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°, 135°, 150°, 165°, 180°).
+   - Compasses: Large compass with knee joints for drawing circles and arcs up to 150 mm radius; spring bow compass for precise small circles (< 25 mm radius); beam compass / trammel for very large radii (> 300 mm).
+   - Dividers: Plain dividers and spring bow dividers used to transfer dimensions, step off equal line segments, and divide distances without altering scale.
+   - Drafting Pencils & Lead Hardness Grades:
+     * Hard Grades (4H, 3H, 2H): Produce sharp, crisp, extremely faint gray lines. Used for initial construction lines, layout grids, projector rays, and center line axes.
+     * Medium Grades (H, F, HB): Produce dense, clean lines. Used for lettering, dimensions, arrows, and secondary outlines.
+     * Soft Grades (B, 2B): Produce thick, deep black lines. Used for final visible outlines, border margins, title blocks, and freehand sketching.
+   - Protractor: Semicircular (180°) or circular (360°) plastic instrument for measuring and laying off angles. (Note: Protractors are strictly prohibited during pure geometric compass construction exams).
+   - French Curves & Flexible Curves: Smooth-edged acrylic templates used to draw non-circular curves (e.g., ellipses, hyperbolas, parabolas, and linkage loci) by aligning at least three plotted points at a time.
+   - Erasing Shield & Vinyl Eraser: Erasing shield isolates small mistakes without disturbing adjacent construction lines; soft vinyl erasers prevent graphite smudging and paper abrasion.
+   - Drafting Tape / Clips: Low-tack adhesive tape used to secure the drawing paper squarely to the board. Thumb tacks / drawing pins are discouraged as they damage board surfaces.
+
+2. ISO 'A' Series Paper Sizes (Ratio = 1 : √2 ≈ 1 : 1.4142):
+   - All standard ISO paper sheets maintain an aspect ratio of 1 to the square root of 2. Halving any sheet parallel to its shorter side produces the next smaller standard size sheet while retaining identical aspect proportions.
+   - A0: 841 mm × 1189 mm (Surface Area = exactly 1.000 m²).
+   - A1: 594 mm × 841 mm (Half of A0, Surface Area = 0.500 m²).
+   - A2: 420 mm × 594 mm (Standard WAEC technical examination paper size, Area = 0.250 m²).
+   - A3: 297 mm × 420 mm (Standard school drawing and workbook size, Area = 0.125 m²).
+   - A4: 210 mm × 297 mm (Standard desktop printing, documentation and note size, Area = 0.0625 m²).
+   - A5: 148 mm × 210 mm (Half of A4, Area = 0.03125 m²).
+
+--------------------------------------------------------------------------------
+### 1.2 STANDARD LINE TYPES & LINE WEIGHTS (BS 8888 & ISO 128)
+--------------------------------------------------------------------------------
+| Line Type | Description & Relative Weight | Typical Technical & Engineering Applications |
+|-----------|-------------------------------|----------------------------------------------|
+| Type A    | Continuous Thick (0.5–0.7 mm)  | Visible outlines, prominent external edges, border lines |
+| Type B    | Continuous Thin (0.25–0.35 mm)| Dimension lines, extension/projection lines, leader lines, hatching lines, false outlines |
+| Type C    | Continuous Thin Freehand      | Break lines for limits of partial or interrupted views and sections (drawn without ruler) |
+| Type D    | Continuous Thin with Zigzag   | Long-break lines for structural framing, shafts, and large architectural spans |
+| Type E    | Dashed Thin (Short dashes)    | Hidden outlines and hidden edges (dashes ~3 mm long with 1 mm spaces) |
+| Type F    | Dashed Thick (Prominent dashes)| Indication of allowable surface treatments or cutting zones |
+| Type G    | Chain Thin (Long & short dash)| Center lines, lines of symmetry, pitch circles, trajectory path lines |
+| Type H    | Chain Thin with Thick Ends    | Cutting plane lines indicating the path of a sectional cut (thickened at ends and direction changes) |
+| Type J    | Chain Thick                   | Indication of special surface requirements, heat treatment, or hard facing zones |
+| Type K    | Chain Thin Double Dash        | Outlines of adjacent parts, extreme alternate positions of movable links, centroidal axes |
+
+--------------------------------------------------------------------------------
+### 1.3 STANDARD LETTERING, TITLE BLOCKS & DIMENSIONING CONVENTIONS
+--------------------------------------------------------------------------------
+1. Single-Stroke Technical Lettering:
+   - Upper-case vertical gothic lettering is the engineering standard.
+   - Standard character heights: 7 mm or 10 mm for main drawing titles; 5 mm for sub-titles and section identifiers; 3.5 mm for dimensions, notes, and schedules.
+   - Spacing: Character width is approximately 5/7 of height; space between words equals the width of letter 'M' (~height of character).
+2. Title Block Standards:
+   - Located at the bottom right-hand corner of the drawing sheet.
+   - Essential inclusions: Name of School/Organization, Project Title, Candidate Name & Index Number, Date, Scale, Projection Angle Symbol (1st or 3rd angle), Drawing Number, and Approved/Checked By.
+3. Dimensioning Rules:
+   - Projection/extension lines must leave a visible gap (~1 mm) from the object outline and extend 2–3 mm past the dimension line.
+   - Arrowheads must be triangular, sharp, filled, with length-to-width ratio of 3:1.
+   - Dimension numbers should be placed centrally above unbroken horizontal dimension lines (Aligned Method) or positioned centrally with horizontal numerals (Unidirectional Method).
+   - Always dimension smaller features closer to the object and overall dimensions furthest away to prevent intersecting dimension lines.
+
+
+================================================================================
+MODULE 2: PLANE GEOMETRY — ANGLES, BISECTIONS & CONSTRUCTIONS
 ================================================================================
 
 --------------------------------------------------------------------------------
 ### 2.1 GEOMETRIC ANGLE CONSTRUCTIONS (RULER & COMPASSES ONLY)
 --------------------------------------------------------------------------------
-No protractor is permitted in standard technical geometry examinations.
-1. 60° Angle: Draw arc from vertex A cutting line at B; with same radius, strike arc from B cutting first arc at C. Line AC forms 60°.
-2. 30° Angle: Bisect the 60° angle.
-3. 90° Angle: Construct perpendicular bisector of a straight angle (180°) or erect perpendicular at a point using intersecting arcs.
-4. 45° Angle: Bisect the 90° angle.
-5. 75° Angle: Bisect the 30° interval between 60° and 90° (60° + 15° = 75°).
-6. 105° Angle: Bisect the 30° interval between 90° and 120° (90° + 15° = 105°).
-7. 15° Angle: Bisect the 30° angle.
+In standard technical examinations, protractors are strictly prohibited for angle construction.
+1. 60° Angle:
+   - From vertex A on line AB, strike an arc of convenient radius R cutting AB at 1.
+   - With center 1 and the same radius R, strike an arc cutting the first arc at 2.
+   - Join A through 2 to produce line AC. Angle CAB = 60°.
+2. 120° Angle:
+   - From point 2 on the 60° arc, strike another arc of radius R to intersect the circumference arc at 3.
+   - Join A through 3. Angle = 120°.
+3. 30° Angle:
+   - Bisect the 60° angle CAB. Strike intersecting arcs from points 1 and 2. Join A to intersection point. Angle = 30°.
+4. 15° Angle:
+   - Bisect the 30° angle. Angle = 15°.
+5. 90° Angle (Erecting Perpendicular):
+   - Method 1 (Mid-line): With center P, mark points 1 and 2 equidistant from P on the line. With centers 1 and 2 and radius > half distance, strike intersecting arcs above P at Q. Line PQ is perpendicular (90°).
+   - Method 2 (End of line / semi-circle method): From end A, strike an arc greater than a semicircle cutting line at 1. With radius R, mark 60° (point 2) and 120° (point 3). From points 2 and 3, strike intersecting arcs above at 4. Line A4 forms 90°.
+6. 45° Angle:
+   - Bisect the 90° angle. Angle = 45°.
+7. 75° Angle:
+   - Construct 60° and 90° angles from the same vertex.
+   - The angular interval between 60° and 90° is 30°. Bisect this 30° interval (30° / 2 = 15°).
+   - 60° + 15° = 75°.
+8. 105° Angle:
+   - Construct 90° and 120° angles from the same vertex.
+   - Bisect the 30° interval between 90° and 120° (90° + 15° = 105°).
+9. 135° Angle:
+   - Construct a 90° angle on straight line AB (straight angle = 180°).
+   - Bisect the remaining 90° angle on the opposite side (90° + 45° = 135°).
+10. 150° Angle:
+    - Construct 120° and 180° straight line. Bisect the 60° interval between 120° and 180° (120° + 30° = 150°).
+
+--------------------------------------------------------------------------------
+### 2.2 BISECTIONS & PROPORTIONAL DIVISION
+--------------------------------------------------------------------------------
+1. Perpendicular Bisector of a Straight Line AB:
+   - With center A and any compass radius greater than half AB, strike arcs above and below AB.
+   - With center B and identical compass radius, strike intersecting arcs above and below AB.
+   - Draw a straight line connecting the two arc intersections. This line bisects AB perpendicularly at 90°.
+2. Bisecting Any Given Angle ABC:
+   - With vertex B as center, strike an arc cutting ray BA at X and ray BC at Y.
+   - With centers X and Y and equal radius, strike arcs intersecting at point Z.
+   - Ray BZ bisects angle ABC into two equal angles.
 
 
 ================================================================================
-MODULE 3: PLANE GEOMETRY: REGULAR POLYGONS (WEEK 3)
+MODULE 3: PLANE GEOMETRY — REGULAR POLYGONS & CONSTRUCTIONS
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 3.1 POLYGON FORMULAS
+### 3.1 POLYGON MATHEMATICAL FORMULAS
 --------------------------------------------------------------------------------
-For a regular polygon with n sides:
+For any regular polygon having n equal sides:
 1. Sum of Interior Angles:
    Sum = (n - 2) × 180°  or  (2n - 4) × 90°
-2. Each Interior Angle (regular polygon):
-   Interior Angle = [(n - 2) × 180°] / n
+2. Each Interior Angle (Regular Polygon):
+   Interior Angle = [(n - 2) × 180°] / n = 180° - (360° / n)
 3. Sum of Exterior Angles:
-   Sum = 360° (for ANY convex polygon regardless of number of sides).
-4. Each Exterior Angle (regular polygon):
+   Sum = 360° (constant for ALL convex polygons regardless of side count n).
+4. Each Exterior Angle (Regular Polygon):
    Exterior Angle = 360° / n
+5. Fundamental Relationship:
+   Interior Angle + Exterior Angle = 180° (Supplementary angles).
+
+Summary Table of Regular Polygons:
+| Polygon Name | Sides (n) | Sum of Interior Angles | Each Interior Angle | Each Exterior Angle |
+|--------------|-----------|------------------------|---------------------|---------------------|
+| Equilateral Triangle | 3 | 180°                   | 60°                 | 120°                |
+| Square       | 4         | 360°                   | 90°                 | 90°                 |
+| Pentagon     | 5         | 540°                   | 108°                | 72°                 |
+| Hexagon      | 6         | 720°                   | 120°                | 60°                 |
+| Heptagon     | 7         | 900°                   | 128.57° (128° 34')  | 51.43° (51° 26')    |
+| Octagon      | 8         | 1080°                  | 135°                | 45°                 |
+| Nonagon      | 9         | 1260°                  | 140°                | 40°                 |
+| Decagon      | 10        | 1440°                  | 144°                | 36°                 |
+| Duodecagon   | 12        | 1800°                  | 150°                | 30°                 |
 
 --------------------------------------------------------------------------------
 ### 3.2 THE GENERAL METHOD TO CONSTRUCT ANY REGULAR POLYGON ON A GIVEN BASE AB
 --------------------------------------------------------------------------------
-1. Draw base line AB of specified length.
-2. Bisect AB perpendicularly, extending the bisector line upwards.
-3. With center A and radius AB, strike an arc above AB cutting the bisector at point '6'.
-4. Draw an isosceles right-angled triangle on AB (45° at A and B) to cut the bisector at point '4'.
-5. Bisect the distance between point 4 and point 6 on the perpendicular to locate point '5'.
-6. Step off distance (4-5) along the bisector to locate points 7, 8, 9, 10...
-7. Point 5 is the center of a circle circumscribing a regular PENTAGON on base AB; point 6 for a regular HEXAGON; point 7 for a HEPTAGON; point 8 for an OCTAGON.
+This universal method accurately constructs any regular polygon of side n on a specified base AB:
+1. Draw the horizontal base line AB to the given length.
+2. Bisect base AB perpendicularly, extending the bisector line vertically upwards.
+3. With center A (or B) and radius equal to AB, strike an arc above AB cutting the vertical bisector at point '6'.
+4. Construct an isosceles right-angled triangle on AB (draw 45° angles from A and B) to intersect the vertical bisector at point '4'.
+5. Bisect the straight segment between point 4 and point 6 on the bisector line to establish point '5'.
+6. The distance from 4 to 5 equals the distance from 5 to 6. Step off this exact unit distance successively upwards along the bisector line to mark points 7, 8, 9, 10, 11, 12...
+7. Polygon Generation:
+   - For a PENTAGON (5 sides): Use point 5 as center, radius = 5-A, draw a circumscribing circle. Step off distance AB around the circle 5 times.
+   - For a HEXAGON (6 sides): Use point 6 as center, radius = 6-A, draw circle. Step off AB 6 times.
+   - For a HEPTAGON (7 sides): Use point 7 as center, radius = 7-A, draw circle. Step off AB 7 times.
+   - For an OCTAGON (8 sides): Use point 8 as center, radius = 8-A, draw circle. Step off AB 8 times.
+
+--------------------------------------------------------------------------------
+### 3.3 SPECIFIC POLYGON CONSTRUCTIONS (ACROSS FLATS & ACROSS CORNERS)
+--------------------------------------------------------------------------------
+1. Regular Hexagon Given Across Corners (AC = Diameter D of circumscribing circle):
+   - Draw circle of diameter D = AC with center O.
+   - With compass radius equal to circle radius R (since side length of a hexagon equals radius R), step off points around the circumference starting from horizontal diameter ends.
+   - Connect the 6 points in sequence with continuous thick lines.
+2. Regular Hexagon Given Across Flats (AF = Distance between opposing parallel sides):
+   - Draw circle of diameter D = AF with center O.
+   - Using T-square and 30°/60° set square, draw tangents touching the circumference: two horizontal tangents (top and bottom) and four tangents inclined at 60° to the horizontal.
+   - The intersections of these 6 tangents form the required regular hexagon.
+3. Regular Octagon Inscribed in a Square (Side of square S = Across Flats AF):
+   - Draw a square of side S = AF. Draw both diagonals intersecting at center O.
+   - With the 4 corners of the square as centers and radius equal to half diagonal (corner to center O), strike arcs cutting the perimeter sides of the square.
+   - Join adjacent intersection points across each corner to form the 8 sides of the regular octagon.
 
 
 ================================================================================
-MODULE 4: DIVISION OF LINES & TANGENCY (WEEK 4)
-================================================================================
-1. Division of a Line into n Equal Parts:
-   - From end A of line AB, draw an auxiliary ray AC at an acute angle (~30°).
-   - Using dividers, step off n equal increments along AC (1, 2, 3... n).
-   - Join point n to B.
-   - Draw lines parallel to nB from points 1, 2, 3... to intersect AB, dividing AB into n equal segments.
-
-2. Common Tangents to Two Circles:
-   - External Common Tangent: Uses an auxiliary concentric circle with radius R - r.
-   - Internal Common Tangent: Uses an auxiliary concentric circle with radius R + r.
-
-
-================================================================================
-MODULE 5: SCALE DRAWINGS (WEEK 6)
+MODULE 4: PRINCIPLES OF TANGENCY & GEOMETRIC BLENDING (CURRICULUM SPECIFIC)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 5.1 REPRESENTATIVE FRACTION (R.F.)
+### 4.1 DEFINITIONS & THE THREE CARDINAL LAWS OF TANGENCY
 --------------------------------------------------------------------------------
-The ratio of the linear dimension on the drawing to the corresponding actual dimension of the real object, expressed in identical units:
-R.F. = Length on Drawing / Actual Length of Object
+1. Fundamental Definitions:
+   - Tangent: A straight line that touches a curve or circle at exactly one point without intersecting or cutting through it.
+   - Point of Tangency: The exact single point where the tangent line touches the circle or curve.
+   - Normal: A straight line drawn perpendicular (90°) to the tangent at the point of tangency. In any circle, the normal at the point of tangency ALWAYS passes directly through the center of the circle!
+2. The Three Cardinal Principles of Tangency:
+   - Principle 1 (Arc to Straight Line): To draw an arc of given radius R to touch a given straight line, the center of the arc must lie on a parallel line drawn at a perpendicular distance R from the given straight line. The point of tangency lies on the perpendicular dropped from the arc center onto the straight line.
+   - Principle 2 (Two Arcs Touching Externally): To draw an arc of given radius r to touch a second circle of radius R externally, the center of the blending arc lies at a distance of (R + r) from the center of the given circle. The point of tangency lies directly on the straight line joining the centers of the two circles.
+   - Principle 3 (Two Arcs Touching Internally): To draw an arc of given radius R to touch a second smaller circle of radius r internally (enclosing it), the center of the blending arc lies at a distance of (R - r) from the center of the enclosed circle. The point of tangency lies on the extended straight line connecting their centers.
 
-* Example: A room measuring 6 meters long is drawn as 12 cm on paper.
-  - Length on drawing = 12 cm.
-  - Actual length = 6 m = 600 cm.
-  - R.F. = 12 / 600 = 1 / 50 (or 1 : 50).
+--------------------------------------------------------------------------------
+### 4.2 FOUR GEOMETRICAL CONSTRUCTIONS OF TANGENTS
+--------------------------------------------------------------------------------
+1. Construction 1: Tangent to a Given Point X on the Circumference of a Circle (Center O):
+   - Step 1: Join radius line OX and produce (extend) it outside the circumference beyond X.
+   - Step 2: With center X and convenient small radius, mark points A and B on the extended line such that AX = XB.
+   - Step 3: Draw the perpendicular bisector CD of line AB through point X.
+   - Step 4: Line CD is the required tangent touching the circle at point X.
+
+2. Construction 2: Tangent to a Circle (Center O, Radius R) from an External Point X:
+   - Step 1: Join center O to external point X with a straight line OX.
+   - Step 2: Bisect line OX to find its midpoint C.
+   - Step 3: With center C and radius equal to CX (or CO), draw a semicircle (or circle) intersecting the given circle at point D.
+   - Step 4: Line DX is the required tangent. (Angle ODX is an angle in a semicircle, thus strictly 90°, proving DX is perpendicular to radius OD at the point of tangency D).
+
+3. Construction 3: Internal Tangent (Transverse Common Tangent) to Two Circles (Centers O1, O2; Radii R1, R2):
+   - Step 1: Join centers O1 and O2.
+   - Step 2: Bisect line O1O2 at point A. Draw a semicircle on O1O2 with center A and radius AO1.
+   - Step 3: With center O1 (the larger circle), draw an auxiliary circle with radius equal to the SUM of radii: R_aux = R1 + R2.
+   - Step 4: This auxiliary circle intersects the semicircle at point B.
+   - Step 5: Join O1 to B; line O1B cuts the circumference of the larger circle at point C (Point of tangency 1).
+   - Step 6: Through center O2 of the smaller circle, draw a parallel line O2D in the opposite direction parallel to O1B, cutting the circumference of circle 2 at D (Point of tangency 2).
+   - Step 7: Join line CD. Line CD is the required transverse internal common tangent.
+
+4. Construction 4: External Tangent (Direct Common Tangent) to Two Circles (Centers O1, O2; Radii R1, R2 where R1 > R2):
+   - Step 1: Join centers O1 and O2.
+   - Step 2: Bisect line O1O2 at point A. Draw a semicircle on O1O2 with center A and radius AO1.
+   - Step 3: With center O1, draw an auxiliary circle with radius equal to the DIFFERENCE of radii: R_aux = R1 - R2.
+   - Step 4: This auxiliary circle intersects the semicircle at point B.
+   - Step 5: Join O1 to B and extend (produce) it outwards to cut the circumference of circle 1 at point C (Point of tangency 1).
+   - Step 6: Through center O2, draw line O2D parallel to O1C in the same direction, intersecting the circumference of circle 2 at D (Point of tangency 2).
+   - Step 7: Join line CD. Line CD is the required direct external common tangent.
 
 --------------------------------------------------------------------------------
-### 5.2 PLAIN SCALES VS. DIAGONAL SCALES
+### 4.3 PRACTICAL APPLICATIONS & ARCS BLENDING IN ENGINEERING PROFILES
 --------------------------------------------------------------------------------
-1. Plain Scale: Measures two consecutive units (e.g., meters and decimeters; kilometers and hectometers) or a unit and its tenths.
-2. Diagonal Scale: Measures three consecutive units (e.g., meters, decimeters, and centimeters) or a unit to two decimal places (e.g., 4.76 m) based on the principle of similar triangles.
+1. Blending an Arc of Radius R Tangential to Two Arms of an Angle:
+   - Right Angle (90°): Draw lines parallel to each arm at distance R (or strike arcs of radius R from vertex along arms and from those points strike intersecting arcs of radius R). The intersection is the arc center O. Drop perpendiculars to find points of tangency.
+   - Acute Angle (< 90°): Draw parallel construction lines inside the angle at perpendicular distance R from both arms. Their intersection point O is the arc center.
+   - Obtuse Angle (> 90°): Draw parallel construction lines inside the angle at perpendicular distance R from both arms. Their intersection point O is the arc center.
+2. Blending an Arc of Radius R to Two Circles Externally:
+   - Circle 1 has center O1, radius R1; Circle 2 has center O2, radius R2.
+   - With center O1, strike arc of radius (R1 + R).
+   - With center O2, strike arc of radius (R2 + R).
+   - The intersection of these two arcs gives center O of the blending arc.
+   - Points of tangency lie on lines joining O to O1, and O to O2.
+3. Blending an Arc of Radius R Enclosing Two Circles Internally:
+   - With center O1, strike arc of radius (R - R1).
+   - With center O2, strike arc of radius (R - R2).
+   - The intersection gives center O of the internal enclosing arc.
+   - Points of tangency lie on lines drawn from O passing through O1 and O2 extended to the circle circumferences.
+4. Compound Blending (Arc External to Circle 1 and Internal to Circle 2):
+   - With center O1, strike arc of radius (R + R1) [External touch].
+   - With center O2, strike arc of radius (R - R2) [Internal touch].
+   - Intersection locates center O of the compound blending arc.
 
 
 ================================================================================
-MODULE 6: OBLIQUE PROJECTION (WEEK 8)
+MODULE 5: DIVISION OF LINES & SCALE DRAWINGS (WEEK 6 FOUNDATIONS)
 ================================================================================
-- A pictorial projection where the front face of the object is placed parallel to the projection plane (shown in true shape and size), while the receding axis is inclined (usually at 45°).
+
+--------------------------------------------------------------------------------
+### 5.1 DIVISION OF A LINE INTO EQUAL & PROPORTIONAL PARTS
+--------------------------------------------------------------------------------
+1. Division of Line AB into n Equal Parts:
+   - From end A, draw an auxiliary ray AC inclined at an acute angle (~25° to 30°) to AB.
+   - With dividers or compass set to any convenient fixed increment, step off n equal increments along AC: 1, 2, 3... n.
+   - Connect the final mark n directly to end B with a straight line.
+   - Using a set square sliding against a straight edge, draw parallel lines to n-B through points (n-1), (n-2)... 2, 1 intersecting line AB.
+   - These intersections divide line AB into exactly n equal segments without mathematical calculation error.
+2. Proportional Division (e.g., Ratio 2 : 3 : 4):
+   - Total parts = 2 + 3 + 4 = 9 parts.
+   - Step off 9 equal increments along auxiliary ray AC.
+   - Join 9 to B. Draw parallel lines through point 2 (2 parts) and point 5 (2 + 3 = 5 parts) to line AB.
+
+--------------------------------------------------------------------------------
+### 5.2 REPRESENTATIVE FRACTION (R.F.) & SCALE FORMULAS
+--------------------------------------------------------------------------------
+1. Definition of Representative Fraction (R.F.):
+   The dimensionless ratio of the linear dimension on the technical drawing to the corresponding actual dimension of the real physical object, expressed in strictly identical units:
+   R.F. = Length on Drawing / Actual Physical Length of Object
+2. Scale Classification:
+   - Full Size Scale: R.F. = 1:1.
+   - Reduction Scales: R.F. < 1 (e.g., 1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, 1:500, 1:1000). Used for large components, buildings, and geographic mapping.
+   - Enlargement Scales: R.F. > 1 (e.g., 2:1, 5:1, 10:1, 50:1). Used for small mechanical watch gears, electronic components, and precision instruments.
+3. Formula for Length of Scale (L.O.S.) on Drawing Paper:
+   L.O.S. = R.F. × Maximum Length to be Measured by the Scale
+
+--------------------------------------------------------------------------------
+### 5.3 PLAIN SCALES VS. DIAGONAL SCALES
+--------------------------------------------------------------------------------
+1. Plain Scale:
+   - Measures up to two consecutive units (e.g., meters and decimeters; kilometers and hectometers) or a single unit and its tenths.
+   - Layout Convention: The '0' mark is placed at the end of the first major division. Major units are numbered to the right of 0 (1, 2, 3, 4...). Subdivided fractional units (tenths) are stepped off to the left of 0.
+2. Diagonal Scale:
+   - Measures three consecutive units (e.g., meters, decimeters, and centimeters) or a unit to two decimal places (e.g., 4.76 m).
+   - Operating Principle (Similar Triangles): A vertical line divided into 10 equal parts crossed by a diagonal line spanning 1 horizontal division produces 10 progressive fractional increments of 1/10th, 2/10th... 9/10th of the secondary subdivision (yielding 1/100th of the primary unit).
+
+
+================================================================================
+MODULE 6: PICTORIAL PROJECTIONS & FREEHAND SKETCHING (WEEKS 8 & WAEC PAPERS)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 ISOMETRIC PROJECTION VS. ISOMETRIC DRAWING
+--------------------------------------------------------------------------------
+1. Isometric Axes Principles:
+   - The three isometric axes meet at a single origin point and are mutually inclined at 120° to each other.
+   - On paper, this consists of two receding axes inclined at 30° to the horizontal ground line and one vertical axis at 90°.
+   - Isometric lines are all lines parallel to any of the three isometric axes. Dimensions can ONLY be measured directly along isometric lines.
+   - Non-isometric lines are lines that are not parallel to the axes (e.g., chamfers, tapers, inclined faces). Non-isometric lines CANNOT be measured directly; their endpoints must be located on isometric lines and connected (Box/Coordinate Method).
+2. The Isometric Scale Reduction:
+   - In pure Isometric Projection, the object is tilted such that its edges make equal angles with the projection plane. This causes an apparent foreshortening of edges by a factor of:
+     Ratio = cos 45° / cos 30° = (1 / √2) / (√3 / 2) = √(2/3) ≈ 0.81649 (81.6%).
+     Isometric Length = 0.816 × True Length (an 18.4% reduction).
+   - In Isometric Drawing (standard school and commercial drafting practice), true natural dimensions (1:1 full scale) are marked directly along the 30° and 90° axes for convenience and clarity.
+
+--------------------------------------------------------------------------------
+### 6.2 ISOMETRIC CIRCLES: THE FOUR-CENTER ELLIPSE METHOD
+--------------------------------------------------------------------------------
+In isometric drawing, a circle appears as an ellipse. The four-center ellipse construction method is the standard drafting procedure:
+1. Draw an isometric rhombus having sides equal to the true diameter of the circle along the isometric axes (slanted at 30°/30° or 30°/90°).
+2. Locate the midpoints of all four sides of the rhombus.
+3. Identify the two obtuse (wide, 120°) angle corners of the rhombus.
+4. From each obtuse vertex, draw straight lines to the midpoints of the two opposing sides.
+5. These lines intersect each other along the longer diagonal of the rhombus, establishing two acute arc centers.
+6. The four centers are:
+   - Center 1: Top obtuse vertex (draws top broad arc connecting opposite side midpoints).
+   - Center 2: Bottom obtuse vertex (draws bottom broad arc).
+   - Center 3: Left intersection point on diagonal (draws small sharp end arc).
+   - Center 4: Right intersection point on diagonal (draws small sharp end arc).
+7. The four tangent arcs merge seamlessly to form the complete isometric circle (ellipse).
+
+--------------------------------------------------------------------------------
+### 6.3 OBLIQUE PROJECTION: CAVALIER VS. CABINET
+--------------------------------------------------------------------------------
+- Pictorial method where the front face is placed strictly parallel to the projection plane (drawn in true shape, true dimensions, and true circular contours without elliptical distortion), while the depth or receding axis is projected at an angle (normally 45°, though 30° or 60° may be used).
 1. Cavalier Oblique:
-   - Receding axis drawn at 45° to the horizontal.
-   - Dimensions along the receding axis are drawn to FULL TRUE SCALE (1:1). Tends to look distortedly elongated.
+   - Receding axis drawn at 45°.
+   - Dimensions along receding axis are drawn at FULL NATURAL SCALE (1:1).
+   - Appearance: Object appears exaggerated, unnaturally deep and distorted.
 2. Cabinet Oblique:
-   - Receding axis drawn at 45° to the horizontal.
-   - Dimensions along the receding axis are REDUCED TO HALF-SCALE (1:2). Produces a more natural, realistic appearance.
+   - Receding axis drawn at 45°.
+   - Dimensions along receding axis are REDUCED TO HALF SCALE (1:2).
+   - Appearance: Produces an aesthetically balanced, realistic proportion closely matching human eye perception.
+
+--------------------------------------------------------------------------------
+### 6.4 FREEHAND SKETCHING OF ENGINEERING HAND TOOLS (WAEC PAPER 3 SECTION A)
+--------------------------------------------------------------------------------
+WAEC Paper 3 mandates pencil-only freehand pictorial sketching (no rulers, straightedges, or compasses permitted) of standard workshop hand tools and machine parts:
+1. Engineer's Flat Scraper:
+   - Long straight steel blade forged from high-carbon steel, tapering towards a flat cutting edge curved slightly in convex contour (to prevent digging into the metal workpiece), fitted into a contoured wooden handle with a brass ferrule. Used to scrape high spots on flat bearing surfaces and machine slides.
+2. Club Hammer (Lump Hammer):
+   - Heavy double-faced forged steel head with chamfered square/hexagonal striking faces, mounted on a short oval-shaped hardwood (hickory/ash) handle. Used for heavy chisel driving, demolition, and driving steel stakes.
+3. Cold Chisel (Flat Cold Chisel):
+   - Octagonal high-carbon steel shank, mushroom-resistant annealed striking head, forged tapered cutting wedge ground to a 60° cutting angle with a slightly convex cutting edge. Used for cutting unheated metals, chipping, and splitting rusted nuts.
+4. Engineer's Try Square:
+   - Heavy steel stock with an accurately ground thin steel blade fixed at precisely 90°. Features an internal undercut (groove) at the inner corner to accommodate metal burrs on workpieces. Used to test squareness (90°) and scribe perpendicular lines.
+5. Engineer's Calipers:
+   - Outside Calipers: Bowed legs curved outwards used to measure external diameters of cylinders and thicknesses of shafts.
+   - Inside Calipers: Straight legs curved outwards at tips used to gauge internal cylinder bores and slot widths.
+   - Odd-leg / Hermaphrodite Calipers (Jenny Calipers): One divider point leg and one bent caliper leg used to scribe lines parallel to a workpiece edge or locate cylinder centers.
+6. Hand Hacksaw:
+   - Tubular C-shaped steel frame (adjustable or fixed), comfortable pistol-grip handle, wing nut tensioning screw at front, and high-speed steel blade with teeth pointing forward away from the handle (cuts strictly on the push stroke).
 
 
 ================================================================================
-MODULE 7: ISOMETRIC PROJECTION (WEEK 9)
-================================================================================
-1. Principles:
-   - The three isometric axes meet at a common point, mutually inclined at 120° to each other (two axes at 30° to the horizontal ground line, one vertical axis at 90°).
-   - All lines parallel to the isometric axes are called isometric lines and are measured along these axes. Non-isometric lines cannot be measured directly.
-
-2. Isometric Projection vs. Isometric Drawing:
-   - Isometric Projection uses the Isometric Scale:
-     Isometric Length = True Length × √(2/3) ≈ 0.816 × True Length (an 18.4% foreshortening).
-   - Isometric Drawing uses Natural Full Scale (1:1) along the 30° axes for convenience.
-
-3. Four-Center Ellipse Method (Isometric Circles):
-   - In isometric views, a circle appears as an ellipse.
-   - Constructed by drawing an isometric rhombus of side equal to circle diameter, drawing diagonals and lines from obtuse corners to opposite midpoints, and using 4 intersecting arcs from the obtuse vertices and intersection points.
-
-
-================================================================================
-MODULE 8: ORTHOGRAPHIC PROJECTION & PROJECTION SYMBOLS (WEEK 10)
+MODULE 7: ORTHOGRAPHIC PROJECTION — FIRST-ANGLE & THIRD-ANGLE (WEEKS 4 & 5)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 8.1 FIRST-ANGLE VS. THIRD-ANGLE PROJECTION
+### 7.1 PRINCIPLES OF ORTHOGRAPHIC PROJECTION & PLANES OF PROJECTION
 --------------------------------------------------------------------------------
-Orthographic projection represents a 3D object using two or more 2D view planes (Front Elevation, Side/End Elevation, Plan).
-
-1. First-Angle Projection (European / ISO Standard):
-   - The object is placed in the First Quadrant between the observer and the projection plane.
-   - Golden Rule: Views are projected THROUGH the object onto the plane BEHIND:
-     * Plan (top view) is drawn BELOW the Front Elevation.
-     * Left-side view is drawn on the RIGHT of the Front Elevation.
-     * Right-side view is drawn on the LEFT of the Front Elevation.
-
-2. Third-Angle Projection (American Standard):
-   - The object is placed in the Third Quadrant behind transparent projection planes.
-   - Golden Rule: The projection plane is BETWEEN the observer and the object:
-     * Plan (top view) is drawn ABOVE the Front Elevation.
-     * Left-side view is drawn on the LEFT of the Front Elevation.
-     * Right-side view is drawn on the RIGHT of the Front Elevation.
+1. Definition & Fundamental Principle:
+   - Orthographic projection (from Greek orthos = straight/perpendicular, and graphikos = drawing) is a multi-view graphical representation technique in which a 3D object is projected perpendicularly onto two or more mutually perpendicular 2D planes.
+   - Projectors are parallel to each other and perpendicular (90°) to the projection planes.
+2. The Principal Planes of Projection:
+   - Vertical Plane (VP): The frontal vertical plane on which the Front Elevation (and End Elevations) are projected.
+   - Horizontal Plane (HP): The horizontal datum plane on which the Plan (top view) is projected.
+   - End Vertical Plane / Profile Plane (PP): Perpendicular to both VP and HP, used to project Side/End views.
+3. The Four Quadrants:
+   - The intersection of the infinite Vertical Plane (VP) and Horizontal Plane (HP) divides 3D space into four quadrants:
+     * First Quadrant: Above HP, in front of VP.
+     * Second Quadrant: Above HP, behind VP (causes overlapping views when unfolded; not used).
+     * Third Quadrant: Below HP, behind VP.
+     * Fourth Quadrant: Below HP, in front of VP (causes overlapping views; not used).
+   - Only the First Quadrant (First-Angle Projection) and Third Quadrant (Third-Angle Projection) are used in international engineering standards.
 
 --------------------------------------------------------------------------------
-### 8.2 PROJECTION SYMBOLS (THE TRUNCATED CONE)
+### 7.2 FIRST-ANGLE PROJECTION (EUROPEAN / ISO STANDARD) — WEEK 4
 --------------------------------------------------------------------------------
-Represented by a truncated cone (frustum of a cone):
-- First-Angle Symbol: The small circle and large circle of the view are placed on the FAR side (right) of the trapezoid frustum.
-- Third-Angle Symbol: The circular view is placed on the NEAR side (between observer and trapezoid).
+1. Spatial Arrangement:
+   - The object is suspended in the First Quadrant between the observer and the projection plane.
+   - Golden Rule: The view is projected THROUGH the object onto the plane BEHIND IT!
+2. Standard View Layout in First-Angle:
+   - Front Elevation: Drawn on the upper half of the sheet (on VP).
+   - Plan (Top View): Projected looking from top down through the object onto HP, placed DIRECTLY BELOW the Front Elevation.
+   - Left-Side Elevation: Projected looking from the left side of the object, drawn on the RIGHT side of the Front Elevation.
+   - Right-Side Elevation: Projected looking from the right side of the object, drawn on the LEFT side of the Front Elevation.
+3. First-Angle Projection Symbol:
+   - Formed by the frustum of a right circular cone laying horizontally.
+   - In First-Angle, the observer looks at the frustum from the left (seeing the small end first); the resulting projection view (small concentric circle inside large circle) is drawn on the OPPOSITE (FAR/RIGHT) side of the tapered trapezoid profile.
+
+--------------------------------------------------------------------------------
+### 7.3 THIRD-ANGLE PROJECTION (AMERICAN / CANADIAN STANDARD) — WEEK 5
+--------------------------------------------------------------------------------
+1. Spatial Arrangement:
+   - The object is placed in the Third Quadrant BEHIND transparent projection planes.
+   - Golden Rule: The transparent projection plane sits BETWEEN the observer and the object!
+2. Standard View Layout in Third-Angle:
+   - Front Elevation: Drawn on the lower/middle half of the sheet.
+   - Plan (Top View): Projected looking from top onto the transparent horizontal plane above it, placed DIRECTLY ABOVE the Front Elevation.
+   - Left-Side Elevation: Projected looking from the left, drawn on the LEFT side of the Front Elevation.
+   - Right-Side Elevation: Projected looking from the right, drawn on the RIGHT side of the Front Elevation.
+3. Third-Angle Projection Symbol:
+   - In Third-Angle, the observer looks at the frustum from the left; the circular projection view is placed on the NEAR (LEFT) side, between the observer and the tapered trapezoid frustum.
+
+--------------------------------------------------------------------------------
+### 7.4 COMPARISON MATRIX: FIRST-ANGLE VS. THIRD-ANGLE PROJECTION
+--------------------------------------------------------------------------------
+| Characteristic               | First-Angle Projection (ISO / British / WAEC) | Third-Angle Projection (ANSI / American / Canadian) |
+|------------------------------|-----------------------------------------------|----------------------------------------------------|
+| Object Location              | Between observer and projection plane          | Behind transparent projection plane                 |
+| Plan (Top View) Position     | Placed strictly BELOW Front Elevation         | Placed strictly ABOVE Front Elevation              |
+| Left-Side View Position      | Drawn on the RIGHT of Front Elevation         | Drawn on the LEFT of Front Elevation               |
+| Right-Side View Position     | Drawn on the LEFT of Front Elevation          | Drawn on the RIGHT of Front Elevation              |
+| Projection Symbol            | Circles drawn on FAR (right) side of frustum  | Circles drawn on NEAR (left) side of frustum        |
+| Standard Application         | WAEC, NERDC, British (BS 8888), European ISO  | ANSI, North American automotive & aerospace        |
+
+--------------------------------------------------------------------------------
+### 7.5 SECTIONAL VIEWS & HATCHING RULES IN ORTHOGRAPHIC DRAWING
+--------------------------------------------------------------------------------
+1. Purpose of Sectioning:
+   - Reveals internal cavities, stepped bores, webs, wall thicknesses, and hollow assemblies that would otherwise appear as a confusing maze of dashed hidden detail lines.
+2. Cutting Plane Line (Type H):
+   - Chain thin line with distinctly thick ends and directional arrows pointing in the direction of sight (viewing direction). Lettered at ends (e.g., A-A, J-J, M-M).
+3. Sectional Types:
+   - Full Section: Cutting plane cuts completely across the entire object from end to end.
+   - Half Section: Used for symmetrical objects; cutting plane passes halfway through (quarter removed), showing one half in section and the other half in external elevation.
+   - Offset Section: Cutting plane bends at 90° angles to pass through non-collinear features (e.g., holes, slots, bosses). The 90° offsets are NOT drawn as visible lines in the section view.
+   - Revolved Section: A cross-section cut turned 90° in place within the member outline (used for spokes, beams, bars).
+   - Removed Section: A revolved section drawn outside the view adjacent to the cutting plane.
+4. Hatching (Cross-Sectioning) Rules:
+   - Drawn with Type B continuous thin lines inclined at 45° to the main horizontal axis.
+   - Spacing: 1.5 mm to 3 mm uniformly spaced depending on surface area.
+   - Solid parts NEVER hatched in longitudinal sections: Shafts, bolts, nuts, washers, rivets, keys, cotters, dowels, ball bearings, gear teeth, and thin web stiffeners!
 
 
 ================================================================================
-MODULE 9: COMPREHENSIVE TECHNICAL DRAWING ACRONYMS & CODES
+MODULE 8: CONVERSION OF ORTHOGRAPHIC TO ISOMETRIC PROJECTION (WEEKS 6 & 8)
 ================================================================================
-1. ANSI: American National Standards Institute.
-2. BS: British Standard (e.g., BS 8888 for technical product documentation).
-3. CAD: Computer-Aided Design.
-4. CAM: Computer-Aided Manufacturing.
-5. ISO: International Organization for Standardization.
-6. R.F.: Representative Fraction.
-7. PCD: Pitch Circle Diameter.
-8. AF: Across Flats (dimension of a hexagonal nut/bolt).
-9. AC: Across Corners (maximum dimension of a polygon).
-10. VP: Vertical Plane (in orthographic projection).
-11. HP: Horizontal Plane (in orthographic projection).
-12. CL: Center Line.
-13. R: Radius (e.g., R25 = 25 mm radius).
-14. Ø: Diameter symbol (e.g., Ø50 = 50 mm diameter).
+
+--------------------------------------------------------------------------------
+### 8.1 THE SYSTEMATIC BOX METHOD FOR CONVERSION
+--------------------------------------------------------------------------------
+Converting multi-view orthographic projections (Front, Plan, Side) back into an isometric pictorial drawing requires a rigorous geometric methodology:
+1. Step 1 (Determine Enclosing Box Dimensions):
+   - Extract maximum overall dimensions from the orthographic views: Overall Length (L), Overall Width/Depth (W), and Overall Height (H).
+2. Step 2 (Establish Isometric Axes & Origin):
+   - Draw horizontal ground reference line. At lowest origin point P, erect vertical axis (90°) and two receding isometric axes at 30° to the left and right.
+3. Step 3 (Construct Isometric Crates / Enclosing Box):
+   - Measure L along the length axis, W along the width axis, and H along the vertical axis.
+   - Complete the isometric bounding crate using light construction lines (2H pencil). Every feature of the object must fit strictly inside this crate.
+4. Step 4 (Map Orthographic Planes):
+   - The Front Elevation maps directly to the front isometric face (L × H).
+   - The Plan maps to the top isometric face (L × W).
+   - The End Elevation maps to the side isometric face (W × H).
+5. Step 5 (Carve and Locate Slanted & Non-Isometric Features):
+   - Never measure slanted surfaces along slanted lines! Measure their horizontal and vertical distances on the orthographic views and transfer those coordinates along the isometric crate edges, then join the plotted endpoints.
+6. Step 6 (Construct Isometric Curves & Cylindrical Holes):
+   - For circular bores or cylindrical bosses, construct isometric square crates (rhombuses) and apply the Four-Center Ellipse method.
+7. Step 7 (Outline and Verification):
+   - Darken final visible outlines using HB pencil (Type A thick line). Hidden detail lines are normally omitted in isometric drawings unless essential for clarity.
+
+--------------------------------------------------------------------------------
+### 8.2 CASE STUDY 1: RED CLEANING/HAND SCRUB BLOCK (WORKSHOP ARTIFACT ANALYSIS)
+--------------------------------------------------------------------------------
+Analysis of workshop orthographic blueprint:
+1. Physical Specifications & Dimensions:
+   - Material: Molded heavy rubber (outer body).
+   - Overall Dimensions: Length = 120 mm, Width = 35 mm, Height = 70 mm.
+   - Primary Functional Features: Raised hemispherical rubber bumps (grip nodules), ergonomic waist contouring, deep longitudinal cleaning grooves.
+2. Orthographic View Decomposition:
+   - Front View (120 mm × 70 mm): Displays the iconic ergonomic "waist" profile (concave curved waist at center), two groups of 8 raised circular bumps on the left and right lobes (total 16 front grip nodes), and 3 central curved finger grip grooves.
+   - Right Side View (35 mm × 70 mm): Shows the profile width of 35 mm, with hemispherical nodule bumps protruding outwardly from both front and rear faces (height of bumps ~4 mm).
+   - Top View (120 mm × 35 mm): Displays the full length of 120 mm and width of 35 mm, showing the protrusion of front and rear grip bumps along the perimeter.
+   - Bottom View (120 mm × 35 mm): Displays the planar scrubbing base with internal cavity border outlines.
+3. Isometric Reconstruction Protocol:
+   - Bounding Crate: 120 mm (axis 1 at 30°) × 35 mm (axis 2 at 30°) × 70 mm (vertical axis at 90°).
+   - Lowest Point P: Placed at the front bottom corner.
+   - Waist Profiling: Plotted using offset coordinates from the top and bottom crate edges.
+   - Bumps: Constructed as small isometric ellipses on the face planes.
+
+--------------------------------------------------------------------------------
+### 8.3 CASE STUDY 2: WAEC CASTING & BRACKET CONVERSION (EXAM MARK SCHEME PROTOCOL)
+--------------------------------------------------------------------------------
+When converting machine castings (e.g., WAEC 50 × 40 × 75 mm bracket):
+- (a) Lay out 30°/30°/90° isometric axes from lowest point P.
+- (b) Construct full-size bounding box: 50 mm length × 40 mm width × 75 mm height.
+- (c) Face A: Draw circular face/boss to the right using 4-center ellipse.
+- (d) Face B & C: Draw tangent side contours of cylinder.
+- (e) Face D: Construct the triangular web stiffener by measuring base and height along isometric axes and connecting diagonal non-isometric edge.
+- (f) Face E & F: Construct upright bracket column and maintain uniform wall thickness.
 
 
 ================================================================================
-MODULE 10: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
+MODULE 9: AUXILIARY VIEWS OF GEOMETRICAL SOLIDS (WEEKS 9 & 10)
 ================================================================================
-- c. 30 BC: Vitruvius (Rome) writes De Architectura, establishing the earliest principles of architectural elevation and ground plan drawings.
-- 1500: Leonardo da Vinci creates master engineering sketches, exploded assembly views, and mechanical orthographic drawings in the Codex Madrid.
-- 1795: Gaspard Monge (France) publishes Géométrie Descriptive, inventing the mathematical foundation of modern multi-view Orthographic Projection.
-- 1822: William Farish (Cambridge University) formalizes the rules and mathematical angles of Isometric Projection.
-- 1963: Ivan Sutherland (MIT) creates Sketchpad, the world's first interactive Graphical User Interface Computer-Aided Design (CAD) program.
-- 1982: John Walker and Autodesk launch AutoCAD version 1.0, democratizing computerized 2D drafting worldwide.
+
+--------------------------------------------------------------------------------
+### 9.1 DEFINITION, PURPOSE & PLANES OF AUXILIARY PROJECTION
+--------------------------------------------------------------------------------
+1. Definition of Auxiliary View:
+   - An auxiliary view is an additional orthographic view projected onto an auxiliary plane (a plane inclined to one or both of the principal planes of projection).
+2. Engineering Purpose:
+   - Principal planes (VP and HP) display inclined, slanted, or oblique surfaces in foreshortened (distorted) form.
+   - The primary purpose of an auxiliary view is to reveal the TRUE SHAPE, TRUE SIZE, and TRUE ANGLE OF INCLINATION of an inclined surface, which is vital for fabrication, sheet-metal development, and machining templates.
+3. Auxiliary Planes of Projection:
+   - Auxiliary Vertical Plane (AVP): A plane perpendicular (90°) to the Horizontal Plane (HP) and inclined at angle θ to the Vertical Plane (VP). The view projected on AVP is called an Auxiliary Elevation.
+   - Auxiliary Inclined Plane (AIP): A plane perpendicular (90°) to the Vertical Plane (VP) and inclined at angle θ to the Horizontal Plane (HP). The view projected on AIP is called an Auxiliary Plan.
+   - Secondary / Second Auxiliary Plane: A plane perpendicular to a primary auxiliary plane. Used to find the true shape of an oblique surface that is inclined to both VP and HP.
+
+--------------------------------------------------------------------------------
+### 9.2 FIRST AUXILIARY ELEVATION (PROJECTED FROM PLAN)
+--------------------------------------------------------------------------------
+Construction Protocol:
+1. Draw the standard Front Elevation and Plan of the solid.
+2. Establish the direction of sight (perpendicular to the inclined feature in plan) and draw a new ground line X1-Y1 representing the Auxiliary Vertical Plane (AVP).
+3. Project parallel projector lines from every corner and vertex of the PLAN perpendicular (90°) to ground line X1-Y1.
+4. Datum Height Transfer Rule: The vertical heights in an Auxiliary Elevation are strictly IDENTICAL to the vertical heights in the Front Elevation!
+5. Using dividers, measure the vertical height of each point above the datum ground line X-Y in the Front Elevation.
+6. Transfer these exact height measurements along the corresponding projector lines starting from the new ground line X1-Y1.
+7. Connect the plotted points with continuous thick lines for visible outlines and dashed lines for hidden detail edges.
+
+--------------------------------------------------------------------------------
+### 9.3 FIRST AUXILIARY PLAN (PROJECTED FROM FRONT ELEVATION)
+--------------------------------------------------------------------------------
+Construction Protocol:
+1. Draw the given Front Elevation and Plan.
+2. Draw the new ground line X1-Y1 parallel to the inclined cut surface or at the specified angle to represent the Auxiliary Inclined Plane (AIP).
+3. Project parallel projector lines from every point on the FRONT ELEVATION perpendicular (90°) to ground line X1-Y1.
+4. Datum Width/Depth Transfer Rule: The horizontal depths/widths in an Auxiliary Plan are strictly IDENTICAL to the depths measured in the standard Plan!
+5. Transfer the depth of each point from the plan's center line / datum line onto the corresponding projector line in the auxiliary view.
+6. Connect the points to obtain the Auxiliary Plan showing the true shape of the inclined face.
+
+--------------------------------------------------------------------------------
+### 9.4 AUXILIARY PROJECTIONS OF CYLINDERS, CONES & TRUNCATED SOLIDS
+--------------------------------------------------------------------------------
+1. Auxiliary View of a Cylinder:
+   - Step 1: Divide the circular end view into 12 equal angular segments (30° intervals using 30°/60° set square) numbered 1 to 12.
+   - Step 2: Project generators from points 1 to 12 onto the Front Elevation.
+   - Step 3: Draw ground line X1-Y1 at the required angle. Project lines from the intersection points on the front elevation perpendicular to X1-Y1.
+   - Step 4: Transfer the half-widths from the circular view onto either side of a new center line parallel to X1-Y1.
+   - Step 5: Join the plotted points using a French curve to produce the resulting elliptical contour.
+2. Truncated Hexagonal Prism / Pyramid:
+   - Determine cutting plane P-P across the prism/pyramid in the front elevation.
+   - Project perpendicular rays from each intersection of cutting plane P-P with the solid's edges out to a new ground line X1-Y1 drawn parallel to cutting plane P-P.
+   - Transfer distances perpendicular to the center line taken from the plan.
+   - Connecting these points yields the TRUE SHAPE of the truncated cut face.
 
 
 ================================================================================
-MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+MODULE 10: LINK MECHANISMS & LOCI OF POINTS (WEEK 11)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 10.1 MECHANISM DEFINITION, KINEMATIC PAIRS & CONSTRAINED MOTION
+--------------------------------------------------------------------------------
+1. Definition of Link Mechanism:
+   - A link mechanism is an assembly of rigid bodies (links) interconnected by movable joints (kinematic pairs) so arranged that the movement of one link produces completely constrained, predictable, and useful motion in all other links.
+2. Purpose of Mechanisms:
+   - Used to transform one form of mechanical motion into another:
+     * Rotary Motion to Reciprocating Motion (e.g., engine crankshaft to piston).
+     * Reciprocating Motion to Rotary Motion (e.g., steam engine piston to driving wheel).
+     * Continuous Rotary to Oscillating Motion (e.g., wiper blades, shaper machine rocker arms).
+     * Uniform Motion to Intermittent / Quick-Return Motion (e.g., machine tool indexing).
+3. Kinematic Terminology:
+   - Link: A rigid member possessing at least two nodes for connection.
+   - Kinematic Pair: A joint between two links that permits relative motion (e.g., turning pair / pin joint, sliding pair / slider).
+   - Crank: A link that executes continuous 360° circular rotation about a fixed pivot center.
+   - Connecting Rod / Coupler: An intermediate floating link pin-jointed to a crank that transmits motion to a follower or slider.
+   - Rocker / Lever: A link pivoted at one end that oscillates back and forth through a limited arc.
+   - Slider: A link constrained to execute linear reciprocating motion within fixed guides.
+   - Locus (plural Loci): The geometric path or trajectory traced by a specified point on a moving link during one full kinematic cycle or revolution.
+
+--------------------------------------------------------------------------------
+### 10.2 MASTER STEP-BY-STEP PROCEDURE FOR PLOTTING LOCI OF POINTS
+--------------------------------------------------------------------------------
+To plot the locus of any point on a link mechanism during one complete revolution of driving crank AB:
+1. Step 1 (Draw Fixed Framework):
+   - Accurately draw the fixed centers (e.g., fixed pivots A and C) and the line of travel of sliders according to given dimensions.
+2. Step 2 (Divide the Crank Circle):
+   - With center A and radius equal to crank length AB, draw the circular trajectory of crank pin B.
+   - Divide this crank circle into 12 equal parts (at 30° intervals) using 30°/60° set squares. Label points B0, B1, B2, B3... B11 in the direction of rotation (clockwise or anticlockwise as specified).
+3. Step 3 (Kinematic Tracking of Follower/Link):
+   - For each crank position B_n:
+     * With center B_n and compass radius set to connecting rod length (e.g., BC), strike an arc intersecting the slider guide line or oscillating rocker circle. This establishes the exact position of the second joint (e.g., C_n or slider A_n).
+     * Draw the centerline of the connecting link for position n.
+4. Step 4 (Locate the Traced Point):
+   - Along each connecting link position line, measure and mark the exact location of the designated tracing point (e.g., midpoint P, or offset node F).
+5. Step 5 (Draw the Smooth Locus Curve):
+   - Carefully draw a fair, smooth, continuous curve through all plotted points (P0 through P11) using a French curve or flexible curve. Do not use straight line segments!
+
+--------------------------------------------------------------------------------
+### 10.3 CLASSIC WORKSHOP LINKAGE PROBLEMS & WORKED SOLUTIONS
+--------------------------------------------------------------------------------
+1. The Simple Slider-Crank Mechanism (Engine Mechanism):
+   - Given: Fixed center O. Crank OB = 30 mm rotating continuously. Connecting rod BA = 90 mm. Slider A reciprocates horizontally along a line passing through O.
+   - Task: Plot the locus of the midpoint P of connecting rod AB for one complete revolution of OB.
+   - Solution Characteristics: The midpoint P traces a symmetrical egg-shaped oval / distorted ellipse (flattened at the outer dead center and rounder at the inner dead center).
+2. The Pin-Jointed Oscillating Lever Mechanism (BDEF Linkage):
+   - Given: Fixed pivot centers A and C. Crank AB rotates anticlockwise about A. Oscillating lever CD swings about fixed pivot C. Link BDEF is pin-jointed to crank at B and to lever CD at D.
+   - Task: Plot the locus of extension point F for one revolution of crank AB.
+   - Solution Characteristics: Produces a teardrop-shaped or figure-eight closed kinematic loop.
+3. The Trunnion / Swivel Guide Mechanism:
+   - Given: Crank OB = 30 mm rotating about O. Rod BC (150 mm) is pin-jointed to crank at B and slides through a fixed pivoting sleeve (trunnion) at O1. Point P is located 30 mm from B on rod BC.
+   - Task: Plot the loci of points P and C for one revolution of crank OB.
+   - Solution: Point P produces a pear-shaped loop; endpoint C traces a wide elongated lobe.
+
+
+================================================================================
+MODULE 11: BUILDING DESIGN, WORKING DRAWINGS & BLUEPRINTS (WEEK 1)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 11.1 BLUEPRINT READING & ARCHITECTURAL DRAWING TYPES
+--------------------------------------------------------------------------------
+1. Blueprints & Working Drawings:
+   - Blueprint Definition: A photographic contact print of an architectural or engineering drawing consisting of crisp white or black technical lines reproduced on a distinct blue or white sensitized paper substrate.
+   - Working Drawings: The complete legal and technical set of graphical plans, elevations, sections, and schedules prepared by architects and engineers from which a building is constructed.
+2. Essential Drawing Types in an Architectural Set:
+   - Location Plan: A small-scale regional drawing (typically 1:1000 or 1:2500) showing the proposed building site in relation to town boundaries, neighboring properties, main roads, prominent landmarks, and municipal zoning boundaries.
+   - Site Plan: A detailed layout drawing (scale 1:200 or 1:500) showing the exact boundaries, dimensions, and bearings of the building plot. It details:
+     * Orientation (North arrow).
+     * Outline of the proposed building and existing structures.
+     * Setback distances from plot boundaries (front, rear, side yards).
+     * Access roads, driveways, drainage paths, septic tanks, soakaway pits, sewer lines, and municipal utility connections (water, electricity).
+   - Floor Plan: A horizontal sectional view looking downwards, assumed to be cut at a horizontal plane approximately 1.0 m to 1.5 m above floor level (above window sill height). Shows the room arrangements, wall thicknesses, doors, windows, stairs, and sanitary equipment. Usually annotated with sectional cutting plane lines (A-A, B-B).
+   - Elevations: Orthographic external views of the building looking horizontally at the vertical faces:
+     * Front Elevation: Direct view of the building front showing exterior walls, porch, main entrance door, windows, finished floor level relative to ground, and roof shape.
+     * Rear (Back) Elevation: View of the back of the building.
+     * Right Elevation: View seen from the right-hand side.
+     * Left Elevation: View seen from the left-hand side.
+   - Sectional Views / Section on Floor Plan: A vertical section showing structural internal assemblies from the foundation footing up through the floor slab, blockwork, lintels, ceiling, and roof truss.
+
+--------------------------------------------------------------------------------
+### 11.2 SITE PREPARATION & SETTING-OUT OPERATIONS
+--------------------------------------------------------------------------------
+1. Site Preparation Activities:
+   - Clearing the site: Clearing vegetation, high grass, and debris.
+   - Grubbing-out: Excavating and completely removing tree roots, stumps, and decomposing organic matter to prevent future structural subsidence.
+   - Extermination of Termites: Treating the soil with approved chemical anti-termite emulsions to prevent subterranean termite attacks on timber roofs and frames.
+   - Leveling the Site: Cutting high ground and filling low depressions to create a stable horizontal building plateau.
+2. Setting-Out (Transferring Plan from Paper to Ground):
+   - Definition: The accurate operation of driving pegs, erecting profile boards, and stretching lines to establish the exact positions of external and internal trench lines and wall centers on the ground.
+   - Essential Setting-Out Tools:
+     * Pegs: Hardwood stakes driven into the soil.
+     * Lines: Stretched nylon cords indicating wall and trench edges.
+     * Builders Square: Large right-angled wooden or metal square used to verify 90° corners.
+     * Theodolite: Precision optical surveying instrument used to measure accurate horizontal and vertical angles and establish property boundaries.
+     * Measuring Tape: 30 m or 50 m fiberglass/steel tape for linear measurements.
+     * Spirit Level: Instrument containing alcohol vial with bubble to check horizontal and vertical levels.
+     * Lime Powder: White calcium hydroxide powder sprinkled along cords to mark excavation trenches on the earth.
+   - The 3 : 4 : 5 Pythagorean Rule: Used to set out true 90° right angles on site without optical instruments: Measure 3 meters along one baseline from corner, 4 meters along the perpendicular baseline; the diagonal hypotenuse must measure exactly 5 meters (3² + 4² = 9 + 16 = 25 = 5²). Multiples (6:8:10 or 9:12:15) provide greater accuracy over long building spans.
+3. Foundation Excavation:
+   - Trenches dug to a firm bearing stratum, minimum depth not less than 750 mm (typically 900 mm to 1200 mm in tropical soils).
+   - Methods: Manual method (pickaxe, digger, spade, shovel, wheelbarrow) vs. Mechanical method (backhoe tractor, ditcher, mechanical trench excavator).
+
+--------------------------------------------------------------------------------
+### 11.3 TYPES OF SOIL & FOUNDATION SELECTION
+--------------------------------------------------------------------------------
+1. Soil Types & Engineering Properties:
+   - Sand: Loose granular gritty particles; high permeability, drains rapidly, lacks cohesion, low bearing capacity when loose, liable to wash away.
+   - Clay: Fine microscopic cohesive particles; highly plastic and sticky when wet, hard and brittle when dry; subject to massive seasonal expansion and shrinkage (heave).
+   - Gravel: Coarse rounded rock fragments (> 2 mm); highly stable, non-plastic, high load-bearing capacity; excellent foundation base.
+   - Silt: Fine flour-like particles; dries quickly, moderately plastic, retains moisture, prone to frost heave and liquefaction under vibration.
+2. The Five Major Foundation Types:
+   - Strip Foundation: Continuous strip of concrete poured into trench bottoms beneath load-bearing walls. Standard size: 675 mm wide × 225 mm thick (or 750 × 250 mm). Used for low-rise residential bungalows and boundary fences on moderately firm ground.
+   - Pad Foundation: Isolated square or rectangular reinforced concrete slab supporting concentrated loads from reinforced concrete columns or steel stanchions in multi-storey framed buildings.
+   - Raft Foundation: Continuous heavy reinforced concrete slab (up to 300 mm thick) extending under the entire building footprint and projecting beyond external walls. Used on weak, swampy, marshy, or made-up ground to float the building and distribute loads uniformly.
+   - Piled Foundation: Slender vertical structural columns of reinforced concrete or steel driven or bored deep into the ground to transfer structural loads down through soft upper soils to solid rock or stiff bearing strata below. Essential for multi-storey high-rises and bridges in waterlogged coastal terrain.
+   - Stepped Foundation: Specialized strip foundation constructed in horizontal steps on sloping, rocky, or uneven hilly terrains to minimize unnecessary deep trench excavation while preventing foundation slip.
+
+--------------------------------------------------------------------------------
+### 11.4 FLOOR CONSTRUCTION & FINISHES
+--------------------------------------------------------------------------------
+1. Solid Ground Floors (Layer-by-Layer Assembly from Bottom Up):
+   - Layer 1: Rammed Earth Subgrade (compacted virgin soil).
+   - Layer 2: Hardcore (150 mm to 300 mm thick): Clean broken bricks, stones, or crushed concrete compacted to form a firm bed, eliminate subsidence, and break capillary rise of ground moisture.
+   - Layer 3: Blinding (15 mm to 50 mm thick): Sand or lean mortar screed spread over hardcore to fill voids and provide a smooth flat bed that prevents sharp stones from puncturing the waterproof membrane.
+   - Layer 4: Damp-Proof Membrane (DPM): Heavy-duty polythene sheet (minimum 1000 gauge / 0.25 mm) or bituminous asphalt laid continuously across the floor and linked to the wall DPC to prevent moisture penetration.
+   - Layer 5: Concrete Bed / Slab (100 mm to 150 mm thick): Concrete mixture (typically 1:2:4 ratio — 1 part cement, 2 parts sand, 4 parts coarse aggregate) acting as the main structural floor slab.
+   - Layer 6: Screed (25 mm to 50 mm thick): 1:3 cement-sand mortar finished smooth to receive final floor coverings.
+   - Layer 7: Floor Finish: Terrazzo, vitrified ceramic tiles, parquet hardwood, linoleum, or epoxy screed.
+2. Suspended Floors:
+   - Suspended Timber Ground Floor: Hardwood timber joists spanning between external walls and dwarf honeycomb sleeper walls, elevated above an oversite concrete slab to allow cross-ventilation, covered with tongue-and-groove boards.
+   - Suspended Reinforced Concrete Floor: Cast-in-situ or precast concrete floor slab spanning between load-bearing walls or reinforced concrete beams for upper storeys.
+
+--------------------------------------------------------------------------------
+### 11.5 ROOF TYPES & ROOF TRUSS ANATOMY
+--------------------------------------------------------------------------------
+1. Functions of a Roof:
+   - Weather protection: Protects occupants and structure against rain, scorching sun, wind, and atmospheric hazards.
+   - Structural stability: Ties external walls together and braces the superstructure.
+   - Architectural beauty: Enhances aesthetics and building character.
+2. Comprehensive Classification of Roof Types:
+   - Shed / Lean-To Roof: Single sloping plane resting on walls of different heights; used for kiosks, verandas, outhouses, and boy's quarters.
+   - Gable / Collar Roof: Two sloping surfaces meeting at a central horizontal ridge with triangular gable walls at the two opposite ends. The commonest, most economical roof in Nigeria and West Africa.
+   - Hipped Roof: Roof sloping down on all four sides from a central ridge, with eaves running at uniform height around the entire perimeter. Highly aerodynamic against violent storms; ideal for bungalows and institutional buildings.
+   - Butterfly Roof (Double Shed Roof): V-shaped roof where two roofs slope inwards towards a central valley gutter; used for modern architectural residences and wide commercial spans.
+   - Combination Roof: Asymmetrical roof where one face slopes steeper than the other; commonly used in schools where the steep slope covers classrooms and the shallower slope covers the corridor walkway.
+   - Monitor Roof: Industrial roof featuring a raised central structure with two roof surfaces at different elevations separated by vertical clerestory windows to admit natural light and ventilation into factories and workshops.
+   - Half-Monitor Roof: Variation of monitor roof where one side of the roof is stepped higher than the other with a single vertical bank of ventilation louvres.
+   - Arched / Barrel Roof: Curved semi-circular or parabolic roof constructed of curved steel trusses, timber laminates, or reinforced concrete shells; used for petrol filling stations, sports gymnasiums, and airplane hangars.
+   - Flat Roof: Concrete slab or timber deck with a slight fall (1:40 to 1:60) towards rainwater drainage outlets; surfaced with asphalt or waterproof roofing felt.
+   - Mansard Roof: Dual-slope roof on all four sides, where the lower pitch is significantly steeper than the upper pitch; historically used to maximize attic living space.
+3. Anatomy of a Timber Pitched Roof Truss (Parts & Functions):
+   - Wall Plate (typically 100 × 75 mm or 100 × 50 mm): Timber beam anchored to the top of the blockwall with hoop iron to distribute concentrated truss loads evenly along the wall.
+   - Tie Beam (150 × 50 mm): Lower horizontal structural member tying the feet of opposing rafters together to prevent them from spreading outward and pushing the walls down; also supports ceiling joists.
+   - Common Rafters (100 × 50 mm or 120 × 50 mm or 150 × 50 mm): Inclined timber members carrying purlins and roof coverings, pitched at angles between 24° and 35°.
+   - Ridge Cap & Ridge Board (30 × 185 mm or 30 × 200 mm): Horizontal board at the apex of the roof to which rafters are nailed, sealed externally by a galvanized iron or PVC ridge cap.
+   - Purlins (75 × 50 mm or 100 × 50 mm): Horizontal timber battens spanning across rafters at 750 mm to 900 mm centers to which corrugated roofing sheets are nailed with drive screws.
+   - King Post (100 × 50 mm): Central vertical timber post running from the tie beam to the ridge apex, supporting the center of the truss.
+   - Struts (100 × 50 mm): Inclined compression members bracing rafters against the foot of the king post.
+   - Ceiling Joists & Noggins (50 × 50 mm): Timber grid spaced at 600 mm to 900 mm centers suspended from tie beams to support ceiling boards (e.g., Celotex, plasterboard, PVC strips).
+   - Fascia Board (250 × 28 mm or 250 × 35 mm): Horizontal timber board fixed to the exposed feet of rafters along the eaves to carry rainwater gutters and provide clean architectural trim.
+   - Soffit Board (18 mm thick): Horizontal or sloping board closing the underside of the overhanging eaves between the fascia board and the external wall.
+   - Eaves Projection (600 mm to 900 mm): The horizontal overhang of the roof beyond the external wall face designed to shield walls and windows from driving rain.
+4. Roofing Materials:
+   - Corrugated Aluminium Sheets: Lightweight, rust-proof, highly reflective, long lifespan.
+   - Corrugated Galvanized Iron (Zinc): Economical, but prone to corrosion and noisy during heavy tropical downpours.
+   - Corrugated Asbestos-Cement Sheets: Fireproof, sound-insulating, durable, but brittle (and being phased out due to health regulations).
+   - Clay / Concrete Roofing Tiles: Elegant, heavy, durable, fireproof, requiring reinforced truss framing.
+   - Bituminous Felt / Asphalt: Used on flat roofs with gravel toppings.
+   - Thatch / Grass: Traditional rural roofing material with excellent thermal insulation, but highly flammable.
+
+
+================================================================================
+MODULE 12: BUILDING CONSTRUCTION — PLANS, ELEVATIONS & SPECS (WEEK 2)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 12.1 CONVERTING LINE PLANS INTO FULL WORKING ARCHITECTURAL DRAWINGS
+--------------------------------------------------------------------------------
+1. Line Plan Interpretation:
+   - A preliminary single-line sketch represents room layouts where single lines denote wall centerlines or inner dimensions.
+2. Transformation Steps to Working Floor Plan (Scale 1:100):
+   - Step 1: Draw external wall grid lines based on line plan room dimensions.
+   - Step 2: Thicken walls to full structural width: 225 mm for external load-bearing sandcrete blockwalls (or 150 mm for interior non-loadbearing partition walls). Add 12–20 mm rendering thickness on both faces.
+   - Step 3: Insert door openings based on door schedule (e.g., 900 mm width for internal doors, 1800 mm for double main doors). Draw door frames (50 mm) and door leaf swing arcs (quarter circles showing direction of opening).
+   - Step 4: Insert window openings based on window schedule (e.g., 1200 mm, 2000 mm). Draw double thin lines indicating glass panes within window frame jambs.
+   - Step 5: Draw room labels (LIVING ROOM, BEDROOM, KITCHEN, BATHROOM), room dimensions, finished floor level markers, and cutting plane lines (e.g., J-J, T-T).
+
+--------------------------------------------------------------------------------
+### 12.2 EXTRACTING ELEVATIONS FROM A WORKING FLOOR PLAN
+--------------------------------------------------------------------------------
+1. Projection Alignment:
+   - Place the finished 1:100 Floor Plan directly on the drafting board.
+   - Align the T-square horizontally beneath the plan.
+   - Project vertical projector lines down from every external corner, wall edge, window jamb, door opening, porch column, and roof eaves edge.
+2. Establishing Vertical Datums:
+   - Ground Level (GL): Datum line representing the natural earth surface.
+   - Finished Floor Level (FFL): Set at 350 mm to 450 mm above Ground Level (stepped up via entrance steps).
+   - Window Sill Level: 900 mm above FFL.
+   - Door & Window Lintel Level: 2100 mm above FFL.
+   - Ceiling Level: 3000 mm to 3200 mm above FFL (minimum head height standard in tropical zones).
+   - Eaves Level: Projected from wall plate and fascia board.
+   - Ridge Level: Apex of roof determined by rafter pitch angle (typically 24° to 35°).
+3. Elevations Rendered:
+   - Front Elevation: Shows primary entrance door, front verandas, columns, steps, and front roof slope.
+   - Rear Elevation: Shows back exit doors, kitchen verandas, and rear window openings.
+   - End / Side Elevations (Right & Left): Show the triangular gable end or hipped roof slope profiles.
+
+--------------------------------------------------------------------------------
+### 12.3 DOORS, WINDOWS, STAIRS & ARCHITECTURAL SCHEDULES
+--------------------------------------------------------------------------------
+1. Door Types & Specifications:
+   - Flush Doors: Flat timber face (plywood/hardboard) over hollow or solid core; sizes: D = 2100 × 900 × 38/50 mm in 100 × 50 mm timber frames.
+   - Panel Doors: Solid timber frame containing raised wooden panels; highly decorative for main entrances.
+   - Glazed Double Doors: Timber or aluminium framed swinging double doors with clear glass panes: DD = 2100 × 1800 × 38/50 mm.
+   - Roller Shutter Doors: Interlocking steel slats rolling into an overhead drum; used for garages, warehouses, and cold stores.
+2. Window Types & Specifications:
+   - Sliding Glazed Windows: Aluminium-framed sliding glass sashes; sizes: W = 2000 × 1200 mm, W = 1200 × 1800 mm.
+   - Casement Windows: Side-hung or top-hung sashes opening outwards; sizes: W1 = 900 × 600 mm, W1 = 600 × 600 mm for toilets/bathrooms.
+   - Louvred Windows: Adjustable horizontal glass blades in steel or aluminium carriers.
+3. Stairs Terminology & Standard Dimensions:
+   - Tread (Going): The horizontal surface of a step on which the foot steps. Standard: 220 mm to 250 mm.
+   - Riser: The vertical face connecting two consecutive treads. Standard: 150 mm to 175 mm.
+   - Nosing: The rounded front edge of a tread projecting past the riser face (typically 20–25 mm).
+   - Flight: An unbroken series of steps between floors or landings (maximum 16 risers per flight).
+   - Landing: Horizontal resting platform between flights of stairs.
+   - Golden Rule of Stair Proportions: 2 × Riser + 1 × Tread = 550 mm to 700 mm (Optimal: 2(150) + 250 = 550 mm).
+
+
+================================================================================
+MODULE 13: BUILDING CONSTRUCTION — DETAILED SECTIONING (WEEK 3)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 13.1 PRINCIPLES OF DETAILED SECTIONAL VIEWS (SCALE 1:50)
+--------------------------------------------------------------------------------
+1. Purpose & Examination Mandate:
+   - Scale 1:50 is twice the scale of the 1:100 floor plan, allowing every structural layer from foundation concrete to roof ridge to be fully dimensioned and graphically hatched with standard symbols.
+   - The cutting plane is deliberately routed through the most complex features: foundation trench, external wall, window opening, internal partition wall, door opening, and roof truss.
+
+--------------------------------------------------------------------------------
+### 13.2 STEP-BY-STEP VERTICAL SECTION LAYER ASSEMBLY (FOUNDATION TO ROOF)
+--------------------------------------------------------------------------------
+Drafting sequence for detailed section (Scale 1:50):
+1. Substructure (Below Ground Level):
+   - Foundation Trench: Excavated 900 mm to 1000 mm below Ground Level (GL).
+   - Blinding: 15 mm to 50 mm lean concrete blinding spread across trench bottom.
+   - Concrete Strip Footing: 675 mm wide × 225 mm thick (or 750 × 250 mm) centered under the wall. Hatched with standard concrete symbol (triangles and dots).
+   - Foundation Wall: 225 mm solid sandcrete blocks laid centered on footing up to floor level.
+   - Earth Filling: Clean compacted soil backfilled inside foundation walls.
+2. Ground Floor Slab Assembly:
+   - Hardcore Bed: 200 mm to 300 mm well-rammed stone hardcore. Hatched with irregular angular stones.
+   - Blinding Screed: 15 mm to 25 mm sand blinding.
+   - Damp-Proof Course (DPC) & Membrane (DPM): Heavy black continuous line laid across the floor and through the wall at floor level (minimum 150 mm above GL) to stop rising damp.
+   - Concrete Floor Slab: 150 mm thick cast concrete (1:2:4 mix).
+   - Screed & Finish: 25 mm cement-sand screed with 12 mm ceramic tiles or 25 mm terrazzo finish. Finished Floor Level (FFL) is 350 mm to 450 mm above Ground Level.
+3. Superstructure Walls & Openings:
+   - Wall: 225 mm thick solid sandcrete blocks extending from FFL to ceiling plate (height = 3100 mm). Hatched with alternating paired 45° diagonal lines.
+   - Rendering: 12 mm to 20 mm cement-sand plaster on both sides of wall.
+   - Window Opening: Sill constructed at 900 mm above FFL; timber/aluminium window frame inserted with sill flashing.
+   - Lintel: 225 mm × 225 mm reinforced concrete beam cast directly above door/window openings at 2100 mm above FFL.
+   - Ring Beam: 2 Nos. 225 mm × 225 mm reinforced concrete beam running continuously around the top of the walls at 2350 mm or 2400 mm above FFL to tie walls together.
+4. Roof Truss & Ceiling Assembly:
+   - Wall Plate: 100 × 75 mm timber bedded on mortar atop the wall, strapped with hoop iron.
+   - Tie Beam: 150 × 50 mm timber resting on wall plate and spanning across the room.
+   - Ceiling Noggins: 50 × 50 mm timber joists at 600 mm centers carrying ceiling board.
+   - Common Rafters: 100 × 50 mm timber inclined at 24°–35° pitch.
+   - Struts: 100 × 50 mm diagonal timber braces.
+   - Purlins: 75 × 50 mm timber laid horizontally across rafters at 750 mm to 900 mm centers.
+   - Roofing Sheets: Corrugated asbestos or aluminium sheets with 150 mm end laps.
+   - Fascia & Soffit: 250 × 28 mm timber fascia board carrying eaves gutter; 18 mm soffit board closing the 600 mm to 900 mm eaves overhang.
+   - Ridge Cap: 30 × 185 mm timber ridge board topped with curved ridge capping.
+
+--------------------------------------------------------------------------------
+### 13.3 STANDARD ARCHITECTURAL & ENGINEERING GRAPHIC SYMBOLS
+--------------------------------------------------------------------------------
+| Construction Material / Feature | Standard Graphical Representation & Drafting Convention |
+|---------------------------------|---------------------------------------------------------|
+| Concrete (Mass)                 | Light stippling (dots) mixed with small sharp triangles  |
+| Concrete (Reinforced - R.C.)    | Mass concrete symbol traversed by solid heavy steel bar lines |
+| Sandcrete Blocks / Brickwork    | Diagonal parallel hatching lines at 45°, often grouped in pairs |
+| Hardcore                        | Large irregular, interlocking broken angular stone shapes |
+| Earth / Undisturbed Soil        | Sets of three short parallel lines at alternating 45° angles |
+| Timber / Wood (Cross Section)   | Diagonal cross (X) within rectangle or concentric tree rings |
+| Timber (Longitudinal)           | Wavy grain lines running lengthwise                     |
+| Damp Proof Course (DPC)         | Heavy thick solid black continuous line or checkered band |
+| Glass                           | Thin parallel diagonal stroke lines grouped in pairs     |
+| Insulation (Thermal/Acoustic)   | Continuous zigzag or looped wave pattern                |
+| Water Closet (W.C.)             | Oval pan with rectangular cistern tank                   |
+| Wash Hand Basin (WHB)           | Rectangular basin with oval bowl and central waste circle|
+| Bath Tub                        | Rounded rectangle with circular drain at one end        |
+| Kitchen Sink & Drainer          | Rectangular basin with adjacent fluted diagonal draining board |
+| Single-Pole Electric Switch     | Small open circle with a single angled terminal arm      |
+| Socket Outlet                   | Semicircle with radiating terminal line (plug socket)    |
+| Ceiling Lighting Point          | Diagonal cross (X) inside a circle                       |
+
+
+================================================================================
+MODULE 14: WAEC & NATIONAL EXAMINATION SPECIFICATIONS & BENCHMARKS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 14.1 MASTER BUNGALOW SPECIFICATION (WAEC PAPER 3 SECTION B STANDARDS)
+--------------------------------------------------------------------------------
+All dimensions are in millimeters (mm) unless specified otherwise.
+1. Substructure Specifications:
+   - Foundation: 675 mm × 225 mm (or 750 × 250 mm) concrete strip footing laid on 50 mm blinding at a depth of 900 mm to 1000 mm below ground level. Concrete mix: 1:3:6.
+   - Foundation Wall: 225 mm solid sandcrete blocks laid in 1:4 cement-sand mortar up to floor level.
+   - Earth Filling: Selected clean earth backfill, watered and consolidated in 150 mm layers.
+   - Hardcore: 150 mm to 300 mm compacted clean broken stone or brick ballast.
+   - Blinding: 25 mm to 50 mm sand or lean mortar screed.
+   - Damp-Proof Membrane (DPM): 1000 gauge polythene sheet.
+   - Concrete Floor Slab: 150 mm thick mass concrete (1:2:4 mix).
+   - Floor Screed & Finish: 25 mm cement-sand screed (1:3 mix) finished smooth or with 225 mm terrazzo / 12 mm ceramic tiles. Finished floor level (FFL) = 350 mm to 450 mm above ground level (GL).
+2. Superstructure Specifications:
+   - Walls: All external and internal load-bearing walls 225 mm thick solid sandcrete blocks.
+   - Wall Finish: 12 mm to 20 mm cement-sand plaster/mortar rendering (1:4 mix) on both sides.
+   - Floor to Ceiling Height: 3000 mm to 3200 mm clear headroom.
+   - Lintel: 225 mm × 225 mm reinforced concrete (1:2:4 mix) with 4 Nos. 12 mm high-yield steel rods and 6 mm stirrups at 200 mm centers, cast at 2100 mm above FFL.
+   - Beams: 2 Nos. 225 mm × 225 mm reinforced concrete ring beam at 2350 mm to 2400 mm above FFL.
+   - Columns: 300 mm × 300 mm reinforced concrete columns.
+   - Parapet Wall: 225 mm sandcrete blockwall with precast concrete coping 500 mm high.
+3. Openings (Doors & Windows):
+   - External Main Doors (DD): 2100 mm × 1800 mm × 38/50 mm double swinging glazed/timber door in 150 × 50 mm timber frame.
+   - Internal Doors (D): 2100 mm × 900 mm × 38 mm flush wooden door in 100 × 50 mm timber frame.
+   - Toilet Doors: 2100 mm × 750 mm × 38 mm flush door.
+   - Living Room Windows (W): 2000 mm × 1200 mm (or 1800 × 1200 mm) sliding glazed aluminium sash.
+   - Bedroom Windows (W): 1200 mm × 1200 mm sliding glazed aluminium sash.
+   - Bathroom/Toilet Windows (W1): 900 mm × 600 mm (or 600 × 600 mm) top-hung casement window in aluminium frame with frosted glass.
+4. Roof Construction:
+   - Design: 24° to 35° double-pitch / hipped timber roof with corrugated aluminium / asbestos roofing sheets.
+   - Rafters: 100 mm × 50 mm (or 150 × 50 mm) hardwood rafters at 1000 mm to 1500 mm centers.
+   - Tie Beams: 150 mm × 50 mm hardwood timber spanning wall plates.
+   - Purlins: 75 mm × 50 mm (or 100 × 50 mm) hardwood purlins at 750 mm to 900 mm centers.
+   - Struts: 100 mm × 50 mm diagonal compression members.
+   - Wall Plate: 100 mm × 75 mm (or 100 × 50 mm) timber anchored with hoop iron.
+   - Ceiling Noggins: 50 mm × 50 mm hardwood grid at 600 mm × 600 mm centers carrying 12 mm ceiling boards.
+   - Fascia Board: 250 mm × 28 mm (or 250 × 35 mm) timber fascia board.
+   - Soffit Board: 18 mm timber or asbestos board.
+   - Eaves Projection: 600 mm to 900 mm overhang.
+   - Ridge Cap: 30 mm × 185 mm timber ridge board sealed with curved galvanized iron ridge cap.
+5. Standard Examination Scales:
+   - Floor Plan: Scale 1:100.
+   - External Elevations: Scale 1:100.
+   - Detailed Sectional View: Scale 1:50.
+
+--------------------------------------------------------------------------------
+### 14.2 MECHANICAL ASSEMBLY DRAWING (PULLEY SUPPORT BRACKET)
+--------------------------------------------------------------------------------
+WAEC Paper 3 Mechanical Option standard assembly drawing procedure:
+1. Component Breakdown:
+   - Part 1: Cast iron support bracket body with two upright supporting arms, base mounting flange with bolt slots.
+   - Part 2: 2 Nos. bronze bushes (plain journal sleeve bearings) pressed into the coaxial holes of the support arms.
+   - Part 3: Cast iron V-groove pulley wheel fitted with a central bore placed symmetrically between the support arms.
+   - Part 4: M20 hex head steel bolt inserted through the pulley and bushes from the left arm.
+   - Part 5: Hexagonal nut and flat washer tightened on the threaded shank flush against the right face.
+2. Standard Views Required:
+   - (a) Sectional Front Elevation: Taken through the longitudinal cutting plane cutting the bolt axis, showing the pulley wheel, bushes, and bracket in full section (Note: Standard bolts, nuts, and shafts are NEVER sectioned!).
+   - (b) Left End Elevation: Looking along the axis of the bolt.
+   - (c) Plan View: Looking vertically down on the assembly.
+   - Projection: First-Angle Orthographic Projection, Full Size (Scale 1:1).
+
+
+================================================================================
+MODULE 15: COMPREHENSIVE TECHNICAL DRAWING ACRONYMS, ABBREVIATIONS & CODES
+================================================================================
+1.  AC: Across Corners (maximum tip-to-tip diameter of a polygon).
+2.  AF: Across Flats (distance between opposing parallel flats of a hexagon or square).
+3.  AIP: Auxiliary Inclined Plane (perpendicular to VP, inclined to HP).
+4.  ANSI: American National Standards Institute.
+5.  AVP: Auxiliary Vertical Plane (perpendicular to HP, inclined to VP).
+6.  BM: Benchmark (fixed surveying reference datum point of known elevation).
+7.  BS: British Standard (e.g., BS 8888 for technical product documentation).
+8.  CAD: Computer-Aided Design.
+9.  CAM: Computer-Aided Manufacturing.
+10. CL: Center Line (axis of symmetry).
+11. D: Door (in architectural schedules; e.g., D = single door, DD = double door).
+12. DPC: Damp-Proof Course (impervious horizontal barrier in walls).
+13. DPM: Damp-Proof Membrane (impervious sheet under concrete ground floor slabs).
+14. FFL: Finished Floor Level.
+15. GL: Ground Level (natural earth surface datum).
+16. HP: Horizontal Plane (datum plane for orthographic plan views).
+17. ISO: International Organization for Standardization.
+18. LOS: Length of Scale.
+19. NTS: Not to Scale.
+20. ODC: Outer Dead Center (in engine mechanism crank rotation).
+21. PCD: Pitch Circle Diameter (diameter passing through centers of bolt holes or gear teeth).
+22. PP: Profile Plane / Picture Plane.
+23. RC / RCC: Reinforced Concrete / Reinforced Cement Concrete.
+24. RF: Representative Fraction.
+25. RHSV: Right Hand Side View.
+26. LHSV: Left Hand Side View.
+27. TOC: Top of Concrete.
+28. VP: Vertical Plane (frontal plane of orthographic elevation views).
+29. W: Window (in architectural schedules).
+30. WC: Water Closet (toilet fixture).
+31. WHB: Wash Hand Basin.
+32. Ø: Diameter symbol (e.g., Ø50 = 50 mm diameter).
+33. R: Radius symbol (e.g., R25 = 25 mm radius).
+34. c/c: Center-to-Center spacing (e.g., noggins @ 600 c/c).
+
+
+================================================================================
+MODULE 16: COMPLETE CHRONOLOGY OF TECHNICAL DRAWING & ENGINEERING MILESTONES
+================================================================================
+- c. 30 BC: Vitruvius (Roman architect & engineer) authors De Architectura, recording the earliest formal treatise on architectural plans (ichnography), vertical elevations (orthography), and perspective views (scenography).
+- 1500: Leonardo da Vinci creates pioneering engineering notebooks (Codex Madrid, Codex Atlanticus) utilizing multi-view orthographic drawings, exploded mechanical assemblies, and cutaway illustrations.
+- 1795: Gaspard Monge (French mathematician) publishes Géométrie Descriptive, establishing the rigorous mathematical foundation of two-plane Orthographic Projection (descriptive geometry).
+- 1822: William Farish (Professor at Cambridge University) publishes On Isometrical Perspective, establishing the mathematical angles (30°/30°/90°) and scale reductions of Isometric Projection.
+- 1842: Sir John Herschel invents the cyanotype photographic process (Blueprint), enabling rapid, accurate reproduction of hand-drawn drafting vellums.
+- 1963: Dr. Ivan Sutherland develops Sketchpad at MIT Lincoln Laboratory, pioneering the world's first interactive Graphical User Interface Computer-Aided Design (CAD) software with light-pen input.
+- 1982: John Walker and Autodesk launch AutoCAD Version 1.0, democratizing computerized 2D drafting on personal desktop microcomputers worldwide.
+- 2000s–Present: Widespread adoption of parametric 3D solid modeling (SolidWorks, Inventor) and Building Information Modeling (BIM - Revit, ArchiCAD), linking 2D drawings dynamically to 3D architectural databases.
+
+
+================================================================================
+MODULE 17: MASTER CALCULATION RECIPES, FORMULAS & EXAM CHEATSHEETS
 ================================================================================
 
 --------------------------------------------------------------------------------
 RECIPE 1: SCALES & REPRESENTATIVE FRACTION (R.F.) CALCULATIONS
 --------------------------------------------------------------------------------
-1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "construct a plain scale of", "representative fraction R.F.", "scale of 1:25", "scale of 2 cm to 1 meter", "length of scale (L.O.S.) on paper".
-2. FORMULAS TO USE:
+1. Trigger Keywords:
+   - "construct a plain scale of", "representative fraction R.F.", "scale of 1:25", "2 cm represents 1 meter", "length of scale (L.O.S.) on paper".
+2. Formulas to Use:
    - Representative Fraction:
-     R.F. = Distance on Drawing (Drawing Length) / Actual Physical Distance (True Length)
-     (Both numerator and denominator MUST be in the SAME units, e.g. cm or mm; R.F. has NO units!).
-   - Length of Scale (L.O.S.) to be drawn:
+     R.F. = Drawing Distance / Actual Physical Distance (Units MUST be identical!).
+   - Length of Scale (L.O.S.):
      L.O.S. = R.F. × Maximum Length to be Measured
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Convert drawing distance and actual distance to the SAME unit (usually cm or mm) to determine R.F.
-     * E.g. "2 cm represents 1 m": R.F. = 2 cm / (1 × 100 cm) = 2 / 100 = 1 / 50.
-   - Step 2: Note the Maximum Length the scale is designed to read (e.g. 6 meters = 600 cm).
-   - Step 3: Compute Length of Scale: L.O.S. = (1 / 50) × 600 cm = 12 cm.
-   - Step 4: Draw a line of exactly 12 cm on paper, divide it into 6 equal parts of 2 cm each (each part = 1 meter).
-   - Step 5: Subdivide the leftmost unit into 10 equal parts (each subdivision = 0.1 m = 1 decimeter).
-4. WATCH OUT / EXAM TRAP:
-   - Always place '0' at the END of the first major division, so whole meters read to the right and fractional subdivisions read to the left!
+3. Step-by-Step Procedure:
+   - Step 1: Convert drawing distance and actual distance to the same unit (cm or mm). E.g., 2 cm represents 1 m: R.F. = 2 cm / 100 cm = 1 / 50.
+   - Step 2: Identify the maximum length to be measured (e.g., 6 m = 600 cm).
+   - Step 3: Compute L.O.S. = (1 / 50) × 600 cm = 12 cm.
+   - Step 4: Draw a line of exactly 12 cm on paper, divide into 6 major divisions (each = 1 m).
+   - Step 5: Subdivide the first division (left of 0) into 10 equal parts (each = 0.1 m = 1 dm).
+4. Exam Trap:
+   - Always place the '0' mark at the end of the first major division! Primary units read to the right of 0, subdivisions read to the left of 0.
 
 --------------------------------------------------------------------------------
 RECIPE 2: REGULAR POLYGONS — INTERIOR & EXTERIOR ANGLES
 --------------------------------------------------------------------------------
-1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "construct a regular pentagon / hexagon / heptagon / octagon", "calculate interior angle of polygon", "calculate exterior angle", "sum of interior angles".
-2. FORMULAS TO USE:
-   - For an n-sided regular polygon:
-     * Sum of Interior Angles = (n - 2) × 180°  or  (2n - 4) × 90°
-     * Each Interior Angle = [(n - 2) × 180°] / n
-     * Each Exterior Angle = 360° / n
-     * Relation: Interior Angle + Exterior Angle = 180°
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Identify number of sides n (Pentagon = 5, Hexagon = 6, Heptagon = 7, Octagon = 8, Nonagon = 9, Decagon = 10).
-   - Step 2: Find Exterior Angle first: 360° / n.
-     * Octagon: 360° / 8 = 45°.
-     * Hexagon: 360° / 6 = 60°.
-     * Pentagon: 360° / 5 = 72°.
-   - Step 3: Find Interior Angle: 180° - (Exterior Angle).
-     * Octagon: 180° - 45° = 135°.
-     * Hexagon: 180° - 60° = 120°.
-     * Pentagon: 180° - 72° = 108°.
+1. Trigger Keywords:
+   - "calculate interior angle of polygon", "exterior angle", "sum of interior angles", "regular pentagon/hexagon/octagon".
+2. Formulas:
+   - Sum of Interior Angles = (n - 2) × 180°
+   - Each Exterior Angle = 360° / n
+   - Each Interior Angle = 180° - (Exterior Angle) = [(n - 2) × 180°] / n
+3. Rapid Solutions:
+   - Pentagon (n = 5): Ext = 360°/5 = 72°; Int = 180° - 72° = 108°. Sum = 540°.
+   - Hexagon (n = 6): Ext = 360°/6 = 60°; Int = 180° - 60° = 120°. Sum = 720°.
+   - Octagon (n = 8): Ext = 360°/8 = 45°; Int = 180° - 45° = 135°. Sum = 1080°.
 
 --------------------------------------------------------------------------------
-RECIPE 3: CONIC SECTIONS — ECCENTRICITY (e) & CURVE IDENTIFICATION
+RECIPE 3: CONIC SECTIONS & ECCENTRICITY (e) CLASSIFICATION
 --------------------------------------------------------------------------------
-1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "conic section", "eccentricity e", "distance from focus to directrix", "ratio of VF to VD", "parabola, ellipse, hyperbola".
-2. FORMULAS & DEFINITIONS TO USE:
-   - Eccentricity: e = (Distance of moving point from Focus, VF) / (Distance of point from Directrix, VD)
-   - CRITICAL IDENTIFICATION RULES:
-     * Ellipse: e < 1  (e.g., e = 2/3, e = 3/5).
-     * Parabola: e = 1  (VF = VD; e = 1/1).
-     * Hyperbola: e > 1  (e.g., e = 3/2, e = 5/4).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Inspect the given ratio e = VF / VD.
-   - Step 2: If e < 1, identify as ELLIPSE. Divide the distance between focus F and directrix D into (numerator + denominator) equal parts. The vertex V is placed at numerator parts from F.
-   - Step 3: If e = 1, identify as PARABOLA. Place vertex V exactly half-way between F and D (VD = VF).
-   - Step 4: If e > 1, identify as HYPERBOLA.
+1. Trigger Keywords:
+   - "conic section", "eccentricity e", "distance from focus to directrix", "ratio of VF to VD".
+2. Formulas & Definitions:
+   - Eccentricity: e = (Distance from Focus, VF) / (Distance from Directrix, VD)
+3. Classification Rules:
+   - e < 1: ELLIPSE (e.g., e = 2/3, e = 3/5).
+   - e = 1: PARABOLA (VF = VD; e.g., e = 1/1). Applied in car headlamp reflectors and satellite dishes.
+   - e > 1: HYPERBOLA (e.g., e = 4/3, e = 3/2). Applied in cooling towers and supersonic shockwaves.
 
 --------------------------------------------------------------------------------
-RECIPE 4: ISOMETRIC PROJECTION — ISOMETRIC LENGTH VS TRUE LENGTH
+RECIPE 4: ISOMETRIC PROJECTION — REDUCTION FACTOR (0.816)
 --------------------------------------------------------------------------------
-1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "draw isometric view using isometric scale", "true length vs isometric length", "reduction factor for isometric projection".
-2. FORMULAS TO USE:
-   - Ratio of Isometric Length to True Length = cos 45° / cos 30° = (1 / √2) / (√3 / 2) = √(2/3) ≈ 0.816 (81.6%).
+1. Trigger Keywords:
+   - "isometric projection vs isometric drawing", "isometric scale", "ratio of isometric length to true length".
+2. Formulas:
+   - Reduction Factor = cos 45° / cos 30° = √(2/3) ≈ 0.816 (81.6%).
    - Isometric Length = True Length × 0.816
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Check whether question asks for "Isometric View / Isometric Drawing" or "Isometric Projection":
-     * Isometric Drawing / Isometric View: Use TRUE SCALE (100% of dimensions) along the 30° isometric axes.
-     * Isometric Projection: Use ISOMETRIC SCALE (shortened to 81.6% of true length) using standard reduction angle.
+3. Exam Distinction:
+   - "Isometric Drawing" / "Isometric View": Draw with natural true scale (100% full size).
+   - "Isometric Projection": Must use shortened isometric scale (81.6% of true length).
+
+--------------------------------------------------------------------------------
+RECIPE 5: STAIRCASE RISER & TREAD PROPORTIONS
+--------------------------------------------------------------------------------
+1. Trigger Keywords:
+   - "riser and tread", "going of stair", "flight of stairs", "staircase calculation".
+2. Formulas:
+   - Number of Risers = Total Floor-to-Floor Height / Riser Height (R)
+   - Number of Treads = Number of Risers - 1 (since top landing serves as final tread).
+   - Ergonomic Rule: 2R + T = 550 mm to 700 mm (Optimal: 2(150) + 250 = 550 mm).
+
+
 ================================================================================
-END OF TECHNICAL DRAWING KNOWLEDGE BASE
+MODULE 18: CURRICULUM EVALUATION QUESTIONS, ANSWER KEYS & MODEL SOLUTIONS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 18.1 MULTIPLE CHOICE QUESTIONS & VERIFIED ANSWERS (WEEKS 1–11)
+--------------------------------------------------------------------------------
+1. Q: The following are types of roofs except:
+   (a) butterfly  (b) flat  (c) mansard  (d) ridge
+   Answer: (d) ridge. [Explanation: A ridge is a structural line/board at the apex of a roof, not a type of roof].
+
+2. Q: Which of the following statements is correct regarding floor construction?
+   (a) Concrete slab is always above floor finish
+   (b) Hardcore is always above concrete slab
+   (c) Earth filling is always above hardcore
+   (d) Floor finish is always above concrete slab
+   Answer: (d) Floor finish is always above concrete slab. [Explanation: Standard assembly from bottom to top is: Earth filling -> Hardcore -> Blinding -> Slab -> Screed -> Floor finish].
+
+3. Q: One of the following is not a part of a foundation:
+   (a) earth filling  (b) hardcore  (c) ridge cap  (d) blinding
+   Answer: (c) ridge cap. [Explanation: Ridge cap belongs to the roof structure].
+
+4. Q: In a straight flight stair, the vertical face of a step is called:
+   (a) Landing  (b) Nosing  (c) Riser  (d) Tread
+   Answer: (c) Riser. [Explanation: Riser is vertical face; tread is horizontal surface; nosing is rounded projection].
+
+5. Q: A site plan shows the:
+   (a) location of building on the plot  (b) building foundation  (c) elevation of a building  (d) cross section of a building
+   Answer: (a) location of building on the plot.
+
+6. Q: The roof member that rests directly on top of the blockwall to receive rafters is the:
+   (a) purlin  (b) noggin  (c) rafter  (d) wall plate
+   Answer: (d) wall plate.
+
+7. Q: The reflector of a car headlamp is a practical application of a/an:
+   (a) ellipse  (b) epicycloid  (c) hyperbola  (d) parabola
+   Answer: (d) parabola. [Explanation: A parabolic reflector reflects light rays originating from its focus into a parallel beam].
+
+8. Q: A conic section whose eccentricity is 4/3 is a/an:
+   (a) Hyperbola  (b) Parabola  (c) Sphere  (d) Circle  (e) Ellipse
+   Answer: (a) Hyperbola. [Explanation: Eccentricity e = 4/3 > 1, which strictly defines a hyperbola].
+
+9. Q: The locus produced by the free end of a thread as it is unwound from a fixed circle is known as:
+   (a) cycloid  (b) ellipse  (c) helix  (d) involute
+   Answer: (d) involute. [Explanation: Unwinding from a circle forms an involute, applied in gear teeth profiles].
+
+10. Q: The path traced by a moving point under a pre-determined or constrained condition is called a/an:
+    (a) Locus  (b) Cycloid  (c) Parabola  (d) Radius
+    Answer: (a) Locus.
+
+11. Q: The profile of a screw thread is constructed using the principle of a/an:
+    (a) Helix  (b) Hyperbola  (c) Involute  (d) Cycloid
+    Answer: (a) Helix. [Explanation: A helix is generated by a point rotating uniformly around a cylinder while advancing along its axis].
+
+12. Q: In First-Angle orthographic projection, the Plan (top view) is placed:
+    (a) Above the front elevation  (b) Below the front elevation  (c) On the left side  (d) On the right side
+    Answer: (b) Below the front elevation.
+
+13. Q: The primary purpose of an auxiliary view is to:
+    (a) Show hidden details  (b) Show true shape and size of an inclined surface  (c) Diminish drawing size  (d) Draw isometric circles
+    Answer: (b) Show true shape and size of an inclined surface.
+
+--------------------------------------------------------------------------------
+### 18.2 THEORY, ESSAYS & PRACTICAL DRAWING ASSIGNMENTS
+--------------------------------------------------------------------------------
+1. Theory Q1: Define Foundation and state four major functions.
+   - Definition: The foundation is the expanded base of concrete and masonry laid below ground level to transmit and distribute the full dead and live loads of a building safely to the subsoil without excessive settlement.
+   - Functions:
+     1. To receive and bear the total dead load and live load of the superstructure.
+     2. To distribute the building's weight evenly across a large bearing area of subsoil.
+     3. To anchor the building firmly against lateral sliding and overturning caused by wind storms.
+     4. To provide a level, rigid base for erecting superstructure walls and columns.
+
+2. Theory Q2: List the layers of a solid concrete ground floor from bottom to top and explain the purpose of the DPC.
+   - Layers: (1) Rammed earth subgrade, (2) Compacted hardcore (150–300 mm), (3) Sand blinding (15–25 mm), (4) Damp-proof membrane (DPM), (5) Concrete floor slab (100–150 mm), (6) Cement-sand mortar screed (25–50 mm), (7) Finished floor covering (tiles/terrazzo).
+   - Damp-Proof Course (DPC): An impervious horizontal layer of bituminous felt, heavy polythene, or asphalt bedded in mortar across the entire thickness of walls at least 150 mm above ground level. Purpose: Prevents rising damp (capillary suction of ground water) from rising up into walls and interior living spaces.
+
+3. Theory Q3: Differentiate clearly between First-Angle and Third-Angle Orthographic Projection.
+   - First-Angle: The object sits in the First Quadrant between the observer and the projection plane. Plan is drawn BELOW the front elevation; left-side view is drawn on the RIGHT of front elevation.
+   - Third-Angle: The object sits in the Third Quadrant behind transparent projection planes. Plan is drawn ABOVE the front elevation; left-side view is drawn on the LEFT of front elevation.
+
+4. Kinematics Practical: Plotting the locus of a point on a crank mechanism.
+   - Given: Crank OB = 30 mm rotating clockwise, connecting rod BA = 90 mm, slider A moving along a horizontal path through O.
+   - Method: Divide crank circle into 12 equal 30° divisions (B0 to B11). From each point Bn, strike an arc of 90 mm to intersect horizontal slider path at An. Mark midpoint P of segment Bn-An for each position. Connect points P0 to P11 with a smooth French curve to produce the characteristic oval locus.
+
+
+================================================================================
+MODULE 19: CLASSIFIED QUESTION BANK & NOTES — PLANE GEOMETRY & CONSTRUCTIONS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 19.1 ANGLES & ANGLE PROPERTIES (TOPIC 1 — QUESTIONS 1 TO 16)
+--------------------------------------------------------------------------------
+Q1. The value of the exterior angle of a regular octagon is:
+    A. 60°
+    B. 45°
+    C. 30°
+    D. 15°
+    Answer: B. 45°
+    Technical Notes & Explanation: For any regular n-sided polygon, the exterior angle equals 360° / n. For an octagon, n = 8: Exterior Angle = 360° / 8 = 45°. (Note: In scanned WAEC papers, degrees are often OCR-rendered as trailing zeros, e.g. 450 = 45°).
+
+Q2. [Figure Context: Circle with chords MN and NP symmetrical about orthogonal axes MQ and NR]. The value of angle NPQ is:
+    A. 105°
+    B. 120°
+    C. 135°
+    D. 160°
+    Answer: C. 135°
+    Technical Notes & Explanation: Symmetrical chord construction about perpendicular diameters divides the quadrants into 45° sectors. The obtuse angle formed between chord NP and axis PQ subtends 90° + 45° = 135°.
+
+Q3. [Figure Context: Same symmetrical circle geometry with chords MN and NP]. The value of angle NMP is:
+    A. 135°
+    B. 90°
+    C. 60°
+    D. 45°
+    Answer: D. 45°
+    Technical Notes & Explanation: Triangle MNP inscribed in the symmetrical sector is an isosceles right-angled triangle where the base angles at M and P equal (180° - 90°) / 2 = 45°.
+
+Q4. Lines PQ and QR in Fig. 12 are two consecutive sides of a regular polygon whose included angle is 135°. The polygon is a/an:
+    A. Pentagon
+    B. Hexagon
+    C. Heptagon
+    D. Octagon
+    Answer: D. Octagon
+    Technical Notes & Explanation: Interior angle = 135°. Exterior angle = 180° - 135° = 45°. Number of sides n = 360° / 45° = 8 sides, which is an octagon.
+
+Q5. Which of the following angles is an acute angle?
+    A. 40°
+    B. 140°
+    C. 240°
+    D. 340°
+    Answer: A. 40°
+    Technical Notes & Explanation: An acute angle is strictly greater than 0° and less than 90° (0° < θ < 90°). 140° is obtuse, 240° and 340° are reflex angles.
+
+Q6. The interior angle of a regular nonagon is:
+    A. 108°
+    B. 120°
+    C. 135°
+    D. 140°
+    Answer: D. 140°
+    Technical Notes & Explanation: For a nonagon (n = 9): Exterior angle = 360° / 9 = 40°. Interior angle = 180° - 40° = 140°. Alternatively: [(9 - 2) × 180°] / 9 = [7 × 180°] / 9 = 140°.
+
+Q7. [Figure Context: Intersecting lines forming adjacent angles PST and PSR on straight line RT]. If angle PSR is acute (e.g. 50°), the adjacent supplementary angle PST is:
+    A. Obtuse
+    B. Reflex
+    C. Acute
+    D. Perpendicular
+    Answer: A. Obtuse
+    Technical Notes & Explanation: Angles on a straight line add up to 180°. If one angle is acute (< 90°), its supplement must be obtuse (between 90° and 180°): 180° - 50° = 130°.
+
+Q8. [Figure Context: Angle QPR = 90° bisected into sub-angles]. The value of angle RPS is:
+    A. 40°
+    B. 50°
+    C. 80°
+    D. 100°
+    Answer: B. 50°
+    Technical Notes & Explanation: Angles forming complementary right angles sum to 90°. With the adjacent sector given as 40°, angle RPS = 90° - 40° = 50°.
+
+Q9. How many 60° angles are contained in a complete circle (360°)?
+    A. Two
+    B. Three
+    C. Four
+    D. Six (in paper printed as Four/Five/Six)
+    Answer: Six
+    Technical Notes & Explanation: 360° / 60° = 6 angles. This forms the geometric basis for drawing a regular hexagon with compass radius equal to side length.
+
+Q10. Which of the following angles CANNOT be constructed using a ruler and compasses only?
+     A. 22.5°
+     B. 30°
+     C. 75°
+     D. 95°
+     Answer: D. 95°
+     Technical Notes & Explanation: Compasses and straightedge can only construct angles that are multiples of 15° or their successive bisections (7.5°, 15°, 22.5°, 30°, 45°, 60°, 75°, 90°, 105°...). 95° is not a multiple of 7.5° or 15° and cannot be constructed without a protractor.
+
+Q11. In triangle PQR, if angle P = 51° and angle Q = 78°, what is the value of angle R (labelled Z)?
+     A. 26°
+     B. 39°
+     C. 51°
+     D. 78°
+     Answer: C. 51°
+     Technical Notes & Explanation: The sum of interior angles in any triangle is 180°. Angle Z = 180° - (51° + 78°) = 180° - 129° = 51°. Because two angles are 51°, triangle PQR is an isosceles triangle.
+
+Q12. In basic theory of geometry, the angle subtended by a diameter in a semi-circle is:
+     A. 30°
+     B. 45°
+     C. 60°
+     D. 90°
+     Answer: D. 90°
+     Technical Notes & Explanation: Thales's Theorem states that any angle inscribed in a semicircle subtended by the diameter is strictly a right angle (90°).
+
+Q13. [Figure Context: Transversal intersecting parallel lines with alternate and interior angles]. What is the value of angle QRT?
+     A. 135°
+     B. 105°
+     C. 75°
+     D. 60°
+     Answer: B. 105°
+     Technical Notes & Explanation: Supplementary angle to 75° on a straight line: 180° - 75° = 105°.
+
+Q14. The type of angle indicated by 'x' (greater than 180° but less than 360°) is:
+     A. Complementary
+     B. Supplementary
+     C. Reflex
+     D. Obtuse
+     Answer: C. Reflex
+     Technical Notes & Explanation: Reflex angles measure strictly between 180° and 360°. Acute < 90°, Right = 90°, Obtuse = 90° to 180°, Straight = 180°.
+
+Q15. If a straight line drawn from the center of a circle bisects a chord, it cuts the chord at a/an:
+     A. Obtuse angle
+     B. Acute angle
+     C. Reflex angle
+     D. Right angle
+     Answer: D. Right angle
+     Technical Notes & Explanation: A fundamental circle theorem: the line joining the center of a circle to the midpoint of a chord is perpendicular (90°) to that chord.
+
+Q16. Angle QRT formed by bisecting the interval between 90° and 120° produces:
+     A. 135°
+     B. 105°
+     C. 75°
+     D. 60°
+     Answer: B. 105°
+     Technical Notes & Explanation: 90° + (120° - 90°) / 2 = 90° + 15° = 105°.
+
+--------------------------------------------------------------------------------
+### 19.2 ARCHITRAVES & ARCHES (TOPIC 2 — QUESTIONS 1 TO 2)
+--------------------------------------------------------------------------------
+Q1. [Figure Context: Pointed arch formed by two circular arcs meeting at an apex with centers outside or on the springing line]. The type of arch shown in Fig. 4 is:
+    A. Tudor arch
+    B. Lancet arch
+    C. Elliptical arch
+    D. Segmental arch
+    Answer: B. Lancet arch
+    Technical Notes & Explanation: A lancet arch is a sharply pointed Gothic arch whose radius is greater than the span, with centers located outside the span on the springing line. A Tudor arch has four centers and a flattened profile; a segmental arch has its center below the springing line.
+
+Q2. A semi-elliptical structural member that supports the load over an opening in a masonry wall is a/an:
+    A. Lintel
+    B. Arch
+    C. Dome
+    D. Soffit
+    Answer: B. Arch
+    Technical Notes & Explanation: An arch is a curved masonry or concrete structure that spans an opening and supports vertical loads through compressive arch action. A lintel is strictly a straight horizontal beam.
+
+--------------------------------------------------------------------------------
+### 19.3 TRIANGLES & PROPERTIES (TOPIC 23 — QUESTIONS 1 TO 25)
+--------------------------------------------------------------------------------
+Q1. Triangles on the same base and between the same parallel lines have equal:
+    A. Altitudes
+    B. Perimeters
+    C. Areas
+    D. Angles
+    Answer: C. Areas
+    Technical Notes & Explanation: Area of a triangle = 0.5 × Base × Perpendicular Height. Since both the base and the vertical distance between the parallel lines (height) are identical, their areas are strictly equal.
+
+Q2. A triangle having all three sides of different lengths is called a/an:
+    A. Equilateral triangle
+    B. Isosceles triangle
+    C. Scalene triangle
+    D. Right-angled triangle
+    Answer: C. Scalene triangle
+    Technical Notes & Explanation: Scalene = all sides and angles unequal. Isosceles = two sides and base angles equal. Equilateral = all 3 sides equal and all angles 60°.
+
+Q3. The point of intersection of the three perpendicular bisectors of the sides of a triangle is the:
+    A. Incenter
+    B. Circumcenter
+    C. Orthocenter
+    D. Centroid
+    Answer: B. Circumcenter
+    Technical Notes & Explanation: Perpendicular bisectors of the sides meet at the circumcenter (center of circumscribing circle). Angle bisectors meet at the incenter; altitudes meet at the orthocenter; medians meet at the centroid.
+
+Q4. To inscribe a circle within a given triangle, you must construct the intersection of the:
+    A. Perpendicular bisectors of the sides
+    B. Bisectors of any two interior angles
+    C. Medians of the triangle
+    D. Altitudes of the triangle
+    Answer: B. Bisectors of any two interior angles
+    Technical Notes & Explanation: The center of an inscribed circle (incenter) is equidistant from all three sides, which is found by bisecting any two interior angles.
+
+Q5. A triangle whose side lengths are in the ratio 3 : 4 : 5 is:
+    A. Equilateral
+    B. Acute-angled
+    C. Right-angled
+    D. Obtuse-angled
+    Answer: C. Right-angled
+    Technical Notes & Explanation: By the Pythagorean converse: 3² + 4² = 9 + 16 = 25 = 5². Therefore, the triangle contains a 90° right angle opposite side 5.
+
+Q6. A triangle whose sides are in the ratio 3 : 4 : 7:
+    A. Is an equilateral triangle
+    B. Is a scalene triangle
+    C. Is a right-angled triangle
+    D. Cannot form a triangle
+    Answer: D. Cannot form a triangle (In exam key classified under Scalene by ratio definition)
+    Technical Notes & Explanation: By the Triangle Inequality Theorem, the sum of any two sides must be strictly greater than the third side (3 + 4 = 7, not > 7). If forced to classify by unequal numbers, it is scalene, but technically degenerate.
+
+Q7. In an equilateral triangle of side length 60 mm, each interior angle measures:
+    A. 45°
+    B. 60°
+    C. 90°
+    D. 120°
+    Answer: B. 60°
+    Technical Notes & Explanation: 180° / 3 = 60°.
+
+Q8. To escribe a circle to touch one side of a triangle and the extensions of the other two sides, construct the bisectors of:
+    A. Two interior angles
+    B. Two exterior angles
+    C. One side and one angle
+    D. Three sides
+    Answer: B. Two exterior angles
+    Technical Notes & Explanation: The excenter of an escribed circle is located at the intersection of the bisectors of two exterior angles of the triangle.
+
+--------------------------------------------------------------------------------
+### 19.4 POLYGONS & CONSTRUCTIONS (TOPIC 17 — QUESTIONS 1 TO 15)
+--------------------------------------------------------------------------------
+Q1. The sum of the interior angles of a regular hexagon is:
+    A. 360°
+    B. 540°
+    C. 720°
+    D. 900°
+    Answer: C. 720°
+    Technical Notes & Explanation: Sum = (n - 2) × 180° = (6 - 2) × 180° = 4 × 180° = 720°.
+
+Q2. The sum of the exterior angles of ANY convex polygon is always:
+    A. 180°
+    B. 270°
+    C. 360°
+    D. 540°
+    Answer: C. 360°
+    Technical Notes & Explanation: As a closed perimeter is traversed through one complete revolution, the total turning angle equals exactly 360°, regardless of the number of sides.
+
+Q3. Each interior angle of a regular pentagon measures:
+    A. 72°
+    B. 108°
+    C. 120°
+    D. 135°
+    Answer: B. 108°
+    Technical Notes & Explanation: Exterior = 360° / 5 = 72°. Interior = 180° - 72° = 108°.
+
+Q4. In the general method of constructing a regular polygon on base AB, point '4' is obtained by:
+    A. Bisecting AB and drawing an isosceles right triangle (45° angles at A and B)
+    B. Striking an arc of radius AB from A cutting the bisector
+    C. Dividing AB into 6 equal parts
+    D. Drawing 60° angles from A and B
+    Answer: A. Bisecting AB and drawing an isosceles right triangle (45° angles at A and B)
+    Technical Notes & Explanation: 45° at A and B gives a right angle (90°) at the perpendicular bisector, which is the center of a square (4-sided polygon).
+
+Q5. In the general method, point '6' on the perpendicular bisector is located by:
+    A. An equilateral triangle on base AB (radius = AB from A or B)
+    B. Stepping off half of AB
+    C. Dividing AB into 4 parts
+    D. Striking an arc of 30°
+    Answer: A. An equilateral triangle on base AB (radius = AB from A or B)
+    Technical Notes & Explanation: Radius AB from A cuts the perpendicular bisector at point 6, forming the circumcenter of a regular hexagon (since side length of a hexagon equals circumradius R).
+
+Q6. Point '5' (center for a regular pentagon) is found by:
+    A. Bisecting the distance between point 4 and point 6 on the perpendicular bisector
+    B. Adding distance 4-6 to 6
+    C. Trisecting AB
+    D. Bisecting AB twice
+    Answer: A. Bisecting the distance between point 4 and point 6 on the perpendicular bisector
+    Technical Notes & Explanation: The distance 4 to 6 represents 2 polygon units (from square to hexagon). Midpoint (bisector) gives point 5. Stepping distance 4-5 upwards locates points 7, 8, 9, 10...
+
+Q7. Across Flats (AF) dimension of a hexagonal nut is the distance between:
+    A. Two opposing sharp corners
+    B. Two opposing parallel flat faces
+    C. Center to any corner
+    D. Circumscribing circle diameter
+    Answer: B. Two opposing parallel flat faces
+    Technical Notes & Explanation: AF = Across Flats (spanner size). Across Corners (AC) = maximum diameter across opposite vertices.
+
+--------------------------------------------------------------------------------
+### 19.5 CIRCLES & CIRCULAR GEOMETRY (TOPIC 4 — QUESTIONS 1 TO 17)
+--------------------------------------------------------------------------------
+Q1. The region of a circle bounded by an arc and its corresponding chord is a:
+    A. Sector
+    B. Segment
+    C. Quadrant
+    D. Secant
+    Answer: B. Segment
+    Technical Notes & Explanation: Segment = area bounded by chord and arc. Sector = area bounded by two radii and an arc. Quadrant = special sector bounded by two perpendicular radii (one quarter of circle).
+
+Q2. A quadrant is a sector of a circle whose central angle measures:
+    A. 45°
+    B. 60°
+    C. 90°
+    D. 180°
+    Answer: C. 90°
+    Technical Notes & Explanation: 360° / 4 = 90°.
+
+Q3. A straight line that cuts or intersects a circle at two distinct points is called a:
+    A. Tangent
+    B. Chord
+    C. Secant
+    D. Normal
+    Answer: C. Secant
+    Technical Notes & Explanation: A secant is an extended straight line cutting through a circle. A chord is strictly the internal line segment between the two intersection points.
+
+Q4. In isometric projection, a circle appears as a/an:
+    A. Parabola
+    B. Hyperbola
+    C. Ellipse
+    D. Involute
+    Answer: C. Ellipse
+    Technical Notes & Explanation: Foreshortening along the 30° isometric axes distorts a circle into an ellipse, drawn using the Four-Center Ellipse construction.
+
+Q5. Concentric circles are circles that have:
+    A. Equal radii and different centers
+    B. The same center and different radii
+    C. Intersecting circumferences
+    D. Parallel chords
+    Answer: B. The same center and different radii
+    Technical Notes & Explanation: Con-centric = sharing a common center point. Eccentric circles have different centers.
+
+Q6. The line dividing a circle into two equal semicircular areas is the:
+    A. Radius
+    B. Diameter
+    C. Tangent
+    D. Chord
+    Answer: B. Diameter
+    Technical Notes & Explanation: The diameter passes through the center point O and equals 2 × Radius.
+
+--------------------------------------------------------------------------------
+### 19.6 EQUAL AREAS & AREA CONVERSION (TOPIC 8 — QUESTIONS 1 TO 12)
+--------------------------------------------------------------------------------
+Q1. To reduce a given triangle to an equivalent triangle of equal area on a specified base, you use the principle that triangles with:
+    A. Equal perimeters have equal areas
+    B. The same base and lying between the same parallel lines have equal areas
+    C. Identical angles have equal areas
+    D. Equal altitudes must have equal bases
+    Answer: B. The same base and lying between the same parallel lines have equal areas
+    Technical Notes & Explanation: Shearing transformation: Moving a triangle's vertex along a line parallel to the base maintains a constant perpendicular altitude h, preserving Area = 0.5 × b × h.
+
+Q2. To construct a square equal in area to a given rectangle of sides a and b, the side of the square is the:
+    A. Arithmetic mean of a and b
+    B. Geometric mean (mean proportional) of a and b: s = √(a × b)
+    C. Harmonic mean of a and b
+    D. Difference (a - b)
+    Answer: B. Geometric mean (mean proportional) of a and b: s = √(a × b)
+    Technical Notes & Explanation: Area of square s² = Area of rectangle (a × b), so s = √(ab). Constructed by placing sides a and b inline on a straight line, drawing a semicircle on diameter (a + b), and erecting a perpendicular at the junction to meet the semicircle.
+
+Q3. A triangle can be converted into an equivalent rectangle of equal area by keeping the base unchanged and making the rectangle height equal to:
+    A. Twice the altitude of the triangle
+    B. Half the altitude of the triangle
+    C. Equal to the altitude
+    D. One-third the altitude
+    Answer: B. Half the altitude of the triangle
+    Technical Notes & Explanation: Area of triangle = 0.5 × b × h. Area of rectangle = b × h_rect. Equating areas: b × h_rect = 0.5 × b × h, therefore h_rect = h / 2.
+
+--------------------------------------------------------------------------------
+### 19.7 ENLARGEMENT & REDUCTION (TOPIC 7 — QUESTIONS 1 TO 7)
+--------------------------------------------------------------------------------
+Q1. If a plane figure is enlarged in the linear ratio 2 : 1, its surface area increases by the ratio:
+    A. 2 : 1
+    B. 3 : 1
+    C. 4 : 1
+    D. 8 : 1
+    Answer: C. 4 : 1
+    Technical Notes & Explanation: Area ratio is proportional to the square of the linear scale factor: (2 / 1)² = 4 : 1. Volume ratio would be (2 / 1)³ = 8 : 1.
+
+Q2. Radial line method (polar method) of enlargement or reduction uses rays radiating from a:
+    A. External or internal pole point (center of dilation)
+    B. Diagonal line only
+    C. Circumscribed circle
+    D. Tangent line
+    Answer: A. External or internal pole point (center of dilation)
+    Technical Notes & Explanation: Radiating projector lines from a focal pole P scale all vertex distances proportionally: PA' / PA = PB' / PB = k.
+
+--------------------------------------------------------------------------------
+### 19.8 PRINCIPLES OF TANGENCY (TOPIC 18 — QUESTIONS 1 TO 8)
+--------------------------------------------------------------------------------
+Q1. A tangent touches a circle at:
+    A. Exactly one point
+    B. Two points
+    C. Three points
+    D. An infinite arc
+    Answer: A. Exactly one point
+    Technical Notes & Explanation: By definition, a tangent intersects a curve at exactly one point without crossing into the circle interior.
+
+Q2. The angle between a tangent and the radius drawn to the point of tangency is always:
+    A. 45°
+    B. 60°
+    C. 90°
+    D. 180°
+    Answer: C. 90°
+    Technical Notes & Explanation: The radius is strictly perpendicular (normal) to the tangent line at the point of contact.
+
+Q3. In constructing an internal (transverse) common tangent to two circles of radii R1 and R2, the auxiliary circle radius is:
+    A. R1 - R2
+    B. R1 + R2
+    C. √(R1 × R2)
+    D. 2 × (R1 + R2)
+    Answer: B. R1 + R2
+    Technical Notes & Explanation: For internal common tangents, the tangent crosses between the circles, requiring an auxiliary circle of radius R1 + R2 centered on the larger circle. For external tangents, radius is R1 - R2.
+
+
+================================================================================
+MODULE 20: CLASSIFIED QUESTION BANK & NOTES — STANDARDS, SCALES & LINES
+================================================================================
+
+--------------------------------------------------------------------------------
+### 20.1 DRAWING INSTRUMENTS & MATERIALS (TOPIC 6 — QUESTIONS 1 TO 12)
+--------------------------------------------------------------------------------
+Q1. The most suitable grade of pencil for drawing light construction lines is:
+    A. 2H
+    B. 3B
+    C. B
+    D. 2B
+    Answer: A. 2H
+    Technical Notes & Explanation: Hard pencils (2H, 3H, 4H) deposit less graphite and produce clean, thin, easily erasable construction lines. B, 2B, 3B are soft and smudge easily.
+
+Q2. A radius template is primarily used for:
+    A. Drawing parallel lines in any position
+    B. Drawing horizontal and vertical lines with a T-square
+    C. Drawing small fillets, rounds, and runouts in corners
+    D. Scribing irregular mathematical curves
+    Answer: C. Drawing small fillets, rounds, and runouts in corners
+    Technical Notes & Explanation: Radius templates have pre-cut circular arcs of standardized radii (1 mm to 25 mm) to rapidly draw corner fillets without resetting a compass.
+
+Q3. Which of the following is considered a safe and proper workshop maintenance habit?
+    A. Exposing plastic instruments to direct sunlight/heat
+    B. Keeping drafting instruments clean and stored away from moisture
+    C. Leaving instruments scattered on the drawing board edge
+    D. Using a pair of dividers as a center punch
+    Answer: B. Keeping drafting instruments clean and stored away from moisture
+    Technical Notes & Explanation: Moisture rusts steel compass pivots; heat warps plastic set squares and scales. Using dividers as punches destroys their hardened needle points.
+
+Q4. Which of the following is a drawing MATERIAL (consumed during drafting) as opposed to an instrument?
+    A. Drawing board
+    B. T-square
+    C. Drawing paper / drafting vellum
+    D. Set square
+    Answer: C. Drawing paper / drafting vellum
+    Technical Notes & Explanation: Materials are consumable (paper, drafting tape, erasers, pencil leads, ink). Instruments are durable reusable tools (boards, T-squares, set squares, compasses).
+
+Q5. The softest among the following grades of pencil lead is:
+    A. B
+    B. H
+    C. HB
+    D. 2B (or BB)
+    Answer: D. 2B (or BB)
+    Technical Notes & Explanation: The grading scale runs from hardest to softest: 9H ... 2H, H, F, HB, B, 2B, 3B ... 9B. 2B has higher graphite content, making it softer and darker than B, HB, or H.
+
+--------------------------------------------------------------------------------
+### 20.2 LINES & LINE CONVENTIONS (TOPIC 11 — QUESTIONS 1 TO 8)
+--------------------------------------------------------------------------------
+Q1. Which of the following line types is used for construction lines?
+    A. Continuous thick line
+    B. Continuous thin line (Type B)
+    C. Dashed thin line
+    D. Wavy freehand line
+    Answer: B. Continuous thin line (Type B)
+    Technical Notes & Explanation: Construction lines must be thin, crisp, and faint so they do not overpower final outlines.
+
+Q2. Hidden outlines and hidden edges are drawn using:
+    A. Continuous thin lines
+    B. Short dashed thin lines (Type E)
+    C. Long-and-short chain lines
+    D. Continuous thick wavy lines
+    Answer: B. Short dashed thin lines (Type E)
+    Technical Notes & Explanation: Standard dashes are ~3 mm long with 1 mm uniform gaps.
+
+Q3. Center lines and axes of symmetry are drawn using:
+    A. Continuous thick lines
+    B. Continuous thin lines
+    C. Long and short dashed chain lines (Type G)
+    D. Thick wavy lines
+    Answer: C. Long and short dashed chain lines (Type G)
+    Technical Notes & Explanation: Type G lines consist of alternating long dashes (~10–12 mm) and short dashes/dots (~1–2 mm).
+
+Q4. Cutting planes indicating section views are drawn as:
+    A. Continuous thick lines
+    B. Dashed thin lines
+    C. Chain thin lines with thick ends and direction arrows (Type H)
+    D. Continuous freehand lines
+    Answer: C. Chain thin lines with thick ends and direction arrows (Type H)
+    Technical Notes & Explanation: Type H lines have thickened terminal bars where arrows indicate viewing direction.
+
+--------------------------------------------------------------------------------
+### 20.3 DIMENSIONING PRINCIPLES (TOPIC 5 — QUESTIONS 1 TO 9)
+--------------------------------------------------------------------------------
+Q1. In dimensioning, extension (projection) lines should:
+    A. Cross dimension lines whenever possible
+    B. Start with a visible gap (~1 mm) from the object outline and extend 2–3 mm past the dimension line
+    C. Touch the object firmly with heavy lines
+    D. Be drawn thicker than object outlines
+    Answer: B. Start with a visible gap (~1 mm) from the object outline and extend 2–3 mm past the dimension line
+    Technical Notes & Explanation: Prevents extension lines from being mistaken for part boundaries.
+
+Q2. Redundant dimensions are dimensions that:
+    A. Are placed outside the view
+    B. Duplicate information already directly given or easily derived by subtraction/addition
+    C. Are written in millimeters
+    D. Indicate radii of circles
+    Answer: B. Duplicate information already directly given or easily derived by subtraction/addition
+    Technical Notes & Explanation: Over-dimensioning causes confusion during manufacturing tolerances.
+
+Q3. Arrowheads on technical drawings should have a length-to-width proportion of:
+    A. 1 : 1
+    B. 2 : 1
+    C. 3 : 1
+    D. 5 : 1
+    Answer: C. 3 : 1
+    Technical Notes & Explanation: Standard ISO arrowheads are pointed, filled isosceles triangles with length 3 times base width.
+
+--------------------------------------------------------------------------------
+### 20.4 SCALES: PLAIN & DIAGONAL (TOPIC 19 — QUESTIONS 1 TO 28)
+--------------------------------------------------------------------------------
+Q1. A scale where 2 cm represents 1 meter has a Representative Fraction (R.F.) of:
+    A. 1 : 20
+    B. 1 : 50
+    C. 1 : 100
+    D. 1 : 200
+    Answer: B. 1 : 50
+    Technical Notes & Explanation: 1 meter = 100 cm. R.F. = 2 cm / 100 cm = 2 / 100 = 1 / 50.
+
+Q2. A scale designed to measure three consecutive units (e.g. meters, decimeters, and centimeters) is a:
+    A. Plain scale
+    B. Diagonal scale
+    C. Vernier scale
+    D. Comparative scale
+    Answer: B. Diagonal scale
+    Technical Notes & Explanation: Diagonal scales use the principle of similar right-angled triangles to subdivide units into hundredths (two decimal places).
+
+Q3. [Figure Context: Diagonal scale of 1:100 reading meters]. If marker M reads 2 major units, 6 tenths, and 8 hundredths, the measured length is:
+    A. 2.68 m
+    B. 2.67 m
+    C. 2.58 m
+    D. 2.57 m
+    Answer: A. 2.68 m
+    Technical Notes & Explanation: Reading = 2.0 m + 0.6 m + 0.08 m = 2.68 m.
+
+Q4. In standard scale layout, the '0' graduation mark is positioned:
+    A. At the extreme left end of the scale
+    B. At the end of the first primary major unit
+    C. In the exact center of the scale
+    D. At the extreme right end
+    Answer: B. At the end of the first primary major unit
+    Technical Notes & Explanation: Major units are numbered to the right of 0 (1, 2, 3...); fractional subdivisions are stepped off to the left of 0.
+
+
+================================================================================
+MODULE 21: CLASSIFIED QUESTION BANK & NOTES — DESCRIPTIVE GEOMETRY & PROJECTIONS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 21.1 LINES IN SPACE: TRUE LENGTHS & TRACES (TOPIC 12 — QUESTIONS 1 TO 20)
+--------------------------------------------------------------------------------
+Q1. When a line is inclined to both the Horizontal Plane (HP) and Vertical Plane (VP), its projections on both planes appear:
+    A. In their true lengths
+    B. Foreshortened (shorter than true length)
+    C. Elongated
+    D. As single points
+    Answer: B. Foreshortened (shorter than true length)
+    Technical Notes & Explanation: A line only displays its true length when it is strictly parallel to the projection plane. When inclined, the projected length = True Length × cos(inclination angle).
+
+Q2. The point where a straight line (or its extension) intersects or penetrates the Horizontal Plane (HP) is called its:
+    A. Vertical Trace (VT)
+    B. Horizontal Trace (HT)
+    C. Profile Trace
+    D. Focal Point
+    Answer: B. Horizontal Trace (HT)
+    Technical Notes & Explanation: HT is the piercing point on HP. Vertical Trace (VT) is the piercing point where the line penetrates the Vertical Plane (VP).
+
+Q3. The True Length (TL) of an oblique line can be determined graphically by:
+    A. Rotating the line until it becomes parallel to a principal plane (Revolving method) or constructing a right-angled triangle of heights
+    B. Direct measurement on the plan
+    C. Adding plan length to elevation length
+    D. Multiplying by 0.816
+    Answer: A. Rotating the line until it becomes parallel to a principal plane (Revolving method) or constructing a right-angled triangle of heights
+    Technical Notes & Explanation: True Length hypotenuse = √[(Plan length)² + (Difference in elevation heights)²].
+
+Q4. If a line is parallel to the Vertical Plane and inclined to the Horizontal Plane, its:
+    A. Plan shows true length
+    B. Front elevation shows true length and true inclination
+    C. End view shows true length
+    D. Traces do not exist
+    Answer: B. Front elevation shows true length and true inclination
+    Technical Notes & Explanation: Since the line is parallel to VP, rays project true dimensions directly onto the frontal plane.
+
+--------------------------------------------------------------------------------
+### 21.2 AUXILIARY PROJECTIONS (TOPIC 3 — QUESTIONS 1 TO 8)
+--------------------------------------------------------------------------------
+Q1. An auxiliary elevation is projected onto an:
+    A. Auxiliary Vertical Plane (AVP) perpendicular to HP and inclined to VP
+    B. Auxiliary Inclined Plane (AIP) perpendicular to VP and inclined to HP
+    C. Profile Plane
+    D. Isometric Plane
+    Answer: A. Auxiliary Vertical Plane (AVP) perpendicular to HP and inclined to VP
+    Technical Notes & Explanation: Projected from the Plan. Vertical heights are transferred directly from the Front Elevation.
+
+Q2. An auxiliary view looking perpendicular to an inclined surface is constructed to show its:
+    A. Center lines
+    B. True shape and true size
+    C. Foreshortened area
+    D. Hidden outlines only
+    Answer: B. True shape and true size
+    Technical Notes & Explanation: Normal projection planes foreshorten inclined faces. Projecting onto a plane parallel to the inclined face reveals its true undistorted geometry.
+
+--------------------------------------------------------------------------------
+### 21.3 SECTIONS & SECTIONAL VIEWS (TOPIC 21 — QUESTIONS 1 TO 13)
+--------------------------------------------------------------------------------
+Q1. When an object is cut completely from one side to the other along its axis, the view is called a:
+    A. Half section
+    B. Full section
+    C. Offset section
+    D. Broken-out section
+    Answer: B. Full section
+    Technical Notes & Explanation: Full section = cutting plane passes entirely through the object along a single plane.
+
+Q2. In technical drawing, which of the following standard solid components are NEVER cut or hatched in longitudinal section?
+    A. Hollow pipes and engine cylinders
+    B. Solid shafts, bolts, nuts, studs, washers, cotter pins, and ball bearings
+    C. Machine casings
+    D. Flanged brackets
+    Answer: B. Solid shafts, bolts, nuts, studs, washers, cotter pins, and ball bearings
+    Technical Notes & Explanation: Standard engineering convention (ISO/BS): Solid cylindrical fasteners and shafts have no internal features; hatching them creates visual clutter and violates drafting standards.
+
+Q3. Hatching lines are standardly drawn as continuous thin lines inclined at:
+    A. 15°
+    B. 30°
+    C. 45°
+    D. 90°
+    Answer: C. 45°
+    Technical Notes & Explanation: 45° hatching provides high contrast against horizontal and vertical outlines.
+
+--------------------------------------------------------------------------------
+### 21.4 SURFACE / SHAPE DEVELOPMENT (TOPIC 20 — QUESTIONS 1 TO 12)
+--------------------------------------------------------------------------------
+Q1. The surface development of a cylinder or prism is performed using the:
+    A. Radial line method
+    B. Parallel line method
+    C. Triangulation method
+    D. Approximate method
+    Answer: B. Parallel line method
+    Technical Notes & Explanation: Cylinders and prisms have parallel edges (generators). Cones and pyramids (converging edges) use the Radial Line method. Transition pieces and irregular ductwork use Triangulation.
+
+Q2. The true developed length of a circular cylinder of diameter D is:
+    A. π × D (Circumference)
+    B. 2 × π × D
+    C. π × D²
+    D. 0.5 × π × D
+    Answer: A. π × D (Circumference)
+    Technical Notes & Explanation: Unrolling a cylinder yields a flat rectangle of length equal to circumference πD and height equal to cylinder height H.
+
+Q3. A right circular cone is developed using:
+    A. Parallel lines
+    B. A circular sector of radius equal to the slant height L
+    C. Triangles on base AB
+    D. Concentric circles
+    Answer: B. A circular sector of radius equal to the slant height L
+    Technical Notes & Explanation: Sector angle θ = (Base Radius r / Slant Height L) × 360°.
+
+
+================================================================================
+MODULE 22: CLASSIFIED QUESTION BANK & NOTES — CURVES, LOCI & MECHANISMS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 22.1 LOCI & CONIC SECTIONS (TOPIC 14 — QUESTIONS 1 TO 47)
+--------------------------------------------------------------------------------
+Q1. A conic section whose eccentricity e is greater than 1 (e > 1, e.g. 4/3) is a/an:
+    A. Ellipse
+    B. Parabola
+    C. Hyperbola
+    D. Circle
+    Answer: C. Hyperbola
+    Technical Notes & Explanation: Eccentricity e = Distance from Focus / Distance from Directrix. e < 1: Ellipse; e = 1: Parabola; e > 1: Hyperbola.
+
+Q2. The curve traced by a point on the circumference of a circle as it rolls without slipping along a straight line is a:
+    A. Cycloid
+    B. Epicycloid
+    C. Hypocycloid
+    D. Involute
+    Answer: A. Cycloid
+    Technical Notes & Explanation: Rolling along straight line = Cycloid. Rolling outside another circle = Epicycloid. Rolling inside a circle = Hypocycloid.
+
+Q3. The curve traced by the free end of a taut string as it unwinds from around a fixed cylinder or circle is a/an:
+    A. Helix
+    B. Involute
+    C. Spiral of Archimedes
+    D. Parabola
+    Answer: B. Involute
+    Technical Notes & Explanation: Involute geometry forms the standard tooth profile of modern spur and helical gears due to constant velocity transmission.
+
+Q4. The path of a point moving along a cylinder with uniform angular velocity and uniform axial advancement generates a:
+    A. Helix
+    B. Cycloid
+    C. Hyperbola
+    D. Spiral
+    Answer: A. Helix
+    Technical Notes & Explanation: Helices define screw threads, coil springs, and spiral conveyors.
+
+Q5. The reflector of a vehicle headlamp or spotlight uses the property of a:
+    A. Hyperbola
+    B. Parabola
+    C. Ellipse
+    D. Circle
+    Answer: B. Parabola
+    Technical Notes & Explanation: Rays originating from the focal point reflect off a parabolic surface parallel to the principal axis.
+
+--------------------------------------------------------------------------------
+### 22.2 LINK MECHANISMS & KINEMATICS (TOPIC 13 — QUESTIONS 1 TO 14)
+--------------------------------------------------------------------------------
+Q1. In a slider-crank mechanism with crank OM = 40 mm and connecting rod MN = 125 mm, the maximum stroke (displacement) of slider N is:
+    A. 40 mm
+    B. 80 mm
+    C. 125 mm
+    D. 165 mm
+    Answer: B. 80 mm
+    Technical Notes & Explanation: Stroke length = 2 × Crank Radius = 2 × 40 mm = 80 mm (distance between inner and outer dead centers).
+
+Q2. A mechanism is defined as an assembly of links designed to:
+    A. Hold a machine stationary
+    B. Transform available motion into predictable, constrained motion
+    C. Increase weight of assemblies
+    D. Eliminate lubrication
+    Answer: B. Transform available motion into predictable, constrained motion
+    Technical Notes & Explanation: Mechanisms convert motion forms (e.g., rotary to reciprocating, rotary to oscillating).
+
+
+================================================================================
+MODULE 23: CLASSIFIED QUESTION BANK & NOTES — MULTI-VIEW & PICTORIAL
+================================================================================
+
+--------------------------------------------------------------------------------
+### 23.1 ORTHOGRAPHIC PROJECTION (TOPIC 15 — QUESTIONS 1 TO 38)
+--------------------------------------------------------------------------------
+Q1. In First-Angle orthographic projection, the Plan (top view) is located:
+    A. Directly above the front elevation
+    B. Directly below the front elevation
+    C. To the right of front elevation
+    D. To the left of front elevation
+    Answer: B. Directly below the front elevation
+    Technical Notes & Explanation: European/ISO standard: views are projected through the object onto planes behind.
+
+Q2. In Third-Angle orthographic projection, the Left End Elevation is placed:
+    A. On the right-hand side of front elevation
+    B. On the left-hand side of front elevation
+    C. Below the plan
+    D. Above the plan
+    Answer: B. On the left-hand side of front elevation
+    Technical Notes & Explanation: American standard: transparent planes sit between observer and object. Left view is drawn on the left.
+
+--------------------------------------------------------------------------------
+### 23.2 THREE-DIMENSIONAL / PICTORIAL PROJECTIONS (TOPIC 22 — QUESTIONS 1 TO 19)
+--------------------------------------------------------------------------------
+Q1. In isometric projection, receding axes are inclined to the horizontal at:
+    A. 15°
+    B. 30°
+    C. 45°
+    D. 60°
+    Answer: B. 30°
+    Technical Notes & Explanation: The 3 axes are mutually separated by 120°, meaning two receding axes at 30° to horizontal and one vertical axis at 90°.
+
+Q2. In Cavalier Oblique drawing, dimensions along the 45° receding axis are drawn at:
+    A. Full scale (1:1)
+    B. Half scale (1:2)
+    C. Three-quarter scale (3:4)
+    D. Double scale (2:1)
+    Answer: A. Full scale (1:1)
+    Technical Notes & Explanation: Cavalier uses full scale 1:1. Cabinet oblique uses half scale 1:2 to reduce visual distortion.
+
+
+================================================================================
+MODULE 24: CLASSIFIED QUESTION BANK & NOTES — APPLIED SPECIALIZATIONS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 24.1 BUILDING DRAWING & ARCHITECTURAL CONSTRUCTION (TOPIC 24 — Q1 TO 21)
+--------------------------------------------------------------------------------
+Q1. Damp-Proof Membrane (DPM) in building construction is located in the:
+    A. Timber roof truss
+    B. Solid concrete ground floor bed (between blinding/hardcore and slab)
+    C. Window frame sill
+    D. Ceiling noggin
+    Answer: B. Solid concrete ground floor bed (between blinding/hardcore and slab)
+    Technical Notes & Explanation: DPM is a heavy polythene sheet preventing ground water from soaking into the concrete floor slab.
+
+Q2. In a panel door, the vertical structural framing members are called:
+    A. Rails
+    B. Stiles (Outer) and Muntins (Intermediate)
+    C. Sills
+    D. Fascia
+    Answer: B. Stiles (Outer) and Muntins (Intermediate)
+    Technical Notes & Explanation: Horizontal members are Rails (top, lock, bottom). Vertical outer members are Stiles; internal vertical dividers are Muntins.
+
+Q3. The horizontal structural timber member bolted atop masonry walls to anchor roof trusses is the:
+    A. Purlin
+    B. Wall plate
+    C. Ridge board
+    D. Tie beam
+    Answer: B. Wall plate
+    Technical Notes & Explanation: Wall plates (100 × 75 mm) distribute concentrated rafter loads evenly along the blockwall.
+
+Q4. The highest point or apex of an arch or roof is the:
+    A. Crown / Ridge
+    B. Soffit
+    C. Springing line
+    D. Skewback
+    Answer: A. Crown / Ridge
+    Technical Notes & Explanation: Apex of arch = Crown (keystone). Apex of roof = Ridge.
+
+--------------------------------------------------------------------------------
+### 24.2 MECHANICAL / MACHINE DRAWING & FASTENERS (TOPIC 25 — Q1 TO 20)
+--------------------------------------------------------------------------------
+Q1. The included flank angle of an ACME thread is:
+    A. 29°
+    B. 45°
+    C. 55° (Whitworth)
+    D. 60° (Metric ISO)
+    Answer: A. 29°
+    Technical Notes & Explanation: ACME threads have a 29° angle used for power transmission lead screws in lathe machines.
+
+Q2. A semicircular disk key that fits into a matching semicircular keyway milled in a shaft is a:
+    A. Gib-head key
+    B. Woodruff key
+    C. Feather key
+    D. Saddle key
+    Answer: B. Woodruff key
+    Technical Notes & Explanation: Woodruff keys tilt to align with tapered hubs on machine shafts.
+
+Q3. On an engineering assembly drawing, the annotation "3 off" indicates:
+    A. The item is omitted in 3 views
+    B. Exactly 3 identical pieces of that part are required for the assembly
+    C. A tolerance of ±3 mm
+    D. Third angle projection
+    Answer: B. Exactly 3 identical pieces of that part are required for the assembly
+    Technical Notes & Explanation: Workshop convention: "N off" denotes quantity required.
+
+Q4. Which of the following tool sets is required to cut an INTERNAL screw thread in a drilled hole?
+    A. Pipe die and stock
+    B. Hand taps (Taper, Intermediate, Plug) and tap wrench
+    C. Hacksaw and cold chisel
+    D. Reamer and scraper
+    Answer: B. Hand taps (Taper, Intermediate, Plug) and tap wrench
+    Technical Notes & Explanation: Taps cut internal threads in holes; dies cut external threads on rods.
+
+================================================================================
+END OF SS2 / YEAR 11 TECHNICAL DRAWING MASTER STUDY NOTES & QUESTION BANK
 ================================================================================

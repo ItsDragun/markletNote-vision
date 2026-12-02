@@ -1,0 +1,244 @@
+TASK: ADD A LOCAL VISION-MODEL STAGE TO MARKLETNOTE
+=====================================================
+
+Repo: https://github.com/ItsDragun/markletNote
+(Python 3.10-3.12, Windows, llama-cpp-python, Windows OCR, local RAG over notes/,
+ overlay UI, hotkey Ctrl+Shift+Z, config.json, start.bat, settings.bat, utility/)
+
+Read the whole codebase first (start.bat, config.json, utility/*, the overlay /
+capture / OCR / RAG / inference code, settings GUI, model download code).
+Reuse the existing structure and style. Do not rewrite things that already work.
+
+----------------------------------------------------------------------
+GOAL
+----------------------------------------------------------------------
+Today: capture screen -> Windows OCR -> RAG notes -> local text model -> overlay.
+
+New: capture screen -> Windows OCR + VISION MODEL describes the screen ->
+RAG notes -> local text model -> overlay. The vision model sees diagrams,
+charts, tables, figures, graphs, shapes, labels and layout that OCR cannot
+understand. Its description is given to the text model together with the OCR
+text, and the text model writes the final answer.
+
+----------------------------------------------------------------------
+1) MODE-DEPENDENT VISION MODEL (GPU / CPU)
+----------------------------------------------------------------------
+The start screen already asks the user to pick GPU or CPU when starting the
+assistant. Keep that. Extend it so the choice also selects the vision model:
+
+GPU mode (4 GB VRAM laptop; the old 2B vision model used ~3 GB, too heavy).
+The GPU model must be BETTER than the CPU model:
+  Model:   LFM2.5-VL-1.6B (Liquid AI)   (~0.75 GB language model)
+  Repo:    LiquidAI/LFM2.5-VL-1.6B-GGUF
+  Page:    https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B-GGUF
+  Files:   LFM2.5-VL-1.6B-Q4_K_M.gguf          (~731 MB)
+           mmproj-LFM2.5-VL-1.6B-Q8_0.gguf     (size not confirmed; the 1.6B
+                                                 vision tower is larger than the
+                                                 450M one, so expect a few
+                                                 hundred MB)
+  Because the vision model is fully unloaded before the text model starts
+  (section 2), it may use the free VRAM while it runs. Keep its total
+  footprint (weights + mmproj + image context) well under ~1.5 GB.
+  Licence: LFM Open License v1.0 (show it in the settings/models page).
+
+CPU mode (lighter and faster on CPU; intentionally the weaker of the two):
+  Model:   LFM2.5-VL-450M (Liquid AI)   ~0.5 GB total
+  Repo:    LiquidAI/LFM2.5-VL-450M-GGUF
+  Page:    https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF
+  Files:   LFM2.5-VL-450M-Q8_0.gguf          (~379 MB)
+           mmproj-LFM2.5-VL-450m-Q8_0.gguf   (~103 MB)   <- lowercase "m" in 450m
+  Fallback if Q8_0 is missing or too slow: LFM2.5-VL-450M-Q4_0.gguf (~219 MB),
+           same mmproj.
+
+IMPORTANT: I could not verify every exact file name or size in the official
+repos. Before hard-coding anything, list each repo's files (Hugging Face API
+or the "Files and versions" tab) and use the real names. Make file names
+config values, not constants buried in code.
+
+Both pairs need the language GGUF AND the matching mmproj GGUF. Download both
+into models/ (same downloader and folder the app already uses), only if
+missing, with a progress message. This is the only time the internet may be
+used. Add both pairs to the Models Hub in settings.bat.
+
+----------------------------------------------------------------------
+2) STRICTLY SEQUENTIAL PIPELINE (never two models on the GPU at once)
+----------------------------------------------------------------------
+On Ctrl+Shift+Z:
+
+  a) Overlay shows "cap" and the screenshot is taken.
+  b) Run OCR (cheap; may run while the vision model loads) and the vision model
+     on the screenshot. The vision model returns a plain-text description of
+     everything it sees on screen.
+  c) The moment the vision description is ready:
+       - FULLY UNLOAD the vision model and release its VRAM
+         (delete the Llama object + chat handler / mmproj, gc.collect(), and
+          if needed torch/cuda cache equivalents). Verify with nvidia-smi that
+          the memory is actually freed.
+       - Overlay switches to "vis" for about 2 seconds
+         (config: vis_label_secs, default 2). This label is purely cosmetic:
+         it must NOT delay or block generation.
+       - IMMEDIATELY start the text model generation with:
+         OCR text + vision description + RAG notes + question.
+  d) Answer appears on the overlay / clipboard exactly as it does today
+     (direct answers, 2-line theory pagination, auto-copy, dismiss hotkey).
+
+So the order is: cap -> (vision runs) -> vis -> text model generates.
+The vision model and the text model must never be generating or holding large
+VRAM at the same time. If the text model is normally kept resident, check
+whether 4 GB VRAM can hold text model + 0.5 GB vision model + KV cache. If it
+cannot, unload/reload so they alternate. Choose whichever approach keeps total
+latency lowest while staying inside 4 GB, and explain the choice in a comment.
+
+The overlay status labels must follow the existing overlay style:
+"cap" (existing), "vis" (new), then the existing generating/answer states.
+
+----------------------------------------------------------------------
+3) HOW TO RUN THE VISION MODEL
+----------------------------------------------------------------------
+The app uses llama-cpp-python with pre-built wheels in utility\wheels\. Check
+whether the bundled wheel/version supports LFM2.5-VL through an mmproj chat
+handler. If it does, use it in-process. If it does not, do NOT break the
+existing text path. Instead use llama.cpp's official Windows binary
+(llama-mtmd-cli or llama-server, CUDA build for GPU mode, CPU build for CPU
+mode) shipped in utility\ and run it as a subprocess for the vision step only.
+A subprocess also guarantees the VRAM is released when it exits. Pick one
+approach, keep the code behind one function, e.g.
+  describe_screen(image_path) -> str
+
+Vision settings (Liquid's recommendations):
+  temperature 0.1, min_p 0.15, repeat_penalty 1.05
+  min_image_tokens 64, max_image_tokens 256
+  Resize the screenshot so its longest side is about 512-768 px before sending
+  (larger = slower; it is only there for diagrams/figures, OCR handles text).
+  max_tokens for the description: about 350 (config: vision_max_tokens).
+
+Vision prompt (config: vision_prompt, editable in settings). Build it from a
+template that ALSO receives the OCR text, so the vision model knows what the
+question is about and where to look:
+
+  "You are looking at a screenshot of an exam question. The text on the screen
+   (from OCR) is:
+   ---
+   {ocr_text}
+   ---
+   Describe the visual content only (diagrams, figures, charts, graphs, tables,
+   shapes, circuits, apparatus, maps, organisms, etc.). Follow these rules:
+   1. If parts of a diagram are marked with letters or numbers (A, B, C, 1, 2,
+      3...), list EVERY marker and say what that part is, one line each:
+        A: <name of the part, with a short note on where it is in the diagram>
+        B: ...
+      If you are not sure, give your best guess and write (unsure).
+   2. If the answer options (A, B, C, D) are themselves pictures or diagrams,
+      list each option and say what it shows:
+        Option A: <what the picture/diagram shows>
+        Option B: ...
+   3. Also state the type of diagram (e.g. animal cell, electric circuit, food
+      chain, graph of y against x) and read out any labels, axes, units and
+      numbers you can see.
+   4. Do NOT answer the question. Only identify and describe. Be factual and
+      concise."
+
+----------------------------------------------------------------------
+3b) DIAGRAM QUESTIONS: "WHAT IS A / B / C?" AND PICTURE OPTIONS
+----------------------------------------------------------------------
+Typical questions to support:
+  - "In the diagram, what is the part labelled A? B? C?"
+  - "Identify the parts marked P, Q and R."
+  - Multiple-choice where each OPTION is a picture/diagram (the vision model
+    must identify what each option shows so the text model can pick one).
+
+To make a small vision model reliable at this:
+  - Send the vision model the OCR text (see template above) so it knows which
+    letters/labels matter.
+  - Use the sharpest image you can afford for the diagram area: if the
+    screenshot is large, also send a second pass on the diagram region (crop
+    around the non-text area, or tile the screen into 2-4 regions) at about
+    512-768 px per tile instead of one tiny downscaled full screen. Merge the
+    results into one description. Keep total vision time reasonable (config:
+    vision_max_tiles, default 2; set 1 to disable cropping).
+  - Ask for a fixed output format (lines "A: ...", "B: ...", "Option A: ...")
+    so the result is easy for the text model to use.
+  - Raise max_tokens for the description to about 350 (vision_max_tokens).
+  - If the OCR text contains no diagram/label cues (no "diagram", "figure",
+    "labelled", "shown", "marked", no isolated A/B/C/D labels near an image),
+    and vision_always is false, skip the vision step.
+
+The text model then uses the vision lines together with the study notes to
+produce the final answer, e.g. "A: nucleus, B: cell wall, C: vacuole" or "the
+correct option is C". Let the notes (RAG) correct obviously wrong vision
+guesses where they conflict (e.g. a part named in the notes for that diagram
+type).
+
+----------------------------------------------------------------------
+4) PROMPT GIVEN TO THE TEXT MODEL
+----------------------------------------------------------------------
+Extend the existing prompt builder. Keep the current answering rules, answer
+modes and RAG injection. Add a clearly labelled block, e.g.:
+
+  [OCR TEXT FROM SCREEN]
+  ...
+  [SCREEN DESCRIPTION FROM VISION MODEL]
+  ...
+  [RELEVANT STUDY NOTES]
+  ...
+
+Tell the text model: when the question asks what a labelled part (A, B, C...)
+is, or when the options are pictures, use the vision lines ("A: ...",
+"Option B: ...") to identify them and answer in the exact format the question
+asks for. The OCR text is the exact wording of the question; the
+screen description only helps with diagrams/figures; if they disagree, trust
+the OCR text for wording. Respect n_ctx and rag_max_chars: truncate the vision
+description if needed so the context never overflows.
+
+----------------------------------------------------------------------
+5) CONFIG + SETTINGS GUI
+----------------------------------------------------------------------
+Add to config.json with sensible defaults, and expose in settings.bat:
+  vision_enabled           true
+  vision_model_gpu / vision_mmproj_gpu     (LFM2.5-VL-1.6B pair)
+  vision_model_cpu / vision_mmproj_cpu     (LFM2.5-VL-450M pair)
+  vision_n_gpu_layers      -1 in GPU mode, 0 in CPU mode
+  vision_max_tokens        350
+  vision_max_tiles         2
+  vision_prompt            (template above, with {ocr_text})
+  vision_image_max_side    640
+  vis_label_secs           2
+  vision_always            true  (false = only call vision when OCR confidence
+                                 is low or a figure/diagram is detected)
+A toggle to turn the vision stage off completely (OCR-only, old behaviour)
+must exist.
+
+----------------------------------------------------------------------
+6) ROBUSTNESS
+----------------------------------------------------------------------
+- If the vision model or mmproj is missing, fails to load, times out
+  (config: vision_timeout_secs, default 20) or returns empty text: skip it,
+  log a short message, and continue with OCR-only exactly like today. Never
+  crash or hang the hotkey.
+- Hotkey presses during processing should be ignored or queued the way the
+  app already does it.
+- Stay 100% offline apart from the one-time model download.
+- Keep the stealth overlay behaviour unchanged.
+- Underline/bold detection (if present or planned) should use plain image
+  processing, not the vision model.
+
+----------------------------------------------------------------------
+7) DEFINITION OF DONE
+----------------------------------------------------------------------
+- Picking GPU on the start screen downloads (if needed) and uses the 1.6B pair;
+  picking CPU does the same with the lighter 450M pair (GPU model is the
+  stronger one).
+- Ctrl+Shift+Z shows "cap", then "vis" (~2 s), and the text model starts
+  generating right after the vision description is ready.
+- nvidia-smi shows the vision model's VRAM freed before text generation, and
+  peak VRAM stays under 4 GB in GPU mode.
+- "What is A / B / C in the diagram?" questions get each labelled part
+  identified, and questions whose options are pictures get each option
+  identified before the text model answers (test with at least a labelled cell
+  diagram, a circuit diagram and a picture-option question).
+- Questions with diagrams now get answers that use the diagram content;
+  plain text questions still work as before and are not noticeably slower
+  (report timings for: vision step, text step, total, in both modes).
+- README.md updated (new pipeline diagram, config keys, models and sizes).
+- Briefly tell me what you changed, which vision-running approach you chose
+  (in-process vs subprocess) and why, and anything you could not verify.

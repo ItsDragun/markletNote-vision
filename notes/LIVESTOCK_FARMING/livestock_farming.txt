@@ -1,734 +1,1195 @@
 # ================================================================================
-# G11 / SS1 & SS2 LIVESTOCK FARMING & AQUACULTURE COMPREHENSIVE STUDY NOTES
-# [⭐ TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
-# Modules: Introduction to Aquaculture, Pond Construction, Fish Species & Hatchery Management, Nutrition & FCR
+# AQUACULTURE (FISH FARMING) COMPREHENSIVE STUDY NOTES
+# [* TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
+# Modules: Meaning and Systems (Wk 1), Fish Pond (Wk 2), Breeds and Fingerlings
+# (Wk 3), Nutrition and Feeding (Wk 4), Health and Diseases (Wk 5), Harvesting
+# and Processing (Wk 8), Marketing (Wk 9), Economics (Wk 10), Drills, Acronyms,
+# Glossary, Master Guide
+# NOTE: WEEKS 6 AND 7 WERE NOT AMONG THE UPLOADED NOTES.
+# NOTE: "N" before a figure means Naira.
 # ================================================================================
 
 ================================================================================
-MODULE 1: MEANING, SCOPE, AND SYSTEMS OF AQUACULTURE (WEEK 1)
+MODULE 1: MEANING AND SCOPE OF AQUACULTURE (WEEK 1)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 1.1 MEANING AND SCOPE OF AQUACULTURE
+### 1.1 MEANING AND KEY TERMS
 --------------------------------------------------------------------------------
-1. Definition of Aquaculture:
-   Aquaculture is the rational farming, cultivation, breeding, and harvesting of aquatic organisms such as finfish, crustaceans (shrimps, prawns, crayfish), molluscs (snails, oysters, clams), and aquatic plants (seaweed, spirulina) in controlled, semi-controlled, or artificial aquatic environments—essentially "farming in water."
+Objectives: explain aquaculture; state its importance; describe its systems.
 
-2. Core Terminologies:
-   - Pisciculture: The specialized branch of aquaculture dedicated strictly to the farming and husbandry of finfish.
-   - Monoculture: The practice of stocking and rearing only ONE single species of fish in an aquatic enclosure throughout the entire production cycle (e.g., exclusively African catfish, Clarias gariepinus).
-     * Advantage: Simplifies feeding regimes, harvesting, and stock management.
-     * Disadvantage: Fails to utilize all ecological feeding niches in the water column.
-   - Polyculture: The simultaneous stocking and culture of two or more compatible species with different, non-competing feeding habits in the same pond (e.g., surface/plankton-feeding Nile Tilapia together with bottom-dwelling African Catfish or Common Carp).
-     * Advantage: Maximizes natural food utilization across surface, water column, and bottom pond zones.
-
-3. Key Regulatory & Research Institutions in Nigeria:
-   - Federal Department of Fisheries (FDF): The PRIMARY FEDERAL REGULATORY AGENCY in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, surveillance, and licensing.
-     * EXAM RULE: When asked for the primary federal regulatory agency in Nigeria responsible for national fisheries policy, standards, and licensing, the correct answer is Federal Department of Fisheries (FDF).
-   - NIOMR (Nigerian Institute for Oceanography and Marine Research): A national marine research institute focusing on oceanography, coastal aquaculture research, and fish processing technology. NIOMR is STRICTLY A RESEARCH INSTITUTE and is NOT a regulatory, licensing, or policy-making agency.
-
+1. AQUACULTURE is the farming of aquatic organisms such as fish, crustaceans
+   (shrimp, crayfish), molluscs (snails, oysters) and aquatic plants (seaweed)
+   in a controlled or semi-controlled environment. It is essentially "farming
+   in water."
+2. PISCICULTURE: the specific term for fish farming (a branch of aquaculture).
+3. MONOCULTURE: rearing a single species of fish in a pond (e.g. only Catfish).
+4. POLYCULTURE: rearing two or more different species (that have different
+   feeding habits) in the same pond (e.g. Tilapia and Catfish).
+5. Acronyms: FDF (Federal Department of Fisheries); NIOMR (Nigerian Institute
+   for Oceanography and Marine Research).
 
 --------------------------------------------------------------------------------
-### 1.2 IMPORTANCE AND SOCIO-ECONOMIC BENEFITS OF FISH FARMING
+### 1.2 IMPORTANCE OF FISH FARMING
 --------------------------------------------------------------------------------
-Fish farming (aquaculture) is one of the fastest-growing agricultural sectors in Nigeria and globally:
+Aquaculture is one of the fastest-growing food production sectors in Nigeria
+and globally.
+1. SOURCE OF HIGH-QUALITY PROTEIN: rich in essential amino acids, vitamins
+   (D, B12) and minerals (Iron, Iodine). Often cheaper than beef or chicken.
+2. EMPLOYMENT GENERATION: direct farm labour (pond construction, feeding);
+   feed mill operators; hatchery operators (fingerling production); fish
+   processors (smokers, freezers); marketers and transporters.
+3. ECONOMIC GROWTH: contributes significantly to Nigeria's GDP; income for
+   farmers and revenue for government.
+4. REDUCTION IN FISH IMPORTS: Nigeria has a massive fish demand deficit and
+   spends billions annually on frozen fish. Local aquaculture reduces this
+   pressure, saves foreign exchange and improves food security.
+5. CONSERVATION OF WILD STOCKS: overfishing is a global crisis; farmed fish
+   reduce pressure on wild populations and allow them to recover.
+6. UTILIZATION OF LAND AND RESOURCES: productive use of land that may be
+   unsuitable for other agriculture, e.g. marshy or waterlogged areas.
+(OCR variants: "in tum" = in turn; "modem" = modern)
+7. WASTE RECYCLING: in integrated farming, poultry droppings and pig manure
+   fertilize ponds -> plankton grows -> fish feed on it.
 
-1. Source of High-Quality Animal Protein:
-   - Fish flesh is highly digestible, low in saturated fats, and rich in essential amino acids (lysine, methionine), fat-soluble vitamins (Vitamin A, D), water-soluble vitamins (B-complex, B12), and essential minerals (iodine, calcium, phosphorus, iron).
-   - Often more affordable per kilogram than beef, mutton, or poultry in both rural and urban markets.
-
-2. Employment Generation Across the Value Chain:
-   - Direct Farm Labor: Pond excavation, daily feeding, grading, sampling, harvesting, and pond maintenance.
-   - Hatchery Seed Production: Breeding broodstock and selling fingerlings and juveniles.
-   - Feed Milling Sector: Sourcing, formulating, extruding, and marketing floating and sinking feeds.
-   - Processing & Preservation: Value addition through smoking (kiln-drying), filleting, blast freezing, and packaging.
-   - Marketing & Logistics: Live fish transport to "point-and-kill" restaurants, urban markets, and cold storage facilities.
-
-3. National Economic Growth & Import Reduction:
-   - Contributes substantially to Nigeria's Agricultural Gross Domestic Product (GDP).
-   - Massive Import Substitution: Nigeria spends billions of naira annually importing frozen fish; a vibrant domestic aquaculture industry offsets this deficit, conserves foreign exchange reserves, and strengthens national food security.
-
-4. Conservation of Wild Aquatic Stocks:
-   - Wild capture fisheries face severe depletion from overfishing, illegal trawling, and environmental degradation.
-   - Aquaculture provides a sustainable, predictable supply of cultured fish, relieving fishing pressure on natural rivers, lakes, and oceans.
-
-5. Utilization of Marginal Land and Integrated Waste Recycling:
-   - Productive utilization of marshy, swampy, or waterlogged land unsuitable for conventional arable crop cultivation.
-   - Integrated Agri-Aquaculture: Livestock manure (poultry droppings, pig dung, cattle waste) is recycled directly into earthen ponds to stimulate plankton blooms, or integrated into aquaponic systems to nourish vegetables.
-
+MNEMONIC [SUPPLEMENT]: P-E-E-I-C-L-W (Protein, Employment, Economy, Imports,
+Conservation, Land, Waste)
 
 --------------------------------------------------------------------------------
-### 1.3 SYSTEMS OF AQUACULTURE (EXTENSIVE, SEMI-INTENSIVE, INTENSIVE)
+### 1.3 SYSTEMS OF AQUACULTURE
 --------------------------------------------------------------------------------
-Aquaculture systems are classified based on stocking density, pond architecture, feeding regime, water management, yield, and financial investment:
+Classified by level of human intervention, investment, stocking density, yield.
 
-1. EXTENSIVE AQUACULTURE SYSTEM:
-   - Philosophy: Traditional, low-input, low-intensity farming relying on natural biological cycles.
-   - Stocking Density: Very low (1 to 2 fish per square meter).
-   - Pond Architecture: Very large earthen reservoirs or natural floodplains (1 to 10+ hectares).
-   - Nutritional Regime: 100% dependent on natural food in the water (phytoplankton, zooplankton, aquatic insects, benthic worms). The pond is occasionally fertilized with animal dung.
-   - Water Management: Passive, relying purely on seasonal rainfall, natural streams, or tidal flushing. No artificial pumps or mechanical aerators.
-   - Annual Yield: Low (300 to 500 kg per hectare per year).
-   - Costs: Minimal capital and operating expense; zero commercial feed expenses.
++------------------+------------------+--------------------+--------------------+
+| FEATURE          | EXTENSIVE        | SEMI-INTENSIVE     | INTENSIVE          |
++------------------+------------------+--------------------+--------------------+
+| Description      | Most traditional,| "Middle ground",   | Modern, high-tech, |
+|                  | low-intensity    | common in Nigeria  | high-investment    |
+| Stocking (per m2)| 1-2 fish         | 5-10 fish          | 20-100+ fish       |
+| Pond size        | Very large,      | Medium,            | Small tanks,       |
+|                  | 1-10 hectares    | 0.1-1 hectare      | raceways, RAS      |
+| Feeding          | Almost 100%      | Natural food plus  | 100% complete      |
+|                  | natural food     | supplementary feed | artificial feed    |
+| Water            | Rainfall and     | Some water         | Exchange, filter,  |
+| management       | natural bodies   | exchange           | aeration           |
+| Yield (kg/ha/yr) | 300-500          | 1,500-5,000        | 10,000-100,000+    |
+| Cost             | Low              | Medium             | Very high          |
++------------------+------------------+--------------------+--------------------+
 
-2. SEMI-INTENSIVE AQUACULTURE SYSTEM:
-   - Philosophy: Balanced commercial farming combining natural pond productivity with supplementary feeding; the most common system in Nigeria.
-   - Stocking Density: Medium (5 to 10 fish per square meter).
-   - Pond Architecture: Managed earthen ponds of moderate dimensions (0.1 to 1 hectare).
-   - Nutritional Regime: Dual feeding approach:
-     * Natural food generated via deliberate pond fertilization (poultry droppings or NPK fertilizer).
-     * Supplementary agricultural feeds (rice bran, wheat offal, groundnut cake, brewery spent grains).
-   - Water Management: Regular monitoring, intermittent water top-up and exchange via gravity or small irrigation pumps.
-   - Annual Yield: Medium (1,500 to 5,000 kg per hectare per year).
-   - Costs: Moderate capital investment in dike construction, liming, fertilization, and supplementary feed.
+- Extensive: pond is fertilized (often with manure) to grow phytoplankton and
+  zooplankton.
+- Semi-intensive supplementary feed: rice bran, groundnut cake, low-protein
+  farm-made feeds.
+- Intensive: concrete tanks, tarpaulin ponds, raceways or recirculating
+  aquaculture systems (RAS); high-protein extruded pellets; fish get no natural
+  food; high density quickly depletes oxygen, so air/oxygen is pumped in. Costs
+  include feed and electricity/fuel for pumping.
 
-3. INTENSIVE AQUACULTURE SYSTEM:
-   - Philosophy: High-tech, industrialized, maximum-yield agribusiness utilizing engineered enclosures.
-   - Stocking Density: Very high (20 to 100+ fish per square meter, or 50 to 150 kg biomass per cubic meter of water).
-   - Enclosure Types: Concrete tanks, heavy-duty tarpaulin/PVC vats, fiberglass basins, raceways, and closed Recirculating Aquaculture Systems (RAS).
-   - Nutritional Regime: 100% reliant on manufactured, nutritionally complete, high-protein extruded floating pellets (35-45% crude protein). Natural food contributes 0%.
-   - Water Management: Intensive mechanical and biological control:
-     * Frequent or continuous water exchange (flow-through system).
-     * Mechanical aeration (air blowers, venturi injectors, paddlewheels) to supply dissolved oxygen to densely packed fish.
-     * Mechanical filtration, biofiltration (converting toxic ammonia to nitrate), and UV sterilization in closed RAS setups.
-   - Annual Yield: Very high (10,000 to over 100,000 kg per hectare equivalent per year).
-   - Costs: High capital setup (boreholes, pumps, generators, blowers) and high recurrent costs (feed accounts for 60-70% of operating expenses, plus fuel and electricity).
+CHECK: the stocking densities and yields do not fit together if used in one
+calculation. Example: 1-2 fish/m2 = 10,000-20,000 fish per hectare; sharing
+300-500 kg among them gives only 15-50 g per fish, far below table size.
+Quote the teacher's figures in the exam, but ask the teacher about them.
+(Corrected form: not given, because the notes do not show which figure is off.)
 
+--------------------------------------------------------------------------------
+### 1.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 1)
+--------------------------------------------------------------------------------
+* CLASS WORK (objectives):
+  1. Explain aquaculture  ->  See 1.1 item 1.
+  2. State its importance  ->  See 1.2 (7 points).
+  3. Describe the systems  ->  See 1.3 (3 systems).
+* ASSIGNMENT:
+  1. One-page essay: why government should invest more in aquaculture.
+     MODEL ANSWER [SUPPLEMENT] (rewrite in your own words before submitting):
+
+     Nigeria needs far more fish than it produces, and spends billions every
+     year importing frozen fish. Government should therefore invest more in
+     aquaculture.
+
+     First, fish is a cheap, high-quality protein containing essential amino
+     acids, vitamins D and B12, iron and iodine. More farmed fish would improve
+     nutrition and food security.
+
+     Second, aquaculture creates jobs, not only on farms but also in feed
+     milling, hatcheries, processing, marketing and transport. These jobs raise
+     incomes, add to GDP and bring revenue to government.
+
+     Third, producing more fish at home would reduce imports and save foreign
+     exchange. It would also reduce overfishing of rivers and oceans, use
+     marshy land productively and recycle livestock waste into pond fertilizer.
+
+     Government can help by supporting access to loans, affordable feed, good
+     fingerlings, steady power and farmer training. This investment would
+     benefit food supply, employment and the economy.
+
+  2. Interview a fish seller  ->  Field task; only you can supply the answers.
+     Record sheet [SUPPLEMENT]:
+       Seller / location: ______
+       Source of fish (imported / river / farm): ______
+       Most popular type of fish: ______
+       Why buyers prefer it: ______
 
 ================================================================================
-MODULE 2: FISH POND CONSTRUCTION AND MANAGEMENT (WEEK 2)
-================================================================================
-
---------------------------------------------------------------------------------
-### 2.1 SITE SELECTION FOR A FISH POND (THE FIVE CRITICAL FACTORS)
---------------------------------------------------------------------------------
-Site selection is the single most critical decision in fish farming; poor site selection leads to irreversible failure regardless of management skill. The five critical factors are:
-
-1. Water Availability & Physicochemical Quality:
-   - Quantity: Must be abundant and guaranteed 365 days a year from reliable sources (perennial rivers, streams, springs, or industrial boreholes).
-   - Quality Parameters:
-     * Clean, unpolluted water free from agricultural pesticides, industrial chemicals, and raw sewage.
-     * Optimal Water pH: 6.5 to 8.5 (acidic water below 6.0 stunts growth; alkaline water above 9.0 damages gills).
-     * Optimal Temperature: 26°C to 32°C for warm-water tropical species like African catfish and tilapia.
-     * Dissolved Oxygen (DO): Maintained at an optimal concentration of 5.0 to 8.0 mg/L (ppm) for maximum growth, metabolism, and active feeding in Clarias gariepinus and tilapia. Dissolved oxygen levels below 3.0 mg/L cause severe respiratory distress, lethargy, and immediate cessation of feeding. DO levels under 1.0 to 2.0 mg/L result in mass suffocation and fish mortality.
-     * Secchi Disk Water Transparency & Plankton Density: Optimal Secchi disk visibility depth is 25 to 40 cm for a fertile pond. A Secchi disk reading under 15 cm (such as 12 cm) indicates an excessively dense phytoplankton bloom (eutrophication), creating a dangerous risk of nocturnal dissolved oxygen crashes when algae respire without sunlight. Readings above 50 cm denote sterile, nutrient-poor water.
-
-2. Soil Characteristics & Suitability Testing (for Earthen Ponds):
-   - Permeability: Soil must possess low water permeability (high water-retention capacity).
-   - Ideal Clay Percentage Benchmark: Earthen fish ponds require 20% to 35% clay (sandy clay, clay loam, or sandy clay loam). This precise 20% to 35% clay proportion provides optimal water impermeability to prevent seepage without causing severe cracks when dry.
-   - Unsuitable Soil Types:
-     * 0% to 5% clay (coarse river sand, gravel, and rocky soils): Cannot hold water; fails catastrophically due to rapid underground water seepage and dike leaks.
-     * Pure heavy clay (>60% clay): Tends to shrink, fracture, and develop deep, wide cracks when dried in the sun, leading to dike instability.
-   - Field Diagnostic: THE "SOIL BALL TEST":
-     * Step 1: Take a handful of moist topsoil from a depth of 0.5 to 1 meter.
-     * Step 2: Squeeze it firmly in your fist to compress it into a compact ball.
-     * Step 3: Toss the ball 30 to 50 cm into the air and catch it.
-     * Outcome: If the ball holds its shape without crumbling, it contains sufficient clay (20% to 35% clay). If it crumbles or fractures, the soil is excessively sandy (0% to 5% clay) and unsuitable for earthen pond dikes.
-
-3. Topography (The Lay of the Land):
-   - Ideal: Gently sloping land (1% to 3% natural incline).
-   - Economic Advantage: Allows the pond to be filled from an elevated inlet and completely drained from the bottom by natural GRAVITY, eliminating expensive electric or petrol generator water pumps.
-   - Unsuitable: Very flat land (difficult to drain by gravity during harvest) or very steep land (expensive excavation, prone to dike erosion and collapse).
-
-4. Accessibility and Proximity to Markets:
-   - Must be accessible by all-weather vehicular roads throughout dry and wet seasons.
-   - Crucial for moving heavy construction machinery, regular feed deliveries, delicate fingerling deliveries, and rapid transport of live harvested fish to market.
-
-5. Vegetation and Historical Land Use:
-   - Preferred: Savannah grassland, open meadow, or short shrubland (low manual clearing cost).
-   - Avoid: Dense virgin jungle or heavy hardwood forests. Tree roots ("stumps") rot over time beneath compacted dikes, creating underground piping tunnels that cause massive dike collapse and chronic water leakage.
-   - Avoid: High-risk flood zones (rivers that burst banks wash away farmed fish) and proximity to crop farms using aerial chemical pesticides.
-
-
---------------------------------------------------------------------------------
-### 2.2 POND DESIGN, ENCLOSURE TYPES, AND EARTHEN POND ARCHITECTURE
---------------------------------------------------------------------------------
-1. Common Pond Enclosure Types:
-   - Earthen Ponds: Dug directly into clay soil; walls formed by compacting excavated soil. Offers natural biological food production, temperature buffering, and mineral exchange.
-   - Concrete Ponds/Tanks: Constructed using reinforced sandcrete blocks, cement, and concrete flooring. Zero water loss through soil seepage; easy to clean and disinfect; perfect for urban intensive grow-out and fingerling hatcheries.
-   - Tarpaulin / Mobile Plastic Ponds: High-density PVC or polyethylene tarpaulin suspended on galvanized iron pipes, wooden frames, or PVC conduit frames. Highly portable, easy to set up on residential plots, but vulnerable to sharp tears and punctures.
-
-2. Structural Components of an Engineered Earthen Pond:
-   - Dike (Wall / Embankment): Compacted earthen barrier built with a trapezoidal cross-section (wide base, sloping sides of 2:1 or 3:1 slope, and a flat crest) that holds the water volume securely.
-   - Core Trench (Puddle Trench / Key Trench): A deep trench excavated along the centerline beneath the pond embankment down into the solid, impermeable subsoil layer and repacked with compacted clay. Its primary function is to prevent underground water seepage beneath the earthen embankment and stop piping failure.
-   - Pond Bottom: Must be thoroughly de-stumped, smoothed, and graded with a continuous gentle downward slope (typically 1:100 or 1%) from the shallow inlet end toward the deep outlet end to facilitate complete drainage.
-   - Inlet Structure: The pipe or concrete channel positioned at the shallow end that delivers clean incoming water into the pond, usually elevated above water level to aerate inflow and fitted with a screen to block wild fish.
-   - Outlet Structure: Positioned at the deepest corner to allow controlled water discharge during water changes, harvesting, or emergency drainage.
-   - Spillway (Emergency Overflow): A reinforced bypass channel or pipe situated at the top of the dike to safely discharge excess floodwaters during severe rainstorms, preventing water from overtopping and eroding the dike.
-   - Monk Structure (Drainage Tower / Sluice Gate): A reinforced concrete drainage tower constructed inside the pond at the deepest point. Fitted with removable wooden flashboards (stop-logs) in slots and internal mesh screens. It is used to regulate water depth, discharge stagnant bottom water, prevent fish escape, and allow complete pond drainage during harvest.
-
-
---------------------------------------------------------------------------------
-### 2.3 POND PREPARATION PROTOCOL (DRAINING, DRYING, LIMING, FERTILIZATION)
---------------------------------------------------------------------------------
-Before introducing ("stocking") fish into an earthen pond, complete this 4-step preparation:
-
-1. Step 1: Draining and Sun-Drying:
-   - Completely drain all remaining water.
-   - Leave the pond bottom exposed to direct tropical sunlight for 7 to 14 days until the top layer of silt dries and cracks deeply.
-   - Biological Purposes:
-     * Kills unwanted predatory fish (wild snakeheads, mudfish), frog eggs, tadpoles, leech parasites, and insect larvae.
-     * Eradicates pathogenic bacteria, fungi, and virus spores.
-     * Aerates bottom sediments, allowing atmospheric oxygen to oxidize toxic hydrogen sulfide (H2S) and methane (CH4) gases into harmless sulfates and carbon dioxide.
-
-2. Step 2: Liming (Chemical Soil Conditioning & Disinfection):
-   - What: Uniformly broadcasting agricultural limestone (Calcium Carbonate, CaCO3), hydrated lime (Ca(OH)2), or quicklime (Calcium Oxide, CaO) over the dry pond floor and inner dike walls.
-   - Liming Materials Compared:
-     * Quicklime (Calcium Oxide, CaO / Burnt Lime): Reacts vigorously and exothermically with water, generating intense heat. It acts as an exceptionally powerful pond bottom disinfectant and sterilizing agent, eradicating persistent parasites, predatory weed fish, and bacterial spores, while rapidly neutralizing severe soil acidity.
-     * Agricultural Limestone (Calcium Carbonate, CaCO3): Mild, slow-acting, and safe for routine buffering of alkalinity and total hardness.
-     * Slaked / Hydrated Lime (Calcium Hydroxide, Ca(OH)2): Intermediate reactivity and moderate disinfection power.
-   - Key Functions of Liming:
-     * Disinfection & Pest Control: Destroys persistent parasites, snail vectors, and fungal spores.
-     * Neutralizing Soil & Water Acidity: Elevates soil and pond water pH into the optimal neutral/slightly alkaline zone (pH 6.5 to 8.5).
-     * Increasing Total Alkalinity & Hardness: Buffers water against daily pH swings caused by photosynthesis and respiration.
-     * Water Clarification (Flocculation): Calcium ions (Ca^2+) bind and settle suspended colloidal clay particles, clearing muddy water.
-
-3. Step 3: Fertilization ("Cultivating the Plankton Bloom"):
-   - What: Spreading organic or inorganic nutrients to spark primary biological productivity.
-   - Types of Fertilizers:
-     * Organic Fertilizers: Dried poultry droppings (best nutrient balance), pig manure, cattle dung.
-     * Inorganic Chemical Fertilizers: N.P.K. (15:15:15, 20:20:10) or single superphosphate (SSP) and Urea.
-   - Crucial Biological Principle:
-     * The fertilizer DOES NOT FEED THE FISH DIRECTLY!
-     * Fertilizer dissolves and releases nitrogen and phosphorus, which feeds PHYTOPLANKTON (microscopic green unicellular plants).
-     * Rapid multiplication of phytoplankton turns pond water a rich green color—termed the "PHYTOPLANKTON BLOOM".
-     * Phytoplankton are grazed upon by ZOOPLANKTON (microscopic aquatic animals such as daphnia, rotifers, and copepods).
-     * Phytoplankton and zooplankton serve as nutritious, high-protein natural live food for omnivorous fish (especially Tilapia fry/fingerlings) and bottom organisms.
-
-4. Step 4: Impoundment (Filling the Pond):
-   - Close the monk/drain valve and gently fill the pond with clean, filtered water to an initial depth of 60 to 90 cm.
-   - Allow the pond to mature under sunlight for 7 to 10 days.
-   - When the water attains a lush pea-green soup hue (Secchi disc visibility between 30 and 40 cm), the biological ecosystem is fertile, stable, and ready for stocking fingerlings.
-
-
-================================================================================
-MODULE 3: FISH BREEDS, FINGERLING PRODUCTION, AND HATCHERY MANAGEMENT (WEEK 3)
+MODULE 2: FISH POND (WEEK 2)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 3.1 COMMON CULTURABLE FISH SPECIES IN NIGERIA
+### 2.1 SITE SELECTION
 --------------------------------------------------------------------------------
-1. Criteria for a Culturable Fish Species:
-   - Rapid Growth Rate: Efficiently converts feed into muscle mass within 4 to 6 months.
-   - High Tolerance to Stress & Low Oxygen: Survives environmental fluctuations without mortality.
-   - Feed Adaptability: Eagerly accepts dry formulated pelleted feeds in place of live prey.
-   - Disease Resistance: Strong natural immunity against opportunistic pathogens.
-   - Commercial Market Value: Readily purchased by consumers at profitable prices.
-   - Captive Propagation: Easily induced to spawn under hatchery conditions.
+Site selection is the MOST IMPORTANT decision in fish farming. A bad site leads
+to failure however well the fish are managed.
 
-2. Profile of African Catfish (Clarias gariepinus & Heterobranchus longifilis):
-   - Dominance: Accounts for over 80% of all aquaculture production in Nigeria.
-   - Major Advantages:
-     * ACCESSORY ARBORESCENT BREATHING ORGAN: A specialized, highly vascularized branchial organ situated above the gills that allows catfish to breathe ATMOSPHERIC AIR directly from the water surface. Consequence: Catfish thrive in water with virtually zero dissolved oxygen where other species suffocate, enabling ultra-high stocking densities (up to 50-100+ fish/m2).
-     * Extreme Hardiness: Tolerates high stocking densities, handling stress, high turbidity, and fluctuating water parameters.
-     * High Growth Rate: Fingerlings (5-10g) achieve commercial table size (1.0 kg to 1.5 kg) within 4 to 6 months of intensive feeding.
-     * Insatiable Market Demand: Deeply rooted in Nigerian culinary culture—premium prices in fresh fish markets, "point-and-kill" pepper soup bars, and the massive smoked/dried fish sector.
-   - Primary Disadvantage:
-     * AGGRESSIVE CANNIBALISM: Catfish are carnivorous predators. If fingerlings are not uniformly sorted by size (grading) every 2 to 3 weeks, or if feeding is delayed, larger fish ("shooters" or "jumpers") will swallow smaller siblings whole, causing massive stock losses.
+1. WATER AVAILABILITY
+   - Quantity: abundant, all year round, reliable source (borehole, river,
+     spring, rain).
+   - Quality: clean, free from pollutants (pesticides, industrial waste,
+     sewage); neutral pH (6.5-8.5); good temperature.
+2. SOIL TYPE (earthen ponds)
+   - Must hold water (low permeability).
+   - Ideal: clay, clay-loam, sandy-clay. Bad: sandy, gravelly, rocky (leaks).
+   - SOIL BALL TEST: squeeze moist soil into a ball and toss it slightly. Holds
+     shape = has clay. Crumbles = too sandy.
+3. TOPOGRAPHY
+   - Ideal: gently sloping, so the pond fills and drains by GRAVITY, saving
+     energy and pumping money.
+   - Bad: very flat (hard to drain) or very steep (costly to dig, erosion).
+4. ACCESSIBILITY
+   - Reachable by road: for construction materials, feed, fingerlings and
+     taking fish to market.
+5. VEGETATION AND LAND USE
+   - Grass and small shrubs are cheapest to clear.
+   - Dense forest is very expensive to "stump"; tree roots can cause leaks.
+   - Avoid flood zones and pollution sources.
 
-3. Profile of Nile Tilapia (Oreochromis niloticus):
-   - Global Importance: The second most cultured freshwater fish worldwide.
-   - Major Advantages:
-     * Hardy, disease-resistant, and adapts to diverse salinities and temperatures.
-     * Herbivorous / Omnivorous Feeding: Feeds low on the aquatic trophic pyramid (grazes on phytoplankton, filamentous algae, detritus, and zooplankton), making it exceptionally cheap to culture in fertilized semi-intensive earthen ponds.
-     * Excellent Flesh Quality: Firm, white, sweet-tasting flaky fillet with broad consumer appeal.
-   - Major Disadvantage & The Stunting Dilemma:
-     * PROLIFIC PRECOCIOUS REPRODUCTION: Tilapia reach sexual maturity at a tiny size (2-3 months old) and breed continuously every 4 to 6 weeks. Overcrowding results in intense competition for food, causing the entire population to STUNT (none reach commercial table weight).
-   - The Modern Commercial Solution — MONOSEX CULTURE:
-     * Farmers culture 100% ALL-MALE Tilapia populations.
-     * Why Males? Male tilapia grow nearly twice as fast and achieve twice the adult body weight of females because they do not expend metabolic energy producing eggs.
-     * Production Method: Newly hatched sexually undifferentiated fry are fed feed containing a synthetic male androgen hormone (17-alpha-methyltestosterone) for 21 to 28 days, causing 98-100% of the fry to develop phenotypic male testes, completely halting unwanted pond reproduction.
+From the class site-selection diagram:
+- Water: source quality, quantity/flow, availability.
+- Soil: type/texture, permeability/retention, compaction.
+- Topography and slope: drainage, elevation, construction cost.
+- Accessibility: roads/transport, power supply, markets.
+- Vegetation and land use: existing cover, clearing requirements,
+  shade/windbreak, erosion control.
 
-
---------------------------------------------------------------------------------
-### 3.2 TERMINOLOGY OF FISH DEVELOPMENTAL STAGES
---------------------------------------------------------------------------------
-- Broodstock: Carefully selected, sexually mature, healthy adult male and female fish maintained under optimal conditions specifically for breeding in a hatchery.
-- Egg: The fertilized fish ovum produced by spawning.
-- Fry: The fragile larval stage immediately following hatching. The newly emerged larva carries a protruding ventral YOLK SAC containing nutrient reserves that nourish the fry for the first 48 to 72 hours (2 to 3 days), during which its mouth and digestive tract fully develop.
-- Fingerling: The developmental stage attained once the fry absorbs its yolk sac and grows to approximately the size of an adult human index finger (5 to 10 cm in length, weighing between 5 and 10 grams). This is the standard commercial "seed" purchased by farmers to stock ponds.
-- Juvenile: An intermediate grower stage larger than a fingerling (weighing roughly 15 to 50 grams). Juveniles have significantly higher survival rates and hardiness than fingerlings when stocked into large earthen ponds.
-- Table Size / Market Size: The harvest weight at which fish are commercially sold for consumption (e.g., 800g to 1.2 kg for African catfish; 350g to 600g for Nile tilapia).
-
+MNEMONIC [SUPPLEMENT]: W-S-T-A-V (Water, Soil, Topography, Access, Vegetation)
 
 --------------------------------------------------------------------------------
-### 3.3 FINGERLING PRODUCTION & HATCHERY MANAGEMENT (INDUCED SPAWNING)
+### 2.2 POND TYPES AND COMPONENTS
 --------------------------------------------------------------------------------
-1. ARTIFICIAL / INDUCED BREEDING OF AFRICAN CATFISH (STEP-BY-STEP):
-   Catfish will not breed naturally in confined pond environments because captivity suppresses natural environmental hormonal triggers; they must undergo induced spawning in a hatchery:
+A FISH POND is an artificial dam or reservoir built to hold water and fish.
+(OCR variants: artificial darn)
 
-   - Step 1: Broodstock Selection:
-     * Female: Select a gravid female with a soft, distended, swollen pinkish abdomen and a reddish, swollen genital opening (papilla).
-     * Male: Select an active, healthy male with a prominent, elongated, reddish-tipped conical genital papilla.
-   - Step 2: Hormone Injection (Hypophysation):
-     * The synthetic hormone formulation of choice is OVAPRIM, which combines a GnRH analogue (Gonadotropin-Releasing Hormone analogue) with Domperidone (a dopamine receptor antagonist). Domperidone blocks dopamine (which normally inhibits gonadotropin release), allowing the GnRH analogue to trigger a surge of pituitary gonadotropins, inducing complete oocyte maturation and ovulation in female broodstock.
-   - Step 3: Latency Period:
-     * The injected female is isolated in a dark, quiet tank for 10 to 12 hours (at 26-28°C) to allow the hormone to trigger complete ovulation.
-   - Step 4: Stripping the Female:
-     * The female's head is covered with a damp towel.
-     * The farmer gently applies downward pressure along her abdomen ("stripping") to extrude hundreds of thousands of greenish-brown ripe eggs into a clean, bone-dry plastic bowl (water must be strictly avoided as it prematurely closes the egg micropyle).
-   - Step 5: Milt Collection (The Male Sacrifice):
-     * In artificial propagation of African catfish (Clarias gariepinus), male broodstock must typically be sacrificed to obtain milt. This is because catfish testes have serrated lobes (finger-like projections) that firmly retain milt, preventing it from being stripped manually by external abdominal pressure. The male is humanely sacrificed, the abdominal cavity incised, and the testes dissected out and blotted dry.
-   - Step 6: Artificial Fertilization:
-     * The milt sacs are cut open with razor blades and sperm (milt) is squeezed directly over the eggs.
-     * A clean 0.9% normal saline solution or clean water is added to activate sperm motility.
-     * The mixture is gently stirred for 1 to 2 minutes using a soft bird feather to ensure maximum fertilization before the egg pores seal.
-   - Step 7: Incubation:
-     * Fertilized catfish eggs are naturally sticky. They are immediately poured and spread in a single layer over submerged mosquito netting (spawning mats or "kakaban") placed inside shallow incubation troughs with continuous, gentle water flow and aeration.
-   - Step 8: Hatching:
-     * The expected incubation and hatching duration for fertilized Clarias gariepinus eggs at optimal water temperatures of 26°C to 28°C is 24 to 28 hours.
-     * Healthy fry wriggle through the mesh to the trough bottom; dead unfertilized eggs turn white and are promptly removed to prevent saprolegnia fungal outbreaks.
-   - Step 9: First Feeding (Larval Rearing & Sac-Fry):
-     * Newly hatched catfish larvae carrying attached ventral yolk sacs and relying on internal endogenous reserves are termed SAC-FRY (larvae).
-     * Sac-fry nourish themselves exclusively via yolk sac absorption for the first 48 to 72 hours (2 to 3 days) before exogenous feeding commences.
-     * Starter Feeds & Protein Requirements: Once the yolk sac is absorbed, exogenous feeding begins. Early starter micro-diets formulated for catfish fry and early fingerlings require a high crude protein content of 45% to 56% crude protein (derived from premium fishmeal) for rapid cellular proliferation, tissue growth, and enzymatic development. Tiny fry are fed decapsulated Artemia or 45-56% crude protein micro-starter feeds 4 to 6 times daily.
+1. EARTHEN POND: most common; soil is excavated and used to build a dike.
+2. CONCRETE POND/TANK: cement blocks and concrete; intensive systems,
+   hatcheries, urban areas where land is scarce.
+3. TARPAULIN/PLASTIC POND: wood or metal frame lined with heavy-duty
+   waterproof tarpaulin; beginners and small-scale urban farming.
 
-2. TILAPIA NATURAL BREEDING (MOUTHBROODING):
-   - Tilapia breed readily and naturally in captivity without chemical hormone injections.
-   - Male and female breeders are stocked together in shallow spawning ponds (ratio: 1 male to 3 females).
-   - The male digs a saucer-shaped nest on the pond floor, the female deposits eggs, and the male fertilizes them.
-   - MOUTHBROODING: The female Nile Tilapia gathers the fertilized eggs into her buccal mouth cavity, incubating and protecting the fry until they swim independently, at which point the school of fry is collected into a nursery pond.
+Components of an earthen pond:
+- DIKE (WALL): compacted earth wall that holds the water.
+- POND BOTTOM: well levelled, sloping gently to the drain.
+- INLET: where water enters.
+- OUTLET: where water leaves; for drainage and harvesting.
+- SPILLWAY: channel or pipe removing excess rain water so the dike does not
+  overflow and break.
+- MONK / SLUICE GATE: outlet structure that controls water level and drains the
+  pond from the bottom.
 
+--------------------------------------------------------------------------------
+### 2.3 POND PREPARATION (EARTHEN PONDS)
+--------------------------------------------------------------------------------
+Done before STOCKING (putting fish in).
+1. DRAINING AND DRYING: drain an old pond; sun-dry the bottom 1-2 weeks. Kills
+   parasites, predators (frogs, snakes) and disease organisms.
+2. LIMING: apply agricultural lime (Calcium Carbonate, CaCO3) to the bottom.
+   (OCR variants: CaC03)
+   - to kill remaining pests and parasites
+   - to neutralize soil acidity and stabilize water pH
+   - to help clear muddy water
+3. FERTILIZATION (THE BLOOM):
+   - Organic: poultry droppings, pig manure, cow dung.
+   - Inorganic: NPK, Urea.
+   - Most critical step for semi-intensive systems. Fertilizer does NOT feed
+     fish directly:
+     fertilizer -> phytoplankton (green water) -> zooplankton -> fish
+     (both plankton types are natural food, especially for Tilapia)
+4. IMPOUNDMENT (FILLING): fill with water; the green bloom should appear in
+   7-10 days; pond is ready for stocking.
+
+MNEMONIC [SUPPLEMENT]: Dry -> Lime -> Fertilize -> Fill
+
+--------------------------------------------------------------------------------
+### 2.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 2)
+--------------------------------------------------------------------------------
+* CLASS WORK (objectives):
+  1. Five site factors  ->  Water, soil type, topography, accessibility,
+     vegetation and land use.
+  2. "Describe the two types of pond"
+     CHECK: this does not match because the notes describe THREE types.
+     Corrected form: describe the types of pond. If only two are required, give
+     Earthen and Concrete (see 2.2).
+  3. Draw an earthen pond and label four parts:
+
+          water in                              rain overflow
+             |                                        ^
+             v                                        |
+        [INLET]===+----------------------------+===[SPILLWAY]
+                  |           DIKE             |
+                  |   +--------------------+   |
+                  |   |       WATER        |   |
+                  |   |  POND BOTTOM       |   |
+                  |   |  (slopes ---->)    |   |
+                  |   +--------------------+   |
+                  +----------------------------+===[OUTLET / MONK]--> out
+
+  4. "Two main reasons for liming"  ->  (a) kill pests and parasites;
+     (b) neutralize soil acidity / stabilize pH.
+     CHECK: the notes list a third reason (clearing muddy water). Which two
+     are "main" is not stated; (a) and (b) are the study-file's choice.
+* ASSIGNMENT:
+  1. Site report  ->  Field task. Frame [SUPPLEMENT]:
+       Location: ____   Water: ____   Soil: ____   Topography: ____
+       Accessibility: ____   Vegetation: ____
+       Conclusion: The site is / is not suitable because ____
+  2. Soil Ball Test on two soils  ->  Field task. Record [SUPPLEMENT]:
+       Sample A (location ____): holds / crumbles => has clay / too sandy
+       Sample B (location ____): holds / crumbles => has clay / too sandy
 
 ================================================================================
-MODULE 4: FISH NUTRITION, FEEDING PRACTICES, AND FOOD CONVERSION RATIO (WEEK 4)
+MODULE 3: FISH BREEDS AND FINGERLINGS (WEEK 3)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 4.1 FISH FEED TYPES & FORMULATION PRINCIPLES
+### 3.1 CULTURABLE SPECIES IN NIGERIA
 --------------------------------------------------------------------------------
-1. Economic Role of Feed:
-   - Feed accounts for 60% to 70% of total operating expenditure on modern fish farms! Farm profitability hinges directly on feed quality and feeding management.
+A CULTURABLE species must: grow fast, be hardy (tolerate low oxygen), accept
+artificial feed, have good market demand and be easy to breed.
 
-2. Classification of Fish Feed Types:
-   a) Natural Food (Living Pond Organisms):
-      - Phytoplankton: Microscopic algae (the green bloom).
-      - Zooplankton: Microscopic animals (rotifers, daphnia) that eat phytoplankton.
-      - Feeds: Tilapia, Carp, and fry/fingerlings of catfish.
-   b) Supplementary Feeds (Agro-Byproducts):
-      - Single-ingredient agricultural mill wastes: Rice bran, wheat offal, groundnut cake, brewery spent grain.
-      - Drawbacks: Nutritionally incomplete; rots rapidly and pollutes water.
-   c) Complete Artificial Compound Feeds (Commercial Pellets):
-      - Scientifically formulated feeds providing 100% of required nutrients.
-      - FLOATING PELLETS (Extruded Feeds):
-        Expanded under high heat and pressure to float on the water surface.
-        * Key Advantages: The farmer observes feeding vigor, checks fish health, and prevents costly overfeeding. Ideal for surface-feeding catfish.
-      - SINKING PELLETS (Compressed Feeds):
-        Formulated without expansion; sink immediately to the pond bottom. Used for bottom-dwellers like shrimp and carp.
-
-3. Key Nutrients Required in Fish Feed:
-   - Protein (Most Critical): Body growth and tissue building.
-     * Carnivorous Catfish: Requires 35% to 45% crude protein.
-     * Omnivorous Tilapia: Requires 25% to 35% crude protein.
-     * Sources: Fish meal (best, expensive), soybean meal, groundnut cake.
-   - Carbohydrates: Primary energy source; binds pellets during extrusion.
-     * Sources: Maize (corn), cassava flour/grits, rice bran.
-   - Lipids (Fats & Oils): Concentrated energy source and essential fatty acids.
-     * Sources: Fish oil, vegetable oil.
-   - Vitamins & Minerals: Added as synthetic premixes in tiny amounts (0.5-1%) for bone structure, metabolic enzymes, and disease immunity.
-
+1. AFRICAN CATFISH (Clarias gariepinus and Heterobranchus longifilis)
+   - Most farmed fish in Nigeria.
+   - Advantages: AIR BREATHER (accessory breathing organ, so it survives low
+     oxygen and can be stocked very densely); hardy (very tolerant of poor
+     water quality and stress); fast growth (fingerling to
+     1 kg in 4-6 months); high demand ("point-and-kill" and smoked).
+   - Disadvantage: CANNIBALISM if not well fed or sorted by size.
+2. TILAPIA (Oreochromis niloticus)
+   - Second most popular farmed fish.
+   - Advantages: hardy; excellent natural feeder (eats plankton and plants, so
+     cheap in semi-intensive systems); good white, flaky flesh.
+   - Disadvantage: PROLIFIC BREEDER -> thousands of tiny fish -> competition
+     for food -> STUNTING.
+   - Solution: MONOSEX CULTURE (only males; they grow faster and do not
+     reproduce).
+3. COMMON CARP (Cyprinus carpio)
+   - Less common; bottom-feeder; good for polyculture.
 
 --------------------------------------------------------------------------------
-### 4.2 STEP-BY-STEP CALCULATION ALGORITHM: FOOD CONVERSION RATIO (FCR)
+### 3.2 FISH LIFE STAGES
 --------------------------------------------------------------------------------
-Food Conversion Ratio (FCR) is the single most vital metric of farm efficiency and profitability, measuring how many kilograms of feed are required to produce 1 kg of fish weight gain.
-
-INSTRUCT ALGORITHM 1: CALCULATING FCR FROM FEED AND WEIGHT GAIN
-Formula:
-    FCR = Total Mass of Feed Fed (kg) / Total Weight Gained by Fish (kg)
-where:
-    Total Weight Gained = Total Harvest Weight (kg) - Initial Stocking Weight (kg)
-
-Step-by-Step Instructions:
-1. Determine Total Feed Fed: Sum the total kilograms of all feed fed to the fish over the entire culture cycle.
-2. Determine Total Harvest Biomass: Weigh all harvested fish in kilograms.
-3. Determine Initial Stocking Biomass: Multiply the initial number of fingerlings stocked by their average weight at stocking (in kg).
-4. Compute Net Weight Gained: Subtract Initial Stocking Biomass from Total Harvest Biomass.
-5. Compute FCR: Divide Total Feed Fed by Net Weight Gained.
-6. Interpret Result:
-   - FCR between 1.0 and 1.3: Excellent efficiency, highly profitable.
-   - FCR between 1.4 and 1.8: Acceptable commercial efficiency.
-   - FCR above 2.0: Poor efficiency, excessive feed waste, low profit or loss.
-
-* WORKED EXAMPLE 1 (Calculating FCR):
-  - Given: A farmer stocks 2,000 catfish fingerlings weighing a total of 20 kg. Over 5 months, the farmer feeds 2,400 kg of commercial feed. At harvest, the total weight of the fish is 2,020 kg.
-  - Calculation:
-    * Net Weight Gained = 2,020 kg - 20 kg = 2,000 kg.
-    * FCR = 2,400 kg Feed / 2,000 kg Weight Gained = 1.2 : 1.
-  - Conclusion: The FCR is 1.2. Exactly 1.2 kg of feed produced 1.0 kg of catfish.
-
-INSTRUCT ALGORITHM 2: CALCULATING TOTAL FEED REQUIRED FROM TARGET HARVEST WEIGHT
-Formula:
-    Total Feed Required (kg) = Target Net Weight Gain (kg) * Expected FCR
-
-Step-by-Step Instructions:
-1. Determine desired net weight gain (Target Harvest Biomass - Initial Stocking Biomass).
-2. Look up the expected FCR for the feed brand and species (e.g., 1.2 for catfish on premium extruded feed).
-3. Multiply Target Net Weight Gain by Expected FCR.
-
-* WORKED EXAMPLE 2 (Calculating Feed Required):
-  - A farmer wants to produce 5,000 kg of catfish from fingerlings (negligible initial weight of 50 kg). The feed has an expected FCR of 1.25.
-  - Calculation:
-    * Net Gain = 5,000 kg - 50 kg = 4,950 kg.
-    * Feed Required = 4,950 kg * 1.25 = 6,187.5 kg of feed.
-    * In standard 15 kg bags: 6,187.5 / 15 = 412.5 bags of feed needed.
-
-INSTRUCT ALGORITHM 3: CALCULATING EXPECTED FISH WEIGHT FROM AVAILABLE FEED
-Formula:
-    Expected Weight Gain (kg) = Total Available Feed (kg) / Expected FCR
-
-* WORKED EXAMPLE 3:
-  - A farmer has 1,500 kg of feed and expects an FCR of 1.2.
-  - Expected Weight Gain = 1,500 kg / 1.2 = 1,250 kg of fish gain.
-
+- BROODSTOCK: mature, healthy adult males and females used for breeding.
+- EGG: fertilized fish egg.
+- FRY: newly hatched fish with a YOLK SAC that feeds it for 2-3 days.
+- FINGERLING: after the yolk sac is absorbed; about finger size (approx. 5-10
+  g);
+  the "seed" farmers buy for stocking.
+- JUVENILE: larger than a fingerling, not yet sexually mature.
+- TABLE SIZE: large enough for market (e.g. 1 kg catfish).
 
 --------------------------------------------------------------------------------
-### 4.3 STEP-BY-STEP CALCULATION ALGORITHM: DAILY FEEDING RATE & FEED QUANTITY
+### 3.3 CATFISH BREEDING (ARTIFICIAL / INDUCED SPAWNING)
 --------------------------------------------------------------------------------
-Fish must not be fed randomly; daily feed quantity must be calculated precisely based on total fish biomass and developmental stage to prevent underfeeding or overfeeding.
+Catfish will not breed naturally in a small pond; they must be induced.
+1. Broodstock selection: ripe female (swollen belly); male (pointed genital
+   papilla).
+2. Hormone injection: female gets synthetic hormone (e.g. Ovaprim) to trigger
+   OVULATION (release of eggs).
+3. STRIPPING: after 10-12 hours, gently press her belly to release eggs into a
+   clean, dry bowl.
+4. MILT COLLECTION: male is sacrificed; testes (milt sac) removed and cut open.
+5. FERTILIZATION: squeeze milt (sperm) onto eggs, mix with saline solution,
+   stir gently 1-2 minutes.
+6. INCUBATION: spread sticky eggs on spawning nets or incubation trays with
+   clean flowing water.
+7. HATCHING: fry hatch in 24-36 hours.
+8. FIRST FEEDING: yolk sac for 2-3 days, then high-protein feed such as Artemia
+   (brine shrimp).
 
-FORMULA:
-    Total Fish Biomass (kg) = [Total Number of Fish * Average Body Weight (grams)] / 1000
-    Daily Feed Ration (kg) = Total Fish Biomass (kg) * [Feeding Rate Percentage / 100]
-
-FEEDING RATE GUIDELINES BY GROWTH STAGE:
-- Hatchery Fry / Early Fingerlings (0.5g - 5g): 5% to 8% body weight daily (fed 4 to 5 times/day).
-- Juveniles & Post-fingerlings (10g - 50g): 3% to 5% body weight daily (fed 3 times/day).
-- Grow-out Table Fish (100g - 500g): 2.5% to 3% body weight daily (fed 2 times/day).
-- Finishing / Table Size (500g - 1kg+): 1.5% to 2% body weight daily (fed 1 to 2 times/day).
-
-STEP-BY-STEP INSTRUCTION PROTOCOL:
-1. Determine the active number of fish in the pond (accounting for mortality).
-2. Catch a random sample of 20 to 30 fish, weigh them collectively, and divide by sample count to get the Average Body Weight (ABW) in grams.
-3. Compute Total Biomass in kilograms: Multiply total fish count by ABW in grams, then divide by 1,000.
-4. Select the appropriate feeding rate percentage based on fish stage.
-5. Compute Daily Feed: Multiply Total Biomass by (Feeding Rate / 100).
-6. Divide daily feed by the number of daily feedings to determine the exact ration per meal.
-
-* WORKED CALCULATION EXAMPLE (Daily Feed Calculation):
-  - Scenario: A farmer has 3,000 juvenile catfish in a concrete tank. A sample shows an Average Body Weight of 50 grams. The farmer feeds at a rate of 4% body weight per day, split into 2 meals.
-  - Step 1: Calculate Total Biomass:
-    * Biomass = (3,000 fish * 50 g) / 1,000 = 150,000 g / 1,000 = 150 kg of fish.
-  - Step 2: Calculate Daily Feed Ration:
-    * Daily Feed = 150 kg * (4 / 100) = 150 * 0.04 = 6.0 kg of feed per day.
-  - Step 3: Ration per Meal:
-    * Feed per meal = 6.0 kg / 2 meals = 3.0 kg per feeding session (morning and evening).
-
+MNEMONIC [SUPPLEMENT]: Select, Inject, Strip, Milt, Fertilize, Incubate,
+Hatch, Feed
 
 --------------------------------------------------------------------------------
-### 4.4 STEP-BY-STEP CALCULATION ALGORITHM: THE PEARSON SQUARE FEED FORMULATION
+### 3.4 TILAPIA BREEDING (NATURAL SPAWNING)
 --------------------------------------------------------------------------------
-The Pearson Square method is a mathematical algorithm used to balance two feed ingredients—one high in protein and one high in energy—to achieve a desired target Crude Protein (CP) percentage in a formulated fish feed.
-
-INSTRUCT ALGORITHM FOR THE PEARSON SQUARE:
-1. Define the Target Protein: Write the target Crude Protein percentage (%CP_target) in the exact center of a square.
-2. Select Ingredients:
-   - Place the high-protein ingredient and its protein percentage (%CP_protein) at the top-left corner.
-   - Place the low-protein energy ingredient and its protein percentage (%CP_energy) at the bottom-left corner.
-3. Calculate Diagonal Absolute Differences:
-   - Top-right corner: Subtract center from bottom-left (ignore negative signs):
-     Parts of High-Protein Ingredient = |%CP_energy - %CP_target|
-   - Bottom-right corner: Subtract center from top-left (ignore negative signs):
-     Parts of Energy Ingredient = |%CP_protein - %CP_target|
-4. Sum Total Parts:
-   - Total Parts = Parts of High-Protein Ingredient + Parts of Energy Ingredient.
-5. Compute Percentages:
-   - % High-Protein Ingredient = (Parts of High-Protein / Total Parts) * 100
-   - % Energy Ingredient = (Parts of Energy / Total Parts) * 100
-6. Convert to Batch Kilograms:
-   - Multiply each percentage by the desired total batch weight (e.g., 100 kg or 1,000 kg).
-
-* WORKED CALCULATION EXAMPLE (Formulating Catfish Feed via Pearson Square):
-  - Problem: Formulate a 100 kg batch of catfish grow-out feed containing 40% Crude Protein using Fishmeal (65% CP) and Maize (10% CP).
-  - Step 1: Target CP = 40% (placed in center).
-  - Step 2: Fishmeal (65% CP) at top-left; Maize (10% CP) at bottom-left.
-  - Step 3: Diagonal Subtractions:
-    * Parts of Fishmeal = |10 - 40| = 30 parts.
-    * Parts of Maize = |65 - 40| = 25 parts.
-  - Step 4: Total Parts = 30 + 25 = 55 parts.
-  - Step 5: Percentage Composition:
-    * Fishmeal % = (30 / 55) * 100 = 54.55%
-    * Maize % = (25 / 55) * 100 = 45.45%
-  - Step 6: Kilograms for a 100 kg Batch:
-    * Fishmeal required = 54.55 kg.
-    * Maize required = 45.45 kg.
-  - Verification:
-    * Protein from Fishmeal = 54.55 kg * 0.65 = 35.46 kg CP.
-    * Protein from Maize = 45.45 kg * 0.10 = 4.545 kg CP.
-    * Total Protein = 35.46 + 4.545 = 40.0 kg CP (Exactly 40% of 100 kg batch!).
-
+1. Put mature males and females in a SPAWNING POND.
+2. Male digs a nest, female lays eggs, male fertilizes them.
+3. Female (MOUTHBROODER) holds the eggs in her mouth until they hatch.
+4. Tiny fry are collected and moved to a NURSERY POND.
 
 --------------------------------------------------------------------------------
-### 4.5 STEP-BY-STEP CALCULATION ALGORITHM: STOCKING DENSITY & POND CAPACITY
+### 3.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 3)
 --------------------------------------------------------------------------------
-Stocking density determines how many fish can safely inhabit a pond without overcrowding, oxygen depletion, or poor growth.
+NOTE: the printed objectives jump from number 2 to number 4.
+* CLASS WORK (objectives):
+  1. Two advantages, one disadvantage of African Catfish  ->  air breather;
+     fast growth. Disadvantage: cannibalism.
+  2. Define Broodstock, Fry, Fingerling  ->  See 3.2.
+  4. Why the hormone injection?  ->  To trigger ovulation, because catfish will
+     not breed naturally in a small pond.
+  5. Stripping and fertilization  ->  Press the female's belly gently to release
+     eggs into a clean dry bowl; squeeze milt onto them, add saline solution
+     and stir for 1-2 minutes.
+* ASSIGNMENT:
+  1. Life-stage flow chart:
+     BROODSTOCK -> EGG -> FRY -> FINGERLING -> JUVENILE -> TABLE SIZE
+  2. How farmers make all-male tilapia [SUPPLEMENT]:
+     Common ways are: (a) hormonal sex reversal, where very young fry are fed
+     feed containing a male hormone (usually 17-alpha-methyltestosterone) for
+     about 3-4 weeks so they develop as males; (b) hand sexing, removing
+     females by inspecting the genital opening; (c) crossing selected parents
+     or species, including "YY supermales", to give mostly male offspring.
 
+================================================================================
+MODULE 4: FISH NUTRITION AND FEEDING (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 IMPORTANCE OF NUTRITION
+--------------------------------------------------------------------------------
+Balanced diet is needed for: growth and weight gain; energy for swimming and
+metabolism; strong immunity; reproduction. In intensive systems the artificial
+feed must supply 100% of these needs. Feed is typically 60-70% of total
+operating cost.
+
+--------------------------------------------------------------------------------
+### 4.2 FEED TYPES
+--------------------------------------------------------------------------------
+1. NATURAL FOOD
+   - PHYTOPLANKTON: microscopic plants (the "green bloom").
+   - ZOOPLANKTON: microscopic animals that eat phytoplankton.
+   - Feeds Tilapia, Carp, and fry/fingerlings of most species.
+2. SUPPLEMENTARY FEED
+   - Unprocessed single-ingredient feeds added in semi-intensive ponds.
+   - Examples: rice bran, wheat offal, groundnut cake (GNC), brewery waste.
+   - Problem: not a complete diet; can pollute water.
+3. COMPLETE ARTIFICIAL FEED (PELLETS)
+   - Formulated and manufactured to give all required nutrients.
+   - FLOATING (EXTRUDED): most common for catfish; farmer can see fish eat,
+     observe health and prevent overfeeding.
+   - SINKING (COMPRESSED): for bottom feeders such as shrimp or carp.
+
+--------------------------------------------------------------------------------
+### 4.3 FEED FORMULATION AND NUTRIENTS
+--------------------------------------------------------------------------------
+FEED FORMULATION: combining ingredients to reach a target nutrient profile at
+the lowest possible cost.
+
++--------------------+--------------------------+------------------------------+
+| NUTRIENT           | FUNCTION                 | SOURCES                      |
++--------------------+--------------------------+------------------------------+
+| Protein (most      | Building block for       | Fish meal (best, costly),    |
+| important)         | growth                   | soybean meal, groundnut cake |
+| Carbohydrate       | Primary energy source    | Maize, cassava grits,        |
+|                    |                          | rice bran                    |
+| Lipids (fats/oils) | Concentrated energy      | Fish oil, vegetable oil      |
+| Vitamins, minerals | Health and metabolism    | Vitamin / mineral premix     |
++--------------------+--------------------------+------------------------------+
+
+Protein need: carnivorous fish (Catfish) 35-45%; omnivorous (Tilapia) 25-35%.
+(OCR variants: Maize (com) = Maize (corn))
+
+--------------------------------------------------------------------------------
+### 4.4 FEEDING METHODS AND FCR
+--------------------------------------------------------------------------------
+(OCR variants: largerfish)
+- Frequency: fry/fingerlings 3-5 times a day (small stomachs, high
+  metabolism); grow-out fish 1-2 times a day.
+- Timing: same time and same place(s) daily.
+- Amount: to SATIATION without waste; common rule 3-5% of total body weight
+  per day.
+- FOOD CONVERSION RATIO (FCR): kg of feed needed to produce 1 kg of fish. The
+  most important measure of efficiency and profitability.
+    FCR = Total weight of feed given / Total weight gained by fish
+    Example: 1,200 kg / 1,000 kg = 1.2 (good)
+    (OCR variants: 1,200 I 1,000 ; 3: 1)
+    NOTE: the example uses harvest weight as weight gained (stocking weight is
+    treated as negligible).
+- LOW FCR (e.g. 1.2:1) = efficient. HIGH FCR (e.g. 3:1) = wasted feed, low
+  profit.
+- From the class FCR gauge: 1.0-1.5 is marked as a band, with 2.0 higher up and
+  3.0+ in the red zone.
+- OVERFEEDING is a "double sin": (1) wastes money; (2) uneaten feed rots,
+  pollutes water and causes disease.
+
+--------------------------------------------------------------------------------
+### 4.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 4)
+--------------------------------------------------------------------------------
+* CLASS WORK (objectives):
+  1. Main advantage of floating pellets  ->  Farmer sees the fish eating, so can
+     check health and avoid overfeeding.
+  2. Four nutrients with a source  ->  Protein (fish meal); carbohydrate
+     (maize); lipid (fish oil); vitamins and minerals (premix).
+  3. Describe FCR  ->  See 4.4. FCR = feed given / weight gained.
+* ASSIGNMENT:
+  1. Price of 6 mm catfish feed  ->  Field task. Record [SUPPLEMENT]:
+     Brand ____  Bag size ____  Price N____  Protein ____%
+  2. Pearson Square [SUPPLEMENT]:
+     A method for finding the proportions of two ingredients that give a target
+     protein level. Put the target in the centre of a square and each
+     ingredient's protein % at the two left corners. Subtract diagonally,
+     ignoring signs; each answer is the number of parts of the ingredient on the
+     same horizontal line. The target must lie between the two values.
+     Worked example (illustrative values): target 40%, fish meal 65%, maize 10%
+
+       Fish meal 65                30 parts fish meal   (40 - 10)
+                        40
+       Maize     10                25 parts maize       (65 - 40)
+
+     Total = 55 parts
+     Fish meal = 30/55 x 100 = 54.5%      Maize = 25/55 x 100 = 45.5%
+     Verify: (0.545 x 65) + (0.455 x 10) = 35.4 + 4.6 = 40.0%
+
+================================================================================
+MODULE 5: FISH HEALTH AND DISEASES (WEEK 5)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 THE DISEASE TRIANGLE
+--------------------------------------------------------------------------------
+Disease typically occurs when three factors combine:
+1. SUSCEPTIBLE HOST: a stressed fish. STRESS is the number 1 cause of disease.
+   Stressors: poor water quality (low oxygen), overcrowding, poor nutrition,
+   rough handling.
+2. PATHOGEN (GERM): bacteria, fungus or parasite in the water.
+3. POOR ENVIRONMENT: e.g. poor water quality.
+Key idea: do not try to kill all pathogens; PREVENT STRESS.
+
+                      HOST (stressed fish)
+                            /      \
+                           / DISEASE\
+                          /__________\
+                  PATHOGEN            POOR ENVIRONMENT
+
+--------------------------------------------------------------------------------
+### 5.2 SIGNS OF A SICK FISH
+--------------------------------------------------------------------------------
+Observe fish daily, especially at feeding time.
+- BEHAVIOURAL: loss of appetite; lethargy (weak, floating); gasping at the
+  surface (low oxygen or gill problems); "flashing" / rubbing on walls (skin
+  parasites).
+- PHYSICAL: frayed or rotting fins; lesions or red ulcers; white cotton-like
+  growths (fungus); bloated body / DROPSY (scales stick out like a pine cone);
+  POP-EYE (bulging eyes).
+- Also: high, consistent mortality (e.g. 5-10 dead fish every morning).
+
+--------------------------------------------------------------------------------
+### 5.3 COMMON DISEASES
+--------------------------------------------------------------------------------
+NOTE: the notes number this section 6.3 although it is in Week 5.
+Ich spots appear on the SKIN AND GILLS. Costia and Flukes are microscopic.
+
++------------+---------------------+----------------------+--------------------+
+| TYPE       | EXAMPLES            | SYMPTOMS             | TREATMENT          |
++------------+---------------------+----------------------+--------------------+
+| Bacterial  | Aeromonas,          | Fin rot, skin        | Medicated feed     |
+|            | Columnaris          | ulcers, red streaks  | (Oxytetracycline)  |
+| Fungal     | Saprolegnia         | White cotton-like    | Salt bath or       |
+|            |                     | growth on skin, eggs | Malachite Green    |
+| Parasitic  | Ich / White Spot    | Tiny white spots     | Salt bath or       |
+|            | (Ichthyophthirius); | like salt; slimy     | chemical, e.g.     |
+|            | Costia, Flukes      | skin, flashing, gill | Formalin           |
+|            |                     | damage               |                    |
++------------+---------------------+----------------------+--------------------+
+
+Fungal infection is almost always SECONDARY: it attacks a wound or ulcer.
+CHECK [SUPPLEMENT]: the teacher lists Malachite Green. It is banned for use in
+food fish in many countries (e.g. the EU and USA) because of health risks.
+Know it for the exam; do not use it on fish meant for eating.
+
+--------------------------------------------------------------------------------
+### 5.4 PREVENTION AND TREATMENT
+--------------------------------------------------------------------------------
+A. PREVENTION (THE BEST CURE)
+1. High water quality (most important): do not overfeed; proper stocking
+   density; regular water exchange (flushing); good aeration in intensive
+   systems. (OCR variants: stocking densit)
+2. BIOSECURITY: never put new fish straight into the main pond; QUARANTINE them
+   in a separate tank for 2-3 weeks. Disinfect nets, boots and buckets between
+   ponds; a footbath of salt water or Virkon is effective.
+3. Good nutrition: strong immune system.
+4. Reduce handling stress: handle only when necessary, quickly and gently.
+
+B. TREATMENT
+1. SALT BATH: the number 1 "medicine". Cheap, safe, highly effective; kills many
+   external parasites and fungi; reduces stress on gills. Given as a DIP (high
+   concentration, short time) or BATH (low concentration, whole pond).
+2. ANTIBIOTICS: only for bacterial infections; mixed with feed; do not abuse.
+3. CHEMICALS: Formalin, Malachite Green. Effective but dangerous to humans and
+   fish if overdosed. Use with extreme care.
+
+--------------------------------------------------------------------------------
+### 5.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 5)
+--------------------------------------------------------------------------------
+* CLASS WORK (objectives):
+  1. Disease Triangle  ->  susceptible host, pathogen, poor environment.
+  2. Causes and three stressors  ->  the three factors combining; stressors:
+     poor water quality, overcrowding, rough handling.
+  3. Five symptoms  ->  loss of appetite, gasping, flashing, fin rot, ulcers.
+  4. Biosecurity  ->  measures that keep disease out and stop it spreading:
+     quarantine new fish 2-3 weeks and disinfect equipment.
+  5. Cheapest, safest, most common "medicine"  ->  SALT (salt bath).
+* ASSIGNMENT: none in the notes.
+
+================================================================================
+MODULE 6: FISH HARVESTING AND PROCESSING (WEEK 8)
+================================================================================
+NOTE: the uploaded pages carry no week heading; "Week 8" follows the section
+numbers 8.1 and 8.3.
+
+--------------------------------------------------------------------------------
+### 6.1 WHEN TO HARVEST AND PREPARATION
+--------------------------------------------------------------------------------
+- Harvest at desired MARKET SIZE / TABLE SIZE, set by the target market.
+- Catfish: typically 1 kg or more ("point-and-kill").
+- For smoking: smaller fish (300-500 g) may be harvested.
+Before harvest:
+1. STOP FEEDING 1-2 days before: fish empty their gut; less stress; no fouling
+   of transport water with faeces; better taste.
+2. CONTACT BUYERS (market women, hotels, processors); agree date and price.
+3. PREPARE EQUIPMENT: nets, buckets, basins, weighing scale, ice (if selling
+   fresh), transport tank.
+4. PREPARE LABOUR: harvesting is labour-intensive.
+NOTE: the notes have no heading numbered 8.2.
+
+--------------------------------------------------------------------------------
+### 6.2 HARVESTING METHODS
+--------------------------------------------------------------------------------
+A. PARTIAL HARVEST: only a portion (usually the largest fish).
+   - SEINE NET: large net with floats on top and weights on the bottom, dragged
+     from one end of the pond to the other, herding the fish.
+   - MESH SIZE is chosen so small fish escape and stay to grow.
+   - Advantage: continuous source of income.
+B. TOTAL HARVEST: 100% of the fish; common in "all-in, all-out" systems.
+   1. Drain slowly through the outlet (Monk).
+   2. Fish gather in the deepest part (CATCH BASIN).
+   3. Collect with scoop nets or by hand.
+   - Advantages: accurate data on total yield and FCR; pond can then be dried,
+     limed and restarted.
+
+--------------------------------------------------------------------------------
+### 6.3 PROCESSING AND PRESERVATION
+--------------------------------------------------------------------------------
+Fish is HIGHLY PERISHABLE. Processing preserves it, adds value and makes it
+available longer.
+1. SMOKING: most popular method in Nigeria. Gut, wash, often BRINE (soak in
+   salt water), dry over a hot smoky fire. Heat removes moisture; smoke coats
+   the fish with chemicals that slow bacteria and adds flavour. Traditional mud
+   kiln or modern metal oven.
+2. DRYING: sun drying of small fish (crayfish, Bonga) on mats or racks; oven
+   drying for a more controlled process.
+3. FREEZING: needs a COLD CHAIN (constant electricity for blast freezers and
+   cold storage). Used for most imported fish (e.g. "Titus", "Kote").
+4. SALTING: heavy salt coating draws out moisture (OSMOSIS) and kills bacteria.
+   Teacher: common for stockfish.
+   CHECK [SUPPLEMENT]: traditional stockfish is cod air-dried WITHOUT salt;
+   salted dried cod is usually called salt fish / klipfish. Confirm with the
+   teacher.
+
+--------------------------------------------------------------------------------
+### 6.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 8)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Why stop feeding?  ->  Empties gut, reduces stress, stops fouling of water,
+     improves taste.
+  2. Partial vs Total harvest  ->  Partial: part of the stock (largest), using a
+     seine net, giving continuous income. Total: all fish, by draining the pond,
+     giving accurate yield and FCR data.
+  3. Seine net  ->  Large net with top floats and bottom weights, dragged across
+     the pond to herd and catch fish.
+  4. Three processing methods  ->  smoking, drying, freezing (also salting).
+  5. Two ways smoking preserves  ->  heat removes moisture; smoke chemicals slow
+     bacterial growth.
+* ASSIGNMENT:
+  1. Compare smoked catfish and frozen mackerel prices  ->  Field task.
+     Smoked catfish N____ ; frozen "Titus" N____ ;
+     difference = dearer price - cheaper price = N____
+  2. Seine net in use (side view):
+
+       pull <---                                          <--- pull
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ water surface
+            o----o----o----o----o----o----o   FLOATS
+            |XXXXXXXXXXXXXXXXXXXXXXXXXXXXX|   NET (mesh)
+            |XXXX  ><>   ><>   ><>  XXXXXX|   large fish herded
+            #----#----#----#----#----#----#   WEIGHTS
+       ========================================== pond bottom
+
+  3. FCR question (6 marks), as printed:
+     Formula: FCR = feed given (kg) / fish produced (kg)
+     a. Idris: 20,000 / 1,000 = 20.0 (no unit; 20:1)
+     b. Gafo:   1,000 / 1,000 = 1.0  (no unit; 1:1)
+     c. Gafo is more efficient (lower FCR).
+     Verify: 20.0 x 1,000 = 20,000 kg ; 1.0 x 1,000 = 1,000 kg
+     CHECK: this does not match realistic figures because an FCR of 20 is far
+     above the notes' "bad" example of 3:1. "20000 kg" is probably a typo.
+     Corrected form (probable, confirm with teacher): 2,000 kg, giving
+     Idris FCR = 2,000 / 1,000 = 2.0. Gafo is still more efficient.
+  4. Four water quality parameters (4 marks)  ->  dissolved oxygen, pH,
+     temperature, ammonia level [SUPPLEMENT: ammonia].
+
+================================================================================
+MODULE 7: FISH MARKETING (WEEK 9)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 THE MARKETING CHAIN
+--------------------------------------------------------------------------------
+MARKETING: all activities required to move fish from farmer to final consumer.
+Simple chain:
+  Farmer/Producer -> Wholesaler (Market Woman) -> Retailer -> Consumer
+More complex chain:
+  Farmer -> Processor (Smoker) -> Wholesaler -> Retailer -> Hotel/Restaurant
+  -> Consumer
+
+--------------------------------------------------------------------------------
+### 7.2 STORAGE
+--------------------------------------------------------------------------------
+- LIVE FISH ("point-and-kill"): most profitable; holding tanks or drums with
+  clean aerated water.
+- FRESH (DEAD) FISH: sell immediately or keep in a COLD CHAIN: gutted and put on
+  ice in coolers or ice chests.
+- PROCESSED (SMOKED/DRIED): shelf life of weeks or months; store dry, cool, well
+  ventilated; protect from insects and rats in bags or cartons.
+
+--------------------------------------------------------------------------------
+### 7.3 TRANSPORTATION
+--------------------------------------------------------------------------------
+A critical, high-stress stage.
+- Live: plastic or fibreglass tanks or drums on a truck; clean cool water (move
+  at night or early morning); AERATION essential (mechanical blowers); control
+  stocking density to prevent stress and death.
+- Fresh: insulated trucks or coolers with ice.
+- Processed: regular vans or trucks.
+
+--------------------------------------------------------------------------------
+### 7.4 SALES CHANNELS
+--------------------------------------------------------------------------------
+1. FARM GATE SALES: buyer comes to the farm; easiest, no transport, immediate
+   payment.
+2. LOCAL MARKETS: farmer takes live, fresh or smoked fish to market.
+3. CATERERS (hotels, restaurants): high-value; need consistent, reliable supply
+   of a specific size.
+4. FISH PROCESSORS: buy fresh fish in bulk for smoking or freezing.
+5. EXPORT: very high quality and processing standards.
+
+--------------------------------------------------------------------------------
+### 7.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 9)
+--------------------------------------------------------------------------------
+* CLASS WORK (objectives):
+  1. Chain with four links  ->  Farmer -> Wholesaler -> Retailer -> Consumer.
+  2. Main requirement for live transport  ->  AERATION (oxygen) in clean, cool
+     water.
+  3. Cold chain  ->  keeping fish continuously cold (ice, coolers, insulated
+     trucks, cold storage) so it does not spoil.
+  4. Four sales channels  ->  farm gate, local markets, caterers, processors
+     (also export).
+  5. Farm gate advantages  ->  no transport; immediate payment; easiest.
+* ASSIGNMENT: none in the notes.
+
+================================================================================
+MODULE 8: ECONOMICS OF AQUACULTURE (WEEK 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 8.1 FEASIBILITY STUDY
+--------------------------------------------------------------------------------
+A business plan or FEASIBILITY STUDY must be done before investing. It asks
+"Is this a good idea?" and includes:
+- Market survey (who will buy, at what price?)
+- Site analysis (is the land suitable?)
+- Technical analysis (what system; earthen or concrete?)
+- Financial analysis (costs vs benefits)
+
+--------------------------------------------------------------------------------
+### 8.2 COST-BENEFIT ANALYSIS
+--------------------------------------------------------------------------------
+The core of farm economics.
+A. CAPITAL (FIXED) COSTS: one-time expenses to START the farm; they do not
+   change. Land (purchase or lease); pond construction; water source (borehole);
+   generator, water pump, weighing scale; vehicle.
+B. OPERATING (VARIABLE) COSTS: day-to-day running costs; change with number of
+   fish. Fingerlings (the "seeds"); FEED (highest, 60-70%); labour;
+   fuel/electricity; medication/salt; transport; repairs.
+C. REVENUE (BENEFIT / INCOME): total money from selling fish.
+     950 kg x N1,500/kg = N1,425,000
+D. PROFIT = Total Revenue - Total Operating Costs
+     N1,425,000 - N900,000 = N525,000
+   (OCR variants: Nl,500 ; Nl,425,000)
+
+CHECK: this profit formula does not match the Week 10 question that asks for
+both "gross margin" and "net profit", because it leaves out fixed cost.
+Corrected form [SUPPLEMENT]:
+   Gross margin = Total revenue - Variable cost
+   Net profit   = Gross margin - Fixed cost
+Use the teacher's formula when a question gives only operating costs.
+
+TEACHER NOTE: the diagram in the notes also shows "Operational Costs
+(Maintenance, Medicine)" apart from variable costs, and by-products (manure,
+processing waste) and services (consulting, tourism) as other income, ending
+in NET PROFIT or NET LOSS. The text
+treats operating costs and variable costs as the same thing; follow the text.
+
+--------------------------------------------------------------------------------
+### 8.3 RECORD KEEPING
+--------------------------------------------------------------------------------
+Most important but most neglected part of management: without records you are
+"gambling, not farming".
+Why: know profit or loss; calculate FCR and manage feed cost; spot problems
+(e.g. high mortality); plan ahead; get a bank loan.
+What:
+- Production: date stocked; number and weight of fingerlings; daily feed; daily
+  mortality; water quality readings; harvest date; total weight harvested.
+- Financial: every kobo spent (feed, fuel, labour) and earned (sales).
+
+--------------------------------------------------------------------------------
+### 8.4 CHALLENGES OF FISH FARMING IN NIGERIA
+--------------------------------------------------------------------------------
+1. High cost of feed (number 1 challenge)
+2. Poor quality fingerlings (stunted "runts")
+3. Lack of technical knowledge
+4. Disease outbreaks
+5. Poor power supply (hatcheries, processing, cold storage)
+6. Theft / poaching
+7. Access to credit / loans
+
+--------------------------------------------------------------------------------
+### 8.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 10)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Capital vs operating  ->  Capital: one-time start-up costs (land, pond
+     construction). Operating: recurring running costs (feed, labour).
+  2. Highest operating cost  ->  FEED (60-70%).
+  3. Five reasons for records  ->  profit/loss; FCR and feed cost; spot
+     problems; planning; bank loans.
+  4. Five challenges  ->  feed cost; poor fingerlings; lack of knowledge;
+     disease; poor power.
+  5. Feed N500,000; fingerlings N100,000; labour N50,000; 1,000 kg at N800/kg
+     (a) TOC = 500,000 + 100,000 + 50,000 = N650,000
+     (b) TR  = 1,000 kg x N800/kg = N800,000
+     (c) Profit = 800,000 - 650,000 = +N150,000 (PROFIT)
+     Verify: 650,000 + 150,000 = 800,000
+  6. Fixed vs variable  ->  Fixed does not change with number of fish (pond
+     construction). Variable changes with number of fish (feed).
+  7. (Printed without a number) 800 fish at N1,200 each; variable cost
+     N550,000; fixed cost N150,000
+     (i)   TR = 800 x 1,200 = N960,000
+     (ii)  Gross margin = 960,000 - 550,000 = N410,000   [SUPPLEMENT formula]
+     (iii) Net profit = 410,000 - 150,000 = +N260,000
+     Verify: 550,000 + 150,000 + 260,000 = 960,000
+* ASSIGNMENT:
+  1. Pond Record Sheet. (OCR variants: YIN = Y/N)
+
+     POND NO: ______   DATE STOCKED: ______   NUMBER STOCKED: ______
+     +----------+-----------+-----------------+--------------------+----------+
+     | Date     | Feed (kg) | Mortality (pcs) | Water Change (Y/N) | Remarks  |
+     +----------+-----------+-----------------+--------------------+----------+
+     |          |           |                 |                    |          |
+     |          |           |                 |                    |          |
+     |          |           |                 |                    |          |
+     +----------+-----------+-----------------+--------------------+----------+
+     | TOTAL    |           |                 |                    |          |
+     +----------+-----------+-----------------+--------------------+----------+
+
+================================================================================
+MODULE 9: HIGH-YIELD AQUACULTURE CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 9.1 QUICK REFERENCE: CORE CONCEPTS
+--------------------------------------------------------------------------------
+DRILL 1:  Fish farming is called?            -> Pisciculture.
+DRILL 2:  One species in a pond?             -> Monoculture.
+DRILL 3:  System with 100% artificial feed?  -> Intensive.
+DRILL 4:  System relying on natural food?    -> Extensive.
+DRILL 5:  Which is NOT ideal pond soil: clay, clay-loam, sandy, sandy-clay?
+          -> Sandy (it leaks).
+DRILL 6:  Suitable water pH?                 -> 6.5-8.5.
+DRILL 7:  Chemical formula of lime?          -> CaCO3.
+DRILL 8:  Structure that drains from the bottom and controls level? -> Monk.
+DRILL 9:  Most farmed fish in Nigeria?       -> African Catfish.
+DRILL 10: Fish that is a mouthbrooder?       -> Tilapia (female).
+DRILL 11: Hormone used to induce catfish?    -> e.g. Ovaprim.
+DRILL 12: Stage with a yolk sac?             -> Fry.
+DRILL 13: Most important feed nutrient?      -> Protein (growth).
+DRILL 14: 600 kg feed, 400 kg gain. FCR?     -> 600/400 = 1.5.  [SUPPLEMENT]
+DRILL 15: Which FCR is better, 1.2 or 3.0?   -> 1.2 (less feed per kg).
+DRILL 16: Number 1 cause of fish disease?    -> Stress.
+DRILL 17: Saprolegnia is what type?          -> Fungal.
+DRILL 18: White spot disease is caused by?   -> Ichthyophthirius.
+DRILL 19: Quarantine period for new fish?    -> 2-3 weeks.
+DRILL 20: Stop feeding how long before harvest? -> 1-2 days.
+DRILL 21: Net with floats and weights?       -> Seine net.
+DRILL 22: Most popular preservation method?  -> Smoking.
+DRILL 23: Most profitable way to sell fish?  -> Live.
+DRILL 24: Sales with no transport cost to farmer? -> Farm gate.
+DRILL 25: Highest operating cost?            -> Feed (60-70%).
+DRILL 26: 500 kg at N1,000/kg. Revenue?      -> N500,000.  [SUPPLEMENT]
+
+================================================================================
+MODULE 10: AQUACULTURE ACRONYMS, ABBREVIATIONS & CODES
+================================================================================
+1.  FDF: Federal Department of Fisheries.
+2.  NIOMR: Nigerian Institute for Oceanography and Marine Research.
+3.  RAS: Recirculating Aquaculture System.
+4.  GDP: Gross Domestic Product.
+5.  FCR: Food Conversion Ratio (no unit; kg feed per kg gain).
+6.  CaCO3: Calcium Carbonate (agricultural lime).
+7.  NPK: Nitrogen, Phosphorus, Potassium fertilizer [SUPPLEMENT expansion].
+8.  GNC: Groundnut Cake.
+9.  pH: measure of acidity/alkalinity [SUPPLEMENT meaning].
+10. Ich: White Spot Disease (cause: Ichthyophthirius).
+
+================================================================================
+MODULE 11: KEY TERMS GLOSSARY
+================================================================================
+- AERATION: pumping air/oxygen into water.
+- BIOSECURITY [SUPPLEMENT wording]: steps that keep disease out and contained.
+- BLOOM: green growth of phytoplankton after fertilization.
+- BRINING: soaking in salt water.
+- BROODSTOCK: mature adults used for breeding.
+- CATCH BASIN: deepest part of the pond where fish gather on draining.
+- COLD CHAIN: continuous cold storage and handling.
+- DIKE: compacted earth wall holding water.
+- DROPSY: bloated body with raised scales.
+- FINGERLING: finger-sized young fish, about 5-10 g.
+- FRY: newly hatched fish with a yolk sac.
+- IMPOUNDMENT: filling the pond.
+- LIMING: applying CaCO3 to the pond bottom.
+- MILT: fish sperm.
+- MONOSEX CULTURE: farming one sex only (male tilapia).
+- OVULATION: release of eggs.
+- STOCKING: putting fish into a pond.
+- STRIPPING: pressing the female's belly to release eggs.
+- STUNTING: fish failing to grow big.
+- TABLE SIZE: market-ready size.
+
+================================================================================
+MODULE 12: MASTER ANSWER PATTERNS, CALCULATION RECIPES & KEYWORDS GUIDE
+[COVERS WEEKS 1-5 AND 8-10]
+================================================================================
+HOW TO USE THIS MODULE:
+  1. Read the question and spot the TRIGGER KEYWORDS (Section 12.0).
+  2. Jump to the matching RECIPE.
+  3. Follow the steps in order; show every line of working; end with the correct
+     unit, sign or closing sentence.
+  4. Do the FINAL CHECK before moving on.
+
+--------------------------------------------------------------------------------
+### 12.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+--------------------------------------------------------------------------------
+IF THE QUESTION SAYS...                                  USE
+-------------------------------------------------------  ----------
+"define", "what is", "explain the term"                  RECIPE 1
+"state", "list", "enumerate", "mention"                  RECIPE 2
+"differentiate", "distinguish", "compare"                RECIPE 3
+"describe the types / systems"                           RECIPE 4
+"why", "give the reason", "explain the importance"       RECIPE 5
+"describe the process", "steps", "how is it done"        RECIPE 6
+"draw", "label", "flow chart", "marketing chain"         RECIPE 7
+"symptoms", "treatment", "a fish shows..."               RECIPE 8
+"FCR", "which farmer is more efficient"                  RECIPE 9
+"how much feed per day", "% body weight"                 RECIPE 10
+"total revenue", "income"                                RECIPE 11
+"total operating cost", "profit or loss"                 RECIPE 12
+"gross margin", "net profit"                             RECIPE 13
+"Pearson square", "formulate a feed"                     RECIPE 14
+"essay", "write a report", "short note"                  RECIPE 15
+
+--------------------------------------------------------------------------------
+### 12.1 KEY FACTS, FORMULAS & UNITS SHEET (MEMORIZE)
+--------------------------------------------------------------------------------
+KEY FACTS:
+  - Pond water pH = 6.5-8.5
+  - Pond drying = 1-2 weeks ; bloom appears in 7-10 days
+  - Catfish: 1 kg in 4-6 months ; stripping 10-12 h after injection
+  - Stirring eggs and milt = 1-2 min ; hatching 24-36 h ; yolk sac 2-3 days
+  - Fingerling = 5-10 g
+  - Protein: catfish 35-45% ; tilapia 25-35%
+  - Feed rate = 3-5% body weight per day ; feed = 60-70% of operating cost
+  - Quarantine = 2-3 weeks ; stop feeding 1-2 days before harvest
 FORMULAS:
-    Pond Surface Area (m^2) = Length (m) * Width (m)
-    Pond Water Volume (m^3) = Length (m) * Width (m) * Average Water Depth (m)
-    Total Fingerlings to Stock = Pond Surface Area (m^2) * Stocking Density (fish/m^2)
-
-RECOMMENDED STOCKING DENSITY BENCHMARKS:
-- Extensive Earthen System: 1 to 2 fish per m^2.
-- Semi-Intensive Earthen System: 5 to 10 fish per m^2.
-- Intensive Concrete Tanks / Tarpaulin: 20 to 50 fish per m^2 (with daily water changes) or up to 80-100 fish/m^2 (with mechanical aeration and flow-through).
-
-STEP-BY-STEP INSTRUCTION PROTOCOL:
-1. Measure the length and width of the pond in meters.
-2. Calculate surface area in square meters (Length * Width).
-3. Determine the culture system type (extensive, semi-intensive, or intensive) and select the corresponding stocking density benchmark.
-4. Multiply surface area by the selected stocking density to obtain the total number of fingerlings to stock.
-
-* WORKED CALCULATION EXAMPLE (Stocking an Earthen Pond):
-  - Scenario: A farmer builds a semi-intensive earthen pond measuring 30 meters long and 15 meters wide. The farmer chooses a conservative stocking density of 6 catfish per square meter.
-  - Step 1: Calculate Surface Area:
-    * Area = 30 m * 15 m = 450 m^2.
-  - Step 2: Calculate Stocking Number:
-    * Total Fingerlings = 450 m^2 * 6 fish/m^2 = 2,700 fingerlings.
-
+  - FCR = feed given (kg) / weight gained (kg)
+  - Daily feed (kg) = rate x total fish weight (kg)
+  - Total revenue (N) = quantity sold x unit price
+  - Profit (N) = total revenue - total operating cost
+  - Gross margin (N) = total revenue - variable cost   [SUPPLEMENT]
+  - Net profit (N) = gross margin - fixed cost         [SUPPLEMENT]
+KEY UNITS / CONVERSIONS:
+  - 1 kg = 1,000 g
+  - 1 hectare = 10,000 square metres [SUPPLEMENT]
 
 --------------------------------------------------------------------------------
-### 4.6 STEP-BY-STEP CALCULATION ALGORITHM: SURVIVAL AND MORTALITY RATES
---------------------------------------------------------------------------------
-Survival rate evaluates farm biosecurity, disease management, and handling efficiency.
-
-FORMULAS:
-    Survival Rate (%) = [Number of Fish Harvested / Number of Fish Stocked] * 100
-    Mortality Rate (%) = [Total Dead Fish / Number of Fish Stocked] * 100 = 100 - Survival Rate (%)
-
-STEP-BY-STEP INSTRUCTIONS:
-1. Record the initial number of fingerlings stocked into the pond.
-2. Record the final count of healthy fish harvested at table size.
-3. Divide final harvested count by initial stocked count and multiply by 100 to get Survival Rate percentage.
-4. Subtract Survival Rate from 100% to determine Mortality Rate percentage.
-
-* WORKED CALCULATION EXAMPLE:
-  - A farmer stocks 5,000 fingerlings. At the end of 6 months, 4,600 table-size fish are harvested.
-  - Survival Rate = (4,600 / 5,000) * 100 = 0.92 * 100 = 92%.
-  - Mortality Rate = 100% - 92% = 8% (Total 400 fish lost).
-  - Assessment: A 92% survival rate indicates excellent management.
-
-
---------------------------------------------------------------------------------
-### 4.7 STEP-BY-STEP CALCULATION ALGORITHM: POND LIMING & FERTILIZATION QUANTITIES
---------------------------------------------------------------------------------
-Applying agricultural lime and fertilizer requires calculating exact quantities based on pond surface area to avoid under-dosage (no effect) or over-dosage (toxic chemical spikes).
-
-RECOMMENDED APPLICATION DOSAGE BENCHMARKS:
-- Agricultural Lime (CaCO3): 1,000 to 2,000 kg per hectare (equivalent to 0.1 to 0.2 kg per m^2).
-- Organic Poultry Droppings: 1,000 to 1,500 kg per hectare (equivalent to 0.1 to 0.15 kg per m^2).
-- Inorganic Chemical Fertilizer (NPK 15:15:15): 50 to 100 kg per hectare (equivalent to 0.005 to 0.01 kg per m^2).
-(Note: 1 Hectare = 10,000 square meters).
-
-FORMULAS:
-    Total Lime Required (kg) = Pond Area (m^2) * Lime Dosage Rate (kg/m^2)
-    Total Fertilizer Required (kg) = Pond Area (m^2) * Fertilizer Dosage Rate (kg/m^2)
-
-STEP-BY-STEP INSTRUCTIONS:
-1. Determine pond surface area in square meters (m^2).
-2. Choose dosage rate per square meter based on soil acidity.
-3. Multiply pond area by dosage rate to find total kilograms needed.
-
-* WORKED CALCULATION EXAMPLE:
-  - Scenario: A farmer prepares an earthen pond with surface area 500 m^2. The soil is moderately acidic and requires 0.15 kg of agricultural lime per m^2 and 0.1 kg of poultry manure per m^2.
-  - Step 1: Calculate Lime Needed:
-    * Total Lime = 500 m^2 * 0.15 kg/m^2 = 75 kg of agricultural limestone.
-  - Step 2: Calculate Poultry Manure Needed:
-    * Total Manure = 500 m^2 * 0.1 kg/m^2 = 50 kg of dried poultry droppings.
-
-
---------------------------------------------------------------------------------
-### 4.8 WHY OVERFEEDING IS THE "DOUBLE SIN" IN AQUACULTURE
---------------------------------------------------------------------------------
-Overfeeding is recognized across commercial fish farming as the "double sin" because it inflicts simultaneous financial and biological catastrophe:
-
-1. First Sin — Severe Financial Loss:
-   - Feed constitutes 60% to 70% of total farm operational costs.
-   - Any pellet that is thrown into the pond and left uneaten represents wasted money that directly erodes farm profit margins.
-
-2. Second Sin — Water Quality Collapse and Mass Fish Mortality:
-   - Uneaten pellets sink to the pond bottom and decompose bacterially:
-     * DEOXYGENATION: Heterotrophic decomposing bacteria consume massive amounts of DISSOLVED OXYGEN (DO), causing nocturnal hypoxia and suffocation.
-     * AMMONIA & NITRITE SPIKES: Decomposing protein releases toxic unionized ammonia (NH3) and nitrite (NO2^-), which burn fish gill filaments, destroy hemoglobin, and cause mass mortality.
-     * PATHOGENIC OUTBREAKS: Accumulated decomposing sludge creates a fertile breeding medium for virulent opportunistic bacteria (Aeromonas, Pseudomonas) and saprolegnia fungal infections.
-
-
-================================================================================
-MODULE 5: HIGH-YIELD AQUACULTURE & LIVESTOCK CBT EXAM MASTER DRILLS
-================================================================================
-
---------------------------------------------------------------------------------
-### 5.1 QUICK REFERENCE: THE 20 CORE AQUACULTURE & LIVESTOCK CONCEPTS
---------------------------------------------------------------------------------
-
-1. Pisciculture:
-   The specialized branch of aquaculture dedicated strictly to the farming, breeding, and husbandry of finfish. In contrast, aquaculture encompasses all aquatic organisms including molluscs, crustaceans, and aquatic plants.
-
-2. Polyculture:
-   The practice of stocking two or more compatible fish species with non-competing feeding habits in the same pond (such as surface-feeding Nile Tilapia and bottom-dwelling African Catfish). This maximizes the utilization of natural food across the surface, water column, and pond bottom without dietary competition.
-
-3. Federal Department of Fisheries (FDF):
-   The primary federal regulatory agency in Nigeria responsible for national fisheries policy, regulations, industry standards, inspection, quality assurance, and licensing is the Federal Department of Fisheries (FDF).
-   (Note: NIOMR is strictly a marine research and oceanography institute with zero regulatory, policy, or licensing authority. The correct answer for regulatory agency is Federal Department of Fisheries (FDF)).
-
-4. Extensive Aquaculture Nutritional Source:
-   In an extensive aquaculture system, the primary nutritional source for the fish population is natural food organisms produced in the water (phytoplankton, zooplankton, aquatic insects, benthic worms), supported by sunlight and occasional organic manure. Commercial feeds contribute 0%.
-
-5. Intensive Aquaculture Stocking Density:
-   An intensive aquaculture system using concrete tanks, tarpaulin vats, or RAS utilizes very high stocking densities of 20 to 100+ fish per m² (or 50 to 150 kg biomass per cubic meter), supported by continuous aeration and complete commercial feeds.
-
-6. Soil Clay Percentage for Earthen Pond Construction:
-   When conducting soil suitability tests for earthen pond construction, the ideal clay percentage required to prevent water seepage is 20% to 35% clay (sandy clay or clay loam). Soils with 0% to 5% clay (coarse sand/gravel) fail due to catastrophic water seepage, while soils with over 60% heavy clay crack severely when dry.
-
-7. Core Trench (Puddle Trench):
-   A deep trench excavated along the centerline beneath the pond embankment down to the impermeable subsoil layer and packed tightly with compacted clay. Its primary function is to prevent underground water seepage beneath the earthen embankment and stop piping failure.
-
-8. Monk Structure (Pond Drainage Tower):
-   A reinforced concrete outlet tower constructed at the deepest point of an earthen pond. Fitted with removable wooden flashboards (stop-logs) in double slots and an internal screen, it allows the farmer to regulate pond water depth, discharge deoxygenated bottom water, prevent fish escapes, and achieve complete pond drainage during harvest.
-
-9. Quicklime (Calcium Oxide, CaO / Burnt Lime):
-   A liming material also known as burnt lime (Calcium Oxide, CaO) that reacts vigorously and exothermically with water, generating intense heat. It provides strong pond bottom disinfection and sterilization, kills parasites, weed fish, and bacterial spores, and rapidly neutralizes severe soil acidity.
-
-10. Optimal Dissolved Oxygen (DO) Concentration:
-    The optimal dissolved oxygen (DO) concentration for optimum growth, metabolism, and active feeding in warmwater tropical finfish (such as Clarias gariepinus and Tilapia) is 5.0 to 8.0 mg/L (ppm). Levels below 3.0 mg/L cause severe respiratory distress and appetite loss, while levels under 1.0 to 2.0 mg/L are lethal.
-
-11. Secchi Disk Visibility (12 cm Plankton Reading):
-    Optimal Secchi disk visibility depth in a fertile earthen pond is 25 to 40 cm. A Secchi disk visibility reading of 12 cm indicates that the pond water is overly dense with plankton bloom (eutrophication), posing a severe, acute risk of nocturnal dissolved oxygen crashes when algae respire overnight without sunlight.
-
-12. Arborescent Organ (Suprabranchial Organ) in African Catfish:
-    The anatomical adaptation that allows the African catfish (Clarias gariepinus) to breathe atmospheric air and survive in stagnant, low-oxygen (hypoxic) water is the arborescent organ (suprabranchial organ), a tree-like branched vascular accessory breathing organ situated above the gills.
-
-13. Synthetic Hormone for Catfish Hypophysation (Ovaprim):
-    In artificial catfish hypophysation (induced breeding), the synthetic hormone combination commonly injected into female broodstock to induce ovulation is Ovaprim, which combines a synthetic GnRH analogue (Gonadotropin-Releasing Hormone analogue) with Domperidone (a dopamine receptor antagonist that blocks dopamine inhibition).
-
-14. Male Catfish Milt & Serrated Testes:
-    In artificial propagation of African catfish, male broodstock must typically be sacrificed to obtain milt because the testes are serrated (finger-like lobes) that retain milt, making it impossible to strip milt manually by external abdominal pressure.
-
-15. Catfish Egg Incubation and Hatching Duration:
-    The expected incubation and hatching duration for fertilized Clarias gariepinus eggs at an optimal temperature of 26°C to 28°C on submerged kakaban mesh is 24 to 28 hours.
-
-16. Sac-fry (Yolk-Sac Larvae) & Endogenous Reserves:
-    Newly hatched catfish larvae carrying attached ventral yolk sacs and relying strictly on internal endogenous reserves are termed sac-fry (larvae). They nourish themselves via yolk sac absorption for 48 to 72 hours before exogenous feeding commences.
-
-17. Starter Diets Crude Protein Percentage:
-    Early starter micro-diets formulated for catfish fry and early fingerlings require a high crude protein content of 45% to 56% crude protein (derived from high-grade fishmeal) for rapid cellular proliferation, tissue formation, and organ development.
-
-18. Feed Conversion Ratio (FCR) Calculation:
-    FCR = Total Feed Fed ÷ Total Weight Gain.
-    Calculation Drill: A fish farmer feeds 1,200 kg of commercial feed to a pond of catfish and harvests 1,000 kg of net live weight gain.
-    FCR = 1,200 kg ÷ 1,000 kg = 1.20.
-
-19. Extruded Floating Pellets:
-    Extruded floating pellets are widely preferred over sinking pellets in modern commercial catfish grow-out farming because farmers can directly monitor feeding activity and fish appetite in real time, adjust rations, and eliminate feed wastage and pond bottom water pollution.
-
-20. Fish Grading & Shooter / Jumper Management:
-    The routine management practice of sorting fish by size into uniform groups using grading boxes or nets to prevent cannibalism by aggressive, fast-growing "jumpers" or "shooters" is called Grading.
-
-================================================================================
-MODULE 6: COMPREHENSIVE LIVESTOCK & AQUACULTURE ACRONYMS & CODES
-================================================================================
-1. FDF: Federal Department of Fisheries (Nigeria's primary regulatory and licensing agency).
-2. NIOMR: Nigerian Institute for Oceanography and Marine Research (research institute, strictly non-regulatory).
-3. NIFFR: National Institute for Freshwater Fisheries Research (New Bussa, Niger State).
-4. FCR: Feed Conversion Ratio (Total Feed Fed ÷ Total Weight Gain).
-5. DO: Dissolved Oxygen (measured in mg/L or ppm; optimal for catfish = 5.0–8.0 mg/L).
-6. RAS: Recirculating Aquaculture System (closed-loop water treatment system).
-7. CP: Crude Protein (percentage of protein in formulated feed; starter diets = 45–56% CP).
-8. DE: Digestible Energy (kcal/kg).
-9. ME: Metabolizable Energy.
-10. NFE: Nitrogen-Free Extract (digestible carbohydrates).
-11. GnRH: Gonadotropin-Releasing Hormone (active peptide in ovulation-inducing hormones).
-12. HCG: Human Chorionic Gonadotropin (hormone used in fish hypophysation).
-13. CPE: Carp Pituitary Extract.
-14. TAN: Total Ammonia Nitrogen (toxic un-ionized NH3 + non-toxic NH4+).
-15. BOD: Biochemical Oxygen Demand.
-16. COD: Chemical Oxygen Demand.
-17. HDPE: High-Density Polyethylene (used for pond liners and floating cages).
-18. FAO: Food and Agriculture Organization of the United Nations.
-19. IITA: International Institute of Tropical Agriculture (Ibadan, Nigeria).
-20. ADP: Agricultural Development Programme (state extension services).
-
-
-================================================================================
-MODULE 7: COMPLETE CHRONOLOGY OF AQUACULTURE & LIVESTOCK MILESTONES
-================================================================================
-- c. 475 BC: Fan Li (China) writes The Classic of Fish Culture, the world's earliest known treatise on carp breeding and pond husbandry.
-- 1853: The first commercial fish hatchery in North America is established for salmonids.
-- 1930: Bernardo Houssay (Argentina) demonstrates the use of pituitary gland extracts (hypophysation) to induce spawning in fish, laying the biological foundation for modern artificial hatchery propagation.
-- 1958: The Federal Government of Nigeria formally establishes the Federal Department of Fisheries (FDF) to regulate inland and marine fisheries policy.
-- 1975: The Nigerian Institute for Oceanography and Marine Research (NIOMR) is established in Lagos under the Agricultural Research Institutes Decree.
-- 1985–1990: Commercial artificial hypophysation of the African sharp-tooth catfish (Clarias gariepinus) is standardized in Nigeria, triggering the modern catfish farming boom across West Africa.
-- 2000s: Widespread adoption of extruded floating fish pellets in Nigeria, dramatically improving feed conversion ratios (FCRs) from 2.5 to under 1.2.
-
-
-================================================================================
-MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
-================================================================================
-
---------------------------------------------------------------------------------
-RECIPE 1: FEED CONVERSION RATIO (FCR) & FEED EFFICIENCY
+RECIPE 1: DEFINE A TERM
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "feed conversion ratio", "FCR", "total weight gained by fish/livestock", "total feed consumed", "feed efficiency".
-2. FORMULAS TO USE:
-   - Feed Conversion Ratio:
-     FCR = Total Feed Consumed (kg) / Total Weight Gained (kg)
-   - Feed Efficiency (%):
-     FE = (Total Weight Gained / Total Feed Consumed) × 100% = (1 / FCR) × 100%
-   - GOLDEN BENCHMARK: A LOWER FCR indicates BETTER feed utilization and higher profitability (e.g. FCR = 1.1 is superior to FCR = 1.8).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Note total quantity of feed given over the culture period in kg.
-   - Step 2: Calculate Total Weight Gain: Final Biomass (kg) - Initial Biomass (kg).
-   - Step 3: Divide Total Feed by Total Weight Gain: FCR = Feed / Gain.
-   - Example: If 1,500 kg of feed produces 1,000 kg weight gain:
-     FCR = 1500 / 1000 = 1.5.
+   - "define", "what is", "explain the term"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - term + what it is + distinguishing feature + example.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Name the term.  Step 2: Give the teacher's meaning.
+   - Step 3: Add an example.
+4. WORKED EXAMPLE (Week 1): Aquaculture is the farming of aquatic organisms,
+   such as fish, shrimp and seaweed, in a controlled or semi-controlled
+   environment.
+5. COMMON MISTAKES: saying aquaculture means fish only.
+6. FINAL CHECK: did you include the distinguishing feature?
 
 --------------------------------------------------------------------------------
-RECIPE 2: PEARSON'S SQUARE METHOD FOR BALANCED FEED FORMULATION
+RECIPE 2: STATE / LIST
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "Pearson square method", "formulate feed with target Crude Protein (CP)", "mix two ingredients to get x% CP", "fish meal (60% CP) and maize (10% CP)".
-2. FORMULAS & RULES TO USE:
-   - Place Target Crude Protein % in the CENTER of the square.
-   - Place High-Protein Source CP% at Top-Left, Low-Protein Source CP% at Bottom-Left.
-   - Subtract diagonally (IGNORING NEGATIVE SIGNS):
-     * Top-Right Parts = |Bottom-Left CP - Target CP| = Parts of High-Protein ingredient.
-     * Bottom-Right Parts = |Top-Left CP - Target CP| = Parts of Low-Protein ingredient.
-   - Total Parts = Top-Right Parts + Bottom-Right Parts.
-   - Percentage of High Ingredient = (Top-Right Parts / Total Parts) × 100%.
-   - Percentage of Low Ingredient = (Bottom-Right Parts / Total Parts) × 100%.
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Draw square; write Target CP (e.g. 35%) in center.
-   - Step 2: Write Fish Meal (60%) at top-left, Maize (10%) at bottom-left.
-   - Step 3: Subtract diagonally:
-     * Parts of Fish Meal = |10 - 35| = 25 parts.
-     * Parts of Maize = |60 - 35| = 25 parts.
-   - Step 4: Total parts = 25 + 25 = 50 parts.
-   - Step 5: Fish Meal % = (25 / 50) × 100% = 50%; Maize % = (25 / 50) × 100% = 50%.
+   - "state", "list", "enumerate", "mention"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - give exactly the number asked, one point per line.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - count required; number points; add 2-3 words of explanation.
+4. WORKED EXAMPLE (Week 10): challenges: (1) high feed cost; (2) poor
+   fingerlings; (3) poor power supply; (4) disease outbreaks.
+5. COMMON MISTAKES: repeating one idea in different words.
+6. FINAL CHECK: number of points matches the question.
 
 --------------------------------------------------------------------------------
-RECIPE 3: DAILY FEEDING RATE (% BODY WEIGHT)
+RECIPE 3: DIFFERENTIATE / COMPARE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "daily feed ration", "feed at 3% or 5% of body weight", "average body weight of fish", "total pond biomass".
-2. FORMULAS TO USE:
-   - Total Pond Biomass (kg) = Number of Fish × Average Weight per Fish (kg)
-   - Daily Feed Ration (kg/day) = Total Pond Biomass (kg) × (Feeding Rate % / 100)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Multiply fish population by average individual weight to determine total biomass in kg.
-   - Step 2: Multiply biomass by the recommended feeding percentage (e.g. 3% = 0.03 for grow-out; 5% = 0.05 for juveniles).
-   - Step 3: Divide daily ration into 2 or 3 split feedings (morning and evening).
+   - "differentiate", "distinguish", "compare"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - compare both items on the same basis, with an example each.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - choose the basis; state A; state B; give examples.
+4. WORKED EXAMPLE (Week 10): Capital costs are one-time start-up expenses (land,
+   pond construction), whereas operating costs recur daily (feed, labour).
+5. COMMON MISTAKES: describing only one side.
+6. FINAL CHECK: both sides, both examples, "whereas" used.
 
 --------------------------------------------------------------------------------
-RECIPE 4: SURVIVAL RATE & MORTALITY RATE (%)
+RECIPE 4: DESCRIBE TYPES / SYSTEMS
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "survival rate of fingerlings", "mortality rate", "stocked N fish and harvested H fish".
-2. FORMULAS TO USE:
-   - Survival Rate (%) = (Number of Fish Harvested / Number of Fish Stocked) × 100%
-   - Mortality Rate (%) = 100% - Survival Rate (%) = (Number of Dead Fish / Stocked) × 100%
+   - "describe the types", "systems of"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - name each type, then give its features in the same order.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - list names; for each give stocking, size/material, feeding, cost.
+4. WORKED EXAMPLE (Week 1): Intensive: 20-100+ fish/m2, small tanks, 100%
+   artificial feed, very high cost.
+5. COMMON MISTAKES: mixing up the stocking densities.
+6. FINAL CHECK: all types covered.
+
+--------------------------------------------------------------------------------
+RECIPE 5: EXPLAIN WHY
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "why", "reason", "importance"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - action -> cause -> result.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - state the action; say what it changes; say the benefit.
+4. WORKED EXAMPLE (Week 8): Feeding stops 1-2 days before harvest so the gut
+   empties, which prevents fouling of transport water and improves taste.
+5. COMMON MISTAKES: restating the question as the answer.
+6. FINAL CHECK: does the answer contain "because" or "so that"?
+
+--------------------------------------------------------------------------------
+RECIPE 6: DESCRIBE A PROCESS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "describe the process", "steps", "how"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - numbered steps in correct order, with times.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - name the process; list stages; add durations and materials.
+4. WORKED EXAMPLE (Week 2): drain and dry (1-2 weeks) -> lime -> fertilize ->
+   fill; bloom in 7-10 days.
+5. COMMON MISTAKES: filling the pond before liming.
+6. FINAL CHECK: order and times correct.
+
+--------------------------------------------------------------------------------
+RECIPE 7: DRAW, LABEL, FLOW CHART
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "draw", "label", "chart", "chain"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - simple, large, labelled; arrows show direction.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - title; draw; label at least the number asked.
+4. WORKED EXAMPLE (Week 9): Farmer -> Wholesaler -> Retailer -> Consumer
+5. COMMON MISTAKES: no title, labels or arrows.
+6. FINAL CHECK: required number of labels/links present.
+
+--------------------------------------------------------------------------------
+RECIPE 8: DISEASE FROM SYMPTOMS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "symptoms", "treatment", "fish shows"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - red ulcers/fin rot -> bacterial; cotton-like -> fungal; salt-like
+   spots or flashing -> parasitic; gasping -> low oxygen or gill problem.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - match symptom; name type and example; give treatment and prevention.
+4. WORKED EXAMPLE (Week 5): tiny white spots like salt -> Ich (parasitic) ->
+   salt bath; prevent by quarantine.
+5. COMMON MISTAKES: using antibiotics for fungi or parasites.
+6. FINAL CHECK: treatment matches the type.
+
+--------------------------------------------------------------------------------
+RECIPE 9: FOOD CONVERSION RATIO
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "FCR", "more efficient"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - FCR = feed given / weight gained
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - same units (kg); weight gained = final weight - initial weight (if
+   initial is given); divide; compare (lower is better).
+4. WORKED EXAMPLE (Week 4): 1,200 / 1,000 = 1.2
+   * ANSWER: FCR = 1.2 (1.2:1), efficient.  Verify: 1.2 x 1,000 = 1,200
+5. SHORTCUT: "feed over flesh".
+6. COMMON MISTAKES: dividing fish by feed; adding "kg" to the answer.
+7. FINAL CHECK: FCR x weight gained = feed given.
+
+--------------------------------------------------------------------------------
+RECIPE 10: DAILY FEED AMOUNT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "how much feed per day", "% body weight"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - daily feed = (rate / 100) x total fish weight
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - total weight = number x average weight; convert to kg; apply rate.
+4. WORKED EXAMPLE [SUPPLEMENT; no class question]: 1,000 fish of 200 g at 3%
+   * total = 1,000 x 0.2 kg = 200 kg
+   * feed = 0.03 x 200 = 6 kg
+   * ANSWER: 6 kg per day.  Verify: 6 / 200 x 100 = 3%
+5. COMMON MISTAKES: leaving weight in grams.
+6. FINAL CHECK: answer in kg per day.
+
+--------------------------------------------------------------------------------
+RECIPE 11: TOTAL REVENUE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "total revenue", "income", "sold"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - TR = quantity x unit price
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - check price is per kg or per fish; use the matching quantity.
+4. WORKED EXAMPLE (Week 10): 950 kg x N1,500/kg
+   * ANSWER: N1,425,000.  Verify: 1,425,000 / 950 = 1,500
+5. COMMON MISTAKES: multiplying number of fish by a price per kg.
+6. FINAL CHECK: units match; Naira sign shown.
+
+--------------------------------------------------------------------------------
+RECIPE 12: OPERATING COST AND PROFIT / LOSS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "total operating cost", "profit or loss"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - TOC = sum of running costs ; Profit = TR - TOC
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - add costs; find TR; subtract; state PROFIT (+) or LOSS (-).
+4. WORKED EXAMPLE (Week 10 Q5):
+   * TOC = 500,000 + 100,000 + 50,000 = N650,000
+   * TR = 1,000 x 800 = N800,000
+   * ANSWER: +N150,000 profit.  Verify: 650,000 + 150,000 = 800,000
+5. COMMON MISTAKES: not saying whether it is profit or loss.
+6. FINAL CHECK: positive = profit, negative = loss.
+
+--------------------------------------------------------------------------------
+RECIPE 13: GROSS MARGIN AND NET PROFIT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "gross margin", "net profit"
+2. FORMULAS / RULES / DEFINITIONS TO USE [SUPPLEMENT]:
+   - GM = TR - VC ; NP = GM - FC
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - TR; subtract variable cost; subtract fixed cost.
+4. WORKED EXAMPLE (Week 10):
+   * TR = 800 x 1,200 = N960,000
+   * GM = 960,000 - 550,000 = N410,000
+   * ANSWER: NP = 410,000 - 150,000 = +N260,000
+   * Verify: 260,000 + 150,000 + 550,000 = 960,000
+5. SHORTCUT: NP = TR - (VC + FC).
+6. COMMON MISTAKES: subtracting fixed cost when finding gross margin.
+7. FINAL CHECK: net profit is never larger than gross margin.
+
+--------------------------------------------------------------------------------
+RECIPE 14: PEARSON SQUARE [SUPPLEMENT]
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "Pearson square", "formulate a feed"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - subtract diagonally to get parts.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - target in centre; ingredients at left; subtract; total parts; convert
+   to %.
+4. WORKED EXAMPLE: see 4.5 (54.5% fish meal, 45.5% maize for 40% protein).
+5. COMMON MISTAKES: target outside the two ingredient values.
+6. FINAL CHECK: percentages total 100 and give the target protein.
+
+--------------------------------------------------------------------------------
+RECIPE 15: ESSAY / REPORT / SHORT NOTE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "essay", "report", "write a note"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - introduction -> one point per paragraph -> conclusion.
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - state your position; give 3 or more points with examples; conclude.
+4. WORKED EXAMPLE: see 1.4 (Week 1 essay).
+5. COMMON MISTAKES: a bare list with no explanation.
+6. FINAL CHECK: answers the exact question; within the length asked.
+
+--------------------------------------------------------------------------------
+### 12.2 REFERENCE TABLES AND DIAGRAM CHECKLIST
+--------------------------------------------------------------------------------
+Systems table: see 1.3.  Nutrients: see 4.3.  Diseases: see 5.3.
++------------------------------+-------------+
+| DIAGRAM TO PRACTISE          | SECTION     |
++------------------------------+-------------+
+| Earthen pond with labels     | 2.4         |
+| Fish life-stage flow chart   | 3.5         |
+| Disease triangle             | 5.1         |
+| Seine net in a pond          | 6.4         |
+| Marketing chain              | 7.1         |
+| Pond record sheet            | 8.5         |
++------------------------------+-------------+
+
+--------------------------------------------------------------------------------
+### 12.3 SOLVED PRACTICE: WHERE TO FIND CHECKED ANSWERS
+--------------------------------------------------------------------------------
+Week 1: 1.4 | Week 2: 2.4 | Week 3: 3.5 | Week 4: 4.5 | Week 5: 5.5
+Week 8: 6.4 | Week 9: 7.5 | Week 10: 8.5
+
+--------------------------------------------------------------------------------
+### 12.4 TOP 20 EXAM TRAPS & MISTAKES TO AVOID
+--------------------------------------------------------------------------------
+ 1. Pisciculture is only fish farming; aquaculture is wider.
+ 2. Polyculture needs species with DIFFERENT feeding habits.
+ 3. Extensive has the lowest density; do not swap it with intensive.
+ 4. Sandy soil is bad for earthen ponds; clay is good.
+ 5. A spillway removes excess water; a monk controls level and drains.
+ 6. Fertilizer feeds phytoplankton, not the fish directly.
+ 7. Liming (CaCO3) is not fertilization.
+ 8. Fry have yolk sacs; fingerlings have absorbed them.
+ 9. Catfish are induced; tilapia spawn naturally.
+10. In catfish breeding the FEMALE is injected and stripped.
+11. Tilapia's problem is over-breeding; catfish's is cannibalism.
+12. Floating pellets are extruded; sinking pellets are compressed.
+13. A LOW FCR is good.
+14. Antibiotics are only for bacterial infections.
+15. Fungal infection is usually secondary.
+16. Partial harvest uses a seine net; total harvest drains the pond.
+17. Live transport needs aeration; fresh fish needs ice.
+18. Revenue is not profit.
+19. Fixed cost is not subtracted when finding gross margin.
+20. Not showing steps: marks are given for formula, substitution and unit.
 
 ================================================================================
-END OF LIVESTOCK FARMING & AQUACULTURE KNOWLEDGE BASE
+END OF AQUACULTURE KNOWLEDGE BASE
 ================================================================================
-

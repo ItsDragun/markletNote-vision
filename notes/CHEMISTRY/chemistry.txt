@@ -1,7 +1,7 @@
 # ================================================================================
 # SS1 & SS2 CHEMISTRY COMPREHENSIVE STUDY NOTES
 # [⭐ TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
-# Modules: The Periodic Table, Periodic Trends, Oxidation States, and Redox Reactions
+# Modules: The Periodic Table, Periodic Trends, Oxidation States, Redox Reactions, and Electrolysis
 # ================================================================================
 
 ================================================================================
@@ -65,7 +65,7 @@ In 1913, British physicist Henry Moseley discovered that the true fundamental pr
    - This whole number integer was named the ATOMIC NUMBER (symbol Z), representing the exact number of protons in the atomic nucleus.
 
 2. Statement of the Modern Periodic Law:
-   "The physical and chemical properties of chemical elements are periodic functions of their atomic numbers."
+   "The periodic law states that the physical and chemical properties of chemical elements are periodic functions of their atomic numbers."
 
 3. How Moseley Resolved the Defects of Mendeleev's Table:
    - When elements are ordered by increasing atomic number instead of atomic weight, all anomalous pairs disappear naturally:
@@ -79,7 +79,7 @@ In 1913, British physicist Henry Moseley discovered that the true fundamental pr
 ### 1.4 ARCHITECTURE OF THE MODERN PERIODIC TABLE (PERIODS, GROUPS, BLOCKS)
 --------------------------------------------------------------------------------
 1. Definition of the Modern Periodic Table:
-   The Periodic Table is a systematic tabular arrangement of all 118 confirmed chemical elements in order of increasing atomic number (Z), organized in horizontal rows (Periods) and vertical columns (Groups) such that elements with identical valence electron configurations and recurring properties fall into the same vertical columns.
+   The periodic table is an arrangement of chemical elements in their increasing atomic number organized in horizontal periods and vertical groups. The Periodic Table is also mainly a systematic tabular arrangement of all 118 confirmed chemical elements in order of increasing atomic number (Z), organized in horizontal rows (Periods) and vertical columns (Groups) such that elements with identical valence electron configurations and recurring properties fall into the same vertical columns.
 
 2. Structural Breakdown:
    - Total Confirmed Elements: 118 elements (Hydrogen, Z=1, through Oganesson, Z=118).
@@ -183,8 +183,21 @@ In 1913, British physicist Henry Moseley discovered that the true fundamental pr
      (Crucial note: 4s has lower energy than 3d and fills first).
    - PAULI EXCLUSION PRINCIPLE:
      No two electrons in the same atom can possess the identical set of four quantum numbers. Each orbital can hold a maximum of two electrons, and they must have antiparallel (opposite) spins (shown as [up, down]).
+
    - HUND'S RULE OF MAXIMUM MULTIPLICITY:
      When filling degenerate orbitals (orbitals with identical energy, such as px, py, pz), electrons occupy them singly with parallel spins before any pairing occurs.
+
+3. Ground-State Electronic Configurations of the First 10 Elements (1s, 2s, 2p Notation):
+   - Hydrogen (H, Z = 1):   1s^1 (1s1)
+   - Helium (He, Z = 2):    1s^2 (1s2) (complete K-shell duplet; Noble Gas)
+   - Lithium (Li, Z = 3):   1s^2 2s^1 (1s2 2s1) (Group 1 Alkali Metal, Period 2)
+   - Beryllium (Be, Z = 4): 1s^2 2s^2 (1s2 2s2) (Group 2 Alkaline Earth Metal, Period 2)
+   - Boron (B, Z = 5):      1s^2 2s^2 2p^1 (1s2 2s2 2p1) (Group 13, Period 2)
+   - Carbon (C, Z = 6):     1s^2 2s^2 2p^2 (1s2 2s2 2p2) (Group 14, Period 2)
+   - Nitrogen (N, Z = 7):   1s^2 2s^2 2p^3 (1s2 2s2 2p3) (Group 15, Period 2)
+   - Oxygen (O, Z = 8):     1s^2 2s^2 2p^4 (1s2 2s2 2p4) (Group 16 Chalcogen, Period 2; gains 2e- to form oxide ion O^2- with neon configuration 1s^2 2s^2 2p^6 / 1s2 2s2 2p6)
+   - Fluorine (F, Z = 9):   1s^2 2s^2 2p^5 (1s2 2s2 2p5) (Group 17 Halogen, Period 2; gains 1e- to form fluoride ion F^- with configuration 1s^2 2s^2 2p^6 / 1s2 2s2 2p6)
+   - Neon (Ne, Z = 10):     1s^2 2s^2 2p^6 (1s2 2s2 2p6) (Group 18 Noble Gas, Period 2; complete L-shell octet)
 
 
 ================================================================================
@@ -195,7 +208,7 @@ MODULE 2: PERIODIC TRENDS & PERIODIC PROPERTIES (WEEK 2)
 ### 2.1 THE CONCEPT OF PERIODICITY & UNDERLYING FORCES
 --------------------------------------------------------------------------------
 1. Definition of Periodicity:
-   Periodicity is the regular recurrence of similar physical and chemical properties and elemental behaviors at predictable intervals across the periodic table when elements are arranged in order of increasing atomic numbers. It occurs because valence electron configurations recur periodically.
+   Periodicity is the recurrence of similar phenomena at regular intervals in the periodic table. Periodicity is also the regular recurrence of similar physical and chemical properties and elemental behaviors at predictable intervals across the periodic table when elements are arranged in order of increasing atomic numbers. It occurs because valence electron configurations recur periodically.
 
 2. The Three Fundamental Driving Forces Governing Periodic Trends:
    a) Nuclear Charge (Z) & Effective Nuclear Charge (Z_eff):
@@ -300,7 +313,7 @@ MODULE 2: PERIODIC TRENDS & PERIODIC PROPERTIES (WEEK 2)
 ### 2.5 ELECTRON AFFINITY
 --------------------------------------------------------------------------------
 1. Definition & Chemical Equation:
-   Electron affinity is the energy change (typically energy released) that occurs when one mole of electrons is added to one mole of neutral isolated gaseous atoms in their ground state to form univalent gaseous anions:
+   Electron affinity is the energy liberated when a neutral gaseous atom adds and an extra electron to itself to form a univalent negative ion. Electron affinity can aslo be  change (typically energy released) that occurs when one mole of electrons is added to one mole of neutral isolated gaseous atoms in their ground state to form univalent gaseous anions:
        Equation: X(g) + e- -> X-(g)   (Delta H is negative / exothermic).
        Unit: Kilojoules per mole (kJ/mol).
    - Alternatively: It is the energy required to detach an electron from a univalent gaseous negative ion.
@@ -320,7 +333,7 @@ MODULE 2: PERIODIC TRENDS & PERIODIC PROPERTIES (WEEK 2)
 ### 2.6 ELECTRONEGATIVITY & INDUCTIVE EFFECTS
 --------------------------------------------------------------------------------
 1. Definition of Electronegativity:
-   Electronegativity is the relative measure of an atom's ability, when participating in a chemical covalent bond, to attract the bonding electron pair towards its own nucleus.
+   Electronegativity is the ability of an atom in a covalent bond to pull electrons towards itself creating an inductive effect.
 
 2. The Pauling Scale:
    - Devised by Linus Pauling as a dimensionless relative scale ranging from ~0.7 to 4.0.
@@ -689,6 +702,110 @@ WORKED CALCULATION DRILLS (DETERMINING REDOX SPECIES & AGENTS):
   - Substance Reduced: Chlorine (Cl2).
   - Oxidizing Agent: Cl2.
   - Reducing Agent: H2S.
+
+* DRILL 4: Analyze the reaction:
+      Fe2(SO4)3 + 2KI -> 2FeSO4 + K2SO4 + I2
+      (OCR variants: +2K1 2FeS04 + K2S04 + 12 | Fe2(SO4)3 + 2KI)
+
+  Step 1: Oxidation Number Ledger:
+  - Reactants:
+    * In Fe2(SO4)3: Since each SO4^2- group has a net charge of -2, 2Fe + 3(-2) = 0 => 2Fe = +6 => Fe = +3 (Iron(III)).
+    * In KI: K = +1, I = -1.
+  - Products:
+    * In FeSO4: Fe + (-2) = 0 => Fe = +2 (Iron(II)).
+    * In K2SO4: K = +1, SO4 = -2 (spectators).
+    * In I2: I = 0 (free uncombined element).
+
+  Step 2: Questions & Answers:
+  - Q: What is the oxidation number of iron before and after the reaction?
+    * Before the reaction (in Fe2(SO4)3): +3
+    * After the reaction (in FeSO4): +2
+    * Change in oxidation number of iron: Decreases from +3 to +2.
+  - Q: What substance was reduced in the reaction?
+    * Iron(III) tetraoxosulphate(VI), Fe2(SO4)3 (specifically Fe^3+ ions, which gained electrons to become Fe^2+).
+  - Q: What substance was oxidized in the reaction?
+    * Potassium iodide, KI (specifically I^- ions, oxidized from -1 in KI to 0 in I2).
+  - Oxidizing Agent (Oxidant): Fe2(SO4)3 (or Fe^3+).
+  - Reducing Agent (Reductant): KI (or I^-).
+
+
+* DRILL 5: Analyze the reaction:
+      K2Cr2O7 + SnCl2 -> Cr(OH)3 + SnCl4
+      (OCR variants: K2Cr207 + SnC12 -> Cr(OH)3 + SnC14 | CriOH)g)
+
+  Step 1: Oxidation Number Ledger:
+  - Reactants:
+    * In K2Cr2O7: 2(+1) + 2Cr + 7(-2) = 0 => 2Cr - 12 = 0 => Cr = +6.
+    * In SnCl2: Sn + 2(-1) = 0 => Sn = +2.
+  - Products:
+    * In Cr(OH)3: Cr + 3(-1) = 0 => Cr = +3.
+    * In SnCl4: Sn + 4(-1) = 0 => Sn = +4.
+
+  Step 2: Questions & Answers:
+  - Oxidation number of Chromium (Cr): Changes from +6 (before, in K2Cr2O7) to +3 (after, in Cr(OH)3).
+  - Oxidation number of Tin (Sn): Changes from +2 (before, in SnCl2) to +4 (after, in SnCl4).
+  - Substance Reduced: Potassium heptaoxodichromate(VI), K2Cr2O7 (Cr decreases from +6 to +3).
+  - Substance Oxidized: Tin(II) chloride, SnCl2 (Sn increases from +2 to +4).
+  - Oxidizing Agent: K2Cr2O7.
+  - Reducing Agent: SnCl2.
+
+
+* DRILL 6: Identify the Oxidizing Agents and Reducing Agents in the reactions below:
+  (i) CrO4^2- + S^2- -> Cr(OH)3 + S
+      (OCR variants: Cr04 2- + S 2- -> Cr(OH)3 + S | Croa - + S -)
+      - Oxidation Number Changes:
+        * Chromium (Cr): In CrO4^2-, Cr + 4(-2) = -2 => Cr = +6. In Cr(OH)3, Cr = +3.
+          (Cr decreases from +6 to +3 => REDUCED).
+        * Sulfur (S): In S^2-, S = -2. In elemental S, S = 0.
+          (S increases from -2 to 0 => OXIDIZED).
+      - Oxidizing Agent (Oxidant): Tetraoxochromate(VI) ion, CrO4^2- (because Cr is reduced from +6 to +3).
+      - Reducing Agent (Reductant): Sulfide ion, S^2- (because S is oxidized from -2 to 0).
+      - Balanced Equation (Alkaline/Basic Medium):
+        2CrO4^2-(aq) + 3S^2-(aq) + 8H2O(l) -> 2Cr(OH)3(s) + 3S(s) + 10OH^-(aq)
+
+  (ii) N2H4 + MnO4^- -> MnO2 + N2 + H2O
+       (OCR variants: N2H4 + Mn04- -> Mn02 + N2 + H20)
+       - Oxidation Number Changes:
+         * Nitrogen (N): In hydrazine (N2H4), 2N + 4(+1) = 0 => N = -2. In N2 gas, N = 0.
+           (N increases from -2 to 0 => OXIDIZED).
+         * Manganese (Mn): In MnO4^-, Mn + 4(-2) = -1 => Mn = +7. In MnO2, Mn + 2(-2) = 0 => Mn = +4.
+           (Mn decreases from +7 to +4 => REDUCED).
+       - Oxidizing Agent (Oxidant): Tetraoxomanganate(VII) ion, MnO4^- (reduced from +7 to +4).
+       - Reducing Agent (Reductant): Hydrazine, N2H4 (oxidized from -2 to 0).
+       - Balanced Equation (Basic Medium):
+         3N2H4(aq) + 4MnO4^-(aq) -> 4MnO2(s) + 3N2(g) + 4H2O(l) + 4OH^-(aq)
+
+
+* DRILL 7: Classify the following half-equations / transformations as Oxidation, Reduction, or Neither, and write their balanced half-equations:
+  i.   CO3^2- -> CO2
+       - Oxidation number of C in CO3^2-: C + 3(-2) = -2 => C = +4.
+       - Oxidation number of C in CO2: C + 2(-2) = 0 => C = +4.
+       - Change in O.N.: +4 to +4 (No change in oxidation number => NEITHER oxidation nor reduction; acid-base reaction: CO3^2- + 2H+ -> CO2 + H2O).
+  ii.  CuCl2 -> Cu+
+       - Oxidation number of Cu in CuCl2 = +2; in Cu+ = +1.
+       - Change in O.N.: Decreases from +2 to +1 => REDUCTION (gain of 1 electron: Cu^2+ + e- -> Cu+).
+  iii. Cr^3+ -> CrO4^2-
+       - Oxidation number of Cr in Cr^3+ = +3; in CrO4^2- = +6.
+       - Change in O.N.: Increases from +3 to +6 => OXIDATION (loss of 3 electrons).
+       - Balanced half-equation (acidic): Cr^3+ + 4H2O -> CrO4^2- + 8H+ + 3e-
+       - Balanced half-equation (basic): Cr^3+ + 8OH^- -> CrO4^2- + 4H2O + 3e-
+  iv.  Cr(OH)2 -> CrO4^2-  (or Cr(OH)3 -> CrO4^2-)
+       - For Cr(OH)2 -> CrO4^2-: Cr increases from +2 to +6 => OXIDATION (loss of 4 electrons: Cr(OH)2 + 6OH^- -> CrO4^2- + 4H2O + 4e-).
+       - For Cr(OH)3 -> CrO4^2-: Cr increases from +3 to +6 => OXIDATION (loss of 3 electrons: Cr(OH)3 + 5OH^- -> CrO4^2- + 4H2O + 3e-).
+  v.   Br2 -> Br^-
+       - Oxidation number of Br in Br2 = 0; in Br^- = -1.
+       - Change in O.N.: Decreases from 0 to -1 => REDUCTION (gain of electrons: Br2 + 2e- -> 2Br^-).
+  vi.  MnO4^- -> IO3^- (or I^- -> IO3^-)
+       - Note: MnO4^- + I^- -> MnO2 + IO3^- is a full redox reaction where MnO4^- (+7) is reduced to MnO2 (+4) and I^- (-1) is oxidized to IO3^- (+5).
+  vii. MnO4^- -> Mn^2+
+       - Oxidation number of Mn in MnO4^- = +7; in Mn^2+ = +2.
+       - Change in O.N.: Decreases from +7 to +2 => REDUCTION (gain of 5 electrons).
+       - Balanced half-equation (acidic): MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O.
+  viii. ClO^- -> ClO3^-
+       - Oxidation number of Cl in ClO^- = +1; in ClO3^- = +5.
+       - Change in O.N.: Increases from +1 to +5 => OXIDATION (loss of 4 electrons).
+       - Balanced half-equation (basic): ClO^- + 4OH^- -> ClO3^- + 2H2O + 4e-
+       - Balanced half-equation (acidic): ClO^- + 2H2O -> ClO3^- + 4H+ + 4e-
 
 
 --------------------------------------------------------------------------------
@@ -1126,14 +1243,349 @@ E. COMPREHENSIVE WORKED CALCULATION DRILLS (STEP-BY-STEP)
     - Neutral molecular equation: Net charge 0 on both sides.
 
 
+* BALANCING DRILL 7 (ALKALINE / BASIC MEDIUM - PERMANGANATE + IODIDE):
+  Balance: MnO4^-(aq) + I^-(aq) -> MnO2(s) + IO3^-(aq)  (alkaline medium)
+  (OCR variants: Mn04-(aq) + I-(aq) -> Mn02(s) + 103-(aq))
+
+  - Step 1: Separate half-reactions:
+    Oxidation (I increases from -1 to +5):  I^-(aq) -> IO3^-(aq)
+    Reduction (Mn decreases from +7 to +4): MnO4^-(aq) -> MnO2(s)
+
+  - Step 2 & 3: Balance O with H2O and H with H+ (acidic method first):
+    Oxidation: I^- + 3H2O -> IO3^- + 6H+ + 6e-
+    Reduction: MnO4^- + 4H+ + 3e- -> MnO2 + 2H2O
+
+  - Step 4: Equalize electrons (LCM of 6 and 3 is 6):
+    Multiply Reduction half-reaction by 2:
+    2MnO4^- + 8H+ + 6e- -> 2MnO2 + 4H2O
+    Oxidation half-reaction (x1):
+    I^- + 3H2O -> IO3^- + 6H+ + 6e-
+
+  - Step 5: Add half-reactions and cancel 6e-, 3H2O, and 6H+:
+    2MnO4^- + I^- + 2H+ -> 2MnO2 + IO3^- + H2O   (Acidic form)
+
+  - Step 6: Convert to ALKALINE (BASIC) MEDIUM by adding 2OH^- to BOTH sides:
+    2MnO4^- + I^- + 2H+ + 2OH^- -> 2MnO2 + IO3^- + H2O + 2OH^-
+    Combine 2H+ + 2OH^- into 2H2O on the left, then cancel 1 H2O from both sides:
+    FINAL BALANCED EQUATION (ALKALINE MEDIUM):
+    2MnO4^-(aq) + I^-(aq) + H2O(l) -> 2MnO2(s) + IO3^-(aq) + 2OH^-(aq)
+
+  - Verification:
+    - Mass: 2 Mn, 1 I, 9 O (8+1 left; 4+3+2 right), 2 H on both sides (MATCH).
+    - Charge: Left = 2(-1) + (-1) = -3; Right = (-1) + 2(-1) = -3 (MATCH).
+
+
+* BALANCING DRILL 8 (CHROMIUM(III) + BROMINE):
+  Balance: Cr^3+ + Br2 -> CrO4^2- + Br^-
+  (OCR variants: Cr3+ + Br2 -> Cr04 2- + Br-)
+
+  - Step 1: Separate half-reactions:
+    Oxidation (Cr increases from +3 to +6): Cr^3+ -> CrO4^2-
+    Reduction (Br decreases from 0 to -1):  Br2 -> 2Br^-
+
+  - Step 2: Balance atoms and charges in ACIDIC medium:
+    Oxidation: Cr^3+ + 4H2O -> CrO4^2- + 8H+ + 3e-
+    Reduction: Br2 + 2e- -> 2Br^-
+
+  - Step 3: Equalize electrons (LCM of 3 and 2 is 6):
+    Multiply Oxidation by 2: 2Cr^3+ + 8H2O -> 2CrO4^2- + 16H+ + 6e-
+    Multiply Reduction by 3: 3Br2 + 6e- -> 6Br^-
+
+  - Step 4: Combine for ACIDIC MEDIUM:
+    2Cr^3+(aq) + 3Br2(l) + 8H2O(l) -> 2CrO4^2-(aq) + 6Br^-(aq) + 16H+(aq)
+
+  - Step 5: Convert to BASIC / ALKALINE MEDIUM (add 16 OH^- to both sides and cancel 8 H2O):
+    2Cr^3+(aq) + 3Br2(l) + 16OH^-(aq) -> 2CrO4^2-(aq) + 6Br^-(aq) + 8H2O(l)
+
+
 
 
 ================================================================================
-MODULE 5: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
+MODULE 5: ELECTROLYSIS (WEEKS 5 & 6)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 5.1 QUICK REFERENCE: THE 20 CORE GENERAL & PHYSICAL CHEMISTRY CONCEPTS
+### 5.1 FUNDAMENTAL DEFINITIONS & TERMINOLOGY OF ELECTROLYSIS
+--------------------------------------------------------------------------------
+1. Electrolysis:
+   - Definition: Electrolysis is the chemical decomposition of a compound (an electrolyte) by the passage of an electric current through it. The electric current is used to bring about a chemical change in the solution (or molten form) of the electrolyte.
+
+2. Electrolyte:
+   - Definition: An electrolyte is a compound which when molten or in aqueous solution will conduct electricity and be decomposed in the process.
+   - Examples: Ionic compounds (e.g., NaCl, CuSO4, AgNO3) and acidified water.
+   - Non-electrolytes: Covalent compounds (e.g., sugar, ethanol, urea) that do not ionize or conduct electricity when molten or dissolved in water.
+
+3. Electrodes:
+   - Definition: These are metallic (or carbon/graphite) conductors in the form of wires, rods, or plates through which an electric current leaves or enters the electrolyte.
+
+4. Anode (Positive Electrode):
+   - Definition: This is the positive electrode by which conventional current enters the electrolyte or by which electrons leave an electrolyte.
+   - Terminal Connection: It is the electrode that is joined to the POSITIVE terminal of the electric supply.
+   - Chemical Process: In an electrolytic cell, OXIDATION occurs at the anode (loss of electrons by anions or active anode metal).
+
+5. Cathode (Negative Electrode):
+   - Definition: This is the negative electrode by which conventional current leaves the electrolyte or by which electrons enter the electrolyte.
+   - Terminal Connection: It is the electrode that is joined to the NEGATIVE terminal of the electric supply.
+   - Chemical Process: In an electrolytic cell, REDUCTION occurs at the cathode (gain of electrons by cations).
+
+6. Electrolytic Cell:
+   - Definition: This is an assembly of two electrodes in an electrolyte, and is used for the electrolysis of a substance.
+   - Core Principle: In an electrolytic cell, oxidation occurs at the anode while reduction occurs at the cathode.
+
+
+--------------------------------------------------------------------------------
+### 5.2 METALLIC CONDUCTION VS. ELECTROLYTIC CONDUCTION (ASSIGNMENT)
+--------------------------------------------------------------------------------
+ASSIGNMENT: State FOUR differences between metallic conduction and electrolytic conduction.
+
++----+------------------------------------------+-----------------------------------------------+
+| #  | Metallic Conduction                      | Electrolytic Conduction                       |
++----+------------------------------------------+-----------------------------------------------+
+| 1. | Electric current is carried by the flow  | Electric current is carried by the movement   |
+|    | of free mobile ELECTRONS.                | of free-moving charged IONS (cations & anions)|
++----+------------------------------------------+-----------------------------------------------+
+| 2. | No chemical change or decomposition      | Chemical decomposition (chemical change)      |
+|    | occurs in the conductor.                 | occurs in the electrolyte at the electrodes.  |
++----+------------------------------------------+-----------------------------------------------+
+| 3. | Occurs in solid or liquid metals without | Occurs only when the compound is molten or    |
+|    | any transfer of matter.                  | dissolved in aqueous solution (matter moves). |
++----+------------------------------------------+-----------------------------------------------+
+| 4. | Electrical conductivity DECREASES with   | Electrical conductivity INCREASES with        |
+|    | an increase in temperature.              | an increase in temperature (faster ions).     |
++----+------------------------------------------+-----------------------------------------------+
+
+
+--------------------------------------------------------------------------------
+### 5.3 IONIC THEORY
+--------------------------------------------------------------------------------
+1. Statement of the Ionic Theory:
+   - The ionic theory proposed that when an electrolyte is melted or dissolved in water, some, if not all, of the molecules of the substance dissociate into free-moving charged particles called IONS.
+   - This process is known as IONIZATION.
+   - Reference Video: https://youtu.be/7uIIq_Ofzgw
+
+2. Classification & Charge of Ions:
+   - Positively Charged Ions (Cations): Metallic ions (K+, Na+, Mg2+, Al3+, Zn2+, Fe2+, Sn2+, Pb2+, Cu2+, Hg2+, Ag+, Au+), ammonium ions (NH4+), and hydrogen ions (H+) are positively charged.
+   - Negatively Charged Ions (Anions): Non-metallic ions (I-, Br-, Cl-, F-) and hydroxide/polyatomic ions (OH-, NO3-, SO4^2-) are negatively charged.
+   - Magnitude of Charge: Each ion carries an electrical charge that is equal to the VALENCY of its corresponding atom or group.
+
+
+--------------------------------------------------------------------------------
+### 5.4 PREFERENTIAL DISCHARGE OF IONS AT THE ELECTRODES
+--------------------------------------------------------------------------------
+During electrolysis, the product that is formed at an electrode depends on which ions are preferentially discharged. The discharge of ions at each electrode depends on THREE factors:
+  i.   The relative position of the ions in the electrochemical series.
+  ii.  The concentration of the ions in the electrolyte.
+  iii. The nature of the electrode.
+
+--------------------------------------------------------------------------------
+1. RELATIVE POSITION OF THE IONS IN THE ELECTROCHEMICAL SERIES
+--------------------------------------------------------------------------------
+  CATIONS (Migrate to Cathode)            ANIONS (Migrate to Anode)
+  ============================            =========================
+       K+         |                            OH-        ^
+       Na+        |                            I-         |
+       Mg2+       |                            Br-        |
+       Al3+       |                            Cl-        |  Increasing tendency to
+       Zn2+       |  Increasing tendency to    NO3-       |  be discharged at ANODE
+       Fe2+       |  be discharged at CATHODE  SO4^2-     |  (Higher in series =
+       Sn2+       |  (Lower in series =        F-         |   discharged first)
+       Pb2+       |   discharged first)
+       H+         |
+       Cu2+       |
+       Hg2+       |
+       Ag+        |
+       Au+        v
+
+- Discharge of Cations (To Cathode):
+  All other factors being constant, a cation which is LOWER in the series will show a greater tendency to be discharged than the one that is higher up in the series (because less electropositive cations accept electrons more readily).
+- Discharge of Anions (To Anode):
+  An anion which is HIGHER in the series is discharged in preference to another which is lower in the series because the less electronegative anions lose electrons more readily.
+
+--------------------------------------------------------------------------------
+2. CONCENTRATION OF IONS
+--------------------------------------------------------------------------------
+- If other conditions are equal, increasing the concentration of a given ion tends to promote its discharge from solution.
+- Important Qualification: The influence of concentration, however, is effective ONLY when the competing ions are CLOSELY POSITIONED in the electrochemical series (e.g., Cl- and OH- in concentrated NaCl solution / brine, where Cl- is discharged in preference to OH-; whereas Na+ and H+ are far apart in the series, so H+ is still discharged in preference to Na+).
+
+--------------------------------------------------------------------------------
+3. NATURE OF ELECTRODES
+--------------------------------------------------------------------------------
+- Inert Electrodes:
+  Electrodes which take no part in the electrolytic reaction are described as INERT ELECTRODES.
+  * PLATINUM and CARBON (graphite) usually behave as inert electrodes.
+  * Chemical Attack Exceptions: Platinum is attacked by liberated CHLORINE, and carbon (graphite) is attacked by liberated OXYGEN.
+- Active / Reactive Electrodes:
+  Some electrodes may also influence the ionic discharge because they possess similar characteristics with the ions in the electrolyte (e.g., a copper anode in aqueous CuSO4 dissolves into Cu2+ ions rather than discharging OH- or SO4^2-).
+
+
+--------------------------------------------------------------------------------
+### 5.5 ELECTROLYSIS OF SOME SPECIFIED ELECTROLYTES
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+1. ELECTROLYSIS OF ACIDIFIED WATER (DILUTE H2SO4)
+--------------------------------------------------------------------------------
+* Electrolyte Preparation & Electrodes:
+  Acidified water is made by adding a few drops of H2SO4 to water. Both electrodes (anodic limb and cathodic limb in a Hofmann voltameter) are PLATINUM FOILS.
+
+* Ions Present in the Electrolyte:
+  +---------------------------+-----------------------+-----------------------+
+  | Source                    | H2SO4                 | H2O                   |
+  +---------------------------+-----------------------+-----------------------+
+  | Cations                   | 2H+(aq)               | H+(aq)                |
+  | Anions                    | SO4^2-(aq)            | OH-(aq)               |
+  | Concentration of ions     | High                  | Low                   |
+  +---------------------------+-----------------------+-----------------------+
+
+* At the Cathode (Cathodic Limb - Hydrogen liberated):
+  H+ which is the only cation present acquires an electron each to form neutral hydrogen atoms. The atoms recombine in pairs to produce diatomic hydrogen molecules:
+      H+(aq) + e- -> H
+      H + H -> H2(g)
+
+* At the Anode (Anodic Limb - Oxygen liberated):
+  Both SO4^2- and OH- migrate to the anode, but OH- being less electronegative (higher in the electrochemical series) is preferentially discharged. Each OH- loses its electron to the anode to become a neutral OH group which combines in pairs to form a molecule of water and one atom of oxygen. The oxygen atoms, being unstable, combine in pairs to form molecules of gaseous oxygen:
+      OH-(aq) -> OH + e-
+      OH + OH -> H2O(l) + O
+      O + O -> O2(g)
+
+* SUMMARY OF THE REACTIONS (Acidified Water):
+  - Cathodic half reaction:
+        4H+(aq) + 4e- -> 2H2(g)
+  - Anodic half reaction:
+        4OH-(aq) -> 2H2O(l) + 4e- + O2(g)
+  - Overall reaction:
+        4H2O(l) -> 4H+(aq) + 4OH-(aq) -> 2H2(g) + O2(g) + 2H2O(l)
+        (Net: 2H2O(l) -> 2H2(g) + O2(g) -> 2 volumes of H2 at cathode : 1 volume of O2 at anode)
+
+* Effect on the Electrolyte:
+  - During the electrolysis, the ionic equilibrium of water is disturbed by the discharge of OH-. This is corrected by the ionization of more molecules of water:
+        H2O(l) -> H+(aq) + OH-(aq)
+  - The total amount of acid (H2SO4) in the solution remains unchanged at the end of the electrolysis, but its CONCENTRATION INCREASES due to the removal of water molecules.
+
+--------------------------------------------------------------------------------
+2. ELECTROLYSIS OF COPPER(II) TETRAOXOSULPHATE(VI) SOLUTION (CuSO4)
+--------------------------------------------------------------------------------
+* Ions Present in the Electrolyte:
+  +---------------------------+-----------------------+-----------------------+
+  | Source                    | CuSO4                 | H2O                   |
+  +---------------------------+-----------------------+-----------------------+
+  | Cations                   | Cu2+(aq)              | H+(aq)                |
+  | Anions                    | SO4^2-(aq)            | OH-(aq)               |
+  | Concentration of ions     | High                  | Low                   |
+  +---------------------------+-----------------------+-----------------------+
+
+* At the Cathode (Copper, Carbon, or Platinum):
+  Cu2+ ions are discharged preferentially (lower than H+ in the electrochemical series) as they acquire two electrons each from the cathode to be deposited as metallic copper on the cathode, thereby making the cathode grow thicker:
+      Cu2+(aq) + 2e- -> Cu(s)
+  (The reaction at the cathode is the same whether the cathode used is copper, carbon, or platinum).
+
+* CASE A: At the Anode (When Using Carbon or Platinum Inert Electrodes):
+  - OH- is discharged in preference to SO4^2-, and oxygen gas is given up. The concentration of ions is less important than their position in the electrochemical series:
+        OH-(aq) -> OH + e-
+        OH + OH -> H2O(l) + O
+        O + O -> O2(g)
+  - Summary of the Reactions (Carbon or Platinum Anode):
+    * Cathodic half reaction:  2Cu2+(aq) + 4e- -> 2Cu(s)
+    * Anodic half reaction:    4OH-(aq) -> 2H2O(l) + O2(g) + 4e-
+    * Overall reaction:        2Cu2+(aq) + 4OH-(aq) -> 2Cu(s) + 2H2O(l) + O2(g)
+  - Effect on the Electrolyte (Carbon or Platinum Anode):
+    As the Cu2+ and OH- are gradually discharged, the solution becomes acidic with H2SO4 due to the H+ and the SO4^2- which remain in the solution. This is noticed in the FADING AWAY OF THE BLUE COLOUR of CuSO4. If we continue to pass a current through the solution after all Cu2+ is discharged, the electrolysis of the dilute acid (H2SO4) will occur, yielding hydrogen at the cathode and oxygen at the anode.
+
+* CASE B: At the Anode (When Using a Copper Anode):
+  - The dissolution of the metallic copper atoms on the surface of the anode as ions leaving their electrons behind (discharge/formation of Cu2+) is favoured because it requires the least energy, so NO ions from solution (neither OH- nor SO4^2-) are discharged:
+        Cu(s) -> Cu2+(aq) + 2e-
+  - Effect on the Electrolyte (Copper Anode):
+    For each atom of copper deposited at the cathode, one atom of copper is dissolved from the anode to form Cu2+. There is NO CHANGE in the composition or blue colour of the electrolyte since copper is merely transferred from the anode to the cathode during electrolysis:
+        Anode: Cu(s)  ---(-2e-)--->  Electrolyte: Cu2+(aq)  ---(+2e-)--->  Cathode: Cu(s)
+
+--------------------------------------------------------------------------------
+3. ELECTROLYSIS OF CONCENTRATED SODIUM CHLORIDE SOLUTION (BRINE)
+--------------------------------------------------------------------------------
+* Electrolyte: Concentrated aqueous NaCl solution (Brine).
+* Ions Present in the Electrolyte:
+  +---------------------------+-----------------------+-----------------------+
+  | Source                    | NaCl (conc.)          | H2O                   |
+  +---------------------------+-----------------------+-----------------------+
+  | Cations                   | Na+(aq)               | H+(aq)                |
+  | Anions                    | Cl-(aq)               | OH-(aq)               |
+  | Concentration of ions     | High                  | Low                   |
+  +---------------------------+-----------------------+-----------------------+
+
+* At the Cathode:
+  H+(aq) is preferentially discharged over Na+(aq) because H+ is much lower than Na+ in the electrochemical series (wide separation in the series overrides the high concentration of Na+):
+      H+(aq) + e- -> H
+      H + H -> H2(g)
+      Cathodic half reaction: 2H+(aq) + 2e- -> H2(g)   (Hydrogen gas liberated)
+
+* At the Anode:
+  Cl-(aq) is preferentially discharged over OH-(aq) because Cl- is in HIGH CONCENTRATION and Cl- and OH- are closely positioned in the electrochemical series:
+      Cl-(aq) -> Cl + e-
+      Cl + Cl -> Cl2(g)
+      Anodic half reaction: 2Cl-(aq) -> Cl2(g) + 2e-   (Chlorine gas liberated)
+
+* Summary of the Reactions (Electrolysis of Brine):
+  - Cathodic half reaction:  2H+(aq) + 2e- -> H2(g)
+  - Anodic half reaction:    2Cl-(aq) -> Cl2(g) + 2e-
+  - Overall ionic reaction:  2H+(aq) + 2Cl-(aq) -> H2(g) + Cl2(g)
+  - Overall molecular reaction: 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + H2(g) + Cl2(g)
+
+* Effect on the Electrolyte (What is Left Over):
+  As H+ and Cl- ions are discharged and removed as H2(g) and Cl2(g), Na+ and OH- ions remain behind in the solution. Thus, the solution left over is an ALKALINE (basic) solution of SODIUM HYDROXIDE (NaOH).
+
+
+--------------------------------------------------------------------------------
+### 5.6 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEKS 5 & 6)
+--------------------------------------------------------------------------------
+* CLASS WORK:
+  1. Explain what happens at the electrodes during the electrolysis of acidified water:
+     - At the cathode: H+(aq) ions migrate to the negative cathode, gain electrons (reduction), and are discharged as hydrogen gas: 4H+(aq) + 4e- -> 2H2(g).
+     - At the anode: Both SO4^2- and OH- migrate to the positive anode, but OH- is preferentially discharged (oxidation) because it is higher in the electrochemical series, liberating oxygen gas and water: 4OH-(aq) -> 2H2O(l) + O2(g) + 4e-.
+  2. Describe the nature of what is left over after the electrolysis of acidified water:
+     - Since water molecules are decomposed into H2 and O2 gases while the total amount of H2SO4 remains unchanged, the liquid left over is a MORE CONCENTRATED solution of tetraoxosulphate(VI) acid (H2SO4).
+  3. Write the reaction equations of what happens at the electrodes during the electrolysis of brine:
+     - At the cathode (Reduction): H+(aq) + e- -> H; H + H -> H2(g)  [or 2H+(aq) + 2e- -> H2(g)]
+     - At the anode (Oxidation): Cl-(aq) -> Cl + e-; Cl + Cl -> Cl2(g)  [or 2Cl-(aq) -> Cl2(g) + 2e-]
+     - Overall equation: 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + H2(g) + Cl2(g).
+  4. Describe the nature of what is left over after the electrolysis of brine:
+     - Because H+ and Cl- are discharged, Na+ and OH- ions remain in solution, leaving behind a strongly ALKALINE (basic) solution of sodium hydroxide (NaOH).
+
+* ASSIGNMENT:
+  1 & 2. Half-equations for the discharge/liberation of specified substances, type of reaction, and electrode where formed:
+     (i)   Chlorine gas (Cl2):
+           - Half-equation: 2Cl-(aq) -> Cl2(g) + 2e-
+           - Type of reaction: Oxidation | Electrode: Anode (positive electrode)
+     (ii)  Hydrogen gas (H2):
+           - Half-equation: 2H+(aq) + 2e- -> H2(g)
+           - Type of reaction: Reduction | Electrode: Cathode (negative electrode)
+     (iii) Copper metal (Cu):
+           - Half-equation: Cu2+(aq) + 2e- -> Cu(s)
+           - Type of reaction: Reduction | Electrode: Cathode (negative electrode)
+     (iv)  Oxygen gas (O2):
+           - Half-equation: 4OH-(aq) -> 2H2O(l) + O2(g) + 4e-  (or 2O^2- -> O2(g) + 4e-)
+           - Type of reaction: Oxidation | Electrode: Anode (positive electrode)
+     (v)   Aluminium metal (Al):
+           - Half-equation: Al3+(l) + 3e- -> Al(l)
+           - Type of reaction: Reduction | Electrode: Cathode (negative electrode)
+
+  3. Describe in detail the electrolysis of dilute silver trioxonitrate(V) solution (AgNO3) using carbon electrodes:
+     - Ions present: Ag+(aq) and NO3-(aq) from AgNO3; H+(aq) and OH-(aq) from H2O.
+     - At the Cathode (Carbon): Both Ag+ and H+ migrate to the cathode. Ag+ is lower than H+ in the electrochemical series, so Ag+ is preferentially discharged (reduced) and deposited as metallic silver:
+           Ag+(aq) + e- -> Ag(s)
+     - At the Anode (Carbon): Both NO3- and OH- migrate to the anode. OH- is higher than NO3- in the electrochemical series, so OH- is preferentially discharged (oxidized) to liberate oxygen gas:
+           4OH-(aq) -> 2H2O(l) + O2(g) + 4e-
+     - Overall Reaction:
+           Cathodic half-reaction (x4): 4Ag+(aq) + 4e- -> 4Ag(s)
+           Anodic half-reaction:        4OH-(aq) -> 2H2O(l) + O2(g) + 4e-
+           Overall ionic equation:      4Ag+(aq) + 4OH-(aq) -> 4Ag(s) + 2H2O(l) + O2(g)
+           Overall molecular equation:  4AgNO3(aq) + 2H2O(l) -> 4Ag(s) + 4HNO3(aq) + O2(g)
+     - Nature of Solution Left Over: As Ag+ and OH- are discharged, H+ and NO3- remain in solution, making the resulting solution ACIDIC with trioxonitrate(V) acid (HNO3).
+
+
+================================================================================
+MODULE 6: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 QUICK REFERENCE: CORE GENERAL, PHYSICAL & ELECTROCHEMISTRY CONCEPTS
 --------------------------------------------------------------------------------
 
 1. Johann Wolfgang Döbereiner's Law of Triads (1829):
@@ -1224,7 +1676,7 @@ MODULE 5: HIGH-YIELD CHEMISTRY CBT EXAM MASTER DRILLS
     - The final equation must contain OH- and H2O (never free H+ ions in alkaline medium).
 
 ================================================================================
-MODULE 6: COMPREHENSIVE CHEMISTRY ACRONYMS, ABBREVIATIONS & CODES
+MODULE 7: COMPREHENSIVE CHEMISTRY ACRONYMS, ABBREVIATIONS & CODES
 ================================================================================
 1. IUPAC: International Union of Pure and Applied Chemistry.
 2. STP: Standard Temperature and Pressure (0°C / 273.15 K, 1 atm / 101.325 kPa; molar gas volume = 22.4 dm³/mol).
@@ -1247,7 +1699,7 @@ MODULE 6: COMPREHENSIVE CHEMISTRY ACRONYMS, ABBREVIATIONS & CODES
 
 
 ================================================================================
-MODULE 7: COMPLETE CHRONOLOGY OF CHEMICAL DISCOVERIES, SCIENTISTS & MILESTONES
+MODULE 8: COMPLETE CHRONOLOGY OF CHEMICAL DISCOVERIES, SCIENTISTS & MILESTONES
 ================================================================================
 - 1661: Robert Boyle publishes The Sceptical Chymist, defining chemical elements and disproving the classical Greek four-element theory.
 - 1789: Antoine Lavoisier publishes Traité Élémentaire de Chimie, formulating the Law of Conservation of Mass and publishing the first modern list of 33 elements.
@@ -1266,8 +1718,93 @@ MODULE 7: COMPLETE CHRONOLOGY OF CHEMICAL DISCOVERIES, SCIENTISTS & MILESTONES
 
 
 ================================================================================
-MODULE 8: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+MODULE 9: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
+[⭐ COVERS WEEKS 1-9: Periodic Table, Periodic Trends, Oxidation States, Redox, Balancing, Electrolysis, Faraday's Laws, Electrode Potentials & Cells]
 ================================================================================
+
+HOW TO USE THIS MODULE:
+  1. Read the question and spot the TRIGGER KEYWORDS (Section 9.0 is a quick lookup table).
+  2. Jump to the matching RECIPE.
+  3. Follow the steps in order, show every line of working, and finish with the correct UNIT and SIGN.
+  4. Do the FINAL CHECK listed at the end of each recipe before moving on.
+
+
+--------------------------------------------------------------------------------
+### 9.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+--------------------------------------------------------------------------------
+IF THE QUESTION SAYS...                                            USE
+-----------------------------------------------------------------  -----------------
+"oxidation number / state of ..." , "underlined element"           RECIPE 1
+"is it a redox reaction?", "which is oxidized / reduced?",         RECIPE 2
+"identify oxidizing / reducing agent"
+"balance ... acidic medium / acidified"                            RECIPE 3
+"balance ... basic / alkaline medium", "in the presence of OH-"    RECIPE 4
+"balance the simple ionic equation" (no H+ / OH- needed)           RECIPE 5
+"predict the product at cathode / anode", "electrolysis of ..."    RECIPE 6
+"write the half-equation for the discharge of ..."                 RECIPE 7
+"mass deposited", "current of ... A for ... hours/minutes"         RECIPE 8
+"volume of gas liberated at s.t.p."                                RECIPE 9
+"gas collected over water", "at 51 C and 825 mmHg",                RECIPE 10
+"saturated vapour pressure", "non-s.t.p. conditions"
+"how long will it take", "calculate the time"                      RECIPE 11
+"calculate the current required", "amount of current"              RECIPE 12
+"relative atomic mass of the metal", "suggest the metal",          RECIPE 13
+"divalent metal deposited"
+"connected in series", "two voltammeters", "same quantity          RECIPE 14
+of electricity", "Faraday's 2nd law"
+"standard cell potential", "e.m.f. of the cell",                   RECIPE 15
+"which is anode / cathode in the cell", "E-cell"
+"find the electrode potential of ... given E-cell"                 RECIPE 16
+"cell notation", "represent the cell", "Zn | Zn2+ || Cu2+ | Cu"    RECIPE 17
+"electrolytic cell vs electrochemical cell", "primary vs           RECIPE 18
+secondary", "polarization", "local action"
+"atomic radius / ionization energy / electronegativity ...         RECIPE 19
+across the period / down the group"
+"maximum electrons in shell", "2n^2", "triad", "average            RECIPE 20
+of atomic masses"
+
+
+--------------------------------------------------------------------------------
+### 9.1 MASTER CONSTANTS & FORMULA SHEET (MEMORIZE)
+--------------------------------------------------------------------------------
+CONSTANTS:
+  - 1 Faraday (1F) = 96,500 C/mol  (exact value from e x N_A = 1.602 x 10^-19 x 6.02 x 10^23 = 96,488 C/mol; use 96,500 unless told otherwise)
+  - 1F = charge carried by ONE MOLE of electrons.
+  - Avogadro's number N_A = 6.02 x 10^23 per mol
+  - Molar volume of gas at s.t.p. (GMV) = 22.4 dm^3 = 22,400 cm^3
+  - S.T.P. = 0 C (273 K) and 760 mmHg (1 atm)
+  - Gas constant R = 0.082 atm dm^3 mol^-1 K^-1  (only when P in atm, V in dm^3, T in K)
+  - 1 atm = 760 mmHg
+  - E-standard of hydrogen electrode (2H+/H2) = 0.00 V
+  - Standard conditions for electrode potential: 1 mol/dm^3 ion solution, 25 C (298 K), 1 atm for gases.
+
+ELECTROLYSIS FORMULAS:
+  - Q = I x t             (Q in coulombs; I in amperes; t in SECONDS)
+  - Number of Faradays    = Q / 96,500
+  - Q = n(mol) x z x F    (z = number of electrons per ion/atom discharged = "valency")
+  - Moles of element      = Q / (z x 96,500) = (I x t) / (z x 96,500)
+  - Mass (g)              = (Molar mass x I x t) / (z x 96,500)
+  - Volume of gas at s.t.p. (dm^3) = (I x t x 22.4) / (z x 96,500)
+  - Faraday's 1st Law     : m is proportional to Q   =>   m = e x I x t   (e = electrochemical equivalent, g/C)
+  - Faraday's 2nd Law     : same Q through different electrolytes => moles discharged are INVERSELY proportional to ionic charge
+                            (1F discharges 1 mol of M+, 1/2 mol of M2+, 1/3 mol of M3+).
+  - Ideal gas law         : PV = nRT   ;   combined gas law  P1V1/T1 = P2V2/T2
+
+ELECTROCHEMICAL CELL FORMULAS:
+  - E-cell = E-cathode  -  E-anode          (use REDUCTION potentials from the table)
+  - E-cell = E-right half-cell  -  E-left half-cell   (RHE - LHE)
+  - E-cell = E-red  -  E-ox
+  - Cathode = MORE POSITIVE reduction potential (reduced).  Anode = MORE NEGATIVE reduction potential (oxidized).
+  - E-cell > 0  =>  reaction is SPONTANEOUS (electrochemical/galvanic cell works).
+  - E-cell must ALWAYS come out POSITIVE for a working galvanic cell; if negative, you swapped anode and cathode.
+
+KEY UNITS:
+  - Charge: coulomb (C)   | Current: ampere (A)   | Time: second (s)   | Ionization energy / electron affinity: kJ/mol
+  - Potential / e.m.f.: volt (V)   | Atomic radius: nm
+
+TIME CONVERSIONS:
+  - 1 min = 60 s ;  1 hr = 3,600 s ;  h hr m min s sec  =>  t = (h x 3600) + (m x 60) + s
+
 
 --------------------------------------------------------------------------------
 RECIPE 1: DETERMINING OXIDATION NUMBER (O.N.) OF AN ELEMENT
@@ -1275,91 +1812,625 @@ RECIPE 1: DETERMINING OXIDATION NUMBER (O.N.) OF AN ELEMENT
 1. TRIGGER KEYWORDS & EXAM CLUES:
    - "find the oxidation state / number of", "oxidation number of underlined element", "in KMnO4, K2Cr2O7, SO4^2-, NO3^-", "state whether the reaction is a redox reaction".
 2. FORMULAS & ASSIGNMENT RULES TO USE:
-   - Neutral Molecule Rule: Sum of all oxidation numbers in a neutral compound = 0 (Σ O.N. = 0).
-   - Polyatomic Ion Rule: Sum of all oxidation numbers in an ion = Charge of the ion (Σ O.N. = Charge).
-   - Priority Reference Values:
+   - Rule 1: Uncombined elements (Cl2, Zn, O2, S8) = 0.
+   - Rule 2 (Neutral compound): Sum of all oxidation numbers = 0.
+   - Rule 3 (Ion): Sum of all oxidation numbers = Charge of the ion (monatomic ion: Cl^- = -1, Ca^2+ = +2).
+   - Rule 4: The more electronegative atom takes the negative oxidation state (e.g. in OF2: F = -1, O = +2).
+   - Rule 5 (Fixed values):
      * Group 1 metals (Li, Na, K): ALWAYS +1.
      * Group 2 metals (Mg, Ca, Ba): ALWAYS +2.
-     * Aluminum: ALWAYS +3; Fluorine: ALWAYS -1.
-     * Hydrogen: +1 in non-metal compounds (H2O, HCl, NH3); -1 in metal hydrides (NaH, CaH2).
-     * Oxygen: -2 in standard oxides; -1 in peroxides (H2O2, Na2O2); +2 in OF2.
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Assign the unknown oxidation state as variable 'x'.
-   - Step 2: Write out the algebraic sum equating to 0 (for neutral) or to the ion charge.
-     * Example for Cr in Cr2O7^2-: 2(x) + 7(-2) = -2  =>  2x - 14 = -2  =>  2x = +12  =>  x = +6.
-     * Example for Mn in KMnO4: (+1) + x + 4(-2) = 0  =>  1 + x - 8 = 0  =>  x - 7 = 0  =>  x = +7.
-   - Step 3: Always write the answer with the explicit charge sign (+ or -), e.g., +6, +7.
+     * Aluminium: ALWAYS +3;  Fluorine: ALWAYS -1.
+     * Hydrogen: usually +1 (EXCEPT -1 in metal hydrides: NaH, CaH2).
+     * Chlorine: usually -1 (EXCEPT in compounds with O or F).
+     * Oxygen: usually -2 (EXCEPT -1 in peroxides H2O2, Na2O2; +2 in OF2).
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Let the unknown oxidation state be x.
+   - Step 2: Write the algebraic sum = 0 (neutral) or = ion charge.
+   - Step 3: Solve for x and always write the sign (+ or -).
+   WORKED EXAMPLES:
+     * Cr in Cr2O7^2-:  2x + 7(-2) = -2  =>  2x = +12  =>  x = +6.
+     * Mn in KMnO4:  (+1) + x + 4(-2) = 0  =>  x = +7.
+     * N in NO3^-:  x + 3(-2) = -1  =>  x = +5.
+     * S in H2SO4:  2(+1) + x + 4(-2) = 0  =>  x = +6.
+     * Mn in MnO2:  x + 2(-2) = 0  =>  x = +4.
+     * O in H2O2:  2(+1) + 2x = 0  =>  x = -1 (peroxide).
+4. FINAL CHECK: Add the oxidation numbers back up (remember to multiply by the number of atoms) and confirm the total equals 0 or the ion charge.
+
 
 --------------------------------------------------------------------------------
-RECIPE 2: BALANCING REDOX REACTIONS IN ACIDIC MEDIUM (HALF-REACTION METHOD)
+RECIPE 2: IDENTIFYING REDOX, OXIDATION, REDUCTION, OXIDIZING AGENT & REDUCING AGENT
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "identify the species oxidized / reduced", "name the oxidizing agent / reducing agent", "state whether the following is a redox reaction", "OIL RIG".
+2. THE FOUR DEFINITIONS (ANY ONE CAN BE USED):
+   +--------------------+-----------------------------------------+-----------------------------------------+
+   | BASIS              | OXIDATION                               | REDUCTION                               |
+   +--------------------+-----------------------------------------+-----------------------------------------+
+   | Oxygen / Hydrogen  | Gain of O  or  loss of H                | Loss of O  or  gain of H                |
+   | Electro-ve/+ve     | Gain of electronegative element or      | Loss of electronegative element or      |
+   |  elements          |  loss of electropositive element        |  gain of electropositive element        |
+   | Oxidation number   | O.N. INCREASES                          | O.N. DECREASES                          |
+   | Electrons          | LOSS of electrons                       | GAIN of electrons                       |
+   +--------------------+-----------------------------------------+-----------------------------------------+
+   MEMORY AID: OIL RIG  =  Oxidation Is Loss, Reduction Is Gain (of electrons).
+3. AGENT RULES:
+   - Oxidizing agent = electron ACCEPTOR = the species that is REDUCED (its O.N. falls).
+   - Reducing agent  = electron DONOR    = the species that is OXIDIZED (its O.N. rises).
+   - The agent is always the REACTANT species that undergoes the change (never the product).
+   - Common oxidizing agents: KMnO4, K2Cr2O7, Fe(III) compounds, conc. HNO3, conc. H2SO4, KIO3, I2, MnO2 (powdered), O2, Cl2.
+   - Common reducing agents: Fe(II) compounds, Sn(II) compounds, KI, conc. HCl, Na2S2O3, pure metals, carbon, H2, H2S, SO2.
+4. HOW TO DO IT (STEP-BY-STEP):
+   - Step 1: Assign oxidation numbers to EVERY atom on both sides.
+   - Step 2: If NO oxidation number changes  =>  NOT a redox reaction.
+   - Step 3: The element whose O.N. goes UP is oxidized  (its compound = reducing agent).
+   - Step 4: The element whose O.N. goes DOWN is reduced (its compound = oxidizing agent).
+   WORKED EXAMPLE: MnO2 + 4HCl -> MnCl2 + 2H2O + Cl2
+     * Mn: +4 -> +2 (decrease)  => Mn reduced; MnO2 is the OXIDIZING AGENT.
+     * Cl: -1 -> 0 (increase)   => Cl oxidized; HCl is the REDUCING AGENT.
+   WORKED EXAMPLE: 2Na + Cl2 -> 2NaCl
+     * Na: 0 -> +1 (oxidized, reducing agent);  Cl: 0 -> -1 (reduced, oxidizing agent).
+5. LABORATORY TESTS (identification keywords):
+   TEST FOR OXIDIZING AGENTS:
+     * Fe^2+ (FeCl2, green) turns REDDISH-BROWN (Fe^2+ -> Fe^3+).
+     * Moist starch-iodide paper turns BLUE-BLACK.
+     * H2S gives YELLOW deposit of sulphur.
+   TEST FOR REDUCING AGENTS:
+     * Purple acidified KMnO4 turns COLOURLESS (Mn^7+ -> Mn^2+).
+     * Orange acidified K2Cr2O7 turns GREEN (Cr^6+ -> Cr^3+).
+
+
+--------------------------------------------------------------------------------
+RECIPE 3: BALANCING REDOX REACTIONS IN ACIDIC MEDIUM (HALF-REACTION METHOD)
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
    - "balance redox reaction in acidic solution", "acidic medium", "using ion-electron half reaction method", "acidified potassium dichromate", "acidified potassium permanganate", "Cr2O7^2- + Fe^2+ -> Cr^3+ + Fe^3+".
 2. FORMULAS & ION BALANCING TOOLS:
-   - Acidic medium supplies: H2O (for Oxygen) and H+ (for Hydrogen), and e- (for Charge).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Split the unbalanced skeleton equation into two half-reactions:
-     * Oxidation Half-Reaction (increase in O.N., loss of e-)
-     * Reduction Half-Reaction (decrease in O.N., gain of e-)
-   - Step 2: Balance all atoms EXCEPT Oxygen and Hydrogen:
-     * (e.g. Cr2O7^2- has 2 Cr atoms on the left, so place a 2 before Cr^3+: Cr2O7^2- -> 2Cr^3+).
-   - Step 3: Balance Oxygen (O) atoms by adding H2O molecules to the oxygen-deficient side:
-     * (e.g. Cr2O7^2- has 7 O atoms on the left, so add 7H2O to the right: Cr2O7^2- -> 2Cr^3+ + 7H2O).
-   - Step 4: Balance Hydrogen (H) atoms by adding H+ ions to the hydrogen-deficient side:
-     * (e.g. Right side has 14 H from 7H2O, so add 14H+ to the left: Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O).
-   - Step 5: Balance net electrical charge by adding electrons (e-) to the more positive side:
-     * Left side charge: (-2) + 14(+1) = +12.
-     * Right side charge: 2(+3) + 7(0) = +6.
-     * Add 6e- to left side: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O.
-     * For oxidation: Fe^2+ -> Fe^3+ + e-.
-   - Step 6: Equalize the number of electrons in both half-reactions using the LCM:
-     * Multiply the Fe half-reaction by 6: 6Fe^2+ -> 6Fe^3+ + 6e-.
-   - Step 7: Add the two half-reactions together and cancel identical species (e- must cancel out completely!):
-     * FINAL BALANCED EQUATION: Cr2O7^2- + 14H+ + 6Fe^2+ -> 2Cr^3+ + 6Fe^3+ + 7H2O.
-   - Step 8: Final Check: verify both mass (atom count) and net charge balance on both sides (Left: -2 + 14 + 12 = +24; Right: 6 + 18 = +24).
+   - Acidic medium supplies: H2O (to balance Oxygen), H+ (to balance Hydrogen) and e- (to balance Charge).
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Assign oxidation numbers to the atoms that changed.
+   - Step 2: Split into two half-reactions (oxidation and reduction).
+   - Step 3: Balance all atoms EXCEPT H and O  (e.g. Cr2O7^2- -> 2Cr^3+).
+   - Step 4: Balance Oxygen by adding H2O to the oxygen-deficient side  (Cr2O7^2- -> 2Cr^3+ + 7H2O).
+   - Step 5: Balance Hydrogen by adding H+ to the hydrogen-deficient side  (Cr2O7^2- + 14H+ -> 2Cr^3+ + 7H2O).
+   - Step 6: Balance charge by adding e- to the MORE POSITIVE (or less negative) side:
+       * Left charge = (-2) + 14 = +12 ; Right charge = +6  => add 6e- to the LEFT:
+         Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O.
+       * Oxidation: Fe^2+ -> Fe^3+ + e-.
+   - Step 7: Multiply each half-reaction so the electrons are EQUAL (use the LCM):
+       * 6Fe^2+ -> 6Fe^3+ + 6e-.
+   - Step 8: Add the half-reactions and cancel the electrons and any repeated species:
+       * Cr2O7^2- + 14H+ + 6Fe^2+ -> 2Cr^3+ + 6Fe^3+ + 7H2O.
+   - Step 9: FINAL CHECK  -  atoms balance AND charge balances (Left: -2 + 14 + 12 = +24 ; Right: 6 + 18 = +24).
+4. WORKED EXAMPLE FROM CLASS (MnO4^- + H2S -> Mn^2+ + S8, acidic):
+   * Oxidation: 8H2S -> S8 + 16H+ + 16e-
+   * Reduction: MnO4^- + 8H+ + 5e- -> Mn^2+ + 4H2O
+   * LCM of 16 and 5 = 80  => multiply oxidation by 5 and reduction by 16.
+   * Add and cancel 80H+ from both sides.
+   * FINAL: 40H2S + 16MnO4^- + 48H+ -> 5S8 + 16Mn^2+ + 64H2O.
+5. WORKED EXAMPLE FROM CLASS (CH3OH + Cr2O7^2- -> CH2O + Cr^3+, acidic):
+   * Oxidation: CH3OH -> CH2O + 2H+ + 2e-   (x6)
+   * Reduction: Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O   (x2)
+   * Add and cancel: 6CH3OH + 2Cr2O7^2- + 16H+ -> 6CH2O + 4Cr^3+ + 14H2O
+   * Divide by 2 (lowest ratio): 3CH3OH + Cr2O7^2- + 8H+ -> 3CH2O + 2Cr^3+ + 7H2O.
+6. COMMON MISTAKES: forgetting to double Cr (2Cr^3+), adding electrons to the wrong side, not reducing the final coefficients to the lowest whole-number ratio.
+
 
 --------------------------------------------------------------------------------
-RECIPE 3: BALANCING REDOX REACTIONS IN BASIC / ALKALINE MEDIUM
+RECIPE 4: BALANCING REDOX REACTIONS IN BASIC / ALKALINE MEDIUM
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "balance redox reaction in basic medium", "alkaline medium / solution", "presence of OH- ions".
-2. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Follow all 7 steps of Recipe 2 to balance the reaction completely under ACIDIC conditions first.
-   - Step 2: Note the number of H+ ions present in the balanced acidic equation.
-   - Step 3: Add an EQUAL NUMBER of OH- ions to BOTH the left-hand side and the right-hand side.
-   - Step 4: On the side containing both H+ and OH-, combine them to form H2O: (H+ + OH- -> H2O).
-   - Step 5: Cancel duplicate H2O molecules appearing on both sides.
-   - Step 6: Verify: A basic redox equation must contain OH- and H2O, and NEVER free H+ ions!
+   - "balance redox reaction in basic medium", "alkaline medium / solution", "presence of OH- ions", "in base".
+2. HOW TO FIND IT (STEP-BY-STEP):
+   METHOD A (class method  -  OH- added directly while balancing each half-reaction):
+   - Step 1-3: Same as Recipe 3 (O.N., half-reactions, balance atoms except H and O).
+   - Step 4: Balance Oxygen by adding H2O to the oxygen-deficient side.
+   - Step 5: Balance Hydrogen by adding H2O to the hydrogen-deficient side AND the SAME number of OH- to the OPPOSITE side.
+   - Step 6: Balance charge with e-, equalize electrons (LCM), add, cancel repeated species.
+   METHOD B (acid first, then convert):
+   - Step 1: Balance completely as if in ACIDIC medium (Recipe 3).
+   - Step 2: Count the H+ in the balanced acidic equation.
+   - Step 3: Add the SAME number of OH- to BOTH sides.
+   - Step 4: On the side containing H+ and OH- together, combine them:  H+ + OH- -> H2O.
+   - Step 5: Cancel duplicate H2O molecules on both sides.
+   - FINAL RULE: A basic redox equation contains OH- and H2O, and NEVER free H+.
+3. WORKED EXAMPLE FROM CLASS (Cl2 -> Cl^- + OCl^-, alkaline; disproportionation):
+   * Oxidation: Cl2 + 4OH^- -> 2OCl^- + 2H2O + 2e-
+   * Reduction: Cl2 + 2e- -> 2Cl^-
+   * Electrons already equal (2e- each)  => just add.
+   * 2Cl2 + 4OH^- -> 2OCl^- + 2Cl^- + 2H2O  =>  divide by 2:
+   * FINAL: Cl2 + 2OH^- -> OCl^- + Cl^- + H2O.
+4. WORKED EXAMPLE FROM CLASS (Cr(OH)2 + Br2 -> CrO4^- + Br^-, alkaline, as written in class notes):
+   * Oxidation (x2): 2Cr(OH)2 + 4H2O + 12OH^- -> 2CrO4^- + 12H2O + 10e-
+   * Reduction (x5): 5Br2 + 10e- -> 10Br^-
+   * FINAL (as in class notes): 2Cr(OH)2 + 5Br2 + 12OH^- -> 2CrO4^- + 10Br^- + 8H2O.
+   * TEACHER NOTE: always follow the species/charges exactly as printed in your question or class notes.
+5. FINAL CHECK: no H+ anywhere; atoms and charge balance on both sides.
+
 
 --------------------------------------------------------------------------------
-RECIPE 4: FARADAY'S LAWS & ELECTROLYTIC CALCULATIONS
+RECIPE 5: BALANCING SIMPLE IONIC REDOX EQUATIONS (OXIDATION NUMBER / ELECTRON METHOD)
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "mass of substance deposited", "current of I amperes", "passed for t minutes / hours", "quantity of electricity Q", "Faraday constant F = 96,500 C/mol", "volume of gas liberated at STP".
-2. FORMULAS TO USE:
-   - Charge (Coulombs): Q = I * t  (where I is in Amperes, t MUST be in SECONDS)
-   - Mass Deposited (Faraday's Formula):
-     m = (Molar Mass * I * t) / (n * F) = (M * Q) / (n * F)
-     * where M = molar mass (g/mol), n = number of electrons transferred per mole of ion, F = 96,500 C/mol.
-   - Moles of Electrons (Faradays):
-     Number of Faradays = Q / 96,500 = (I * t) / 96,500
-   - Volume of Gas Liberated at STP:
-     Volume = (Moles of gas) × 22.4 dm³ (or 22,400 cm³)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: CONVERT TIME TO SECONDS:
-     * If given in minutes: multiply by 60.
-     * If given in hours: multiply by 3,600.
-   - Step 2: Compute charge: Q = I × t.
-   - Step 3: Identify n (valency / electrons transferred) from cathode half-reaction:
-     * Cu^2+ + 2e- -> Cu  =>  n = 2.
-     * Ag^+ + e- -> Ag  =>  n = 1.
-     * Al^3+ + 3e- -> Al  =>  n = 3.
-     * 2Cl^- -> Cl2 + 2e-  =>  n = 2 moles of e- per mole of Cl2 gas.
-     * 4OH^- -> 2H2O + O2 + 4e-  =>  n = 4 moles of e- per mole of O2 gas.
-   - Step 4: Substitute into m = (M × I × t) / (n × 96,500) and compute mass.
+   - "balance the simple ionic equation", "balance using the oxidation number method", no mention of acid or base, only simple ions (Fe^2+, Zn, Cu^2+, Cl^-).
+2. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Assign oxidation number per atom of every element that changed.
+   - Step 2: Separate the changes into half-reactions.
+   - Step 3: Balance each half-reaction:
+       (a) add coefficients to balance the atoms;
+       (b) add electrons to the side with more positive (or less negative) charge.
+   - Step 4: Multiply each half-reaction so electrons lost = electrons gained.
+   - Step 5: Add the two half-reactions and cancel electrons.
+   WORKED EXAMPLE: Zn + Cu^2+ -> Zn^2+ + Cu
+     * Zn -> Zn^2+ + 2e-   (oxidation)
+     * Cu^2+ + 2e- -> Cu   (reduction)
+     * Add: Zn + Cu^2+ -> Zn^2+ + Cu.
+   WORKED EXAMPLE: Fe^2+ + Ce^4+ -> Fe^3+ + Ce^3+  (already 1e- each)  =>  add directly.
+3. FINAL CHECK: charge on left = charge on right.
+
+
+--------------------------------------------------------------------------------
+RECIPE 6: PREDICTING ELECTROLYSIS PRODUCTS (PREFERENTIAL DISCHARGE)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "predict the products at the cathode and anode", "electrolysis of ... solution using platinum / carbon / copper electrodes", "which ion is discharged", "preferential discharge", "brine", "acidified water".
+2. DEFINITIONS TO REMEMBER:
+   - Cathode = NEGATIVE electrode (connected to negative terminal) = REDUCTION = attracts CATIONS (+).
+   - Anode   = POSITIVE electrode (connected to positive terminal) = OXIDATION = attracts ANIONS (-).
+   - Inert electrodes (take no part): platinum and carbon (graphite).
+   - Active electrodes: Cu, Ag, etc. (the anode dissolves if it is the same metal as the cation).
+3. THREE FACTORS THAT DECIDE DISCHARGE (IN ORDER OF IMPORTANCE):
+   (i) Position of the ion in the electrochemical series.
+   (ii) Concentration of the ion (only matters when the competing ions are close together in the series).
+   (iii) Nature of the electrode.
+4. ELECTROCHEMICAL SERIES (as in class notes):
+   CATIONS (to cathode):  K+  Na+  Mg2+  Al3+  Zn2+  Fe2+  Sn2+  Pb2+  H+  Cu2+  Hg2+  Ag+  Au+
+   ANIONS  (to anode):    OH-  I-  Br-  Cl-  NO3-  SO4^2-  F-
+   RULES:
+   - CATHODE: the cation LOWER in the series is discharged first (Ag+ > Cu2+ > H+ > Pb2+ > ... > Na+ > K+).
+   - ANODE: the anion HIGHER in the series is discharged first (OH- > I- > Br- > Cl- > NO3- > SO4^2- > F-).
+5. HOW TO FIND THE PRODUCTS (STEP-BY-STEP):
+   - Step 1: List ALL ions present (from the electrolyte AND from water: H+ and OH-).
+   - Step 2: Cathode  -> pick the cation lowest in the series  => metal (or H2 if H+ wins).
+   - Step 3: Anode    -> pick the anion highest in the series   => gas (O2 if OH-; Cl2 if Cl-).
+   - Step 4: Check the electrode: if the anode is Cu in CuSO4 solution, the anode DISSOLVES (Cu -> Cu^2+ + 2e-) and no anion is discharged.
+   - Step 5: State what is left in solution.
+6. QUICK PRODUCT TABLE:
+   +----------------------------------+------------------------+------------------------+------------------------------+
+   | ELECTROLYTE / ELECTRODES         | CATHODE PRODUCT        | ANODE PRODUCT          | LEFT IN SOLUTION             |
+   +----------------------------------+------------------------+------------------------+------------------------------+
+   | Acidified water (H2SO4), Pt      | H2 gas                 | O2 gas                 | Same acid, MORE concentrated |
+   | CuSO4(aq), Pt or C               | Cu metal (pink-brown)  | O2 gas                 | H2SO4 (blue colour fades)    |
+   | CuSO4(aq), Cu electrodes         | Cu deposited           | Cu anode dissolves     | No change in composition     |
+   | Conc. NaCl (brine), C anode,     | Na/Hg (sodium amalgam) | Cl2 gas                | NaOH (after amalgam reacts   |
+   | Hg cathode (Kellner-Solvay)      |                        |                        | with water; H2 also formed)  |
+   | Dilute AgNO3, carbon             | Ag metal (silver)      | O2 gas                 | HNO3 (acidic solution)       |
+   | AgNO3(aq), Ag anode (plating)    | Ag deposited on object | Ag anode dissolves     | No change                    |
+   +----------------------------------+------------------------+------------------------+------------------------------+
+7. SPECIAL CASE  -  BRINE IN THE KELLNER-SOLVAY (MERCURY CATHODE) CELL:
+   - Anode (graphite): 2Cl^- -> Cl2 + 2e-   (written in class as Cl^- -> Cl + e- ; Cl + Cl -> Cl2).
+   - Cathode (flowing mercury): Na^+ + e- + Hg -> Na/Hg (sodium amalgam).
+   - Amalgam + water:  2Na/Hg + 2H2O -> 2NaOH + H2 + 2Hg  (Hg is recycled).
+   - Products: Cl2, H2 and conc. NaOH.
+8. FINAL CHECK: Cathode product should be a metal or H2; anode product a non-metal gas (unless the anode dissolves).
+
+
+--------------------------------------------------------------------------------
+RECIPE 7: WRITING HALF-EQUATIONS FOR ELECTRODE REACTIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "write the half-equation for the discharge / liberation of ...", "state the electrode in which each is formed", "state the type of reaction".
+2. RULES:
+   - CATHODE: positive ions GAIN electrons  =>  REDUCTION.   Mn+ + ne- -> M
+   - ANODE:   negative ions LOSE electrons  =>  OXIDATION.   Xn- -> X + ne-
+   - Electrons go on the LEFT at the cathode and on the RIGHT at the anode.
+   - Balance atoms first, then charge.
+3. HALF-EQUATION BANK (ASSIGNMENT ANSWERS):
+   +---------------------+----------------------------------------------+-----------+-----------+
+   | SPECIES LIBERATED   | HALF-EQUATION                                | REACTION  | ELECTRODE |
+   +---------------------+----------------------------------------------+-----------+-----------+
+   | Chlorine gas        | 2Cl^-(aq) -> Cl2(g) + 2e-                    | Oxidation | Anode     |
+   | Hydrogen gas        | 2H+(aq) + 2e- -> H2(g)                       | Reduction | Cathode   |
+   | Copper metal        | Cu^2+(aq) + 2e- -> Cu(s)                     | Reduction | Cathode   |
+   | Oxygen gas          | 4OH^-(aq) -> 2H2O(l) + O2(g) + 4e-           | Oxidation | Anode     |
+   | Aluminium metal     | Al^3+ + 3e- -> Al(s)                         | Reduction | Cathode   |
+   | Silver metal        | Ag+(aq) + e- -> Ag(s)                        | Reduction | Cathode   |
+   | Sodium metal        | Na+ + e- -> Na                               | Reduction | Cathode   |
+   +---------------------+----------------------------------------------+-----------+-----------+
+   NOTE: Aluminium (and Na, K, Mg, Ca) are NOT obtained from aqueous solution (H+ wins); they are extracted from MOLTEN compounds.
+4. STEP-BY-STEP FOR ACIDIFIED WATER (H2SO4, Pt electrodes):
+   - Cathode:  4H+(aq) + 4e- -> 2H2(g)
+   - Anode:    4OH^-(aq) -> 2H2O(l) + O2(g) + 4e-
+   - Overall:  4H2O(l) -> 2H2(g) + O2(g) + 2H2O(l)   i.e.  2H2O -> 2H2 + O2
+   - Volume ratio of gases: H2 : O2 = 2 : 1.
+   - Acid is NOT used up; its concentration INCREASES as water is removed.
+5. STEP-BY-STEP FOR CuSO4 (Pt or carbon electrodes):
+   - Cathode:  2Cu^2+(aq) + 4e- -> 2Cu(s)
+   - Anode:    4OH^-(aq) -> 2H2O(l) + O2(g) + 4e-
+   - Overall:  2Cu^2+ + 4OH^- -> 2Cu + 2H2O + O2
+   - Solution becomes acidic (H2SO4); blue colour fades.
+6. STEP-BY-STEP FOR COPPER ANODE IN CuSO4 / PURIFICATION OF COPPER:
+   - Anode (impure Cu):  Cu(s) -> Cu^2+(aq) + 2e-
+   - Cathode (pure Cu):  Cu^2+(aq) + 2e- -> Cu(s)
+   - Impurities fall as anode mud.
+7. ELECTROPLATING (e.g. silver-plating a spoon):
+   - Cathode = the OBJECT to be plated (spoon); Anode = strip/rod of the PLATING metal (Ag); Electrolyte = soluble salt of the plating metal (AgNO3).
+   - Anode:  Ag(s) -> Ag+(aq) + e-    Cathode:  Ag+(aq) + e- -> Ag(s).
+   - For CHROMIUM plating an iron bar: cathode = iron bar; anode = chromium; electrolyte = soluble chromium salt (e.g. CrCl3 / Cr2(SO4)3). Cathode: Cr^3+ + 3e- -> Cr ; Anode: Cr -> Cr^3+ + 3e-.
+   - Purposes of plating: decoration and protection against corrosion.
+8. DILUTE AgNO3 WITH CARBON ELECTRODES (assignment):
+   - Ions: Ag+, NO3^- (from salt); H+, OH^- (from water).
+   - Cathode: Ag+ is lower than H+ in the series => Ag+(aq) + e- -> Ag(s)   (grey/silver deposit).
+   - Anode: OH^- is higher than NO3^- => 4OH^- -> 2H2O + O2 + 4e-   (O2 bubbles).
+   - Overall: 4Ag+ + 4OH^- -> 4Ag + 2H2O + O2.
+   - Solution left: HNO3 (becomes acidic).
+
+
+--------------------------------------------------------------------------------
+RECIPE 8: MASS OF A SUBSTANCE DEPOSITED (FARADAY'S 1st LAW)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "calculate the mass deposited at the cathode", "a current of ... A is passed for ... hours / minutes", "gold(III) salt", "1 Faraday = 96,500 C".
+2. FORMULA:
+   Mass = (Molar mass x I x t) / (z x 96,500)
+   where z = electrons per ion (read from the half-equation or the ion charge).
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Convert time to SECONDS.
+   - Step 2: Q = I x t.
+   - Step 3: Write the cathode half-equation to find z (Cu^2+ -> z=2 ; Ag+ -> z=1 ; Al^3+ -> z=3 ; Au^3+ -> z=3).
+   - Step 4: Moles of metal = Q / (z x 96,500).
+   - Step 5: Mass = moles x molar mass.
+4. WORKED EXAMPLE (ASSIGNMENT Q1, WEEK 8): Mass of gold deposited when 8.3 A flows through gold(III) salt for 3 hr 32 min. [Au = 197]
+   * t = (3 x 3600) + (32 x 60) = 10,800 + 1,920 = 12,720 s
+   * Q = 8.3 x 12,720 = 105,576 C
+   * Au^3+ + 3e- -> Au  => z = 3
+   * Moles of Au = 105,576 / (3 x 96,500) = 0.3647 mol
+   * Mass = 0.3647 x 197 = 71.84 g   (ANSWER: about 71.8 g)
+5. FINAL CHECK: units are grams; answer is reasonable (1F deposits 1/z mol).
+
+
+--------------------------------------------------------------------------------
+RECIPE 9: VOLUME OF GAS LIBERATED AT S.T.P.
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "volume of oxygen / chlorine / hydrogen liberated at the anode / cathode", "at s.t.p.", "GMV = 22.4 dm^3".
+2. FORMULA:
+   Volume (dm^3) = [Q / (z x 96,500)] x 22.4        where z = electrons per MOLECULE of gas
+3. z VALUES PER MOLE OF GAS (MEMORIZE):
+   - O2 : 4OH^- -> 2H2O + O2 + 4e-   => z = 4  (1 mol O2 needs 4F = 386,000 C)
+   - H2 : 2H+ + 2e- -> H2            => z = 2  (1 mol H2 needs 2F = 193,000 C)
+   - Cl2: 2Cl^- -> Cl2 + 2e-         => z = 2  (1 mol Cl2 needs 2F = 193,000 C)
+4. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: t in seconds.  Step 2: Q = I x t.
+   - Step 3: Moles of gas = Q / (z x 96,500).
+   - Step 4: Volume = moles x 22.4 dm^3 (or x 22,400 cm^3).
+5. WORKED EXAMPLE (ASSIGNMENT Q2, WEEK 8): Volume of O2 at the anode when 3.3 A flows for 2 hr 40 min 55 s at s.t.p.
+   * t = 7,200 + 2,400 + 55 = 9,655 s
+   * Q = 3.3 x 9,655 = 31,861.5 C
+   * Moles of O2 = 31,861.5 / (4 x 96,500) = 0.08254 mol
+   * Volume = 0.08254 x 22.4 = 1.849 dm^3   (ANSWER: about 1.85 dm^3)
+6. SHORTCUT: 1 Faraday liberates 5.6 dm^3 of O2, 11.2 dm^3 of H2 or 11.2 dm^3 of Cl2 at s.t.p.
+   (22.4/4 = 5.6 ; 22.4/2 = 11.2).
+
+
+--------------------------------------------------------------------------------
+RECIPE 10: GAS VOLUME AT NON-S.T.P. CONDITIONS / GAS COLLECTED OVER WATER
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "collected over water", "at 51 C and 825 mmHg", "saturated vapour pressure (S.V.P.)", "at room temperature and pressure", "determine the volume of oxygen liberated at ... C and ... mmHg".
+2. FORMULAS:
+   - Dry gas pressure = Total pressure - Saturated vapour pressure   (ONLY for gas collected over water)
+   - Ideal gas law:  PV = nRT   (P in atm, V in dm^3, T in K, R = 0.082)
+   - OR combined gas law: P1V1/T1 = P2V2/T2  (convert s.t.p. volume to new conditions)
+   - Pressure conversion: P(atm) = P(mmHg) / 760
+   - T(K) = T(C) + 273
+3. METHOD 1  -  USING PV = nRT (to find MOLES from a gas volume, then Q):
+   - Step 1: Volume in dm^3 (cm^3 / 1000).
+   - Step 2: If over water: P = P-total - S.V.P.  (in mmHg), then convert to atm.
+   - Step 3: T in kelvin.
+   - Step 4: n = PV / RT.
+   - Step 5: Q = n x z x F.
+   - Step 6: t = Q / I.
+4. METHOD 2  -  USING COMBINED GAS LAW (to find a GAS VOLUME at non-s.t.p. conditions):
+   - Step 1: Find the volume at s.t.p. using Recipe 9 (V1, P1 = 760 mmHg, T1 = 273 K).
+   - Step 2: V2 = (P1 x V1 x T2) / (T1 x P2).
+   WORKED EXAMPLE (ASSIGNMENT Q2 of Faraday's 2nd law work): oxygen liberated in the series set-up (I = 3.2 A for 1 hr 20 min) at 51 C and 825 mmHg.
+     * t = 4,800 s ; Q = 3.2 x 4,800 = 15,360 C
+     * Moles of O2 = 15,360 / (4 x 96,500) = 0.03979 mol
+     * Volume at s.t.p. = 0.03979 x 22,400 = 891.4 cm^3
+     * T2 = 51 + 273 = 324 K ; P2 = 825 mmHg
+     * V2 = (760 x 891.4 x 324) / (273 x 825) = about 974.5 cm^3   (ANSWER: about 975 cm^3)
+5. CLASS EXAMPLE  -  FIND TIME FROM A GAS VOLUME OVER WATER (Week 8):
+   Question: 3 A is used to produce 450 cm^3 of O2 collected over water at 740 mmHg and 20 C by electrolysis of acidified water (S.V.P. at 20 C = 40 mmHg).
+   * V = 450 / 1000 = 0.45 dm^3
+   * P = 740 - 40 = 700 mmHg  =>  700 / 760 = 0.921 atm
+   * T = 20 + 273 = 293 K
+   * n = PV/RT = (0.921 x 0.45) / (0.082 x 293) = about 0.0172 mol of O2
+   * Q = n x z x F = 0.0172 x 4 x 96,500 = about 6,647 C   (teacher's value used n = 0.01722)
+   * t = Q / I = 6,647 / 3 = about 2,216 s   (teacher's answer: 2,216 seconds)
+   * NOTE: using n = 0.01725 (full calculator value) gives about 2,220 s. Small difference comes from rounding; use the rounding style your teacher used.
+6. FINAL CHECK: Did you subtract S.V.P. only when "over water" is stated? Did you convert mmHg to atm, cm^3 to dm^3 and C to K before using R = 0.082?
+
+
+--------------------------------------------------------------------------------
+RECIPE 11: FINDING TIME TAKEN (t)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "how long will it take", "calculate the time", "for how many seconds / minutes / hours".
+2. FORMULA:
+   t = Q / I = (z x F x moles) / I = (mass x z x 96,500) / (Molar mass x I)
+3. STEPS:
+   - Step 1: Moles required = mass / molar mass  (or from gas volume: V / 22.4 at s.t.p., or PV/RT).
+   - Step 2: Q = moles x z x 96,500.
+   - Step 3: t = Q / I  (answer in SECONDS; divide by 60 for minutes, by 3,600 for hours if asked).
+4. WORKED EXAMPLE: Time to deposit 1.08 g of silver using 2 A. [Ag = 108, z = 1]
+   * Moles = 1.08 / 108 = 0.01 mol
+   * Q = 0.01 x 1 x 96,500 = 965 C
+   * t = 965 / 2 = 482.5 s
+
+
+--------------------------------------------------------------------------------
+RECIPE 12: FINDING CURRENT REQUIRED (I)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "calculate the amount of current required", "what current is needed to deposit ... moles".
+2. FORMULA:
+   I = Q / t = (moles x z x 96,500) / t        (t in SECONDS)
+3. WORKED EXAMPLE (ASSIGNMENT Q3, WEEK 8): Current required to deposit 0.25 mol of silver in 3 hr 10 min 4 s. [Ag = 108, 1F = 96,500 C]
+   * t = (3 x 3600) + (10 x 60) + 4 = 10,800 + 600 + 4 = 11,404 s
+   * Ag+ + e- -> Ag  => z = 1
+   * Q = 0.25 x 1 x 96,500 = 24,125 C
+   * I = 24,125 / 11,404 = 2.115 A   (ANSWER: about 2.12 A)
+4. NOTE: If mass is given instead of moles, first compute moles = mass / molar mass.
+
+
+--------------------------------------------------------------------------------
+RECIPE 13: FINDING RELATIVE ATOMIC MASS & IDENTIFYING THE METAL
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "calculate the relative atomic mass of the metal", "suggest the metal", "divalent metal", "trivalent metal", "a metal X deposited".
+2. FORMULA:
+   Relative atomic mass (A) = (mass x z x 96,500) / (I x t) = (mass x z x 96,500) / Q
+   (divalent z = 2 ; monovalent z = 1 ; trivalent z = 3)
+3. WORKED EXAMPLE (ASSIGNMENT Q3, WEEK 8): 0.222 g of a divalent metal is deposited when 0.45 A flows for 25 minutes.
+   * t = 25 x 60 = 1,500 s
+   * Q = 0.45 x 1,500 = 675 C
+   * 2F ( = 193,000 C) deposits one mole of the divalent metal  =>  Mass of 1 mole = 0.222 x 193,000 / 675
+   * A = about 63.5   =>  the metal is COPPER (Cu = 63.5 / 64).
+4. FINAL CHECK: Compare your answer with the periodic table (Cu = 63.5, Zn = 65, Ni = 59, Pb = 207, Mg = 24, Ca = 40).
+
+
+--------------------------------------------------------------------------------
+RECIPE 14: ELECTROLYTES IN SERIES (FARADAY'S 2nd LAW)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "connected in series", "copper and silver voltammeters", "same quantity of electricity passes through", "ratio of masses".
+2. KEY IDEA: In series, the SAME current flows for the SAME time, so Q is the SAME in every cell.
+3. STEPS:
+   - Step 1: Compute Q = I x t once.
+   - Step 2: For each cell write the half-equation to find its z.
+   - Step 3: Compute mass of each substance with  m = (M x Q) / (z x 96,500).
+4. WORKED EXAMPLE (CLASS WORK, WEEK 8): Copper and silver voltammeters in series, 4 A for 1 hr. [Cu = 64, Ag = 108]
+   * Q = 4 x 3,600 = 14,400 C
+   * Copper: Cu^2+ + 2e- -> Cu  => z = 2  =>  m = (64 x 14,400) / (2 x 96,500) = 4.78 g
+   * Silver: Ag+ + e- -> Ag  => z = 1  =>  m = (108 x 14,400) / (1 x 96,500) = 16.12 g
+5. WORKED EXAMPLE (ASSIGNMENT, WEEK 8): Lead and aluminium voltammeters in series, 3.2 A for 1 hr 20 min. [Pb = 207, Al = 27]
+   * t = 4,800 s ; Q = 3.2 x 4,800 = 15,360 C
+   * Lead: Pb^2+ + 2e- -> Pb  (z = 2): m = (207 x 15,360) / (2 x 96,500) = 16.47 g
+   * Aluminium: Al^3+ + 3e- -> Al  (z = 3): m = (27 x 15,360) / (3 x 96,500) = 1.43 g
+6. RATIO SHORTCUT: moles deposited are in the ratio 1/z1 : 1/z2  (e.g. Ag : Cu = 1/1 : 1/2 = 2 : 1 by moles).
+
+
+--------------------------------------------------------------------------------
+RECIPE 15: STANDARD CELL POTENTIAL (E-CELL) & IDENTIFYING ANODE / CATHODE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "calculate the standard cell potential", "e.m.f. of the cell", "which metal is anode / cathode", "when the two half-cells are connected", "E-theta values are given".
+2. FORMULAS:
+   - E-cell = E-cathode - E-anode        (ALWAYS subtract the more negative from the more positive)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Write down E-theta for each half-cell (reduction potentials).
+   - Step 2: Decide anode and cathode:
+       METHOD 1 (reactivity series): the more reactive metal (higher in the series) is the ANODE; the less reactive is the CATHODE.
+       METHOD 2 (potentials): the MORE POSITIVE E-theta = CATHODE; the MORE NEGATIVE E-theta = ANODE.
+   - Step 3: E-cell = E-cathode - E-anode  (subtracting a negative number = ADDING its size).
+   - Step 4: Write the half-equations and overall equation:
+       ANODE (oxidation):   M(s) -> M^n+ + ne-    (electrode wears away; NEGATIVE electrode)
+       CATHODE (reduction): M^n+ + ne- -> M(s)    (electrode grows; POSITIVE electrode)
+   - Step 5: Electron flow = anode -> cathode through the external wire. Conventional current flows the opposite way.
+4. WORKED EXAMPLE (QUESTION 1, WEEK 9): Fe^2+/Fe = -0.44 V ; Cu^2+/Cu = +0.34 V.
+   * Cu is more positive => CATHODE ; Fe is more negative => ANODE.
+   * E-cell = (+0.34) - (-0.44) = +0.78 V.
+   * Overall: Fe + Cu^2+ -> Fe^2+ + Cu.
+5. WORKED EXAMPLE (QUESTION 2, WEEK 9): Al^3+/Al = -1.66 V ; Ag+/Ag = +0.80 V.
+   * Ag = CATHODE ; Al = ANODE.
+   * E-cell = (+0.80) - (-1.66) = +2.46 V.
+   * Overall (balanced): Al + 3Ag+ -> Al^3+ + 3Ag  (electrons: 3 lost by Al, 3 gained via 3Ag+).
+6. WORKED EXAMPLE (DANIELL CELL): Cu^2+/Cu = +0.34 V ; Zn^2+/Zn = -0.76 V.
+   * E-cell = 0.34 - (-0.76) = +1.10 V (cell reaction spontaneous).
+   * Anode: Zn -> Zn^2+ + 2e- ; Cathode: Cu^2+ + 2e- -> Cu ; Overall: Zn + Cu^2+ -> Zn^2+ + Cu.
+7. IMPORTANT: Do NOT multiply E-theta by the number of electrons or by the coefficients when balancing  -  potentials are intensive and are not scaled.
+8. FINAL CHECK: E-cell is POSITIVE. Anode = negative electrode; cathode = positive electrode.
+
+
+--------------------------------------------------------------------------------
+RECIPE 16: FINDING AN UNKNOWN ELECTRODE POTENTIAL FROM E-CELL
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "given E-cell = ... and E of one electrode, find the E of the other", "determine E-theta of Zn", "Zn/Zn2+ // Ag+/Ag".
+2. FORMULAS:
+   E-cell = E-cathode - E-anode          or          E-cell = E-RHE - E-LHE
+   Rearranged:  E-anode = E-cathode - E-cell        ;        E-cathode = E-cell + E-anode
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify the cathode (right-hand electrode, reduced) and anode (left-hand electrode, oxidized) from the cell notation.
+   - Step 2: Substitute known values into E-cell = E-cathode - E-anode.
+   - Step 3: Rearrange and solve, keeping signs.
+4. WORKED EXAMPLE (WEEK 9): Zn/Zn^2+ // Ag+/Ag ; E-cell = +1.56 V ; E-Ag = +0.80 V ; E-Zn = ?
+   * +1.56 = 0.80 - E-Zn
+   * E-Zn = 0.80 - 1.56 = -0.76 V
+5. FINAL CHECK: A metal that is the ANODE (oxidized) in a working cell has a more NEGATIVE potential than the cathode.
+
+
+--------------------------------------------------------------------------------
+RECIPE 17: CELL NOTATION (CELL DIAGRAM / REPRESENTATION)
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "represent the cell", "write the cell notation / diagram", "salt bridge", "||", "half-cell".
+2. FORMAT:
+   ANODE (oxidation, left)  |  anode solution  ||  cathode solution  |  CATHODE (reduction, right)
+   Zn(s) | Zn^2+(aq) || Cu^2+(aq) | Cu(s)
+   - Single bar  |  = phase boundary.
+   - Double bar  || = salt bridge.
+   - Electrons flow LEFT -> RIGHT (anode to cathode).
+3. SALT BRIDGE (filter paper soaked in NaCl, KCl or NH4NO3):
+   - Completes the electric circuit.
+   - Allows ions to move between the half-cells to maintain electrical neutrality.
+4. STANDARD HYDROGEN ELECTRODE (SHE): H2 gas at 1 atm, 25 C, bubbling around an inert platinum electrode in 1 mol/dm^3 H+  (2H+ + 2e- <-> H2) with E-theta = 0.00 V.
+   - If electrons flow FROM hydrogen electrode TO the metal  => E-theta of the metal is POSITIVE (e.g. Cu = +0.34 V).
+   - If electrons flow FROM the metal TO hydrogen electrode  => E-theta of the metal is NEGATIVE (e.g. Zn = -0.76 V).
+5. FACTORS AFFECTING ELECTRODE POTENTIAL:
+   (i) overall energy change (nature of the metal);  (ii) concentration of ions in solution;  (iii) temperature of the system.
+
+
+--------------------------------------------------------------------------------
+RECIPE 18: COMPARISON & DEFINITION QUESTIONS (ELECTROCHEMICAL CELLS)
+--------------------------------------------------------------------------------
+1. ELECTROCHEMICAL (GALVANIC / VOLTAIC) CELL vs ELECTROLYTIC CELL:
+   +-------------------------------------------+-------------------------------------------+
+   | ELECTROCHEMICAL CELL                      | ELECTROLYTIC CELL                         |
+   +-------------------------------------------+-------------------------------------------+
+   | Chemical reaction PRODUCES electricity    | Electricity is USED to cause a reaction   |
+   | Anode = NEGATIVE electrode                | Anode = POSITIVE electrode                |
+   | Cathode = POSITIVE electrode              | Cathode = NEGATIVE electrode              |
+   | Oxidation at anode ; reduction at cathode | Oxidation at anode ; reduction at cathode |
+   | Two half-cells + salt bridge              | One compartment, NO salt bridge           |
+   | Spontaneous                               | Non-spontaneous (needs external energy)   |
+   +-------------------------------------------+-------------------------------------------+
+   KEY CONSTANT: in BOTH cells oxidation is ALWAYS at the ANODE and reduction ALWAYS at the CATHODE.
+   (Mnemonic: AN OX, RED CAT  - Anode = Oxidation ; Reduction = Cathode.)
+2. PRIMARY vs SECONDARY CELLS:
+   - Primary: irreversible chemical change; NOT rechargeable; short life span (Daniell cell, Leclanche cell).
+   - Secondary: rechargeable by passing current backwards; longer life; higher voltage (lead accumulator / car battery).
+3. DEFECTS OF CELLS & THEIR PREVENTION:
+   - POLARIZATION: H2 bubbles collect on the positive electrode and insulate it  => prevent by brushing the plate or using a DEPOLARIZER such as MnO2 (oxidizes H2 to water).
+   - LOCAL ACTION: impure zinc wears away in the acid  => prevent by cleaning zinc with H2SO4 and AMALGAMATING with mercury.
+4. CELL REACTIONS TO MEMORIZE:
+   - DANIELL CELL (primary, e.m.f. about 1.1 V): Anode Zn -> Zn^2+ + 2e- ; Cathode Cu^2+ + 2e- -> Cu.
+   - LECLANCHE CELL (primary): Anode Zn -> Zn^2+ + 2e- ; Cathode 2NH4+ + 2e- -> 2NH3 + H2 ; MnO2 removes H2. Electrolyte NH4Cl (solution or paste); carbon rod cathode.
+   - LEAD ACCUMULATOR (secondary, car battery), electrolyte dilute H2SO4:
+       DISCHARGING:  Anode  Pb -> Pb^2+ + 2e- , then Pb^2+ + SO4^2- -> PbSO4
+                     Cathode PbO2 + 4H+ + 2e- -> Pb^2+ + 2H2O , then Pb^2+ + SO4^2- -> PbSO4
+                     Acid density drops to 1.15 g/cm^3 ; e.m.f. drops to 1.8 V.
+       RECHARGING:   Reactions reverse (it becomes an electrolytic cell); acid density returns to 1.25 g/cm^3 ; e.m.f. returns to 2.2 V.
+       Over-discharging leaves hardened PbSO4 that cannot be removed (shortens battery life); over-charging releases gases from the electrolyte.
+
+
+--------------------------------------------------------------------------------
+RECIPE 19: PERIODIC TRENDS  -  IDENTIFICATION KEYWORDS & TREND RULES
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "increases / decreases across the period", "down the group", "arrange in order of increasing ...", "which has the largest radius / highest ionization energy / highest electronegativity?"
+2. TREND SUMMARY TABLE:
+   +----------------------------+----------------------------+------------------+
+   | PROPERTY                   | ACROSS A PERIOD (L -> R)   | DOWN A GROUP     |
+   +----------------------------+----------------------------+------------------+
+   | Atomic radius              | DECREASES                  | INCREASES        |
+   | Ionic radius               | Decreases (cations, then   | INCREASES        |
+   |                            | anions, with a jump at     |                  |
+   |                            | the change cation/anion)   |                  |
+   | First ionization energy    | INCREASES                  | DECREASES        |
+   | Electron affinity          | INCREASES                  | DECREASES        |
+   | Electronegativity          | INCREASES                  | DECREASES        |
+   +----------------------------+----------------------------+------------------+
+3. REASONS (EXAM ANSWERS):
+   - Atomic radius DECREASES across the period because the nuclear charge (number of protons) increases while the electrons are added to the SAME shell, so the nucleus pulls the electrons closer.
+   - Atomic radius INCREASES down the group because extra electron shells are added and the screening (shielding) effect of inner electrons increases.
+   - Ionization energy increases across the period because of decreasing atomic radius and increasing nuclear charge; it decreases down a group because of increasing atomic radius and screening.
+   - Positive ions are SMALLER than their atoms (electrons removed, shell lost / more nuclear pull); negative ions are LARGER than their atoms (extra electrons repel).
+4. DEFINITIONS TO LEARN:
+   - Periodic Law: properties of elements are a function of (periodic functions of) their atomic numbers (Moseley).
+   - Periodicity: recurrence of similar phenomena at regular intervals in the periodic table.
+   - Atomic radius: half the internuclear (bond) distance between two identical covalently bonded atoms.
+   - Ionic radius: half the internuclear distance between two neighbouring ions in a crystalline salt.
+   - First ionization energy: minimum energy needed to remove the most loosely bound valence electron from a gaseous atom in its ground state (kJ/mol).
+   - Electron affinity: energy released/changed when a neutral gaseous atom gains an electron to form a univalent negative ion (kJ/mol).
+   - Electronegativity: the ability of an atom in a covalent bond to attract electrons to itself.
+5. THREE FACTORS AFFECTING IONIZATION ENERGY: (i) distance of outermost electron from nucleus; (ii) size of positive nuclear charge; (iii) screening effect of inner electrons.
+
+
+--------------------------------------------------------------------------------
+RECIPE 20: ELECTRONIC STRUCTURE & CLASSIFICATION CALCULATIONS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS: "maximum number of electrons in the nth shell", "2n^2", "K, L, M, N shell", "Dobereiner's triad", "mean / average atomic mass of the first and third".
+2. MAXIMUM ELECTRONS IN A SHELL:  2n^2
+   +-------+-----------------+---------------------------+
+   | SHELL | ENERGY LEVEL n  | MAX ELECTRONS (2n^2)      |
+   +-------+-----------------+---------------------------+
+   | K     | 1               | 2(1)^2 = 2                |
+   | L     | 2               | 2(2)^2 = 8                |
+   | M     | 3               | 2(3)^2 = 18               |
+   | N     | 4               | 2(4)^2 = 32               |
+   +-------+-----------------+---------------------------+
+3. PERIOD NUMBER = number of electron shells; GROUP = number of valence electrons (same chemical properties in the same group).
+4. DOBEREINER'S TRIAD CHECK:  Middle atomic mass = (First + Third) / 2.
+   * Li, Na, K: (7 + 39) / 2 = 23 = Na.
+   * Cl, Br, I: (35.5 + 127) / 2 = 81.25  (close to Br = 80).
+
+
+--------------------------------------------------------------------------------
+### 9.2 STANDARD REDUCTION POTENTIALS TO KNOW (25 C, 1 M)  -  FROM CLASS TABLE
+--------------------------------------------------------------------------------
+   F2 + 2e- -> 2F-               +2.87 V     |  Cu^2+ + 2e- -> Cu            +0.34 V
+   Ag^2+ + e- -> Ag+             +1.99 V     |  2H+ + 2e- -> H2               0.00 V
+   Cl2 + 2e- -> 2Cl-             +1.36 V     |  Pb^2+ + 2e- -> Pb            -0.13 V
+   O2 + 4H+ + 4e- -> 2H2O        +1.23 V     |  Sn^2+ + 2e- -> Sn            -0.14 V
+   Br2 + 2e- -> 2Br-             +1.09 V     |  Ni^2+ + 2e- -> Ni            -0.23 V
+   Ag+ + e- -> Ag                +0.80 V     |  Fe^2+ + 2e- -> Fe            -0.44 V
+   Fe^3+ + e- -> Fe^2+           +0.77 V     |  Cr^3+ + 3e- -> Cr            -0.73 V
+   I2 + 2e- -> 2I-               +0.54 V     |  Zn^2+ + 2e- -> Zn            -0.76 V
+   O2 + 2H2O + 4e- -> 4OH-       +0.40 V     |  Al^3+ + 3e- -> Al            -1.66 V
+   Mg^2+ + 2e- -> Mg             -2.37 V     |  Na+ + e- -> Na               -2.71 V
+   Ca^2+ + 2e- -> Ca             -2.76 V     |  K+ + e- -> K                 -2.92 V
+   Li+ + e- -> Li                -3.05 V
+   TREND: More POSITIVE E-theta = stronger OXIDIZING agent (easily reduced). More NEGATIVE E-theta = stronger REDUCING agent (easily oxidized).
+
+
+--------------------------------------------------------------------------------
+### 9.3 SOLVED PRACTICE: BALANCED ANSWERS FOR WEEK 4 QUESTIONS (CHECKED)
+--------------------------------------------------------------------------------
+Acidic medium:
+   3.  40H2S + 16MnO4^- + 48H+ -> 5S8 + 16Mn^2+ + 64H2O    (class example)
+   5.  Cr2O7^2- + 14H+ + 6Fe^2+ -> 2Cr^3+ + 6Fe^3+ + 7H2O
+   6.  2HNO2 -> NO + NO2 + H2O     (HNO2 acts as both oxidizing and reducing agent: N +3 -> +2 and +4)
+   7.  5H2C2O4 + 2MnO4^- + 6H+ -> 10CO2 + 2Mn^2+ + 8H2O
+Alkaline medium:
+   Class example:  Cl2 + 2OH^- -> OCl^- + Cl^- + H2O
+   17. 2MnO4^- + 3SO3^2- + H2O -> 2MnO2 + 3SO4^2- + 2OH^-
+   (For other questions, apply Recipe 3/4 step by step and verify atoms and charge.)
+NOTE: Always do the FINAL CHECK of atoms and charge; if a result does not balance, recheck the electrons you added.
+
+
+--------------------------------------------------------------------------------
+### 9.4 TOP 25 EXAM TRAPS & MISTAKES TO AVOID
+--------------------------------------------------------------------------------
+ 1. Forgetting to convert time to SECONDS (hours x 3,600; minutes x 60).
+ 2. Using the wrong z (O2 needs 4 electrons; H2 and Cl2 need 2; Ag needs 1; Cu needs 2; Al needs 3).
+ 3. Using molar mass of the ATOM (e.g. 16 for O) when the gas is a MOLECULE (O2 = 32).
+ 4. Mixing up cathode and anode: Cathode = Reduction = Negative (electrolysis) / Positive (galvanic cell).
+ 5. Forgetting that anode and cathode charges are REVERSED between electrolytic and galvanic cells (but oxidation is ALWAYS at the anode).
+ 6. Not subtracting saturated vapour pressure for gas collected over water.
+ 7. Forgetting to convert mmHg -> atm (divide by 760), cm^3 -> dm^3 (divide by 1,000) and C -> K (+273) before using R = 0.082.
+ 8. Subtracting in the wrong order for E-cell  -  always CATHODE minus ANODE.
+ 9. Multiplying E-theta by the coefficient used in balancing  -  never do this.
+10. Writing a negative E-cell for a working cell  -  re-check which electrode is the anode.
+11. Leaving free H+ in a basic-medium equation (convert to H2O with OH-).
+12. Not cancelling electrons completely when adding half-reactions.
+13. Writing electrons on the wrong side (oxidation: electrons on the RIGHT; reduction: electrons on the LEFT).
+14. Forgetting that the electrolyte of electroplating is a SOLUBLE SALT OF THE PLATING METAL.
+15. Forgetting that in purification of copper the anode is IMPURE copper and the cathode is PURE copper.
+16. Forgetting that platinum is attacked by liberated chlorine and carbon by liberated oxygen.
+17. Using the same discharge order for cations and anions (cations: lower in series wins; anions: higher in series wins).
+18. Forgetting that concentration only matters when ions are close together in the electrochemical series.
+19. Claiming that the acid is used up in the electrolysis of acidified water (it is NOT; water is used up).
+20. Forgetting that Na, K, Mg, Ca, Al are NOT discharged from aqueous solutions (H+ is discharged instead).
+21. Writing "ionic radius decreases" for all ions  -  cations are smaller, anions are larger than their atoms.
+22. Forgetting Faraday's laws only hold when all conduction is electrolytic and no side reactions occur.
+23. Forgetting to give units: g, dm^3, cm^3, C, A, s, V.
+24. Forgetting to round off properly (state the number of decimal places or significant figures asked).
+25. Not showing steps  -  marks are awarded for formulas, substitutions and units!
 
 ================================================================================
 END OF CHEMISTRY KNOWLEDGE BASE
 ================================================================================
-
-

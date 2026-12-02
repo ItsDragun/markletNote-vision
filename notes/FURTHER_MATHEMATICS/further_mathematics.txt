@@ -399,6 +399,338 @@ RECIPE 10: CALCULUS — STATIONARY POINTS & SECOND DERIVATIVE TEST
      * Value is positive (> 0) => Conclude "MINIMUM point at (x, y)".
 
 ================================================================================
+MODULE 9: MASTER FORMULA SHEET — QUADRATICS, POLYNOMIALS & RELATED ALGEBRA (WEEKS 4 & 5)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 9.1 QUADRATIC BASICS & FORMS
+--------------------------------------------------------------------------------
+1. Standard Form:
+   ax² + bx + c = 0, where a ≠ 0
+2. Factored Form:
+   a(x - r1)(x - r2) = 0, where r1 and r2 are the roots
+3. Vertex Form:
+   y = a(x - h)² + k, where the vertex / turning point is (h, k)
+4. Factoring x² + bx + c:
+   Find two numbers m and n such that m * n = c and m + n = b. Then: (x + m)(x + n) = 0
+5. Factoring ax² + bx + c:
+   Find two numbers whose product is ac and sum is b, split the middle term, then factor by grouping.
+6. Difference of Two Squares:
+   a² - b² = (a - b)(a + b)
+7. Perfect Squares:
+   a² + 2ab + b² = (a + b)²
+   a² - 2ab + b² = (a - b)²
+8. Zero-Product Property:
+   If A * B = 0, then A = 0 or B = 0.
+
+--------------------------------------------------------------------------------
+### 9.2 SOLVING QUADRATICS
+--------------------------------------------------------------------------------
+1. Quadratic Formula:
+   x = [-b ± √(b² - 4ac)] / (2a)
+2. Completing the Square (when a = 1):
+   x² + bx = (x + b/2)² - (b/2)²
+3. General Completing the Square:
+   ax² + bx + c = a(x + b/(2a))² + c - b²/(4a)
+4. Method Steps for Solving by Completing the Square:
+   - Step 1: Divide the entire equation by the leading coefficient a (so the coefficient of x² is 1).
+   - Step 2: Move the constant term to the right-hand side.
+   - Step 3: Add the square of half the coefficient of x, [ (1/2) * (b/a) ]², to both sides.
+   - Step 4: Write the left side as a perfect square: (x + b/(2a))².
+   - Step 5: Take the square root of both sides (remember ± on the right side).
+   - Step 6: Solve for x.
+5. Square-Root Method:
+   (x + p)² = q  =>  x = -p ± √q (requires q ≥ 0 for real roots).
+6. Special Case b = 0:
+   ax² + c = 0  =>  x = ±√(-c / a)
+7. Special Case c = 0:
+   ax² + bx = 0  =>  x(ax + b) = 0  =>  x = 0  or  x = -b / a
+
+--------------------------------------------------------------------------------
+### 9.3 DISCRIMINANT AND NATURE OF ROOTS
+--------------------------------------------------------------------------------
+1. Discriminant:
+   Δ = b² - 4ac
+2. Nature of Roots Criteria:
+   - Δ > 0: Two distinct, unequal real roots (parabola crosses x-axis twice).
+   - Δ = 0: Two equal (repeated / coincident) real roots (parabola touches x-axis at vertex).
+   - Δ < 0: No real roots; two complex conjugate roots (parabola does not meet x-axis).
+   - Δ is a perfect square: Roots are rational (provided a, b, c are rational numbers).
+3. Finding an Unknown Constant k:
+   - Equal roots condition: Set Δ = 0  =>  b² - 4ac = 0, solve for k.
+   - Real roots condition: Δ ≥ 0.
+   - Non-real / complex roots: Δ < 0.
+   - Example (Week 5 Q6): x² - (2k + 1)x + 49 = 0 has equal roots:
+     Δ = [-(2k + 1)]² - 4(1)(49) = (2k + 1)² - 196 = 0
+     (2k + 1)² = 196  =>  2k + 1 = ±14  =>  k = 13/2 (6.5) or k = -15/2 (-7.5).
+
+--------------------------------------------------------------------------------
+### 9.4 SUM AND PRODUCT OF ROOTS (VIETA'S FORMULAS & IDENTITIES)
+--------------------------------------------------------------------------------
+1. For ax² + bx + c = 0 with roots α and β:
+   - Sum of roots: α + β = -b / a
+   - Product of roots: αβ = c / a
+2. Build an Equation from Given Roots:
+   x² - (Sum of Roots)x + (Product of Roots) = 0
+3. Key Symmetric Identities:
+   - Difference of roots: |α - β| = √[(α - β)²] = √[(α + β)² - 4αβ]
+   - Sum of squares: α² + β² = (α + β)² - 2αβ
+   - Sum of cubes: α³ + β³ = (α + β)³ - 3αβ(α + β)
+   - Difference of cubes: α³ - β³ = (α - β)(α² + αβ + β²)
+   - Sum of reciprocals: 1/α + 1/β = (α + β) / (αβ)
+   - Sum of reciprocal squares: 1/α² + 1/β² = (α² + β²) / (αβ)² = [(α + β)² - 2αβ] / (αβ)²
+   - Sum of fourth powers: α⁴ + β⁴ = (α² + β²)² - 2(αβ)²
+
+--------------------------------------------------------------------------------
+### 9.5 FORMING NEW EQUATIONS FROM OLD ROOTS
+--------------------------------------------------------------------------------
+1. Roots kα and kβ (Multiplied roots, e.g., double roots when k = 2):
+   - New Sum = k(α + β)
+   - New Product = k²(αβ)
+   - New Equation: x² - k(α + β)x + k²(αβ) = 0
+   - Example (Week 4 Q1): Sum = 7, Product = 15, double roots (k=2):
+     New Sum = 2(7) = 14, New Product = 4(15) = 60  =>  x² - 14x + 60 = 0
+   - Example (Week 5 Q7): Sum = 8, Product = 15, double roots (k=2):
+     New Sum = 2(8) = 16, New Product = 4(15) = 60  =>  x² - 16x + 60 = 0
+2. Roots α + k and β + k (Shifted roots):
+   - New Sum = (α + β) + 2k
+   - New Product = αβ + k(α + β) + k²
+3. Roots 1/α and 1/β (Reciprocal roots):
+   - New Sum = (α + β) / (αβ)
+   - New Product = 1 / (αβ)
+   - Shortcut: Swap leading coefficient a and constant term c: cx² + bx + a = 0
+4. Roots α² and β² (Squared roots):
+   - New Sum = (α + β)² - 2αβ
+   - New Product = (αβ)²
+5. Roots -α and -β (Opposite roots):
+   - Replace x with -x in the original equation: ax² - bx + c = 0
+6. Substitution Shortcut:
+   - For new root y = kx, replace x with y/k in the original equation and multiply through.
+
+--------------------------------------------------------------------------------
+### 9.6 GRAPH, TURNING POINT, MAXIMUM AND MINIMUM VALUES
+--------------------------------------------------------------------------------
+1. Axis of Symmetry:
+   x = -b / (2a)
+2. Vertex (Turning Point):
+   Coordinates: ( -b/(2a), c - b²/(4a) )  or  ( -b/(2a), (4ac - b²)/(4a) )
+3. Nature of Optimum:
+   - If a > 0: Parabola opens UPWARD (U-shape) => has a MINIMUM value at vertex.
+   - If a < 0: Parabola opens DOWNWARD (∩-shape) => has a MAXIMUM value at vertex.
+4. Optimum Value Formula:
+   y_opt = f(-b/(2a)) = c - b²/(4a) = (4ac - b²)/(4a)
+5. Finding Vertex via Completing the Square:
+   y = a(x + p)² + q  =>  Vertex is at x = -p, optimum value is y = q.
+6. Calculus Check:
+   - First derivative: dy/dx = 2ax + b = 0  =>  x = -b / (2a)
+   - Second derivative: d²y/dx² = 2a (if 2a > 0 => minimum; if 2a < 0 => maximum)
+7. Intercepts:
+   - y-intercept: (0, c) [set x = 0]
+   - x-intercepts: solve ax² + bx + c = 0
+8. Worked Patterns:
+   - y = x² + 15x - 2 (a = 1 > 0 => Minimum):
+     x = -15 / (2*1) = -7.5 (-15/2)
+     y_min = (-15/2)² + 15(-15/2) - 2 = 225/4 - 450/4 - 8/4 = -233/4 = -58.25
+   - y = 3x² + 18x - 21 (a = 3 > 0 => Minimum):
+     x = -18 / (2*3) = -3
+     y_min = 3(-3)² + 18(-3) - 21 = 27 - 54 - 21 = -48
+   - y = 2x² + 24x - 40 (a = 2 > 0 => Minimum):
+     x = -24 / (2*2) = -6
+     y_min = 2(-6)² + 24(-6) - 40 = 72 - 144 - 40 = -112
+
+--------------------------------------------------------------------------------
+### 9.7 FINDING A QUADRATIC FROM GIVEN DATA & FINITE DIFFERENCES
+--------------------------------------------------------------------------------
+1. From Three Points (x1, y1), (x2, y2), (x3, y3):
+   - Substitute each (x, y) into y = ax² + bx + c to form 3 simultaneous linear equations.
+   - Note: The point with x = 0 immediately gives the constant c = y(0).
+2. From Two Roots and One Point:
+   - y = a(x - r1)(x - r2); use the additional point to solve for scaling factor a.
+3. From Vertex (h, k) and One Point:
+   - y = a(x - h)² + k; use the given point to solve for a.
+4. Finite Differences Method (for equally spaced x-values, step h = 1):
+   - First Differences Δy = y(x+1) - y(x)
+   - Second Differences Δ²y = Δy(x+1) - Δy(x) = constant = 2a
+   - Thus: a = (Second Difference) / 2
+5. Worked Pattern (Week 5 Q2 Cake Height Trial):
+   - Given: f(0) = 7, f(1) = 18, f(2) = 31
+   - x = 0  =>  c = 7
+   - x = 1  =>  a(1)² + b(1) + 7 = 18  =>  a + b = 11
+   - x = 2  =>  a(2)² + b(2) + 7 = 31  =>  4a + 2b = 24  =>  2a + b = 12
+   - Subtracting equations: (2a + b) - (a + b) = 12 - 11  =>  a = 1
+   - Then: b = 11 - 1 = 10
+   - Underlying polynomial: f(x) = x² + 10x + 7
+   - For x = 3 grams: f(3) = (3)² + 10(3) + 7 = 9 + 30 + 7 = 46 cm.
+
+--------------------------------------------------------------------------------
+### 9.8 POLYNOMIAL BASICS & EVALUATION
+--------------------------------------------------------------------------------
+1. General Polynomial Form:
+   P(x) = a_n * x^n + a_(n-1) * x^(n-1) + ... + a1 * x + a0, with a_n ≠ 0
+2. Key Definitions:
+   - Degree (n): The highest non-negative integer power of x.
+   - Leading Coefficient (a_n): Coefficient of the highest degree term.
+   - Constant Term (a0): Term without x.
+3. Zeros (Roots) of P(x):
+   - Any number r such that P(r) = 0. Real zeros are the x-intercepts of the graph.
+4. Number of Roots:
+   - A polynomial of degree n has at most n real roots and exactly n complex roots (counting multiplicity).
+5. Multiplicity of a Zero (x - r)^m:
+   - If m is odd: The graph crosses the x-axis at x = r.
+   - If m is even: The graph touches the x-axis and turns around at x = r.
+6. Evaluating P(a):
+   - Direct substitution: plug x = a into P(x).
+   - Synthetic division: the final remainder equals P(a).
+
+--------------------------------------------------------------------------------
+### 9.9 POLYNOMIAL DIVISION, REMAINDER & FACTOR THEOREMS
+--------------------------------------------------------------------------------
+1. Polynomial Division Algorithm:
+   P(x) = D(x) * Q(x) + R(x)
+   where D(x) is the divisor, Q(x) is the quotient, and R(x) is the remainder (degree of R < degree of D).
+2. Remainder Theorem:
+   - When P(x) is divided by (x - a), the remainder is R = P(a).
+   - When P(x) is divided by (x + a), the remainder is R = P(-a).
+   - When P(x) is divided by (ax - b), the remainder is R = P(b/a).
+3. Factor Theorem:
+   - (x - a) is a factor of P(x) IF AND ONLY IF P(a) = 0 (Remainder = 0).
+4. Synthetic Division Algorithm:
+   - To divide by (x - r): write coefficients in descending order (insert 0 for missing terms).
+   - Bring down leading coefficient.
+   - Multiply by r, place under next coefficient, and add.
+   - Repeat until the last column. The last number is Remainder R; preceding numbers are coefficients of Quotient Q(x).
+   - Divisor (x + 2): use r = -2 (flip sign).
+   - Divisor (x + 3): use r = -3 (flip sign).
+5. Worked Patterns:
+   - Week 5 Q4: (4x³ + 3x² - 2x + 1) ÷ (x + 2):
+     r = -2. Coefficients: [4, 3, -2, 1]
+     Bring down 4.
+     4 * (-2) = -8; 3 + (-8) = -5
+     -5 * (-2) = 10; -2 + 10 = 8
+     8 * (-2) = -16; 1 + (-16) = -15
+     Quotient Q(x) = 4x² - 5x + 8, Remainder R = -15.
+     Check: P(-2) = 4(-8) + 3(4) - 2(-2) + 1 = -32 + 12 + 4 + 1 = -15.
+   - Week 4 Q4b: (5x³ + 3x² - 6x + 17) ÷ (x + 3):
+     r = -3. Coefficients: [5, 3, -6, 17]
+     Bring down 5.
+     5 * (-3) = -15; 3 + (-15) = -12
+     -12 * (-3) = 36; -6 + 36 = 30
+     30 * (-3) = -90; 17 + (-90) = -73
+     Quotient Q(x) = 5x² - 12x + 30, Remainder R = -73.
+     Check: P(-3) = 5(-27) + 3(9) - 6(-3) + 17 = -135 + 27 + 18 + 17 = -73.
+
+--------------------------------------------------------------------------------
+### 9.10 CUBIC POLYNOMIALS, VIETA & FACTORING IDENTITIES
+--------------------------------------------------------------------------------
+1. Cubic Equation:
+   ax³ + bx² + cx + d = 0, with roots α, β, γ
+2. Vieta's Relations for Cubics:
+   - Sum of roots: α + β + γ = -b / a
+   - Sum of pairwise products: αβ + βγ + γα = c / a
+   - Product of all roots: αβγ = -d / a
+3. Factoring Identities:
+   - Sum of Cubes: a³ + b³ = (a + b)(a² - ab + b²)
+   - Difference of Cubes: a³ - b³ = (a - b)(a² + ab + b²)
+   - Cube of a Binomial: (a + b)³ = a³ + 3a²b + 3ab² + b³
+   - Cube of a Difference: (a - b)³ = a³ - 3a²b + 3ab² - b³
+4. Factoring a Cubic Expression:
+   - Step 1: Use Rational Root Theorem to find one root r such that P(r) = 0.
+   - Step 2: Divide P(x) by (x - r) using synthetic or long division to get quadratic Q(x).
+   - Step 3: Factor the quadratic Q(x) into two linear factors.
+5. Factoring by Grouping:
+   - ax³ + bx² + cx + d = x²(ax + b) + k(ax + b) = (x² + k)(ax + b) when ratios match.
+
+--------------------------------------------------------------------------------
+### 9.11 USEFUL ALGEBRAIC IDENTITIES
+--------------------------------------------------------------------------------
+1. Expansions:
+   (a + b)² = a² + 2ab + b²
+   (a - b)² = a² - 2ab + b²
+   (x + a)(x + b) = x² + (a + b)x + ab
+2. Square of Three Terms:
+   (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+   => a² + b² + c² = (a + b + c)² - 2(ab + bc + ca)
+3. Relations:
+   a² + b² = (a + b)² - 2ab = (a - b)² + 2ab
+   (a + b)² - (a - b)² = 4ab
+   (a + b)² + (a - b)² = 2(a² + b²)
+4. Binomial Expansion:
+   (a + b)^n = Σ [ C(n, k) * a^(n-k) * b^k ] from k=0 to n
+   where C(n, k) = n! / [ k! (n - k)! ]
+
+--------------------------------------------------------------------------------
+### 9.12 INDICES, SURDS AND FRACTION OPERATIONS
+--------------------------------------------------------------------------------
+1. Laws of Indices:
+   - a^m * a^n = a^(m+n)
+   - a^m / a^n = a^(m-n)
+   - (a^m)^n = a^(m*n)
+   - a^0 = 1 (for a ≠ 0)
+   - a^(-n) = 1 / a^n
+   - a^(m/n) = n-th root of (a^m) = [ n-th root of a ]^m
+2. Rules of Surds:
+   - √(a * b) = √a * √b
+   - √(a / b) = √a / √b
+   - (√a)² = a
+   - Simplifying: √12 = √(4 * 3) = 2√3; √205 cannot be simplified (factors 5 * 41)
+3. Rationalising the Denominator:
+   - For 1 / √a: Multiply top and bottom by √a  =>  (√a) / a
+   - For 1 / (a + √b): Multiply by conjugate (a - √b)  =>  (a - √b) / (a² - b)
+4. Fraction Operations:
+   - Addition / Subtraction: a/b + c/d = (ad + bc) / (bd)
+   - Multiplication: (a/b) * (c/d) = (ac) / (bd)
+   - Division: (a/b) ÷ (c/d) = (a/b) * (d/c) = (ad) / (bc)
+5. Standard Conversions:
+   - -233/4 = -58.25
+   - 23/4 = 5.75
+   - 24/13 = 1.84615... ≈ 1.846
+
+--------------------------------------------------------------------------------
+### 9.13 QUADRATIC AND POLYNOMIAL INEQUALITIES
+--------------------------------------------------------------------------------
+1. Solution Steps:
+   - Step 1: Move all terms to one side so the other side is 0: ax² + bx + c > 0 (or < 0).
+   - Step 2: Factorize the quadratic into linear factors: (x - r1)(x - r2).
+   - Step 3: Identify the boundary roots r1 and r2 (with r1 < r2).
+   - Step 4: Use interval test / sign analysis:
+     * For (x - r1)(x - r2) > 0: x < r1  OR  x > r2  (outside the roots)
+     * For (x - r1)(x - r2) < 0: r1 < x < r2  (between the roots)
+2. Negative Multiplier Rule:
+   - Multiplying or dividing by a negative number REVERSES the inequality sign.
+3. Definite Signs:
+   - ax² + bx + c is strictly positive (> 0) for all real x if a > 0 and Δ < 0.
+   - ax² + bx + c is strictly negative (< 0) for all real x if a < 0 and Δ < 0.
+
+--------------------------------------------------------------------------------
+### 9.14 SIMULTANEOUS EQUATIONS & COMPLEX ROOTS
+--------------------------------------------------------------------------------
+1. Linear and Quadratic Simultaneous System:
+   - From linear equation, express one variable in terms of the other (e.g. y = mx + c).
+   - Substitute into quadratic equation to get a single quadratic in x.
+   - Solve for x, then substitute back into linear equation to find corresponding y values.
+2. Geometric Intersection (Line and Parabola):
+   - Δ > 0: Line intersects curve at two distinct points.
+   - Δ = 0: Line is tangent to curve (touches at exactly one point).
+   - Δ < 0: Line does not intersect curve.
+3. Complex Roots (when Discriminant Δ < 0):
+   - Imaginary unit: i = √(-1), i² = -1.
+   - For negative radicand: √(-k) = i√k.
+   - Roots formula: x = [-b ± i√|b² - 4ac|] / (2a) = p ± qi
+   - Complex conjugate product: (p + qi)(p - qi) = p² + q²
+   - Conjugate Root Theorem: If coefficients are real, non-real roots always occur in conjugate pairs.
+
+--------------------------------------------------------------------------------
+### 9.15 QUICK PROBLEM-SOLVING CHECKLIST
+--------------------------------------------------------------------------------
+- Min / Max asked: Calculate axis of symmetry x = -b / (2a), then evaluate y = f(x). Sign of a indicates min (a > 0) or max (a < 0).
+- Solve by Completing the Square: Divide by a, isolate constant on right, add (b/(2a))² to both sides, factor left as (x + b/(2a))², take ± square root.
+- Quotient and Remainder: Use synthetic division with root r (where divisor is x - r); verify remainder with Remainder Theorem P(r).
+- Zeros of Polynomial: Set P(x) = 0, factor or use quadratic formula.
+- Equal Roots / Unknown k: Set discriminant Δ = b² - 4ac = 0 and solve for k.
+- New Roots from Old Roots: Calculate α + β and αβ first, determine new sum and product, and form equation x² - (Sum)x + Product = 0.
+- Check Solution: Substitute roots or values back into the original expressions to verify.
+
+================================================================================
 END OF FURTHER MATHEMATICS KNOWLEDGE BASE
 ================================================================================
 

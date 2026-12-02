@@ -1,324 +1,1291 @@
 # ================================================================================
-# SS2 / YEAR 11 DIGITAL TECHNOLOGIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
-# [📖 SCHEME OF WORK CONTENT: UNIFIED CURRICULUM — PENDING FUTURE TEACHER SLIDES]
-# Unified National Curriculum & NERDC Scheme of Work
+# SS2 DIGITAL TECHNOLOGIES COMPREHENSIVE STUDY NOTES (FIRST TERM)
+# [* TEACHER-VERIFIED CURRICULUM CONTENT: DIRECT FROM TEACHER SLIDES / NOTES]
+# Modules: Digital Foundations (Wk 1), Word Processing (Wk 2), Spreadsheets I
+# (Wk 3), Spreadsheets II (Wk 4), Presentations (Wk 6), HTML and CSS (Wk 8),
+# Websites (Wk 9), Publishing and Hosting (Wk 10), Drills, Acronyms, Glossary,
+# Master Guide
+# NOTE: "N" before a figure means Naira.
 # ================================================================================
 
+TERM PLAN AND EXAM INFORMATION
+- Week 5: MIDTERM TEST on Weeks 1-4.
+    Section A: multiple choice, 20 marks (definitions and concepts)
+    Section B: short answer, 30 marks (explanations)
+    Section C: practical application / theory, 50 marks (write a formula,
+    describe steps)
+- Week 7: midterm break.
+- Week 11: intensive review of spreadsheets (Weeks 3 and 4).
+- Week 12: intensive review of web design (Weeks 8, 9, 10).
+- Week 13: final examinations.
+- Revision scope: Word (mail merge, macros, templates); Excel (pivot tables, IF,
+  VLOOKUP, SUMIF, Goal Seek, Scenario Manager); Presentation (Slide Master,
+  CRAP, multimedia, Animation Pane, interactivity); Web (HTML, CSS selectors,
+  box model, domains, hosting, FTP).
 
 ================================================================================
 MODULE 1: REVIEW OF DIGITAL FOUNDATIONS (WEEK 1)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 1.1 SYSTEM ARCHITECTURE & THE CPU
+### 1.1 HARDWARE
 --------------------------------------------------------------------------------
-1. Von Neumann Architecture Components:
-   - Central Processing Unit (CPU): Contains the Arithmetic Logic Unit (ALU), Control Unit (CU), and Registers.
-   - Primary Memory: Stores currently executing program instructions and active data.
-   - Input / Output (I/O) Mechanisms.
-   - System Bus: Data Bus (bi-directional), Address Bus (uni-directional from CPU), Control Bus (transmits timing and control signals).
+HARDWARE: the tangible, physical components of the system.
+- INPUT DEVICES (keyboard, mouse, scanner, microphone): turn analog human
+  actions into digital signals.
+- OUTPUT DEVICES (monitor, printer, speakers): turn digital signals into
+  human-readable (visual, auditory, physical) form.
+- CPU (CENTRAL PROCESSING UNIT): the "brain"; executes instructions. Speed in
+  GHz (billions of cycles per second). Parts: ALU (calculations) and CU
+  (manages instructions).
+- MEMORY (PRIMARY STORAGE):
+    RAM: volatile (temporary); holds data and applications currently in use;
+         very fast; essential for multitasking.
+    ROM: non-volatile (permanent); holds the BIOS or UEFI firmware that boots
+         the computer.
+- STORAGE (SECONDARY STORAGE):
+    HDD: non-volatile magnetic storage; slower, cheaper, high capacity.
+    SSD: non-volatile flash storage; much faster, more durable, dearer.
 
-2. The Fetch-Decode-Execute (FDE) Machine Cycle:
-   - Fetch: The Program Counter (PC) holds the address of the next instruction; this address is copied to the Memory Address Register (MAR); the instruction is retrieved from RAM via the Data Bus into the Memory Data Register (MDR), then transferred to the Current Instruction Register (CIR). PC is incremented by 1.
-   - Decode: The Control Unit decodes the opcode and determines the operand.
-   - Execute: The ALU performs arithmetic/logic computations, and results are written to the Accumulator (ACC) or memory.
+--------------------------------------------------------------------------------
+### 1.2 SOFTWARE
+--------------------------------------------------------------------------------
+SOFTWARE: the intangible set of instructions (programs) that tell the hardware
+what to do.
+- SYSTEM SOFTWARE (OPERATING SYSTEM): master program managing all other
+  software and hardware (Windows 11, macOS, Linux, Android). Functions:
+  process management; memory management; file system management; hardware
+  abstraction (I/O); user interface (GUI/CLI).
+- APPLICATION SOFTWARE: performs specific tasks for the user (MS Word, Google
+  Chrome, Adobe Photoshop).
 
-3. Storage Hierarchy:
-   - Registers (fastest, smallest, on-chip CPU memory).
-   - Cache Memory (L1, L2, L3 SRAM; buffers frequently accessed instructions).
-   - Random Access Memory (RAM; volatile main working memory).
-   - Read-Only Memory (ROM; non-volatile, holds BIOS/UEFI firmware bootstrap).
-   - Solid State Drives (SSD / NVMe) and Hard Disk Drives (HDD).
+--------------------------------------------------------------------------------
+### 1.3 DATA REPRESENTATION
+--------------------------------------------------------------------------------
+- BINARY: the native language of digital computers; 0 (OFF) and 1 (ON).
+- BIT: a single binary digit.
+- BYTE: 8 bits; standard unit of digital data; 2^8 = 256 values.
+- ASCII: early 7-bit (later 8-bit) code mapping keyboard characters to numbers.
+  Example: 'A' = 65 = 01000001.
+- UNICODE (UTF-8): modern, far larger standard covering characters and emojis
+  of all languages; ensures universal compatibility.
+- PIXELS: a digital image is a grid of "picture elements".
+- COLOUR DEPTH (RGB): each pixel stores Red, Green, Blue. 24-bit "true colour"
+  uses 8 bits each: 2^24 = 16,777,216 (about 16.7 million) colours.
 
+--------------------------------------------------------------------------------
+### 1.4 NETWORKING
+--------------------------------------------------------------------------------
+- LAN: network in a small area (home, school, one office building).
+- WAN: network over a large area (a bank's Lagos and Abuja offices). The
+  Internet is the largest WAN.
+- INTERNET: global "network of networks" using the TCP/IP suite.
+- IP ADDRESS: unique numerical label for every device on a network, like a
+  street address (e.g. 172.217.14.228).
+- DNS: the "phonebook of the Internet"; translates domain names
+  (www.google.com) into IP addresses.
+- [SUPPLEMENT] Home devices usually have PRIVATE IP addresses, unique only
+  inside that network.
+
+--------------------------------------------------------------------------------
+### 1.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 1)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. RAM vs ROM: RAM is volatile, holds what is in use now and can be read and
+     written. ROM is non-volatile and holds the start-up firmware. A computer
+     needs ROM to start (RAM is empty at power-on) and RAM to run programs
+     quickly once started.
+  2. Four primary OS functions:
+     - Process management: decides which programs use the CPU and when.
+     - Memory management: allocates RAM to programs and frees it.
+     - File system management: organises, saves and retrieves files.
+     - Hardware abstraction (I/O): lets programs use devices without knowing
+       their details.
+     CHECK: the question says four, but the notes list five. The fifth is
+     providing a user interface (GUI/CLI). Mention it as well.
+     (The one-line explanations are [SUPPLEMENT].)
+  3. DATA REPRESENTATION [SUPPLEMENT definition]: the way data (text, numbers,
+     images, sound) is stored as binary. A bit is one 0 or 1; 8 bits make a
+     byte. One byte gives 2^8 = 256 values because each of 8 bits has 2 states.
+  4. Correction: "google.com" is a DOMAIN NAME, not an IP address, and it is
+     Google's, not the laptop's. The laptop has a numerical IP address. DNS
+     translates names such as google.com into the server's IP address.
+  5. SSD vs HDD:
+     +-------------+---------------------+------------------------------+
+     | FEATURE     | SSD                 | HDD                          |
+     +-------------+---------------------+------------------------------+
+     | Technology  | flash memory        | magnetic disks               |
+     | Speed       | much faster         | slower                       |
+     | Durability  | more durable        | less durable (moving parts)  |
+     | Cost        | more expensive      | cheaper, high capacity       |
+     +-------------+---------------------+------------------------------+
+     Both are non-volatile secondary storage.
+
+* ASSIGNMENT:
+  1. Essay: The Evolution of the CPU.
+     MODEL ANSWER [SUPPLEMENT] (rewrite in your own words; check the word
+     count your teacher wants):
+
+     The Central Processing Unit is the brain of the computer. It executes
+     instructions using the Arithmetic Logic Unit for calculations and the
+     Control Unit for directing operations. Its speed is measured in gigahertz,
+     meaning billions of cycles per second. The modern CPU is the result of
+     decades of rapid change.
+
+     Early electronic computers used vacuum tubes. These were large, used much
+     power and failed often. The transistor replaced them with something far
+     smaller and more reliable. Later, many transistors were placed together on
+     one chip, called an integrated circuit. In 1971 Intel released the 4004, a
+     commercial microprocessor that put a whole CPU on a single chip.
+
+     A major idea behind this progress is Moore's Law. In 1965 Gordon Moore,
+     who later co-founded Intel, observed that the number of components on a
+     chip was doubling about every year. In 1975 he revised the rate to about
+     every two years. Moore's Law is not a law of physics. It is an observation
+     that became a target for the industry. Its significance is great: more
+     transistors made processors more powerful, while the cost of each
+     calculation fell. This helped make personal computers, smartphones and the
+     Internet affordable.
+
+     For many years makers also made CPUs faster by raising the clock speed.
+     By the early 2000s this approach ran into trouble. Faster chips used much
+     more power and produced much more heat, which was difficult and costly to
+     remove. Simply increasing the gigahertz was no longer practical.
+
+     The answer was the multi-core processor. Instead of one very fast core,
+     a chip holds two or more cores that can work at the same time. IBM's
+     POWER4 in 2001 was an early dual-core processor, and dual-core chips
+     became common in personal computers around 2005. Today even phones often
+     have six or eight cores.
+
+     Multiple cores improve multitasking, because different programs can run on
+     different cores. They also speed up tasks that can be divided into parts,
+     such as video editing. However, doubling the cores does not always double
+     the speed. Software must be written to share its work, and some tasks must
+     still be done one step after another.
+
+     Moore's Law has slowed because transistors are now extremely small, and
+     making them smaller is harder and more expensive. Designers therefore
+     look for other improvements, such as specialised processors for graphics
+     and artificial intelligence, and better ways of connecting chips.
+
+     In conclusion, the CPU has moved from rooms of vacuum tubes to tiny chips
+     with many cores. Moore's Law drove much of that journey, and the move to
+     multi-core design allowed progress to continue when clock speeds could no
+     longer rise easily.
+
+  2. ASCII vs UNICODE [SUPPLEMENT details]:
+     +------------+-----------------------+---------------------------------+
+     | FEATURE    | ASCII                 | UNICODE (UTF-8)                 |
+     +------------+-----------------------+---------------------------------+
+     | Size       | 128 characters (7-bit)| well over 100,000 characters    |
+     | Bytes each | 1                     | 1 to 4                          |
+     | Languages  | mainly English        | virtually all writing systems   |
+     | Emojis     | no                    | yes                             |
+     | Example    | A = 65                | A = 65 (same as ASCII)          |
+     +------------+-----------------------+---------------------------------+
+     Why the change: ASCII could not represent most languages (for example
+     Yoruba tone marks, Arabic, Chinese) or emojis. Unicode gives one shared
+     standard, and UTF-8 stays compatible with ASCII text.
+  3. Home LAN:
+
+                  INTERNET
+                      |  (ISP line: cable / fibre / phone)
+                  [ MODEM ]
+                      |  (Ethernet cable)
+                [ Wi-Fi ROUTER ]
+                 /      :      :
+     Ethernet   /       :      :   Wi-Fi (wireless)
+     cable     /        :      :
+        [DESKTOP]   [LAPTOP]  [SMARTPHONE]
+
+  4. Cloud computing report [SUPPLEMENT]:
+     CLOUD COMPUTING is using computing services (servers, storage, software)
+     over the Internet instead of relying only on your own machine. Local
+     hardware is still needed to connect, and a browser or app runs on it, but
+     much of the processing and storage happens on the provider's servers.
+     - IaaS (Infrastructure as a Service): rent servers and storage, e.g.
+       Amazon EC2.
+     - PaaS (Platform as a Service): a ready platform for building apps, e.g.
+       Google App Engine.
+     - SaaS (Software as a Service): finished software online, e.g. Gmail.
+     Benefits: access anywhere, less hardware to buy. Risks: needs Internet;
+     data is held by another company.
+  5. 32-bit vs 64-bit [SUPPLEMENT]: the number of bits the processor and OS use
+     for addresses and data. 32-bit can address 2^32 bytes = 4 GB of memory
+     (so usable RAM is limited to about 4 GB or less on typical desktops).
+     64-bit can address far more, so it can use much more than 4 GB. A 64-bit
+     OS needs a 64-bit processor.
 
 ================================================================================
 MODULE 2: ADVANCED WORD PROCESSING (WEEK 2)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 2.1 MAIL MERGE AUTOMATION
+### 2.1 MAIL MERGE
 --------------------------------------------------------------------------------
-- Definition: A feature that generates multiple personalized documents (letters, certificates, invoices, envelope labels) from a single master document and a structured data source.
-- Three Fundamental Components:
-  1. Main Document: Contains the standard boilerplate text, layout, and merge fields.
-  2. Data Source: The tabular database, spreadsheet, or Outlook contact list containing unique recipient records (fields: First_Name, Last_Name, Address, Email).
-  3. Merged Document: The generated personalized output batch.
+MAIL MERGE: a process that automates the creation of personalised mass documents
+(letters, labels, emails) by combining a static main document with a dynamic
+data source to produce a merged document for each recipient.
+THREE COMPONENTS:
+  1. MAIN DOCUMENT (template): boilerplate text plus MERGE FIELDS such as
+     <<First_Name>>, which are placeholders.
+  2. DATA SOURCE (recipient list): Excel sheet, Word table, Outlook contacts or
+     database. Column headers must match the merge fields.
+  3. MERGED DOCUMENT (result): placeholders replaced by each row of data.
+STEPS (WIZARD):
+  1. Mailings -> Start Mail Merge -> Step-by-Step Mail Merge Wizard
+  2. Select document type (Letters, E-mail Messages, Envelopes)
+  3. Select starting document ("Use the current document")
+  4. Select recipients ("Use an existing list"; browse to the file)
+  5. Write your letter (Insert Merge Field)
+  6. Preview your letters
+  7. Complete the merge ("Print" or "Edit Individual Documents")
+MNEMONIC [SUPPLEMENT]: Start, Type, Document, Recipients, Write, Preview,
+Complete.
 
 --------------------------------------------------------------------------------
-### 2.2 MACROS & AUTOMATION
+### 2.2 MACROS
 --------------------------------------------------------------------------------
-- A Macro is a recorded series of commands, keystrokes, and instructions saved in Visual Basic for Applications (VBA) that can be executed automatically to eliminate repetitive tasks.
+MACRO: a recorded sequence of commands, keystrokes and actions that can be saved
+and played back with one click or shortcut.
+PURPOSE: automate repetitive, complex tasks; save time; reduce human error.
+RECORDING (no coding needed):
+  1. Enable Developer tab: File -> Options -> Customize Ribbon -> Developer
+  2. Developer -> Record Macro
+  3. Name it (no spaces) and assign a button or shortcut (e.g. Alt+C)
+  4. Perform the actions (e.g. Times New Roman, 12, double spacing,
+     first-line indent)
+  5. Developer -> Stop Recording
+SECURITY (CRITICAL): macros are code (VBA). MACRO VIRUSES are malicious programs
+in documents that run when macros are enabled, damaging files or stealing data.
+RULE: never enable macros from an untrusted source or unexpected attachment.
 
+--------------------------------------------------------------------------------
+### 2.3 TEMPLATES
+--------------------------------------------------------------------------------
+TEMPLATE: a pre-designed "blueprint" or "mould" for a document.
+- .docx = Word document ; .dotx = Word template.
+- Opening a .docx edits the original. Opening a .dotx creates a new untitled
+  document and leaves the template unchanged.
+- [SUPPLEMENT] "Opening" a template means double-clicking it or using New.
+  File -> Open on a .dotx edits the template itself. Files with macros are
+  saved as .docm or .dotm.
+WHY: CONSISTENCY (same logo, font, layout); BRANDING; EFFICIENCY.
+CREATE: design it -> File -> Save As -> Save as type "Word Template (.dotx)" ->
+Save. It appears under Personal Templates.
+
+--------------------------------------------------------------------------------
+### 2.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 2)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. See 2.1 (definition and three components).
+  2. Macro: see 2.2. Benefit: saves time on repetitive work. Greatest risk:
+     macro viruses.
+  3. .docx opens the file itself for editing; .dotx opens a new copy.
+  4. A merge field is a placeholder that is replaced by each recipient's data.
+  5. Scenario: a teacher records a macro that formats every class result sheet
+     the same way (bold headings, borders, page setup).
+* ASSIGNMENT:
+  1. MAIL MERGE. DataSource.xlsx (fictional practice data):
+     +------------+-----------+------------------+-----------------+
+     | First_Name | Last_Name | Address          | Outstanding_Fee |
+     +------------+-----------+------------------+-----------------+
+     | Student    | One       | 1 Sample Street  | 5000            |
+     | Student    | Two       | 2 Sample Street  | 7500            |
+     +------------+-----------+------------------+-----------------+
+     Continue the same way to "Student Ten" (10 rows).
+     WarningLetter.docx:
+        <<Address>>
+        Dear <<First_Name>> <<Last_Name>>,
+        This is a class exercise. Our records show an outstanding fee of
+        N<<Outstanding_Fee>>. Please make payment or contact the school office.
+        Yours faithfully,
+        The Bursar, Practice School (fictional)
+     Then follow 2.1 steps 1-7 and submit the "Edit Individual Documents" file.
+  2. MACRO Alt+H: Developer -> Record Macro -> name FormatHeading -> Keyboard
+     -> press Alt+H -> Assign. Select text first, then record: font Arial,
+     size 18, Bold, Center. Stop Recording. Select a new paragraph, press Alt+H.
+     NOTE [SUPPLEMENT]: Alt+H normally opens the Home tab key tips; assigning
+     it to the macro replaces that.
+  3. RESUME TEMPLATE layout (save as ResumeTemplate.dotx):
+        [FULL NAME]                      (large, bold, centred)
+        Phone | Email | Town             (centred)
+        PERSONAL PROFILE   (2-3 lines)
+        EDUCATION          (school, class, years)
+        SKILLS             (bullets)
+        ACTIVITIES AND ACHIEVEMENTS (bullets)
+        REFERENCES         (available on request)
+     Use one font and the same heading style throughout.
+  4. VBA [SUPPLEMENT sample; paste your own recorded code]:
+        Sub FormatHeading()
+            Selection.Font.Name = "Arial"
+            Selection.Font.Size = 18
+            Selection.Font.Bold = True
+            Selection.ParagraphFormat.Alignment = wdAlignParagraphCenter
+        End Sub
+     "Sub ... End Sub" marks the macro; each line changes one property of the
+     selected text. A recording may show wdToggle for bold.
+  5. Yes, use Mail Merge (E-mail Messages) [SUPPLEMENT points].
+     Advantages: personal greeting; one message prepared once; each client gets
+     a separate email; fast.
+     Disadvantages: errors in the data source repeat; provider sending limits;
+     may be marked as spam; attachments and tracking are limited in Word; the
+     client list must be kept private and used with permission.
 
 ================================================================================
-MODULE 3: ADVANCED SPREADSHEET MODELING I (WEEK 3)
-================================================================================
-
---------------------------------------------------------------------------------
-### 3.1 LOOKUP & REFERENCE FUNCTIONS
---------------------------------------------------------------------------------
-1. VLOOKUP (Vertical Lookup):
-   Syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
-   - Searches down the FIRST column of a table and returns a value from the specified column in the same row.
-   - [range_lookup]: FALSE or 0 for an EXACT match; TRUE or 1 for an approximate match.
-
-2. XLOOKUP (Modern Universal Replacement):
-   Syntax: =XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode])
-   - Can look to the left, right, vertically, or horizontally without column index numbers.
-
-3. INDEX-MATCH Combo:
-   Syntax: =INDEX(return_range, MATCH(lookup_value, lookup_range, 0))
-   - Overcomes VLOOKUP limitations by enabling backward lookups and dynamic column insertions.
-
---------------------------------------------------------------------------------
-### 3.2 CONDITIONAL & AGGREGATION FUNCTIONS
---------------------------------------------------------------------------------
-- Logical IF: =IF(logical_test, value_if_true, value_if_false)
-- SUMIFS: =SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2)
-- COUNTIFS: =COUNTIFS(criteria_range1, criteria1, criteria_range2, criteria2)
-
---------------------------------------------------------------------------------
-### 3.3 PIVOT TABLES
---------------------------------------------------------------------------------
-- An interactive data summarization tool that enables users to automatically group, count, sum, average, and cross-tabulate large datasets into multidimensional reports without writing formulas.
-
-
-================================================================================
-MODULE 4: ADVANCED SPREADSHEET MODELING II (WEEK 4)
-================================================================================
-
---------------------------------------------------------------------------------
-### 4.1 FINANCIAL MODELING FUNCTIONS
---------------------------------------------------------------------------------
-1. PMT Function (Periodic Loan Payment):
-   Syntax: =PMT(rate, nper, pv, [fv], [type])
-   - Calculates the constant periodic payment for a loan based on constant interest rate and fixed number of periods.
-   - Important: If payments are monthly, annual interest rate must be divided by 12 (rate/12) and total loan duration in years multiplied by 12 (years*12).
-
-2. Goal Seek:
-   - A what-if analysis tool that determines the exact input value required to achieve a specified goal or target output formula result.
-
---------------------------------------------------------------------------------
-### 4.2 COMMON SPREADSHEET ERRORS & TROUBLESHOOTING
---------------------------------------------------------------------------------
-- #DIV/0!: Attempt to divide a number by zero or an empty cell.
-- #N/A: "No value available" (lookup function cannot find the specified target).
-- #VALUE!: Formula contains the wrong data type (e.g., adding text to numbers).
-- #REF!: "Invalid cell reference" (referenced cells have been deleted).
-- #NAME?: Formula name is misspelled or quotation marks around text are omitted.
-- #####: Column is too narrow to display the formatted number, or date is negative.
-
-
-================================================================================
-MODULE 5: ADVANCED PRESENTATION TOOLS (WEEK 6)
-================================================================================
-- Slide Master: The top slide in the slide hierarchy that stores global design specifications including fonts, background color/graphics, logos, placeholder positions, and bullet styles for all slides in the deck.
-
-
-================================================================================
-MODULE 6: WEB DESIGN I: HTML5 FUNDAMENTALS (WEEK 8)
-================================================================================
-
---------------------------------------------------------------------------------
-### 6.1 HTML5 DOCUMENT STRUCTURE
---------------------------------------------------------------------------------
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document Title</title>
-</head>
-<body>
-    <header>
-        <nav><!-- Navigation links --></nav>
-    </header>
-    <main>
-        <section>
-            <article>
-                <h1>Primary Heading</h1>
-                <p>Content paragraph...</p>
-            </article>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 All Rights Reserved.</p>
-    </footer>
-</body>
-</html>
-```
-
---------------------------------------------------------------------------------
-### 6.2 ESSENTIAL HTML5 ELEMENTS
---------------------------------------------------------------------------------
-- Hyperlinks: `<a href="https://example.com" target="_blank">Anchor Text</a>`
-- Images: `<img src="image.jpg" alt="Descriptive text" width="300">`
-- Unordered List: `<ul><li>Item</li></ul>`; Ordered List: `<ol><li>Item</li></ol>`
-- Tables: `<table><tr><th>Header</th></tr><tr><td>Data</td></tr></table>`
-- Forms: `<form action="/submit" method="POST"><input type="text" name="user"><input type="submit" value="Submit"></form>`
-
-
-================================================================================
-MODULE 7: WEB DESIGN II: CSS3 STYLING (WEEK 9)
+MODULE 3: ADVANCED SPREADSHEET ANALYSIS I (WEEK 3)
 ================================================================================
 
 --------------------------------------------------------------------------------
-### 7.1 THREE METHODS OF APPLYING CSS
+### 3.1 PIVOT TABLES
 --------------------------------------------------------------------------------
-1. Inline CSS: Applied directly inside an HTML tag using the `style` attribute (e.g., `<p style="color: blue;">`).
-2. Internal (Embedded) CSS: Written inside `<style>` tags within the `<head>` section.
-3. External CSS (Industry Standard): Saved in a separate `.css` file and linked in `<head>` via:
-   `<link rel="stylesheet" href="styles.css">`
-
---------------------------------------------------------------------------------
-### 7.2 THE CSS BOX MODEL
---------------------------------------------------------------------------------
-Every HTML element is rendered as a rectangular box consisting of four concentric layers (from inside out):
-1. Content: The actual text, image, or media.
-2. Padding: Transparent space between the content and the border.
-3. Border: The decorative line surrounding the padding.
-4. Margin: Transparent clearing space outside the border separating the element from adjacent elements.
-- Formula for Total Rendered Width:
-  Total Width = Content Width + Left/Right Padding + Left/Right Border + Left/Right Margin.
-
-
-================================================================================
-MODULE 8: WEB PUBLISHING, HOSTING & DOMAIN MANAGEMENT (WEEK 10)
-================================================================================
-1. Domain Name System (DNS):
-   - The internet's "phonebook" that resolves human-readable domain names (e.g., `www.example.com`) into numerical IP addresses (e.g., `192.0.2.1`).
-
-2. Types of Web Hosting:
-   - Shared Hosting: Multiple websites share the physical resources (CPU, RAM, storage) of a single server; cost-effective for small sites.
-   - Virtual Private Server (VPS): A physical server partitioned into dedicated virtual machines with guaranteed resource allocations.
-   - Dedicated Server: An entire physical server leased exclusively to a single client.
-   - Cloud Hosting: Websites hosted on a decentralized network of virtualized servers providing on-demand scaling.
-
-3. Secure Sockets Layer (SSL) / Transport Layer Security (TLS):
-   - Cryptographic protocols providing encrypted end-to-end communication across the internet, transforming unencrypted HTTP into secure HTTPS (port 443).
-
-
-================================================================================
-MODULE 9: COMPREHENSIVE DIGITAL TECHNOLOGIES ACRONYMS & PROTOCOLS
-================================================================================
-1. ALU: Arithmetic Logic Unit.
-2. API: Application Programming Interface.
-3. BIOS: Basic Input/Output System.
-4. CMS: Content Management System (e.g., WordPress).
-5. CPU: Central Processing Unit.
-6. CSS: Cascading Style Sheets.
-7. DNS: Domain Name System.
-8. FTP: File Transfer Protocol (Port 21).
-9. GUI: Graphical User Interface.
-10. HTML: Hypertext Markup Language.
-11. HTTP: Hypertext Transfer Protocol (Port 80).
-12. HTTPS: Hypertext Transfer Protocol Secure (Port 443).
-13. IP: Internet Protocol.
-14. ISP: Internet Service Provider.
-15. MAR: Memory Address Register.
-16. MDR: Memory Data Register.
-17. NVMe: Non-Volatile Memory Express.
-18. PC: Program Counter or Personal Computer.
-19. RAM: Random Access Memory.
-20. ROM: Read-Only Memory.
-21. SFTP: Secure File Transfer Protocol (Port 22).
-22. SSD: Solid State Drive.
-23. SSL: Secure Sockets Layer.
-24. TCP/IP: Transmission Control Protocol / Internet Protocol.
-25. TLD: Top-Level Domain (.com, .org, .edu, .ng).
-26. TLS: Transport Layer Security.
-27. URL: Uniform Resource Locator.
-28. VBA: Visual Basic for Applications.
-29. VPS: Virtual Private Server.
-30. WYSIWYG: What You See Is What You Get.
-
-
-================================================================================
-MODULE 10: COMPLETE CHRONOLOGY OF COMPUTING, INTERNET & WEB MILESTONES
-================================================================================
-- 1837: Charles Babbage designs the Analytical Engine, the conceptual forerunner of general-purpose mechanical digital computers.
-- 1843: Ada Lovelace writes the first computer algorithm for Babbage's Analytical Engine, becoming the world's first computer programmer.
-- 1936: Alan Turing publishes On Computable Numbers, introducing the universal Turing Machine concept foundational to theoretical computer science.
-- 1945: John von Neumann outlines the stored-program computer architecture (Von Neumann Architecture).
-- 1969: ARPANET (Advanced Research Projects Agency Network) transmits its first packet-switched message, founding the internet.
-- 1983: ARPANET formally adopts TCP/IP protocol on January 1, establishing the modern global Internet.
-- 1989–1990: Sir Tim Berners-Lee (CERN, Switzerland) invents the World Wide Web, HTML, HTTP, and the first web browser (WorldWideWeb).
-- 1994: Håkon Wium Lie proposes Cascading Style Sheets (CSS) to standardize web styling.
-- 1995: Brendan Eich creates JavaScript in 10 days at Netscape Communications.
-- 2014: W3C officially releases the HTML5 Recommendation, standardizing semantic elements and native multimedia.
-
-
-================================================================================
-MODULE 11: MASTER CALCULATION RECIPES, IDENTIFICATION KEYWORDS & FORMULAS GUIDE
-================================================================================
+PIVOT TABLE: an interactive data summarisation tool that quickly aggregates,
+analyses and rearranges ("pivots") large datasets without formulas.
+SOLVES: turns a large flat table (10,000 sales rows) into a concise summary.
+SOURCE DATA: (1) every column has a unique header; (2) no empty rows or columns.
+INTERFACE:
+  FIELDS LIST: all column headers.
+  ROWS: one row per item.      COLUMNS: one column per item.
+  VALUES: the calculation engine; numbers default to Sum, text to Count.
+  FILTERS: filter the whole report by a field.
+CREATE:
+  0. Click inside the clean data.
+  1. Insert -> PivotTable
+  2. New Worksheet -> OK
+  3. Drag Region to ROWS, Product to COLUMNS, Amount to VALUES
+  4. Swap Region and Product to pivot the view
+REFRESH: pivot tables do NOT update automatically; right-click -> Refresh.
+GROUPING: dates into months/quarters; numbers into ranges.
 
 --------------------------------------------------------------------------------
-RECIPE 1: CSS BOX MODEL — TOTAL ELEMENT WIDTH & HEIGHT CALCULATION
+### 3.2 FORMULAS AND FUNCTIONS
+--------------------------------------------------------------------------------
+IF:        =IF(logical_test, value_if_true, value_if_false)
+           =IF(A2>=50, "Pass", "Fail")
+NESTED IF: =IF(A2>=70,"A",IF(A2>=60,"B",IF(A2>=50,"C","F")))
+VLOOKUP:   =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
+  - lookup_value: WHAT you are looking for (e.g. student ID in A2)
+  - table_array: WHERE to look (e.g. E1:F50). The lookup value MUST be in its
+    first column.
+  - col_index_num: WHICH column to return (2 = second column)
+  - range_lookup: FALSE or 0 = exact match (usually wanted); TRUE or 1 =
+    approximate match (tax brackets)
+CONDITIONAL AGGREGATION: SUMIF, COUNTIF, AVERAGEIF
+SUMIF:     =SUMIF(range, criteria, [sum_range])
+           =SUMIF(A1:A100,"Lagos",B1:B100)
+           adds B values only where column A says "Lagos".
+[SUPPLEMENT] Use $ signs ($E$1:$F$50) so a table range does not move when the
+formula is copied down. Approximate match needs the first column sorted.
+
+--------------------------------------------------------------------------------
+### 3.3 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 3)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. See 3.1: definition; unique headers; no empty rows or columns.
+  2. Rows, Columns, Values, Filters. Values performs the calculation (Sum for
+     numbers, Count for text).
+  3. See 3.2 VLOOKUP (four arguments).
+  4. SUMIF adds cells only if they meet a condition:
+        =SUMIF(B:B,"Electricals",C:C)
+  5. In B1:
+        =IF(A1>85,"Distinction",IF(A1>50,"Pass","Retake"))
+     Verify: 90 -> Distinction ; 85 -> Pass ; 51 -> Pass ; 50 -> Retake
+* ASSIGNMENT:
+  1. DATASET [SUPPLEMENT sample data] (headers in A1:E1, data in rows 2-21):
+     +--------+--------+-------------+-------------+---------+
+     | Date   | Region | Salesperson | Category    | Amount  |
+     +--------+--------+-------------+-------------+---------+
+     | 01-Sep | North  | Ada         | Electronics |  120000 |
+     | 02-Sep | South  | Bola        | Electronics |   85000 |
+     | 03-Sep | East   | Chidi       | Electronics |  150000 |
+     | 04-Sep | West   | Dayo        | Furniture   |   60000 |
+     | 05-Sep | North  | Efe         | Furniture   |   95000 |
+     | 06-Sep | South  | Ada         | Furniture   |  200000 |
+     | 07-Sep | East   | Bola        | Electronics |   75000 |
+     | 08-Sep | West   | Chidi       | Electronics |  110000 |
+     | 09-Sep | North  | Dayo        | Electronics |  130000 |
+     | 10-Sep | South  | Efe         | Furniture   |   90000 |
+     | 11-Sep | East   | Ada         | Furniture   |  160000 |
+     | 12-Sep | West   | Bola        | Furniture   |   70000 |
+     | 13-Sep | North  | Chidi       | Electronics |  105000 |
+     | 14-Sep | South  | Dayo        | Electronics |  180000 |
+     | 15-Sep | East   | Efe         | Electronics |   55000 |
+     | 16-Sep | West   | Ada         | Furniture   |  140000 |
+     | 17-Sep | North  | Bola        | Furniture   |   65000 |
+     | 18-Sep | South  | Chidi       | Furniture   |  125000 |
+     | 19-Sep | East   | Dayo        | Electronics |  100000 |
+     | 20-Sep | West   | Efe         | Electronics |  115000 |
+     +--------+--------+-------------+-------------+---------+
+  2. PIVOT 1: Region to Rows, Amount to Values. Expected:
+        East 540,000 ; North 515,000 ; South 680,000 ; West 495,000
+        Grand total 2,230,000
+  3. PIVOT 2: Salesperson to Rows, Category to Columns, Amount to Values:
+     +-------------+-------------+-----------+-----------+
+     | Salesperson | Electronics | Furniture | Total     |
+     +-------------+-------------+-----------+-----------+
+     | Ada         |     120,000 |   500,000 |   620,000 |
+     | Bola        |     160,000 |   135,000 |   295,000 |
+     | Chidi       |     365,000 |   125,000 |   490,000 |
+     | Dayo        |     410,000 |    60,000 |   470,000 |
+     | Efe         |     170,000 |   185,000 |   355,000 |
+     | Total       |   1,225,000 | 1,005,000 | 2,230,000 |
+     +-------------+-------------+-----------+-----------+
+  4. VLOOKUP: on sheet "Lookup", A1:B6 =
+        Salesperson, Commission_Rate ; Ada 5% ; Bola 6% ; Chidi 7% ;
+        Dayo 8% ; Efe 9%
+     In F2, then copy down to F21:
+        =VLOOKUP(C2,Lookup!$A$2:$B$6,2,FALSE)
+  5. SUMIF:
+        =SUMIF(D2:D21,"Electronics",E2:E21)   gives 1,225,000
+        =SUMIF(D2:D21,"Furniture",E2:E21)     gives 1,005,000
+     Verify: 1,225,000 + 1,005,000 = 2,230,000
+
+================================================================================
+MODULE 4: FINANCIAL MODELS AND SCENARIO ANALYSIS (WEEK 4)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 4.1 FINANCIAL MODELLING
+--------------------------------------------------------------------------------
+FINANCIAL MODEL: a spreadsheet-based simulation of a real-world financial
+situation; inputs (assumptions) calculate outputs (forecasts).
+PURPOSE: FORECASTING (revenue, profit, cash flow); BUDGETING (planning
+expenses); DECISION MAKING (is a new branch viable?).
+PRINCIPLES:
+  1. ASSUMPTIONS-DRIVEN: key inputs in separate labelled cells. NEVER hard-code
+     a number inside a formula.
+  2. FLEXIBLE: changing one assumption recalculates the whole model.
+  3. CLEAR AND SIMPLE: clear labels and formatting.
+CHECK: the note replaces A1*1.05 with A1*B1 where B1 is "Growth_Rate". These
+are not equal if B1 holds 5%. Corrected form: =A1*(1+B1) with B1 = 5%
+(or keep =A1*B1 with B1 = 1.05, labelled "Growth_Factor").
+
+EXAMPLE: price N1,000; cost per unit N400; units 500.
+    Revenue      = 1,000 x 500 = N500,000
+    COGS         = 400 x 500   = N200,000
+    Gross profit = 500,000 - 200,000 = N300,000
+
+--------------------------------------------------------------------------------
+### 4.2 SCENARIO ANALYSIS AND SCENARIO MANAGER
+--------------------------------------------------------------------------------
+SCENARIO ANALYSIS: testing how outputs change when inputs change ("What if units
+sold are only 300?" "What if unit cost rises to N500?").
+SCENARIO MANAGER saves sets of assumptions as presets.
+Data -> What-If Analysis -> Scenario Manager
+  1. Add (e.g. "Best Case")
+  2. Select the changing cells
+  3. Enter values (Price N1,200, Units 700)
+  4. Repeat for "Worst Case" (N900, 300)
+  5. Show each to compare profit
+[SUPPLEMENT] results with cost N400: Best = (1,200 - 400) x 700 = N560,000;
+Worst = (900 - 400) x 300 = N150,000.
+
+--------------------------------------------------------------------------------
+### 4.3 GOAL SEEK
+--------------------------------------------------------------------------------
+GOAL SEEK: a what-if tool that works BACKWARDS: you give the desired result and
+it finds the input needed.
+e.g. "How many units for N500,000 profit?" "What price to break even?"
+Data -> What-If Analysis -> Goal Seek
+  SET CELL: the cell with the final formula
+  TO VALUE: the target number
+  BY CHANGING CELL: the ONE input to change
+Click OK; Excel iterates to the answer.
+
+--------------------------------------------------------------------------------
+### 4.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 4)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. See 4.1: definition; forecasting, budgeting, decision making.
+  2. Be assumptions-driven: never hard-code numbers into formulas.
+  3. Scenario Manager stores sets of inputs to compare results. Goal Seek works
+     backwards from a target to one input.
+  4. "How many tickets must we sell to make N200,000 profit?"
+  5. Set cell; To value; By changing cell.
+* ASSIGNMENT:
+  1. BAKERY MODEL [SUPPLEMENT sample values]:
+     +-----+---------------------------+------------------+
+     | ROW | A (label)                 | B                |
+     +-----+---------------------------+------------------+
+     | 1   | Price per loaf            | 500              |
+     | 2   | Ingredient cost per loaf  | 200              |
+     | 3   | Monthly rent              | 50000            |
+     | 4   | Monthly staff salary      | 100000           |
+     | 5   | Loaves sold per month     | 1000             |
+     | 7   | Total revenue             | =B1*B5           |
+     | 8   | Total cost of loaves      | =B2*B5           |
+     | 9   | Total fixed costs         | =B3+B4           |
+     | 10  | NET PROFIT                | =B7-B8-B9        |
+     +-----+---------------------------+------------------+
+     Results: 500,000 ; 200,000 ; 150,000 ; N150,000 profit
+  2. SCENARIOS (changing cells B1, B5):
+        Worst:    price 450, loaves 700  -> profit  N25,000
+        Expected: price 500, loaves 1000 -> profit N150,000
+        Best:     price 600, loaves 1300 -> profit N370,000
+  3. GOAL SEEK: Set B10, To value 100000, By changing B5.
+        Loaves = (100,000 + 150,000) / (500 - 200) = 833.33
+        Loaves are whole, so sell 834 (profit N100,200).
+  4. Set B5 = 700 first. Set B10, To value 0, By changing B1.
+        Price = 200 + 150,000 / 700 = N414.29
+        Verify: (414.29 - 200) x 700 is about 150,000
+  5. SOLVER [SUPPLEMENT]: like Goal Seek it changes inputs to reach a target.
+     It is more powerful because it can change SEVERAL cells, find a maximum or
+     minimum, and obey CONSTRAINTS (e.g. loaves <= 1,200; price <= 600).
+     Enable: File -> Options -> Add-ins -> Excel Add-ins -> Solver.
+
+================================================================================
+MODULE 5: ADVANCED PRESENTATION DESIGN AND DELIVERY (WEEK 6)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 DESIGN PRINCIPLES AND SLIDE MASTER
+--------------------------------------------------------------------------------
+"Death by PowerPoint": boring, text-heavy slides.
+C.R.A.P. PRINCIPLES:
+  CONTRAST: make different elements really different.
+  REPETITION: repeat fonts, colours, logos (unity and branding).
+  ALIGNMENT: place everything intentionally on a grid.
+  PROXIMITY: group related items (less clutter).
+SLIDE MASTER (View -> Slide Master): not a slide in the presentation; it is the
+template that controls ALL slides. Add a logo, page number or font ONCE.
+
+--------------------------------------------------------------------------------
+### 5.2 MULTIMEDIA
+--------------------------------------------------------------------------------
+- LINKING: video stays a separate file; the link breaks if the presentation is
+  moved without it.
+- EMBEDDING (recommended): video saved inside the file; larger but portable.
+- PLAYBACK tab: trim; Play Automatically or On Click; Loop Until Stopped.
+- NARRATION: "Record Slide Show".
+- BACKGROUND MUSIC: Play in Background, Play Across Slides, Loop.
+
+--------------------------------------------------------------------------------
+### 5.3 TRANSITIONS AND ANIMATIONS
+--------------------------------------------------------------------------------
+- TRANSITION: how a whole SLIDE enters or leaves (Fade, Push).
+- ANIMATION: affects an OBJECT on a slide (Appear, Fly In).
+- Poor: Spin/Bounce on every bullet. Effective: subtle Appear/Fade to reveal
+  points in order.
+- ANIMATION PANE (Animations tab): timeline to reorder, set With Previous or
+  After Previous, and adjust timing.
+- MORPH: a transition that looks like an animation. Duplicate a slide, move or
+  resize an object, apply Morph.
+
+--------------------------------------------------------------------------------
+### 5.4 INTERACTIVE (NON-LINEAR) PRESENTATIONS
+--------------------------------------------------------------------------------
+NON-LINEAR: the user chooses the path, like a website.
+  1. HYPERLINKS on any object -> slide, website or file
+  2. ACTION BUTTONS: Insert -> Shapes -> Action Buttons (Home, Next, Previous)
+  3. MAIN MENU slide whose items jump to sections
+
+--------------------------------------------------------------------------------
+### 5.5 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 6)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Slide Master controls all slides; e.g. a logo, a page number.
+  2. Transition = whole slide; animation = object on a slide.
+  3. See 5.1.
+  4. Embedding stores the video inside (safer, portable); linking does not.
+  5. Non-linear: viewer chooses the path; hyperlinks and action buttons.
+* ASSIGNMENT:
+  1. "The History of Nigeria", 5 slides [SUPPLEMENT outline]:
+        Slide 1: Main Menu
+        Slide 2: History: early kingdoms (Nok, Benin, Oyo, Kanem-Bornu)
+        Slide 3: 1914 amalgamation; 1 October 1960 independence; 1963 republic;
+                 1967-1970 civil war; 1999 return to civilian rule
+        Slide 4: Culture: peoples, languages, festivals, food
+        Slide 5: Conclusion
+     Slide Master: View -> Slide Master -> select the top master -> insert flag
+     top-right; Insert -> Header & Footer -> Slide number; place the number box
+     bottom-left -> Close Master View.
+  2. VIDEO: Insert -> Video -> Online Video; Playback -> Start -> On Click.
+     CHECK: a YouTube video inserted this way is not truly embedded: it plays
+     from the Internet. Corrected form: have Internet during the talk, or embed
+     a video file you are allowed to use (Insert -> Video -> This Device).
+  3. Select the list -> Animations -> Appear -> Effect Options: By Paragraph ->
+     in the Animation Pane set each to "On Click".
+  4. Slide 1: draw two shapes labelled History and Culture -> Insert -> Link ->
+     Place in This Document -> Slide 2 (History), Slide 4 (Culture).
+  5. 300-word critique: choose your own presentation. Frame [SUPPLEMENT]:
+        Introduction (what it is); Contrast; Repetition; Alignment; Proximity
+        (problem and fix for each, about 55 words); Conclusion.
+
+================================================================================
+MODULE 6: WEB DESIGN I - HTML AND CSS (WEEK 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 6.1 CLIENT-SERVER MODEL
+--------------------------------------------------------------------------------
+WORLD WIDE WEB: a system of interlinked documents accessed via the Internet.
+  CLIENT (browser) -> REQUEST (typing a URL) -> SERVER (hosts the files)
+  -> RESPONSE (files sent back; browser displays the page)
+
+--------------------------------------------------------------------------------
+### 6.2 HTML: THE SKELETON
+--------------------------------------------------------------------------------
+HTML = HyperText Markup Language. HYPERTEXT: text with links. MARKUP: uses tags
+to describe or structure content. NOT a programming language: no logic.
+TAGS are keywords in angle brackets, usually in pairs: <p> ... </p>
+
+BOILERPLATE:
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>This is the Page Title (shows in browser tab)</title>
+      </head>
+      <body>
+        <!-- All visible content goes here -->
+        <h1>This is a main heading.</h1>
+        <p>This is a paragraph.</p>
+      </body>
+    </html>
+
+ESSENTIAL TAGS:
+  <h1> to <h6>   headings (h1 most important)
+  <p>            paragraph
+  <a href="URL"> link; href is an attribute
+     <a href="https://www.google.com">Click to visit Google</a>
+  <img src="PATH" alt="DESCRIPTION">   image, self-closing;
+     alt helps screen readers and shows if the image breaks
+  <ul> unordered list ; <ol> ordered list ; <li> list item
+
+--------------------------------------------------------------------------------
+### 6.3 CSS: THE SKIN
+--------------------------------------------------------------------------------
+CSS = Cascading Style Sheets: controls presentation, style and layout.
+SEPARATION OF CONCERNS: HTML for content, CSS for style, in separate files;
+easier to maintain.
+WAYS TO ADD CSS (best to worst):
+  1. EXTERNAL: <link rel="stylesheet" href="style.css">  in <head>
+  2. INTERNAL: a <style> tag in <head> (testing)
+  3. INLINE:   <p style="color: red; font-size: 20px;">  (bad practice)
+SYNTAX:
+    /* This is a CSS comment */
+    selector { property: value; }
+
+    h1 { color: blue; font-size: 32px; }
+    p  { color: #333333; font-family: Arial, sans-serif; }
+
+--------------------------------------------------------------------------------
+### 6.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 8)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. See 6.1 in your own words.
+  2. HyperText Markup Language: it labels structure with tags and has no logic.
+  3. See the boilerplate in 6.2. [SUPPLEMENT] <meta charset="utf-8"> is also
+     good practice inside <head>.
+  4. <img src="images/logo.png" alt="Company Logo">
+  5. External, internal, inline (6.3). External is best: one file styles many
+     pages and keeps style apart from content.
+* ASSIGNMENT (1-4 in one index.html; replace the name, image and link):
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>About Me</title>
+        <link rel="stylesheet" href="style.css">
+      </head>
+      <body>
+        <h1>Your Name</h1>
+        <p>I am a student who enjoys learning about technology.</p>
+        <h2>My Hobbies</h2>
+        <img src="PASTE-IMAGE-URL-HERE" alt="A football">
+        <ul>
+          <li>Football</li>
+          <li>Reading</li>
+          <li>Drawing</li>
+        </ul>
+        <a href="https://www.wikipedia.org">My favourite website</a>
+      </body>
+    </html>
+  3 and 5. style.css, saved in the same folder:
+    body { background-color: #f0f0f0; }
+    h1   { text-align: center; color: red; }
+    p    { font-size: 18px; }
+    li   { font-family: Arial, sans-serif; }
+
+================================================================================
+MODULE 7: WEB DESIGN II - CREATING SIMPLE WEBSITES (WEEK 9)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 7.1 THE CSS BOX MODEL
+--------------------------------------------------------------------------------
+Every HTML element is a rectangular box. From inside out:
+CONTENT, PADDING (space inside the border), BORDER (visible frame), MARGIN
+(space outside; pushes others away).
+
+    +----------------------------------------+
+    | MARGIN                                 |
+    |   +--------------------------------+   |
+    |   | BORDER                         |   |
+    |   |   +------------------------+   |   |
+    |   |   | PADDING                |   |   |
+    |   |   |   +----------------+   |   |   |
+    |   |   |   |    CONTENT     |   |   |   |
+    |   |   |   +----------------+   |   |   |
+    |   |   +------------------------+   |   |
+    |   +--------------------------------+   |
+    +----------------------------------------+
+
+    div { width: 300px; padding: 20px; border: 2px solid black;
+          margin: 40px; }
+[SUPPLEMENT] By default the visible box here is 300 + 20+20 + 2+2 = 344px wide.
+
+--------------------------------------------------------------------------------
+### 7.2 CLASS vs ID ; DIV vs SPAN
+--------------------------------------------------------------------------------
++-------+----------------------+-------------+------------------------------+
+| NAME  | HTML                 | CSS         | USE                          |
++-------+----------------------+-------------+------------------------------+
+| class | class="highlight"    | .highlight  | same style on MANY elements  |
+| id    | id="main-header"     | #main-header| ONE unique element           |
++-------+----------------------+-------------+------------------------------+
+    .highlight   { background-color: yellow; }
+    #main-header { border-bottom: 5px solid blue; }
+
+<div>: BLOCK-LEVEL container; starts a new line, takes full width; groups
+elements for layout.
+<span>: INLINE container; stays in the text flow; styles PART of a text.
+  <p>This text is normal, but <span class="warning">this text</span> is red.</p>
+[SUPPLEMENT] It turns red only with:  .warning { color: red; }
+
+--------------------------------------------------------------------------------
+### 7.3 MULTI-PAGE WEBSITE
+--------------------------------------------------------------------------------
+    MyProject/
+        index.html     (homepage, the default file)
+        about.html
+        contact.html
+        style.css      (one stylesheet for the whole site)
+NAVIGATION MENU (copy the SAME block onto every page):
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+RELATIVE PATH: href="about.html" means "look in the same folder".
+
+--------------------------------------------------------------------------------
+### 7.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 9)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Outside to inside: MARGIN, BORDER, PADDING, CONTENT (see diagram 7.1).
+     Note that the teaching list runs the other way (inside out).
+  2. Padding is inside the border; margin is outside it.
+  3. id is unique and uses #; class is reusable and uses a dot.
+  4. div: block, e.g. page wrapper. span: inline, e.g. colour one word.
+  5. So visitors get the same menu and can reach every page from any page.
+* ASSIGNMENT (folder MyWebsite):
+  1-3. index.html:
+    <!DOCTYPE html>
+    <html>
+      <head>
+        <title>Home</title>
+        <link rel="stylesheet" href="style.css">
+      </head>
+      <body>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+        <div class="main-content">
+          <h1>Welcome</h1>
+          <p>This is my home page.</p>
+        </div>
+      </body>
+    </html>
+  about.html: the same code, with <title>About</title> and its own content.
+  4-5. style.css:
+    nav    { background-color: #222222; color: white; }
+    nav ul { list-style-type: none; }
+    nav li { display: inline-block; margin-right: 20px; }
+    nav a  { color: white; }
+    .main-content { width: 80%; margin: auto; padding: 20px;
+                    border: 1px solid #ccc; }
+     NOTE [SUPPLEMENT]: "nav a" is needed because links keep their own colour
+     even when nav has color: white.
+
+================================================================================
+MODULE 8: WEB PUBLISHING AND HOSTING (WEEK 10)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 8.1 DOMAIN NAMES
+--------------------------------------------------------------------------------
+Going live involves two purchases: a domain name and web hosting.
+DOMAIN NAME: a unique human-readable address (google.com, myschool.edu.ng); DNS
+translates it into the server's IP address.
+DOMAIN REGISTRARS: companies accredited to sell and manage domain names
+(GoDaddy, Namecheap, Bluehost, WhoGoHost).
+TOP-LEVEL DOMAINS (the part after the dot): .com commercial; .org organisation;
+.net network; .ng Nigeria country code; .edu.ng (second-level domain for
+Nigerian educational institutions).
+
+--------------------------------------------------------------------------------
+### 8.2 WEB HOSTING
+--------------------------------------------------------------------------------
+WEB HOSTING: renting space on a web server where site files are stored 24/7.
+Domain = address; hosting = land and house.
++-----------+------------------------------------------+-------------------+
+| TYPE      | DESCRIPTION                              | COST / USE        |
++-----------+------------------------------------------+-------------------+
+| Shared    | same server as hundreds of sites;        | cheapest          |
+|           | "noisy neighbours"                       |                   |
+| VPS       | virtual slice with guaranteed resources  | more, flexible    |
+| Dedicated | an entire physical server                | most expensive    |
+| Cloud     | runs on a network of servers             | pay for use       |
++-----------+------------------------------------------+-------------------+
+
+--------------------------------------------------------------------------------
+### 8.3 PUBLISHING WITH FTP
+--------------------------------------------------------------------------------
+FTP (File Transfer Protocol): standard protocol for transferring files over the
+Internet. FTP CLIENTS: FileZilla, Cyberduck.
+  1. Get Host, Username, Password, Port (usually 21)
+  2. Enter them in the client and connect
+  3. Two panes: your computer (left), server (right)
+  4. Drag files into the public_html folder
+  5. The website is live
+[SUPPLEMENT] Plain FTP sends passwords unencrypted; use SFTP or FTPS if offered.
+FREE STATIC HOSTS (simple HTML/CSS/JS): GitHub Pages; Netlify; Vercel.
+
+--------------------------------------------------------------------------------
+### 8.4 CLASS WORK & ASSIGNMENT SOLUTIONS (WEEK 10)
+--------------------------------------------------------------------------------
+* CLASS WORK (evaluation):
+  1. Domain = address, hosting = house. You need somewhere to keep the files
+     and a name by which people find them.
+  2. A registrar sells and manages domain names.
+  3. Shared: many sites on one server, cheap. Dedicated: a whole server, dear.
+  4. File Transfer Protocol: uploads site files from your computer to server.
+  5. public_html
+* ASSIGNMENT:
+  1. DOMAIN SEARCH: field task; record live prices yourself.
+        Name ______ .com available? ____ N______
+        .com.ng available? ____ N______
+  2. HOSTING TABLE (fill from the registrar's page):
+     +------------+--------------+----------------+
+     | FEATURE    | STARTER      | BUSINESS       |
+     +------------+--------------+----------------+
+     | Disk space |              |                |
+     | Bandwidth  |              |                |
+     | Price      |              |                |
+     +------------+--------------+----------------+
+  3. FileZilla Quickconnect fields: Host, Username, Password, Port.
+  4. Netlify [SUPPLEMENT; confirm on the site]: you drag your website folder
+     onto the upload area; Netlify uploads the files, publishes them and gives
+     a web address. Your folder should contain index.html.
+  5. Shared hosting is cheap because many customers split one server's cost.
+     Risks for a large bank: slowdowns from neighbours; a weakness in another
+     site or the server may expose it; little control over security; limited
+     resources; difficulty meeting rules on protecting customer data.
+
+================================================================================
+MODULE 9: HIGH-YIELD DIGITAL TECHNOLOGIES CBT EXAM MASTER DRILLS
+================================================================================
+
+--------------------------------------------------------------------------------
+### 9.1 QUICK REFERENCE: CORE CONCEPTS
+--------------------------------------------------------------------------------
+DRILL 1:  Part of CPU that does calculations?   -> ALU.
+DRILL 2:  Which memory is volatile?             -> RAM.
+DRILL 3:  Bits in a byte?                       -> 8.
+DRILL 4:  ASCII code of 'A'?                    -> 65.
+DRILL 5:  Translates domain names to IP?        -> DNS.
+DRILL 6:  Largest WAN?                          -> The Internet.
+DRILL 7:  Placeholder in mail merge?            -> Merge field.
+DRILL 8:  Tab used to start a mail merge?       -> Mailings.
+DRILL 9:  Language behind Word macros?          -> VBA.
+DRILL 10: Word template extension?              -> .dotx
+DRILL 11: Default of a number in Values area?   -> Sum.
+DRILL 12: Default of text in Values area?       -> Count.
+DRILL 13: VLOOKUP exact match value?            -> FALSE (0).
+DRILL 14: Tool that works backwards?            -> Goal Seek.
+DRILL 15: Menu path to Scenario Manager?        -> Data, What-If Analysis.
+DRILL 16: Price 1,000, cost 400, 500 units: gross profit? -> N300,000.
+DRILL 17: Slide Master is found under which tab?-> View.
+DRILL 18: Affects a whole slide?                -> Transition.
+DRILL 19: CRAP stands for?  -> Contrast, Repetition, Alignment, Proximity.
+DRILL 20: Largest heading tag?                  -> <h1>
+DRILL 21: Attribute holding a link address?     -> href
+DRILL 22: Best way to add CSS?                  -> External.
+DRILL 23: Space inside the border?              -> Padding.
+DRILL 24: CSS symbol for id?                    -> #
+DRILL 25: Inline generic container?             -> <span>
+DRILL 26: .ng is for which country?             -> Nigeria.
+DRILL 27: Cheapest hosting type?                -> Shared.
+DRILL 28: Default FTP port?                     -> 21.
+DRILL 29: Folder for public web files?          -> public_html
+
+================================================================================
+MODULE 10: ACRONYMS, ABBREVIATIONS & CODES
+================================================================================
+1.  CPU: Central Processing Unit.      2.  ALU: Arithmetic Logic Unit.
+3.  CU: Control Unit.                  4.  RAM: Random Access Memory.
+5.  ROM: Read-Only Memory.             6.  BIOS: Basic Input/Output System.
+7.  UEFI: Unified Extensible Firmware Interface [SUPPLEMENT].
+8.  HDD: Hard Disk Drive.              9.  SSD: Solid-State Drive.
+10. GHz: Gigahertz.                    11. I/O: Input/Output.
+12. GUI: Graphical User Interface [SUPPLEMENT].
+13. CLI: Command Line Interface [SUPPLEMENT].
+14. ASCII: American Standard Code for Information Interchange.
+15. UTF-8: Unicode Transformation Format, 8-bit [SUPPLEMENT].
+16. RGB: Red, Green, Blue.             17. LAN: Local Area Network.
+18. WAN: Wide Area Network.            19. IP: Internet Protocol.
+20. TCP: Transmission Control Protocol.
+21. DNS: Domain Name System.
+22. VBA: Visual Basic for Applications.
+23. COGS: Cost of Goods Sold.
+24. CRAP: Contrast, Repetition, Alignment, Proximity.
+25. WWW: World Wide Web.               26. URL: web address [SUPPLEMENT].
+27. HTML: HyperText Markup Language.   28. CSS: Cascading Style Sheets.
+29. TLD: Top-Level Domain.             30. VPS: Virtual Private Server.
+31. FTP: File Transfer Protocol.
+32. IaaS / PaaS / SaaS: Infrastructure / Platform / Software as a Service.
+
+================================================================================
+MODULE 11: KEY TERMS GLOSSARY AND DIAGRAM CHECKLIST
+================================================================================
+- HARDWARE: physical parts.          - SOFTWARE: programs.
+- MERGE FIELD: placeholder.          - MACRO: recorded actions.
+- TEMPLATE: document blueprint.      - PIVOT TABLE: summary tool.
+- FINANCIAL MODEL: simulation.       - SCENARIO: a saved set of inputs.
+- SLIDE MASTER: controls all slides. - TRANSITION: slide effect.
+- ANIMATION: object effect.          - TAG: keyword in angle brackets.
+- SELECTOR: what a CSS rule styles.  - WEB SERVER: computer hosting sites.
+- REGISTRAR: sells domain names.     - HOSTING: rented server space.
+
++------------------------------+-------------+
+| DIAGRAM TO PRACTISE          | SECTION     |
++------------------------------+-------------+
+| Home LAN                     | 1.5         |
+| Client-server flow           | 6.1         |
+| CSS box model                | 7.1         |
+| Website folder structure     | 7.3         |
++------------------------------+-------------+
+
+================================================================================
+MODULE 12: MASTER ANSWER PATTERNS, IDENTIFICATION KEYWORDS & QUICK-REFERENCE
+GUIDE  [* COVERS WEEKS 1-4, 6 AND 8-10]
+================================================================================
+HOW TO USE THIS MODULE:
+  1. Spot the TRIGGER KEYWORDS (Section 12.0).
+  2. Jump to the matching RECIPE.
+  3. Follow the steps and show the formula, code or reason.
+  4. Do the FINAL CHECK.
+
+--------------------------------------------------------------------------------
+### 12.0 KEYWORD -> RECIPE QUICK LOOKUP TABLE
+--------------------------------------------------------------------------------
+IF THE QUESTION SAYS...                                  USE
+-------------------------------------------------------  ----------
+"define", "what is"                                      RECIPE 1
+"list", "state", "what are the"                          RECIPE 2
+"differentiate", "compare", "difference between"         RECIPE 3
+"why", "explain the importance"                          RECIPE 4
+"describe the steps", "how to create"                    RECIPE 5
+"how many values", "how many colours"                    RECIPE 6
+"return Pass or Fail", "grade"                           RECIPE 7
+"look up", "pull the matching value"                     RECIPE 8
+"total only for", "sum if"                               RECIPE 9
+"summarise", "total by region"                           RECIPE 10
+"profit", "what if", "break even"                        RECIPE 11
+"write the HTML code"                                    RECIPE 12
+"write a CSS rule", "style the"                          RECIPE 13
+"draw", "diagram", "label"                               RECIPE 14
+"essay", "report", "critique"                            RECIPE 15
+
+--------------------------------------------------------------------------------
+### 12.1 KEY FACTS, FORMULAS & SYNTAX SHEET (MEMORIZE)
+--------------------------------------------------------------------------------
+KEY FACTS:
+  - 1 byte = 8 bits = 256 values ; 24-bit colour = about 16.7 million
+  - 'A' = 65 ; FTP port = 21 ; public folder = public_html
+  - .docx document ; .dotx template
+FORMULAS:
+  - =IF(logical_test, value_if_true, value_if_false)
+  - =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])
+  - =SUMIF(range, criteria, [sum_range])
+  - Revenue = price x units ; Gross profit = revenue - COGS
+  - Net profit = revenue - cost of units - fixed costs
+MENU PATHS:
+  - Mailings -> Start Mail Merge
+  - Developer -> Record Macro
+  - Insert -> PivotTable
+  - Data -> What-If Analysis -> Scenario Manager / Goal Seek
+  - View -> Slide Master ; Animations -> Animation Pane
+
+--------------------------------------------------------------------------------
+RECIPE 1: DEFINE A TERM
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "CSS box model", "total space occupied by element", "calculate rendered width", "padding, border, margin dimensions".
-2. FORMULAS TO USE:
-   - Standard Box Model (box-sizing: content-box):
-     * Total Rendered Width = Width + Left Padding + Right Padding + Left Border + Right Border + Left Margin + Right Margin
-       Formula: W_total = Width + 2(Padding) + 2(Border) + 2(Margin)  [if equal on all sides]
-     * Total Rendered Height = Height + Top Padding + Bottom Padding + Top Border + Bottom Border + Top Margin + Bottom Margin
-       Formula: H_total = Height + 2(Padding) + 2(Border) + 2(Margin)
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Note the given content width and height.
-   - Step 2: Add left and right padding to width (or top and bottom to height).
-   - Step 3: Add left and right border thicknesses.
-   - Step 4: Add left and right margin widths.
-   - Step 5: Sum all values to get total width/height.
-   - Example: Width = 300px, padding = 20px, border = 5px, margin = 15px:
-     W_total = 300 + 2(20) + 2(5) + 2(15) = 300 + 40 + 10 + 30 = 380px.
+   - "define", "what is"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - term + meaning + feature or example
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Name the term.
+   - Step 2: Give the teacher's meaning.
+   - Step 3: Add an example.
+4. WORKED EXAMPLE (Week 1): RAM is volatile memory holding data and programs in
+     use.
+6. COMMON MISTAKES: giving only an example.
+7. FINAL CHECK: meaning and key feature present.
 
 --------------------------------------------------------------------------------
-RECIPE 2: SPREADSHEET FINANCIAL FUNCTIONS — PMT LOAN CALCULATION
+RECIPE 2: LIST / STATE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "calculate monthly loan repayment in Excel", "PMT function syntax", "interest rate per annum", "loan tenure in years".
-2. FORMULAS TO USE:
-   - Excel PMT Syntax: =PMT(rate, nper, pv, [fv], [type])
-   - Periodic Rate (monthly): r = Annual Interest Rate / 12
-   - Number of Periods (months): nper = Years * 12
-   - Present Value (loan principal): -Principal (input as negative so repayment outputs as positive).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Divide annual interest rate by 12 (e.g. 12% p.a. -> 12% / 12 = 1% or 0.01 per month).
-   - Step 2: Multiply loan duration in years by 12 (e.g. 3 years -> 3 * 12 = 36 periods).
-   - Step 3: Enter loan principal as negative: -1200000.
-   - Step 4: Write formula: =PMT(12%/12, 3*12, -1200000).
+   - "list", "state", "what are the"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - give exactly the number asked
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Count what is asked.
+   - Step 2: Number each point.
+4. WORKED EXAMPLE (Week 2): mail merge components: main document, data source,
+     merged document.
+6. COMMON MISTAKES: too few points.
+7. FINAL CHECK: count matches the question.
 
 --------------------------------------------------------------------------------
-RECIPE 3: DATA STORAGE CONVERSIONS & FILE DOWNLOAD TIME
+RECIPE 3: COMPARE / DIFFERENTIATE
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "how long will it take to download a file of size S", "bandwidth / connection speed in Mbps", "convert bytes to bits", "storage units (KB, MB, GB, TB)".
-2. FORMULAS TO USE:
-   - 1 Byte (B) = 8 bits (b)
-   - 1 Kilobyte (KB) = 1,024 Bytes (or 1,000 Bytes in decimal SI)
-   - 1 Megabyte (MB) = 1,024 KB; 1 Gigabyte (GB) = 1,024 MB
-   - Download / Transfer Time Formula:
-     * Time (seconds) = Total File Size in BITS / Network Bandwidth in BITS PER SECOND
-     * t = (File Size in Megabytes * 8) / Bandwidth in Mbps
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Step 1: Check unit of bandwidth: if in Mbps (megabits per second), file size must be converted from MB (Megabytes) to Mb (Megabits) by MULTIPLYING BY 8!
-   - Step 2: Multiply File Size (MB) by 8.
-   - Step 3: Divide by connection speed in Mbps to get transfer time in seconds.
-   - Step 4: Divide seconds by 60 for minutes if required.
+   - "differentiate", "compare", "difference between"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - same basis for both sides
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Pick the basis.
+   - Step 2: State A, then B.
+   - Step 3: Add a use or example.
+4. WORKED EXAMPLE (Week 9): padding is inside the border, whereas margin is
+     outside it.
+6. COMMON MISTAKES: describing one side only.
+7. FINAL CHECK: both sides on the same basis.
 
 --------------------------------------------------------------------------------
-RECIPE 4: NUMBER BASE CONVERSIONS — DECIMAL, BINARY & HEXADECIMAL
+RECIPE 4: EXPLAIN WHY
 --------------------------------------------------------------------------------
 1. TRIGGER KEYWORDS & EXAM CLUES:
-   - "convert decimal to binary", "convert binary to hex", "find hex representation of IP/MAC address", "binary addition".
-2. FORMULAS & MAPPING RULES:
-   - Hexadecimal symbols: 0-9, A=10, B=11, C=12, D=13, E=14, F=15.
-   - 1 Hex digit = exactly 4 binary bits (nibble).
-3. HOW TO FIND IT (STEP-BY-STEP INSTRUCTIONS):
-   - Decimal to Binary: Repeated division by 2; record remainders from bottom to top.
-   - Binary to Decimal: Multiply each bit by 2^(position index from right starting at 0) and sum up.
-   - Binary to Hexadecimal: Group binary bits into sets of 4 from right to left; convert each 4-bit group to its hex equivalent (e.g., 1101_2 = 13 = D_16).
+   - "why", "explain the importance"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - point, reason, result
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: State the point.
+   - Step 2: Give the reason with "because".
+4. WORKED EXAMPLE (Week 6): embedding is safer because the video is saved inside
+     the file.
+6. COMMON MISTAKES: repeating the question.
+7. FINAL CHECK: a clear reason is given.
+
+--------------------------------------------------------------------------------
+RECIPE 5: DESCRIBE SOFTWARE STEPS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "describe the steps", "how to create"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - numbered steps with menu paths
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Name the tab or menu.
+   - Step 2: List actions in order.
+   - Step 3: State the result.
+4. WORKED EXAMPLE (Week 4): Data -> What-If Analysis -> Goal Seek -> Set cell,
+     To value, By changing cell -> OK.
+6. COMMON MISTAKES: missing the menu path.
+7. FINAL CHECK: steps are in working order.
+
+--------------------------------------------------------------------------------
+RECIPE 6: DATA UNITS AND COLOURS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "how many values", "how many colours"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - values = 2^n for n bits
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Find the number of bits.
+   - Step 2: Raise 2 to that power.
+4. WORKED EXAMPLE (Week 1): 8 bits: 2^8 = 256 values.
+6. COMMON MISTAKES: multiplying 2 x n.
+7. FINAL CHECK: 24 bits gives about 16.7 million.
+
+--------------------------------------------------------------------------------
+RECIPE 7: IF AND NESTED IF
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "return Pass or Fail", "grade"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - =IF(test, true, false)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Test the highest boundary first.
+   - Step 2: Nest the next IF in the false part.
+   - Step 3: Close every bracket.
+4. WORKED EXAMPLE (Week 3): =IF(A1>85,"Distinction",IF(A1>50,"Pass","Retake"))
+6. COMMON MISTAKES: using >= when the question says >.
+7. FINAL CHECK: test the boundary values.
+
+--------------------------------------------------------------------------------
+RECIPE 8: VLOOKUP
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "look up", "pull the matching value"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - =VLOOKUP(value, table, column, FALSE)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Identify the value to find.
+   - Step 2: Select the table; key in first column.
+   - Step 3: Count the return column.
+   - Step 4: Use FALSE for exact.
+4. WORKED EXAMPLE (Week 3): =VLOOKUP(C2,Lookup!$A$2:$B$6,2,FALSE)
+6. COMMON MISTAKES: table not fixed with $ signs.
+7. FINAL CHECK: copy down and check one row.
+
+--------------------------------------------------------------------------------
+RECIPE 9: SUMIF
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "total only for", "sum if"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - =SUMIF(range, criteria, sum_range)
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Range holding the condition.
+   - Step 2: Criterion in quotes.
+   - Step 3: Range to add.
+4. WORKED EXAMPLE (Week 3): =SUMIF(B:B,"Electricals",C:C)
+6. COMMON MISTAKES: swapping range and sum_range.
+7. FINAL CHECK: ranges are the same size.
+
+--------------------------------------------------------------------------------
+RECIPE 10: PIVOT TABLE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "summarise", "total by region"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - Rows, Columns, Values, Filters
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Check headers and no blank rows.
+   - Step 2: Insert -> PivotTable.
+   - Step 3: Drag fields.
+4. WORKED EXAMPLE (Week 3): Region to Rows, Amount to Values.
+6. COMMON MISTAKES: forgetting to Refresh.
+7. FINAL CHECK: grand total equals the data total.
+
+--------------------------------------------------------------------------------
+RECIPE 11: PROFIT, SCENARIOS, BREAK-EVEN
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "profit", "what if", "break even"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - profit = (price - unit cost) x units - fixed costs
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Put assumptions in cells.
+   - Step 2: Build formulas from cells.
+   - Step 3: For a target: units = (target + fixed) / (price - cost).
+4. WORKED EXAMPLE (Week 4): (1,000 - 400) x 500 = N300,000 gross profit.
+6. COMMON MISTAKES: hard-coding numbers.
+7. FINAL CHECK: put the answer back into the formula.
+
+--------------------------------------------------------------------------------
+RECIPE 12: WRITE HTML
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "write the HTML code"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - tags, attributes, nesting
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Start with the boilerplate if asked.
+   - Step 2: Add tags with attributes.
+   - Step 3: Close paired tags.
+4. WORKED EXAMPLE (Week 8): <img src="images/logo.png" alt="Company Logo">
+6. COMMON MISTAKES: missing quotes or closing tags.
+7. FINAL CHECK: every opened pair is closed.
+
+--------------------------------------------------------------------------------
+RECIPE 13: WRITE CSS
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "write a CSS rule", "style the"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - selector { property: value; }
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Choose the selector (tag, .class, #id).
+   - Step 2: Write property: value;
+   - Step 3: Close the brace.
+4. WORKED EXAMPLE (Week 8): h1 { text-align: center; color: red; }
+6. COMMON MISTAKES: using = instead of a colon.
+7. FINAL CHECK: semicolons and braces present.
+
+--------------------------------------------------------------------------------
+RECIPE 14: DRAW AND LABEL
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "draw", "diagram", "label"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - title, parts, arrows, labels
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: Draw large.
+   - Step 2: Label every part and connection.
+4. WORKED EXAMPLE (Week 9): box model: margin, border, padding, content.
+6. COMMON MISTAKES: wrong order of layers.
+7. FINAL CHECK: all required items labelled.
+
+--------------------------------------------------------------------------------
+RECIPE 15: ESSAY / REPORT / CRITIQUE
+--------------------------------------------------------------------------------
+1. TRIGGER KEYWORDS & EXAM CLUES:
+   - "essay", "report", "critique"
+2. FORMULAS / RULES / DEFINITIONS TO USE:
+   - introduction, points, conclusion
+3. HOW TO FIND IT (STEP-BY-STEP):
+   - Step 1: State the topic.
+   - Step 2: One idea per paragraph.
+   - Step 3: Conclude.
+4. WORKED EXAMPLE (Week 1): see the CPU essay in 1.5.
+6. COMMON MISTAKES: listing without explaining.
+7. FINAL CHECK: answers the exact question and length.
+
+--------------------------------------------------------------------------------
+### 12.2 REFERENCE TABLES FROM CLASS
+--------------------------------------------------------------------------------
+SSD vs HDD: 1.5 | Hosting types: 8.2 | class vs id: 7.2
+
+--------------------------------------------------------------------------------
+### 12.3 SOLVED PRACTICE: WHERE TO FIND CHECKED ANSWERS
+--------------------------------------------------------------------------------
+Week 1: 1.5 | Week 2: 2.4 | Week 3: 3.3 | Week 4: 4.4 | Week 6: 5.5
+Week 8: 6.4 | Week 9: 7.4 | Week 10: 8.4
+
+--------------------------------------------------------------------------------
+### 12.4 TOP 22 EXAM TRAPS & MISTAKES TO AVOID
+--------------------------------------------------------------------------------
+ 1. RAM is volatile; ROM is not.
+ 2. RAM is memory; HDD and SSD are storage.
+ 3. A domain name is not an IP address.
+ 4. Merge field names must match the column headers.
+ 5. Macro names cannot contain spaces.
+ 6. Never enable macros from an untrusted source.
+ 7. A .dotx opens as a new document; a .docx opens itself.
+ 8. Pivot tables do not refresh by themselves.
+ 9. No blank rows or columns in pivot source data.
+10. VLOOKUP searches only the first column of the table.
+11. Use FALSE for an exact match.
+12. Text in formulas needs quotation marks.
+13. Goal Seek changes only ONE input.
+14. Do not hard-code assumptions in formulas.
+15. Transition is for slides; animation is for objects.
+16. Linked videos break when files are moved.
+17. HTML is not a programming language.
+18. <img> is self-closing and needs alt text.
+19. Class uses a dot; id uses # and must be unique.
+20. Padding is inside the border; margin is outside.
+21. Hosting and domain name are two different things.
+22. Not showing the full formula or code: write every bracket, quote and tag!
+
 ================================================================================
 END OF DIGITAL TECHNOLOGIES KNOWLEDGE BASE
 ================================================================================

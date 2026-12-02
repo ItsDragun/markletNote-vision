@@ -14,16 +14,18 @@ except Exception:
     pass
 
 import tkinter as tk
-from tkinter import ttk, messagebox, filedialog
+from tkinter import ttk, messagebox, filedialog, simpledialog
 
 # Add utility directory to path if launched directly
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import (
     PROJECT_ROOT,
     MODELS_DIR,
+    NOTES_DIR,
     MODELS_CATALOG,
     DEFAULT_CONFIG,
     DEFAULT_SYSTEM_PROMPT,
+    DEFAULT_VISION_PROMPT,
     EXPLANATION_SYSTEM_PROMPT,
     load_config,
     save_config,
@@ -31,6 +33,12 @@ from config import (
     get_installed_models,
     is_model_installed,
     get_model_by_id_or_filename,
+    get_available_subjects,
+    create_subject,
+    delete_subject,
+    get_notes_for_subject,
+    create_note_file,
+    delete_note_file,
     format_bytes,
     get_gpu_status,
 )
@@ -65,7 +73,7 @@ class SettingsApp(tk.Tk):
         self.active_downloader = None
         self.active_nav_btn = None
         self.active_tab_frame = None
-        self.current_tab_id = "models"
+        self.current_tab_id = "subjects"
         self.tab_canvases = {}
         self._toast_timer = None
 
@@ -74,8 +82,8 @@ class SettingsApp(tk.Tk):
         self._build_sidebar()
         self._build_content_area()
 
-        # Show Models Hub by default
-        self._show_tab("models")
+        # Show Subjects & Notes Manager by default
+        self._show_tab("subjects")
 
     def _setup_styles(self):
         self.style = ttk.Style(self)
@@ -163,6 +171,7 @@ class SettingsApp(tk.Tk):
 
         self.nav_buttons = {}
         nav_items = [
+            ("subjects", "📚  Subjects & Notes"),
             ("models", "📦  Models Hub (Top 50)"),
             ("inference", "⚙️  Inference & Speed"),
             ("hotkeys", "⌨️  Hotkeys & Display"),
@@ -251,6 +260,7 @@ class SettingsApp(tk.Tk):
 
         # Initialize Tabs
         self.tabs = {
+            "subjects": self._create_subjects_tab(),
             "models": self._create_models_tab(),
             "inference": self._create_inference_tab(),
             "hotkeys": self._create_hotkeys_tab(),
@@ -317,8 +327,388 @@ class SettingsApp(tk.Tk):
         self.active_tab_frame = self.tabs[tab_id]
         self.active_tab_frame.pack(fill=tk.BOTH, expand=True)
 
-        if tab_id == "models":
+        if tab_id == "subjects":
+            self._refresh_subjects_list()
+        elif tab_id == "models":
             self._refresh_models_list()
+
+    # ---------------------------------------------------------------------------
+    # TAB: SUBJECTS & NOTES MANAGER (.txt only)
+    # ---------------------------------------------------------------------------
+    def _create_subjects_tab(self) -> tk.Frame:
+        frame = tk.Frame(self.tab_container, bg=BG_DARK)
+
+        # Header Frame
+        header = tk.Frame(frame, bg=BG_DARK)
+        header.pack(fill=tk.X, pady=(0, 10))
+
+        title = tk.Label(header, text="📚 Study Subjects & Notes Manager", font=("Segoe UI", 16, "bold"), bg=BG_DARK, fg=TEXT_MAIN)
+        title.pack(anchor="w")
+
+        desc = tk.Label(
+            header,
+            text="Add or remove subjects and edit study notes (strictly .txt files). MarkletNote indexes these notes to answer exam questions accurately.",
+            font=("Segoe UI", 9), bg=BG_DARK, fg=TEXT_MUTED
+        )
+        desc.pack(anchor="w", pady=(2, 6))
+
+        # Active Subject Status Banner
+        self.subject_banner = tk.Frame(frame, bg=CARD_BG, highlightbackground=CARD_BORDER, highlightthickness=1, padx=14, pady=8)
+        self.subject_banner.pack(fill=tk.X, pady=(0, 10))
+
+        banner_inner = tk.Frame(self.subject_banner, bg=CARD_BG)
+        banner_inner.pack(fill=tk.X)
+
+        tk.Label(banner_inner, text="ACTIVE EXAM FILTER:", font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MUTED).pack(side=tk.LEFT)
+        self.active_subj_badge = tk.Label(banner_inner, text="ALL", font=("Segoe UI", 9, "bold"), bg=ACCENT_BLUE, fg="white", padx=8, pady=2)
+        self.active_subj_badge.pack(side=tk.LEFT, padx=8)
+
+        active_help = tk.Label(
+            banner_inner,
+            text="(When set to a subject, the AI filters notes for that subject. Set to 'ALL' to search everything.)",
+            font=("Segoe UI", 8), bg=CARD_BG, fg=TEXT_MUTED
+        )
+        active_help.pack(side=tk.LEFT)
+
+        # Two-column container
+        main_split = tk.Frame(frame, bg=BG_DARK)
+        main_split.pack(fill=tk.BOTH, expand=True)
+
+        # LEFT COLUMN: Subjects list
+        left_col = tk.Frame(main_split, bg=CARD_BG, highlightbackground=CARD_BORDER, highlightthickness=1, width=280, padx=12, pady=12)
+        left_col.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 10))
+        left_col.pack_propagate(False)
+
+        tk.Label(left_col, text="STUDY SUBJECTS", font=("Segoe UI", 10, "bold"), bg=CARD_BG, fg=TEXT_MAIN).pack(anchor="w", pady=(0, 6))
+
+        # Listbox for subjects
+        list_frame = tk.Frame(left_col, bg=INPUT_BG)
+        list_frame.pack(fill=tk.BOTH, expand=True, pady=(0, 8))
+
+        self.subject_listbox = tk.Listbox(
+            list_frame, bg=INPUT_BG, fg=TEXT_MAIN, font=("Segoe UI", 10),
+            selectbackground=ACCENT_BLUE, selectforeground="white",
+            bd=0, highlightthickness=0, activestyle="none"
+        )
+        subj_scroll = ttk.Scrollbar(list_frame, orient="vertical", command=self.subject_listbox.yview)
+        self.subject_listbox.configure(yscrollcommand=subj_scroll.set)
+        self.subject_listbox.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        subj_scroll.pack(side=tk.RIGHT, fill=tk.Y)
+        self.subject_listbox.bind("<<ListboxSelect>>", self._on_subject_selected)
+
+        # Left Column Action Buttons
+        btn_grid = tk.Frame(left_col, bg=CARD_BG)
+        btn_grid.pack(fill=tk.X)
+
+        add_subj_btn = tk.Button(
+            btn_grid, text="➕ Add New Subject", font=("Segoe UI", 9, "bold"),
+            bg=ACCENT_BLUE, fg="white", activebackground=ACCENT_HOVER,
+            activeforeground="white", bd=0, pady=6, cursor="hand2",
+            command=self._add_new_subject
+        )
+        add_subj_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(add_subj_btn, ACCENT_BLUE, ACCENT_HOVER)
+
+        del_subj_btn = tk.Button(
+            btn_grid, text="🗑️ Delete Subject", font=("Segoe UI", 9),
+            bg=BTN_SECONDARY, fg=DANGER_RED, activebackground=CARD_BORDER,
+            activeforeground=DANGER_RED, bd=0, pady=5, cursor="hand2",
+            command=self._delete_selected_subject
+        )
+        del_subj_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(del_subj_btn, BTN_SECONDARY, CARD_BORDER)
+
+        set_active_btn = tk.Button(
+            btn_grid, text="⭐ Set As Active Filter", font=("Segoe UI", 9),
+            bg=BTN_SECONDARY, fg=TEXT_MAIN, activebackground=CARD_BORDER,
+            activeforeground=TEXT_MAIN, bd=0, pady=5, cursor="hand2",
+            command=self._set_selected_subject_active
+        )
+        set_active_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(set_active_btn, BTN_SECONDARY, CARD_BORDER)
+
+        set_all_btn = tk.Button(
+            btn_grid, text="🌐 Set Filter to ALL", font=("Segoe UI", 9),
+            bg=BTN_SECONDARY, fg=TEXT_MUTED, activebackground=CARD_BORDER,
+            activeforeground=TEXT_MAIN, bd=0, pady=5, cursor="hand2",
+            command=self._set_active_all
+        )
+        set_all_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(set_all_btn, BTN_SECONDARY, CARD_BORDER)
+
+        open_folder_btn = tk.Button(
+            btn_grid, text="📂 Open in Explorer", font=("Segoe UI", 9),
+            bg=BTN_SECONDARY, fg=TEXT_MAIN, activebackground=CARD_BORDER,
+            activeforeground=TEXT_MAIN, bd=0, pady=5, cursor="hand2",
+            command=self._open_subject_folder_in_explorer
+        )
+        open_folder_btn.pack(fill=tk.X, pady=2)
+        self._add_btn_hover(open_folder_btn, BTN_SECONDARY, CARD_BORDER)
+
+        # RIGHT COLUMN: Notes Editor
+        right_col = tk.Frame(main_split, bg=CARD_BG, highlightbackground=CARD_BORDER, highlightthickness=1, padx=14, pady=12)
+        right_col.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+
+        # Notes Bar: Select File, New, Delete, Notepad
+        notes_top = tk.Frame(right_col, bg=CARD_BG)
+        notes_top.pack(fill=tk.X, pady=(0, 8))
+
+        self.note_subject_lbl = tk.Label(
+            notes_top, text="Select a Subject", font=("Segoe UI", 11, "bold"),
+            bg=CARD_BG, fg=TEXT_MAIN
+        )
+        self.note_subject_lbl.pack(anchor="w", pady=(0, 6))
+
+        file_select_row = tk.Frame(notes_top, bg=CARD_BG)
+        file_select_row.pack(fill=tk.X)
+
+        tk.Label(file_select_row, text="Note File (.txt):", font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MUTED).pack(side=tk.LEFT, padx=(0, 6))
+
+        self.notes_combobox = ttk.Combobox(file_select_row, state="readonly", width=25)
+        self.notes_combobox.pack(side=tk.LEFT, padx=(0, 6))
+        self.notes_combobox.bind("<<ComboboxSelected>>", self._on_note_file_selected)
+
+        new_note_btn = tk.Button(
+            file_select_row, text="➕ New .txt", font=("Segoe UI", 8, "bold"),
+            bg=BTN_SECONDARY, fg=TEXT_MAIN, activebackground=CARD_BORDER,
+            activeforeground=TEXT_MAIN, bd=0, padx=8, pady=3, cursor="hand2",
+            command=self._add_new_note_file
+        )
+        new_note_btn.pack(side=tk.LEFT, padx=2)
+        self._add_btn_hover(new_note_btn, BTN_SECONDARY, CARD_BORDER)
+
+        del_note_btn = tk.Button(
+            file_select_row, text="🗑️ Delete", font=("Segoe UI", 8),
+            bg=BTN_SECONDARY, fg=DANGER_RED, activebackground=CARD_BORDER,
+            activeforeground=DANGER_RED, bd=0, padx=8, pady=3, cursor="hand2",
+            command=self._delete_selected_note_file
+        )
+        del_note_btn.pack(side=tk.LEFT, padx=2)
+        self._add_btn_hover(del_note_btn, BTN_SECONDARY, CARD_BORDER)
+
+        notepad_btn = tk.Button(
+            file_select_row, text="📝 Edit in Notepad", font=("Segoe UI", 8),
+            bg=BTN_SECONDARY, fg=TEXT_MAIN, activebackground=CARD_BORDER,
+            activeforeground=TEXT_MAIN, bd=0, padx=8, pady=3, cursor="hand2",
+            command=self._open_in_notepad
+        )
+        notepad_btn.pack(side=tk.RIGHT)
+        self._add_btn_hover(notepad_btn, BTN_SECONDARY, CARD_BORDER)
+
+        # Editor Area
+        editor_frame = tk.Frame(right_col, bg=INPUT_BG)
+        editor_frame.pack(fill=tk.BOTH, expand=True, pady=(6, 8))
+
+        self.note_text = tk.Text(
+            editor_frame, bg=INPUT_BG, fg=TEXT_MAIN, font=("Consolas", 10),
+            insertbackground="white", bd=0, padx=8, pady=8, wrap="word",
+            undo=True
+        )
+        note_scroll = ttk.Scrollbar(editor_frame, orient="vertical", command=self.note_text.yview)
+        self.note_text.configure(yscrollcommand=note_scroll.set)
+        self.note_text.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        note_scroll.pack(side=tk.RIGHT, fill=tk.Y)
+        self.note_text.bind("<KeyRelease>", self._update_note_stats)
+        self.note_text.bind("<Control-s>", lambda e: (self._save_current_note_content(), "break")[1])
+
+        # Bottom Bar: Stats + Save Button
+        bottom_bar = tk.Frame(right_col, bg=CARD_BG)
+        bottom_bar.pack(fill=tk.X)
+
+        self.stats_lbl = tk.Label(
+            bottom_bar, text="0 words | 0 characters | Strictly .txt notes", font=("Segoe UI", 8),
+            bg=CARD_BG, fg=TEXT_MUTED
+        )
+        self.stats_lbl.pack(side=tk.LEFT)
+
+        save_note_btn = tk.Button(
+            bottom_bar, text="💾 Save Note Changes (Ctrl+S)", font=("Segoe UI", 9, "bold"),
+            bg=ACCENT_BLUE, fg="white", activebackground=ACCENT_HOVER,
+            activeforeground="white", bd=0, padx=16, pady=6, cursor="hand2",
+            command=self._save_current_note_content
+        )
+        save_note_btn.pack(side=tk.RIGHT)
+        self._add_btn_hover(save_note_btn, ACCENT_BLUE, ACCENT_HOVER)
+
+        return frame
+
+    def _refresh_subjects_list(self):
+        """Reloads subjects list from disk and updates UI."""
+        self.config_data = load_config()
+        active = self.config_data.get("active_subject", "ALL").upper()
+        self.active_subj_badge.configure(text=active)
+
+        subjects = get_available_subjects()
+        self.subject_listbox.delete(0, tk.END)
+
+        for s in subjects:
+            prefix = "⭐ " if s.upper() == active else "📁 "
+            self.subject_listbox.insert(tk.END, f"{prefix}{s}")
+
+        if subjects:
+            idx = 0
+            if hasattr(self, "_current_subj_name") and self._current_subj_name in subjects:
+                idx = subjects.index(self._current_subj_name)
+            self.subject_listbox.select_set(idx)
+            self._select_subject_by_name(subjects[idx])
+        else:
+            self._clear_editor()
+
+    def _select_subject_by_name(self, subj_name: str):
+        self._current_subj_name = subj_name
+        self.note_subject_lbl.configure(text=f"📁 Subject: {subj_name}")
+        notes = get_notes_for_subject(subj_name)
+        note_names = [p.name for p in notes]
+        self.notes_combobox["values"] = note_names
+
+        if note_names:
+            target_fn = note_names[0]
+            if hasattr(self, "_current_note_fn") and self._current_note_fn in note_names:
+                target_fn = self._current_note_fn
+            self.notes_combobox.set(target_fn)
+            self._load_note_file(subj_name, target_fn)
+        else:
+            self.notes_combobox.set("")
+            self._current_note_fn = None
+            self.note_text.delete("1.0", tk.END)
+            self.note_text.insert(tk.END, "# No .txt notes yet. Click '➕ New .txt' above to add your study notes.")
+            self._update_note_stats()
+
+    def _on_subject_selected(self, event=None):
+        sel = self.subject_listbox.curselection()
+        if not sel:
+            return
+        item_text = self.subject_listbox.get(sel[0])
+        clean_name = item_text.replace("⭐ ", "").replace("📁 ", "").strip()
+        self._select_subject_by_name(clean_name)
+
+    def _on_note_file_selected(self, event=None):
+        fn = self.notes_combobox.get().strip()
+        if fn and hasattr(self, "_current_subj_name"):
+            self._load_note_file(self._current_subj_name, fn)
+
+    def _load_note_file(self, subj: str, fn: str):
+        self._current_note_fn = fn
+        fpath = NOTES_DIR / subj / fn
+        if fpath.exists():
+            try:
+                content = fpath.read_text(encoding="utf-8", errors="replace")
+                self.note_text.delete("1.0", tk.END)
+                self.note_text.insert(tk.END, content)
+                self._update_note_stats()
+            except Exception as e:
+                messagebox.showerror("Error Reading File", f"Could not read {fn}:\n{e}")
+
+    def _update_note_stats(self, event=None):
+        content = self.note_text.get("1.0", tk.END)
+        chars = len(content.strip())
+        words = len(content.split())
+        self.stats_lbl.configure(text=f"{words:,} words | {chars:,} characters | Strictly .txt notes")
+
+    def _save_current_note_content(self):
+        if not hasattr(self, "_current_subj_name") or not self._current_subj_name:
+            self._show_toast("Please select a subject first", is_error=True)
+            return
+        if not hasattr(self, "_current_note_fn") or not self._current_note_fn:
+            self._show_toast("Please select or create a note file first", is_error=True)
+            return
+        fpath = NOTES_DIR / self._current_subj_name / self._current_note_fn
+        try:
+            content = self.note_text.get("1.0", tk.END)
+            fpath.write_text(content, encoding="utf-8")
+            self._show_toast(f"Saved {self._current_note_fn} successfully!")
+        except Exception as e:
+            messagebox.showerror("Save Error", f"Failed to save note:\n{e}")
+
+    def _add_new_subject(self):
+        name = simpledialog.askstring("New Subject", "Enter new subject name (e.g. BIOLOGY, ECONOMICS, MATH):", parent=self)
+        if not name or not name.strip():
+            return
+        try:
+            created = create_subject(name.strip())
+            self._current_subj_name = created.name
+            self._refresh_subjects_list()
+            self._show_toast(f"Subject '{created.name}' created!")
+        except Exception as e:
+            messagebox.showerror("Error", str(e))
+
+    def _delete_selected_subject(self):
+        if not hasattr(self, "_current_subj_name") or not self._current_subj_name:
+            messagebox.showinfo("Select Subject", "Please select a subject to delete.")
+            return
+        subj = self._current_subj_name
+        if not messagebox.askyesno("Confirm Deletion", f"Are you sure you want to delete subject '{subj}' and all its notes?\n\nThis cannot be undone."):
+            return
+        delete_subject(subj)
+        self._current_subj_name = None
+        self._current_note_fn = None
+        self._refresh_subjects_list()
+        self._show_toast(f"Subject '{subj}' deleted.")
+
+    def _set_selected_subject_active(self):
+        if not hasattr(self, "_current_subj_name") or not self._current_subj_name:
+            messagebox.showinfo("Select Subject", "Please select a subject first.")
+            return
+        save_config({"active_subject": self._current_subj_name})
+        self._refresh_subjects_list()
+        self._show_toast(f"Active filter set to: {self._current_subj_name}")
+
+    def _set_active_all(self):
+        save_config({"active_subject": "ALL"})
+        self._refresh_subjects_list()
+        self._show_toast("Active filter set to: ALL (no filter)")
+
+    def _open_subject_folder_in_explorer(self):
+        if hasattr(self, "_current_subj_name") and self._current_subj_name:
+            target = NOTES_DIR / self._current_subj_name
+        else:
+            target = NOTES_DIR
+        target.mkdir(parents=True, exist_ok=True)
+        os.startfile(str(target))
+
+    def _add_new_note_file(self):
+        if not hasattr(self, "_current_subj_name") or not self._current_subj_name:
+            messagebox.showinfo("Select Subject", "Please select or create a subject first.")
+            return
+        fn = simpledialog.askstring("New Note File", "Enter note file name (e.g. Chapter_1 or Formulas):", parent=self)
+        if not fn or not fn.strip():
+            return
+        try:
+            fpath = create_note_file(self._current_subj_name, fn.strip())
+            self._current_note_fn = fpath.name
+            self._select_subject_by_name(self._current_subj_name)
+            self._show_toast(f"Created {fpath.name}!")
+        except Exception as e:
+            messagebox.showerror("Error", str(e))
+
+    def _delete_selected_note_file(self):
+        if not hasattr(self, "_current_subj_name") or not hasattr(self, "_current_note_fn") or not self._current_note_fn:
+            messagebox.showinfo("Select Note", "Please select a note file to delete.")
+            return
+        fn = self._current_note_fn
+        if not messagebox.askyesno("Confirm Deletion", f"Are you sure you want to delete note file '{fn}'?"):
+            return
+        delete_note_file(self._current_subj_name, fn)
+        self._current_note_fn = None
+        self._select_subject_by_name(self._current_subj_name)
+        self._show_toast(f"Deleted {fn}.")
+
+    def _open_in_notepad(self):
+        if not hasattr(self, "_current_subj_name") or not hasattr(self, "_current_note_fn") or not self._current_note_fn:
+            messagebox.showinfo("Select Note", "Please select a note file to open.")
+            return
+        fpath = NOTES_DIR / self._current_subj_name / self._current_note_fn
+        if fpath.exists():
+            subprocess.Popen(["notepad.exe", str(fpath)])
+
+    def _clear_editor(self):
+        self._current_subj_name = None
+        self._current_note_fn = None
+        self.note_subject_lbl.configure(text="No Subject Selected")
+        self.notes_combobox["values"] = []
+        self.notes_combobox.set("")
+        self.note_text.delete("1.0", tk.END)
+        self._update_note_stats()
 
     # ---------------------------------------------------------------------------
     # TAB 1: MODELS HUB (Top 50 Models)
@@ -366,6 +756,7 @@ class SettingsApp(tk.Tk):
         self.cat_var = tk.StringVar(value="All Categories (50)")
         categories = [
             "All Categories (50)",
+            "Vision",
             "Ultra-Lightweight",
             "Balanced",
             "High Accuracy",
@@ -539,11 +930,30 @@ class SettingsApp(tk.Tk):
         ram_badge = tk.Label(title_box, text=f"⚡ {m.get('ram_req','')}", font=("Segoe UI", 8), bg=SIDEBAR_BG, fg=TEXT_MUTED, padx=6, pady=1)
         ram_badge.pack(side=tk.LEFT, padx=2)
 
+        if m.get("license"):
+            lic_badge = tk.Label(title_box, text=f"📜 {m['license']}", font=("Segoe UI", 8), bg=SIDEBAR_BG, fg=TEXT_MUTED, padx=6, pady=1)
+            lic_badge.pack(side=tk.LEFT, padx=2)
+
         # Action Buttons on Right
         btn_box = tk.Frame(top_row, bg=CARD_BG)
         btn_box.pack(side=tk.RIGHT)
 
-        if is_active and installed:
+        is_vision_model = (m.get("category") == "Vision")
+        if is_vision_model and installed:
+            vis_btn = tk.Label(
+                btn_box, text="✓ VISION READY", font=("Segoe UI", 9, "bold"),
+                bg=SUCCESS_GREEN, fg="white", padx=12, pady=4
+            )
+            vis_btn.pack(side=tk.RIGHT, padx=(4, 0))
+            del_btn = tk.Button(
+                btn_box, text="🗑 Delete", font=("Segoe UI", 8),
+                bg=CARD_BORDER, fg=TEXT_MUTED, activebackground=DANGER_RED,
+                activeforeground="white", bd=0, padx=8, pady=4, cursor="hand2",
+                command=lambda mod=m: self._delete_vision_pair(mod)
+            )
+            del_btn.pack(side=tk.RIGHT)
+            self._add_btn_hover(del_btn, CARD_BORDER, DANGER_RED)
+        elif is_active and installed:
             active_btn = tk.Label(
                 btn_box, text="✓ ACTIVE", font=("Segoe UI", 9, "bold"),
                 bg=SUCCESS_GREEN, fg="white", padx=12, pady=4
@@ -590,6 +1000,24 @@ class SettingsApp(tk.Tk):
         self._refresh_banner()
         self._refresh_models_list()
         self._show_toast(f"Model activated: {filename}")
+
+    def _delete_vision_pair(self, m: dict):
+        fn = m["filename"]
+        mp = m.get("mmproj_filename", "")
+        if not messagebox.askyesno("Confirm Delete", f"Delete vision pair '{fn}' and '{mp}' from disk?"):
+            return
+        for name in (fn, mp):
+            if name:
+                p = MODELS_DIR / name
+                if p.exists():
+                    try:
+                        p.unlink()
+                    except Exception as e:
+                        messagebox.showerror("Error", f"Failed to delete {name}: {e}")
+                        return
+        self._show_toast(f"Deleted vision pair {fn}")
+        self._refresh_banner()
+        self._refresh_models_list()
 
     def _delete_model(self, filename: str):
         if not messagebox.askyesno("Confirm Delete", f"Are you sure you want to delete '{filename}' from your local disk?"):
@@ -667,8 +1095,14 @@ class SettingsApp(tk.Tk):
     def _finish_dl_ui(self, dest_path, filename):
         self.dl_card.pack_forget()
         self.active_downloader = None
-        self._activate_model(filename)
-        messagebox.showinfo("Download Complete", f"Successfully downloaded and activated '{filename}'!\nThe app is now using this model.")
+        m_info = get_model_by_id_or_filename(filename)
+        if m_info and m_info.get("category") == "Vision":
+            self._refresh_banner()
+            self._refresh_models_list()
+            messagebox.showinfo("Download Complete", f"Successfully downloaded vision model pair '{filename}'!")
+        else:
+            self._activate_model(filename)
+            messagebox.showinfo("Download Complete", f"Successfully downloaded and activated '{filename}'!\nThe app is now using this model.")
 
     def _error_dl_ui(self, err_msg):
         self.dl_card.pack_forget()
@@ -762,11 +1196,11 @@ class SettingsApp(tk.Tk):
         )
 
         # 4. Max Answer Tokens
-        self.tokens_var = tk.IntVar(value=self.config_data.get("max_tokens", 220))
+        self.tokens_var = tk.IntVar(value=self.config_data.get("max_tokens", 700))
         self._create_setting_row(
             card, "Max Output Tokens",
-            "Limit tokens generated for answer. 50-60 for single-line options; 150-250 for multi-line theory explanations.",
-            lambda p: ttk.Spinbox(p, from_=20, to=512, increment=10, textvariable=self.tokens_var, width=9, justify="center")
+            "Limit tokens generated for answer. 50-60 for single-line options; 300-800 for full theory lists and multi-point answers.",
+            lambda p: ttk.Spinbox(p, from_=20, to=2048, increment=50, textvariable=self.tokens_var, width=9, justify="center")
         )
 
         # 5. RAG Notes Size (Chars)
@@ -775,6 +1209,80 @@ class SettingsApp(tk.Tk):
             card, "RAG Context Match Limit (Characters)",
             "Maximum characters of subject notes injected into prompt matching question keywords. Default: 6000.",
             lambda p: ttk.Spinbox(p, from_=1000, to=15000, increment=500, textvariable=self.rag_var, width=9, justify="center"),
+            is_last=True
+        )
+
+        # Vision Stage Settings Card
+        vis_header = tk.Label(frame, text="👁️  LOCAL VISION STAGE (DIAGRAMS, CHARTS & PICTURE OPTIONS)", font=("Segoe UI", 9, "bold"), bg=BG_DARK, fg=TEXT_MUTED)
+        vis_header.pack(anchor="w", pady=(14, 4))
+
+        vis_card = tk.Frame(frame, bg=CARD_BG, padx=18, pady=14, highlightbackground=CARD_BORDER, highlightthickness=1)
+        vis_card.pack(fill=tk.X, pady=6)
+
+        self.vision_enabled_var = tk.BooleanVar(value=bool(self.config_data.get("vision_enabled", True)))
+        self._create_setting_row(
+            vis_card, "Enable Vision Stage (vision_enabled)",
+            "Turn ON to describe diagrams, charts, circuits, and picture options with LFM2.5-VL. Turn OFF for OCR-only mode.",
+            lambda p: tk.Checkbutton(
+                p, text="Enabled", variable=self.vision_enabled_var,
+                font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MAIN,
+                selectcolor=INPUT_BG, activebackground=CARD_BG, activeforeground=TEXT_MAIN,
+                cursor="hand2"
+            )
+        )
+
+        self.vision_always_var = tk.BooleanVar(value=bool(self.config_data.get("vision_always", True)))
+        self._create_setting_row(
+            vis_card, "Always Run Vision (vision_always)",
+            "Checked = run vision on every capture. Unchecked = only run vision when diagram/figure cues or low OCR text are detected.",
+            lambda p: tk.Checkbutton(
+                p, text="Always", variable=self.vision_always_var,
+                font=("Segoe UI", 9, "bold"), bg=CARD_BG, fg=TEXT_MAIN,
+                selectcolor=INPUT_BG, activebackground=CARD_BG, activeforeground=TEXT_MAIN,
+                cursor="hand2"
+            )
+        )
+
+        self.vision_gpu_layers_var = tk.IntVar(value=self.config_data.get("vision_n_gpu_layers", -1))
+        self._create_setting_row(
+            vis_card, "Vision GPU Layers (vision_n_gpu_layers)",
+            "-1 = GPU mode (LFM2.5-VL-1.6B). 0 = CPU mode (LFM2.5-VL-450M). Vision is always unloaded before text generation.",
+            lambda p: ttk.Spinbox(p, from_=-1, to=100, textvariable=self.vision_gpu_layers_var, width=9, justify="center")
+        )
+
+        self.vision_max_tokens_var = tk.IntVar(value=self.config_data.get("vision_max_tokens", 350))
+        self._create_setting_row(
+            vis_card, "Vision Max Tokens (vision_max_tokens)",
+            "Maximum tokens for the vision description. Default: 350.",
+            lambda p: ttk.Spinbox(p, from_=100, to=1024, increment=50, textvariable=self.vision_max_tokens_var, width=9, justify="center")
+        )
+
+        self.vision_max_tiles_var = tk.IntVar(value=self.config_data.get("vision_max_tiles", 2))
+        self._create_setting_row(
+            vis_card, "Vision Max Tiles / Passes (vision_max_tiles)",
+            "2 = full screen + sharp diagram crop (recommended). 1 = disable cropping for faster vision.",
+            lambda p: ttk.Spinbox(p, from_=1, to=4, textvariable=self.vision_max_tiles_var, width=9, justify="center")
+        )
+
+        self.vision_max_side_var = tk.IntVar(value=self.config_data.get("vision_image_max_side", 640))
+        self._create_setting_row(
+            vis_card, "Vision Image Max Side (vision_image_max_side)",
+            "Longest image side in pixels before vision encoding (512-768 recommended). Default: 640.",
+            lambda p: ttk.Spinbox(p, from_=384, to=1024, increment=64, textvariable=self.vision_max_side_var, width=9, justify="center")
+        )
+
+        self.vis_label_secs_var = tk.IntVar(value=self.config_data.get("vis_label_secs", 2))
+        self._create_setting_row(
+            vis_card, "Vision Overlay Label Duration (vis_label_secs)",
+            "Cosmetic seconds to display 'vis' on overlay after vision finishes (does not block generation). Default: 2.",
+            lambda p: ttk.Spinbox(p, from_=0, to=5, textvariable=self.vis_label_secs_var, width=9, justify="center")
+        )
+
+        self.vision_timeout_var = tk.IntVar(value=self.config_data.get("vision_timeout_secs", 20))
+        self._create_setting_row(
+            vis_card, "Vision Timeout Seconds (vision_timeout_secs)",
+            "Maximum seconds before skipping vision and continuing with OCR-only. Default: 20.",
+            lambda p: ttk.Spinbox(p, from_=5, to=60, increment=5, textvariable=self.vision_timeout_var, width=9, justify="center"),
             is_last=True
         )
 
@@ -826,10 +1334,18 @@ class SettingsApp(tk.Tk):
                 "temperature": float(self.temp_var.get()),
                 "max_tokens": int(self.tokens_var.get()),
                 "rag_max_chars": int(self.rag_var.get()),
+                "vision_enabled": bool(self.vision_enabled_var.get()),
+                "vision_always": bool(self.vision_always_var.get()),
+                "vision_n_gpu_layers": int(self.vision_gpu_layers_var.get()),
+                "vision_max_tokens": int(self.vision_max_tokens_var.get()),
+                "vision_max_tiles": int(self.vision_max_tiles_var.get()),
+                "vision_image_max_side": int(self.vision_max_side_var.get()),
+                "vis_label_secs": int(self.vis_label_secs_var.get()),
+                "vision_timeout_secs": int(self.vision_timeout_var.get()),
             }
             save_config(updates)
             self.config_data = load_config()
-            self._show_toast("Inference settings saved successfully!")
+            self._show_toast("Inference & vision settings saved successfully!")
         except Exception as e:
             messagebox.showerror("Error", f"Invalid input: {e}")
 
@@ -992,8 +1508,33 @@ class SettingsApp(tk.Tk):
         curr_prompt = self.config_data.get("custom_system_prompt", "").strip() or DEFAULT_SYSTEM_PROMPT
         self._set_prompt_text(curr_prompt)
 
+        # Vision Prompt Section
+        vis_prompt_bar = tk.Frame(frame, bg=BG_DARK)
+        vis_prompt_bar.pack(fill=tk.X, pady=(6, 4))
+        tk.Label(vis_prompt_bar, text="Vision Model Prompt Template ({ocr_text}):", font=("Segoe UI", 9, "bold"), bg=BG_DARK, fg=TEXT_MUTED).pack(side=tk.LEFT)
+        vp_reset = tk.Button(
+            vis_prompt_bar, text="↺ Reset Vision Prompt", font=("Segoe UI", 8),
+            bg=BTN_SECONDARY, fg=TEXT_MUTED, bd=0, padx=8, pady=3, cursor="hand2",
+            command=lambda: self._set_vision_prompt_text(DEFAULT_VISION_PROMPT)
+        )
+        vp_reset.pack(side=tk.RIGHT)
+        self._add_btn_hover(vp_reset, BTN_SECONDARY, CARD_BORDER)
+
+        vp_container = tk.Frame(frame, bg=CARD_BORDER, bd=1, height=130)
+        vp_container.pack(fill=tk.X, pady=(0, 10))
+        vp_container.pack_propagate(False)
+        self.vision_prompt_text = tk.Text(
+            vp_container, font=("Consolas", 9), bg=INPUT_BG, fg=TEXT_MAIN,
+            insertbackground=TEXT_MAIN, bd=0, padx=12, pady=8, wrap=tk.WORD
+        )
+        vp_scroll = ttk.Scrollbar(vp_container, orient="vertical", command=self.vision_prompt_text.yview)
+        self.vision_prompt_text.configure(yscrollcommand=vp_scroll.set)
+        self.vision_prompt_text.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+        vp_scroll.pack(side=tk.RIGHT, fill=tk.Y)
+        self._set_vision_prompt_text(self.config_data.get("vision_prompt", "").strip() or DEFAULT_VISION_PROMPT)
+
         save_btn = tk.Button(
-            frame, text="💾  Save System Prompt", font=("Segoe UI", 10, "bold"),
+            frame, text="💾  Save Prompts", font=("Segoe UI", 10, "bold"),
             bg=ACCENT_BLUE, fg="white", activebackground=ACCENT_HOVER,
             activeforeground="white", bd=0, padx=20, pady=10, cursor="hand2",
             command=self._save_prompt
@@ -1007,11 +1548,16 @@ class SettingsApp(tk.Tk):
         self.prompt_text.delete("1.0", tk.END)
         self.prompt_text.insert(tk.END, text.strip())
 
+    def _set_vision_prompt_text(self, text: str):
+        self.vision_prompt_text.delete("1.0", tk.END)
+        self.vision_prompt_text.insert(tk.END, text.strip())
+
     def _save_prompt(self):
         text = self.prompt_text.get("1.0", tk.END).strip()
-        save_config({"custom_system_prompt": text})
+        v_text = self.vision_prompt_text.get("1.0", tk.END).strip()
+        save_config({"custom_system_prompt": text, "vision_prompt": v_text})
         self.config_data = load_config()
-        self._show_toast("System prompt saved successfully!")
+        self._show_toast("System & vision prompts saved successfully!")
 
     # ---------------------------------------------------------------------------
     # Global Launchers & Helpers

@@ -1,6 +1,6 @@
 {
   "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
-  "active_subject": "ALL",
+  "active_subject": "LIVESTOCK_FARMING",
   "hotkey": "ctrl+shift+z",
   "dismiss_hotkey": "ctrl+shift+x",
   "auto_hide_secs": 10,
@@ -9,9 +9,22 @@
   "n_ctx": 4096,
   "n_gpu_layers": -1,
   "temperature": 0.0,
-  "max_tokens": 220,
+  "max_tokens": 1024,
   "rag_max_chars": 6000,
   "answer_mode": "direct",
-  "auto_copy_clipboard": true,
-  "custom_system_prompt": ""
+  "auto_copy_clipboard": false,
+  "custom_system_prompt": "",
+  "vision_enabled": true,
+  "vision_model_gpu": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+  "vision_mmproj_gpu": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+  "vision_model_cpu": "LFM2.5-VL-450M-Q8_0.gguf",
+  "vision_mmproj_cpu": "mmproj-LFM2.5-VL-450m-Q8_0.gguf",
+  "vision_n_gpu_layers": -1,
+  "vision_max_tokens": 350,
+  "vision_max_tiles": 2,
+  "vision_image_max_side": 640,
+  "vis_label_secs": 2,
+  "vision_always": true,
+  "vision_timeout_secs": 20,
+  "vision_prompt": "You are looking at a screenshot of an exam question. The text on the screen (from OCR) is:\n---\n{ocr_text}\n---\nDescribe the visual content only (diagrams, figures, charts, graphs, tables, shapes, circuits, apparatus, maps, organisms, etc.). Follow these rules:\n1. If parts of a diagram are marked with letters or numbers (A, B, C, 1, 2, 3...), list EVERY marker and say what that part is, one line each:\n   A: <name of the part, with a short note on where it is in the diagram>\n   B: ...\n   If you are not sure, give your best guess and write (unsure).\n2. If the answer options (A, B, C, D) are themselves pictures or diagrams, list each option and say what it shows:\n   Option A: <what the picture/diagram shows>\n   Option B: ...\n3. Also state the type of diagram (e.g. animal cell, electric circuit, food chain, graph of y against x) and read out any labels, axes, units and numbers you can see.\n4. Do NOT answer the question. Only identify and describe. Be factual and concise."
 }

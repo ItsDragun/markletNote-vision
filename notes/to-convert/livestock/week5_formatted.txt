@@ -1,0 +1,80 @@
+================================================================================
+MODULE 5: FISH HEALTH, DISEASES AND BIOSECURITY (WEEK 5)
+================================================================================
+
+--------------------------------------------------------------------------------
+### 5.1 THE DISEASE TRIANGLE & CAUSES OF FISH DISEASE
+--------------------------------------------------------------------------------
+Fish disease is not random. It typically occurs when three interrelated factors combine (The Disease Triangle):
+1. A Susceptible Host:
+   - A fish that is STRESSED. Stress is the #1 cause of disease in aquaculture.
+   - 4 Common Stressors:
+     * Poor water quality (especially low dissolved oxygen).
+     * Overcrowding / high stocking density.
+     * Poor nutrition.
+     * Rough handling during sorting, netting, or transport.
+2. A Pathogen (Germ):
+   - Bacteria, fungus, or parasite present in the water.
+3. A Poor Environment:
+   - Poor water quality (low oxygen, ammonia accumulation, dirty stagnant water).
+   - Core Golden Rule: The key to fish health is NOT attempting to kill all pathogens; it is PREVENTING STRESS.
+
+--------------------------------------------------------------------------------
+### 5.2 SIGNS AND SYMPTOMS OF A SICK FISH
+--------------------------------------------------------------------------------
+A good fish farmer observes their stock daily, especially at feeding time:
+1. Behavioural Symptoms:
+   - Loss of appetite (fish not eating).
+   - Lethargy (sluggish, weak, floating motionless).
+   - Gasping for air at the water surface (indicates critically low oxygen or gill problems).
+   - 'Flashing' or rubbing their bodies against pond walls (indicates external skin parasites).
+2. Physical Symptoms:
+   - Frayed, eroded, or rotting fins (fin rot).
+   - Lesions, red streaks, or open ulcers on the skin.
+   - White, cotton-like growths on skin, fins, or eggs (fungus).
+   - Bloated body or 'dropsy' (scales stick out like a pine cone).
+   - 'Pop-eye' (eyes bulging out).
+   - High, consistent daily mortality (e.g., finding 5 to 10 dead fish every morning).
+
+--------------------------------------------------------------------------------
+### 5.3 COMMON FISH DISEASES AND PATHOGENS
+--------------------------------------------------------------------------------
+1. Bacterial Infections (e.g., Aeromonas, Columnaris):
+   - Symptoms: Fin rot, skin ulcers, red streaks.
+   - Treatment: Medicated feed with antibiotics (such as Oxytetracycline).
+2. Fungal Infections (e.g., Saprolegnia):
+   - Symptoms: White, cotton-like growths on skin or eggs.
+   - Note: Almost always a secondary infection that attacks a pre-existing wound or ulcer.
+   - Treatment: Salt bath, or Malachite Green.
+3. Parasitic Infections:
+   - Ich / White Spot Disease (Ichthyophthirius): Tiny white spots (like salt grains) on skin and gills.
+   - Costia & Flukes: Microscopic parasites that cause slimy skin, flashing, and gill damage.
+   - Treatment: Salt bath, or chemical treatment (e.g., Formalin).
+
+--------------------------------------------------------------------------------
+### 5.4 PREVENTION AND BIOSECURITY (THE BEST CURE)
+--------------------------------------------------------------------------------
+A. PREVENTION (THE BEST CURE):
+1. Maintain High Water Quality (The #1 Rule):
+   i.   Do not overfeed.
+   ii.  Ensure proper stocking density.
+   iii. Conduct regular water exchange (flushing).
+   iv.  Ensure good aeration (in intensive systems).
+2. Biosecurity Protocols:
+   - Quarantine: NEVER introduce new fish directly into your main pond. Keep them in a separate quarantine tank for 2 to 3 weeks to watch for signs of disease.
+   - Disinfection: Disinfect all equipment (nets, boots, buckets) before moving between ponds. A simple footbath of salt water or Virkon is effective.
+3. Good Nutrition:
+   - A well-fed fish has a strong immune system to fight disease.
+4. Reduce Handling Stress:
+   - Only handle fish when necessary (e.g., sorting/grading), and do it quickly and gently.
+
+--------------------------------------------------------------------------------
+### 5.5 TREATMENTS AND MEDICINES
+--------------------------------------------------------------------------------
+1. Salt Bath (The #1 Medicine in Fish Farming):
+   - Why: Salt is cheap, safe, and highly effective. It kills many external parasites and fungi, and it helps the fish by reducing osmotic stress on its gills.
+   - How: Can be a 'dip' (high concentration for a short time) or a 'bath' (low concentration in the whole pond).
+2. Antibiotics:
+   - Only for bacterial infections. Must be mixed with feed. Caution: Do not abuse antibiotics.
+3. Chemicals (Formalin, Malachite Green):
+   - Effective, but dangerous to humans and fish if overdosed. Use with extreme care.

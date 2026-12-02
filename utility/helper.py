@@ -30,13 +30,15 @@ except (ImportError, Exception):
     print("=" * 60 + "\n")
     sys.exit(1)
 
-import threading, time, re, tkinter as tk, ctypes, traceback, textwrap
+import threading, time, re, gc, queue, tkinter as tk, ctypes, traceback, textwrap
 from datetime import datetime
 
 try:
-    from config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status
+    from config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status, prompt_model_selection, prompt_compute_mode, prompt_vision_selection
+    from vision import describe_screen, should_run_vision
 except ImportError:
-    from utility.config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status
+    from utility.config import load_config, save_config, get_active_model_path, DEFAULT_SYSTEM_PROMPT, get_gpu_status, prompt_model_selection, prompt_compute_mode, prompt_vision_selection
+    from utility.vision import describe_screen, should_run_vision
 
 CFG            = load_config()
 HOTKEY         = CFG.get("hotkey", "ctrl+shift+z")
@@ -241,18 +243,27 @@ def extract_keywords_structured(text: str, max_keywords: int = 60) -> tuple:
         elif any(marker in stripped for marker in ["?", "which", "what", "primary", "federal", "calculate", "identify", "called", "known", "defined", "law", "formula", "state"]):
             q_lines.append(stripped)
 
-    # 2. Extract Token Lists (clean words, >= 2 chars, non-digit)
-    clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", text.lower())
-    raw_tokens = [w.strip("-") for w in clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit()]
+    # 2. Extract Token Lists (clean words, >= 1 char for greek / math, non-digit)
+    clean = re.sub(r"[^a-zA-Z0-9α-ωΑ-Ω\s-]", " ", text.lower())
+    raw_tokens = [w.strip("-") for w in clean.split() if len(w.strip("-")) >= 1 and not w.strip("-").isdigit()]
 
-    q_opt_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", " ".join(q_lines + opt_lines))
-    high_priority_tokens = [w.strip("-") for w in q_opt_clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit() and w.strip("-") not in QUESTION_STOP_WORDS]
+    # Greek word <-> symbol mappings for Math / Physics / Chem
+    greek_pairs = {
+        'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'delta': 'δ', 'theta': 'θ', 'lambda': 'λ', 'omega': 'ω', 'pi': 'π', 'mu': 'μ', 'sigma': 'σ',
+        'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'θ': 'theta', 'λ': 'lambda', 'ω': 'omega', 'π': 'pi', 'μ': 'mu', 'σ': 'sigma'
+    }
+    extra_greek = [greek_pairs[w] for w in raw_tokens if w in greek_pairs]
+
+    q_opt_clean = re.sub(r"[^a-zA-Z0-9α-ωΑ-Ω\s-]", " ", " ".join(q_lines + opt_lines))
+    high_priority_tokens = [w.strip("-") for w in q_opt_clean.split() if len(w.strip("-")) >= 1 and not w.strip("-").isdigit() and w.strip("-") not in QUESTION_STOP_WORDS]
+    high_priority_tokens.extend([greek_pairs[w] for w in high_priority_tokens if w in greek_pairs])
+    raw_tokens.extend(extra_greek)
 
     # 3. N-Gram Phrases (2-word & 3-word)
     phrases = []
     for l in (q_lines + opt_lines + lines):
-        l_clean = re.sub(r"[^a-zA-Z0-9\s-]", " ", l)
-        tokens = [w.strip("-") for w in l_clean.split() if len(w.strip("-")) >= 2 and not w.strip("-").isdigit()]
+        l_clean = re.sub(r"[^a-zA-Z0-9α-ωΑ-Ω\s-]", " ", l)
+        tokens = [w.strip("-") for w in l_clean.split() if len(w.strip("-")) >= 1 and not w.strip("-").isdigit()]
         for i in range(len(tokens) - 1):
             w1, w2 = tokens[i], tokens[i + 1]
             if w1 not in QUESTION_STOP_WORDS and w2 not in QUESTION_STOP_WORDS:
@@ -456,7 +467,7 @@ def find_relevant_context(question_text: str, max_chars: int = 6000, target_subj
     for subj_name, section, block in blocks:
         block_lower = block.lower()
         # Fast whole-word frequency dictionary
-        block_words = re.findall(r"\b[a-z0-9-]+\b", block_lower)
+        block_words = re.findall(r"\b[a-z0-9α-ω-]+\b|[α-ω]", block_lower)
         word_counts = {}
         for w in block_words:
             word_counts[w] = word_counts.get(w, 0) + 1
@@ -464,24 +475,24 @@ def find_relevant_context(question_text: str, max_chars: int = 6000, target_subj
         score = 0
         matches_found = []
 
-        # 1. Multi-word phrases (Highest weight: 15 pts each)
+        # 1. Multi-word phrases (Highest weight: 25 pts each + 30 pts exact phrase bonus)
         for ph in phrase_set:
             if ph in block_lower:
-                cnt = block_lower.count(ph)
-                score += cnt * 15
+                cnt = min(block_lower.count(ph), 4)
+                score += cnt * 25 + 30
                 matches_found.append(ph)
 
-        # 2. High priority question/option tokens (Whole-word: 6 pts each)
+        # 2. High priority question/option tokens (Whole-word: 6 pts each, capped at 4 to prevent length bias)
         for token in high_pri_set:
-            cnt = word_counts.get(token, 0)
+            cnt = min(word_counts.get(token, 0), 4)
             if cnt > 0:
                 score += cnt * 6
                 matches_found.append(token)
 
-        # 3. General substantive keywords (Whole-word: 3 pts each, 1 if common)
+        # 3. General substantive keywords (Whole-word: 3 pts each, 1 if common, capped at 4)
         for kw in kws:
             if " " not in kw and kw not in high_pri_set:
-                cnt = word_counts.get(kw, 0)
+                cnt = min(word_counts.get(kw, 0), 4)
                 if cnt > 0:
                     weight = 1 if kw in DOMAIN_COMMON else 3
                     score += cnt * weight
@@ -523,7 +534,8 @@ def find_relevant_context(question_text: str, max_chars: int = 6000, target_subj
         if current_len + len(chunk) > max_chars:
             if not selected_chunks:
                 selected_chunks.append(chunk)
-            break
+                break
+            continue
         selected_chunks.append(chunk)
         current_len += len(chunk)
 
@@ -594,11 +606,23 @@ class Overlay:
         self._pages      = []
         self._page_idx   = 0
         self._page_secs  = CFG.get("theory_page_secs", 6)
-        self._pulse_stop = threading.Event()
         self._dx = self._dy = 0          # drag state
         self._last_answer = ""
         self._last_page_secs = self._page_secs
         self._is_showing_answer = False
+
+        # Concurrency & Interruption controls
+        self._inference_lock = threading.Lock()
+        self._state_lock = threading.Lock()
+        self._model_reload_lock = threading.Lock()
+        self._active_request_id = 0
+        self._current_abort_event = threading.Event()
+        self._last_hotkey_time = 0.0
+        self._is_processing = False
+
+        # Thread-safe UI task queue for decoupling background worker threads from Tk
+        self._ui_queue = queue.Queue()
+        self.root.after(20, self._process_ui_queue)
 
         # Initial position: bottom-left, above taskbar
         sh = self.root.winfo_screenheight()
@@ -626,19 +650,125 @@ class Overlay:
             w.bind("<ButtonPress-1>", self._drag_start)
             w.bind("<B1-Motion>",     self._drag_move)
 
+        # Rolling restarting animation state
+        self._is_restarting = False
+        self._restart_frame_idx = 0
+        self._restart_anim_job = None
+        self._restarting_on_boot = ("--restarting" in sys.argv)
+
         # Standalone model state
         self.llm = None
         self._llm_loading = True
         self._llm_error = None
+
+        if self._restarting_on_boot:
+            self._start_restarting_animation()
+
         threading.Thread(target=self._init_model, daemon=True).start()
 
-        # Secret hotkeys
-        keyboard.add_hotkey(HOTKEY,
-            lambda: threading.Thread(target=self.go, daemon=True).start())
+        # Secret hotkeys with debounce and safe interruption
+        keyboard.add_hotkey(HOTKEY, self.on_hotkey_pressed)
         keyboard.add_hotkey(DISMISS_HOTKEY, self.dismiss_or_replay)
 
-        # Start background colour sampler
-        threading.Thread(target=self._adaptive_loop, daemon=True).start()
+        # Start adaptive color sampler using Tk event loop (100% thread-safe)
+        self.root.after(400, self._schedule_adaptive_tick)
+
+    def _start_restarting_animation(self):
+        """Starts a rolling spinner animation displaying 'restarting'."""
+        self._is_restarting = True
+        self._restart_frame_idx = 0
+        self._cancel_hide()
+        self._cancel_paging()
+
+        def _step():
+            if not self._is_restarting:
+                return
+            frames = ["restarting |", "restarting /", "restarting -", "restarting \\"]
+            frame_text = frames[self._restart_frame_idx % len(frames)]
+            self._restart_frame_idx += 1
+
+            self.label_var.set(frame_text)
+            self.label.update_idletasks()
+            sw = self.root.winfo_screenwidth()
+            w = min(max(self.label.winfo_reqwidth() + 6, 10), int(sw * 0.95))
+            self.root.geometry(f"{w}x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+
+            if self._is_restarting:
+                self._restart_anim_job = self.root.after(130, _step)
+
+        self._run_on_ui(_step)
+
+    def _stop_restarting_animation(self):
+        """Stops the rolling restarting animation."""
+        self._is_restarting = False
+        def _stop():
+            if getattr(self, "_restart_anim_job", None):
+                try:
+                    self.root.after_cancel(self._restart_anim_job)
+                except Exception:
+                    pass
+                self._restart_anim_job = None
+        self._run_on_ui(_stop)
+
+    def _process_ui_queue(self):
+        """Processes scheduled UI tasks strictly on Tkinter's main thread."""
+        try:
+            while True:
+                try:
+                    fn = self._ui_queue.get_nowait()
+                except queue.Empty:
+                    break
+                try:
+                    fn()
+                except Exception as e:
+                    pass
+        finally:
+            try:
+                self.root.after(20, self._process_ui_queue)
+            except Exception:
+                pass
+
+    def _run_on_ui(self, fn):
+        """Safely executes a function on the Tkinter main thread via queue."""
+        if threading.current_thread() is threading.main_thread():
+            try:
+                fn()
+            except Exception as e:
+                pass
+        else:
+            self._ui_queue.put(fn)
+
+    def _schedule_adaptive_tick(self):
+        """Sample screen colour near the window safely on the Tk main loop."""
+        try:
+            self._adaptive_tick()
+        finally:
+            try:
+                self.root.after(400, self._schedule_adaptive_tick)
+            except Exception:
+                pass
+
+    def _adaptive_tick(self):
+        try:
+            wx = self.root.winfo_x()
+            wy = self.root.winfo_y()
+            wh = self.root.winfo_height()
+            sw = self.root.winfo_screenwidth()
+            sh = self.root.winfo_screenheight()
+
+            # Sample a pixel just outside the window
+            sx = max(0, min(wx + 4, sw - 1))
+            sy = wy - 3 if wy > 10 else wy + wh + 3
+            sy = max(0, min(sy, sh - 1))
+
+            r, g, b = _get_pixel(sx, sy)
+            bg_hex  = f"#{r:02x}{g:02x}{b:02x}"
+            fg_hex  = _adaptive_fg(r, g, b)
+
+            self.root.configure(bg=bg_hex)
+            self.label.configure(bg=bg_hex, fg=fg_hex)
+        except Exception:
+            pass
 
     def _init_model(self):
         """Preload the GGUF model in memory / GPU so inference is fast."""
@@ -647,6 +777,9 @@ class Overlay:
         if not MODEL_PATH.exists():
             self._llm_error = "model missing"
             self._llm_loading = False
+            if getattr(self, "_restarting_on_boot", False):
+                self._restarting_on_boot = False
+                self._stop_restarting_animation()
             log(f"[ERROR] Active model file missing at: {MODEL_PATH}")
             return
 
@@ -673,7 +806,13 @@ class Overlay:
                 verbose=False
             )
             self._llm_loading = False
+            self._llm_error = None
             log(f"[OK] Model preloaded and ready (GPU offload: {gpu_layers != 0}).")
+            if getattr(self, "_restarting_on_boot", False):
+                self._restarting_on_boot = False
+                self._stop_restarting_animation()
+                self._set("ready")
+                self._schedule_hide()
             return
         except Exception as e:
             err_str = str(e)
@@ -685,13 +824,19 @@ class Overlay:
                     log("Attempting graceful fallback to CPU mode (n_gpu_layers=0)...")
                     self.llm = Llama(
                         model_path=str(MODEL_PATH),
-                        n_ctx=n_ctx,
+                        n_ctx=min(n_ctx, 2048),
                         n_threads=n_threads,
                         n_gpu_layers=0,
                         verbose=False
                     )
                     self._llm_loading = False
+                    self._llm_error = None
                     log("[OK] Model successfully preloaded in CPU fallback mode.")
+                    if getattr(self, "_restarting_on_boot", False):
+                        self._restarting_on_boot = False
+                        self._stop_restarting_animation()
+                        self._set("ready")
+                        self._schedule_hide()
                     return
                 except Exception as cpu_e:
                     err_str = str(cpu_e)
@@ -703,13 +848,19 @@ class Overlay:
                     log("Retrying with verbose=True fallback...")
                     self.llm = Llama(
                         model_path=str(MODEL_PATH),
-                        n_ctx=n_ctx,
+                        n_ctx=min(n_ctx, 2048),
                         n_threads=n_threads,
-                        n_gpu_layers=gpu_layers if gpu_layers == 0 else 0,
+                        n_gpu_layers=0,
                         verbose=True
                     )
                     self._llm_loading = False
+                    self._llm_error = None
                     log("[OK] Model preloaded successfully on verbose fallback.")
+                    if getattr(self, "_restarting_on_boot", False):
+                        self._restarting_on_boot = False
+                        self._stop_restarting_animation()
+                        self._set("ready")
+                        self._schedule_hide()
                     return
                 except Exception as retry_e:
                     err_str = str(retry_e)
@@ -727,7 +878,49 @@ class Overlay:
                 short_msg = clean_err[:30] if clean_err else type(e).__name__
                 self._llm_error = f"load err: {short_msg}"
 
+            if getattr(self, "_restarting_on_boot", False):
+                self._restarting_on_boot = False
+                self._stop_restarting_animation()
             self._llm_loading = False
+
+    def _recover_model(self):
+        """Automatically called when an error occurs to self-heal the model with a rolling 'restarting' animation."""
+        with self._model_reload_lock:
+            try:
+                log("[RECOVERY] Error encountered! Restarting model with rolling animation...")
+                self._start_restarting_animation()
+                self._llm_loading = True
+                self.llm = None
+                import gc
+                gc.collect()
+                time.sleep(0.5)
+
+                cfg = load_config()
+                n_threads = cfg.get("n_threads", N_THREADS)
+                n_ctx = cfg.get("n_ctx", N_CTX)
+
+                # Direct recovery on CPU mode (100% resilient against corrupted CUDA streams)
+                log("[RECOVERY] Reloading model in CPU mode (n_gpu_layers=0) for absolute stability...")
+                self.llm = Llama(
+                    model_path=str(MODEL_PATH),
+                    n_ctx=min(n_ctx, 2048),
+                    n_threads=n_threads,
+                    n_gpu_layers=0,
+                    verbose=False
+                )
+                self._llm_loading = False
+                self._llm_error = None
+                log("[OK] Model self-healing complete! Assistant is fully functional in CPU mode.")
+                self._stop_restarting_animation()
+                self._set("ready")
+                self._schedule_hide()
+            except Exception as re_err:
+                log(f"[CRITICAL] Model self-healing failed: {re_err}")
+                self._stop_restarting_animation()
+                self._llm_error = "reload failed"
+                self._llm_loading = False
+                self._set("err: reload failed")
+                self._schedule_hide()
 
     # ── Drag ─────────────────────────────────────────────────────────────────
 
@@ -742,57 +935,26 @@ class Overlay:
         self._win_y = y
         self.root.geometry(f"+{x}+{y}")
 
-    # ── Adaptive background ───────────────────────────────────────────────────
-
-    def _adaptive_loop(self):
-        """Sample screen colour near the window every 400 ms."""
-        while True:
-            try:
-                wx = self.root.winfo_x()
-                wy = self.root.winfo_y()
-                wh = self.root.winfo_height()
-                sw = self.root.winfo_screenwidth()
-                sh = self.root.winfo_screenheight()
-
-                # Sample a pixel just outside the window
-                sx = max(0, min(wx + 4, sw - 1))
-                if wy > 10:
-                    sy = wy - 3
-                else:
-                    sy = wy + wh + 3
-                sy = max(0, min(sy, sh - 1))
-
-                r, g, b = _get_pixel(sx, sy)
-                bg_hex  = f"#{r:02x}{g:02x}{b:02x}"
-                fg_hex  = _adaptive_fg(r, g, b)
-
-                self.root.after(0, lambda bh=bg_hex, fh=fg_hex: self._apply_colors(bh, fh))
-            except Exception:
-                pass
-            time.sleep(0.4)
-
-    def _apply_colors(self, bg, fg):
-        self.root.configure(bg=bg)
-        self.label.configure(bg=bg, fg=fg)
-
     # ── Helpers ───────────────────────────────────────────────────────────────
 
     def _cancel_paging(self):
         """Cancel any ongoing multi-page pagination."""
-        if self._page_job:
-            try:
-                self.root.after_cancel(self._page_job)
-            except Exception:
-                pass
-            self._page_job = None
-        self._pages = []
-        self._page_idx = 0
+        def _cancel():
+            if self._page_job:
+                try:
+                    self.root.after_cancel(self._page_job)
+                except Exception:
+                    pass
+                self._page_job = None
+            self._pages = []
+            self._page_idx = 0
+        self._run_on_ui(_cancel)
 
     def _set(self, text):
         """Thread-safe single-line status label update."""
-        self._cancel_paging()
-        self._is_showing_answer = False
         def _do():
+            self._cancel_paging()
+            self._is_showing_answer = False
             self.label_var.set(text)
             self.label.update_idletasks()
             sw = self.root.winfo_screenwidth()
@@ -800,33 +962,49 @@ class Overlay:
             w  = min(w, int(sw * 0.95))
             # Keep current x/y position (user may have dragged it)
             self.root.geometry(f"{w}x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
-        self.root.after(0, _do)
+        self._run_on_ui(_do)
 
     def _cancel_hide(self):
-        if self._hide_job:
-            try:
-                self.root.after_cancel(self._hide_job)
-            except Exception:
-                pass
-            self._hide_job = None
+        def _cancel():
+            if self._hide_job:
+                try:
+                    self.root.after_cancel(self._hide_job)
+                except Exception:
+                    pass
+                self._hide_job = None
+        self._run_on_ui(_cancel)
 
     def dismiss(self):
         """Revert to the idle state immediately and cancel any paged answers."""
-        self._cancel_hide()
-        self._cancel_paging()
-        self._is_showing_answer = False
         def _revert():
+            self._cancel_hide()
+            self._cancel_paging()
+            self._is_showing_answer = False
             self.label_var.set(":")
             self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
-        self.root.after(0, _revert)
+        self._run_on_ui(_revert)
 
     def dismiss_or_replay(self):
         """
         Smart toggle hotkey:
+        - If active processing (capturing or thinking) is underway, interrupt it immediately.
         - If an answer is currently visible on screen, dismiss/hide it immediately.
         - If idle/expired, replay the last answer without querying the model or re-running OCR.
         - Pressing twice while showing dismisses and then restarts replay from page 1.
         """
+        is_proc = False
+        with self._state_lock:
+            is_proc = self._is_processing
+
+        if is_proc:
+            log("[INFO] Dismiss hotkey pressed during active processing. Aborting operation...")
+            with self._state_lock:
+                self._active_request_id += 1
+                self._current_abort_event.set()
+                self._is_processing = False
+            self.dismiss()
+            return
+
         if self._is_showing_answer and self.label_var.get() != ":":
             log("[INFO] Dismissing visible answer...")
             self.dismiss()
@@ -847,61 +1025,65 @@ class Overlay:
 
     def _schedule_hide(self, immediate=False):
         """After AUTO_HIDE_SECS (or immediately) revert to idle state."""
-        self._cancel_hide()
-        self._is_showing_answer = False
-        def _revert():
-            self.label_var.set(":")
-            self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
-        if immediate:
-            self.root.after(0, _revert)
-        else:
-            self._hide_job = self.root.after(AUTO_HIDE_SECS * 1000, _revert)
+        def _do():
+            self._cancel_hide()
+            self._is_showing_answer = False
+            def _revert():
+                self.label_var.set(":")
+                self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+            if immediate:
+                _revert()
+            else:
+                self._hide_job = self.root.after(AUTO_HIDE_SECS * 1000, _revert)
+        self._run_on_ui(_do)
 
     def _display_answer(self, text: str, page_secs: int = 6):
         """Chunks answer into 2-line pages and cycles through them sequentially."""
-        self._cancel_hide()
-        self._cancel_paging()
+        if text and not text.strip().startswith("err:"):
+            self._last_answer = text.strip()
+            self._last_page_secs = max(2, page_secs)
 
-        if not text or not text.strip() or text.strip().startswith("err:"):
-            self._is_showing_answer = False
-            self._set(text.strip() if text else "(no response)")
-            self._schedule_hide()
-            return
+        def _do():
+            self._cancel_hide()
+            self._cancel_paging()
 
-        # Store last valid answer and page duration for instant replay
-        self._last_answer = text.strip()
-        self._last_page_secs = max(2, page_secs)
-        self._is_showing_answer = True
+            if not text or not text.strip() or text.strip().startswith("err:"):
+                self._is_showing_answer = False
+                self.label_var.set(text.strip() if text else "(no response)")
+                self.label.update_idletasks()
+                sw = self.root.winfo_screenwidth()
+                w = min(max(self.label.winfo_reqwidth() + 6, 10), int(sw * 0.95))
+                self.root.geometry(f"{w}x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+                self._schedule_hide()
+                return
 
-        # 1. Clean answer prefix
-        clean_text = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", text.strip(), flags=re.IGNORECASE).strip()
+            self._is_showing_answer = True
 
-        # 2. Extract logical lines
-        raw_lines = [ln.strip() for ln in clean_text.splitlines() if ln.strip()]
-        if not raw_lines:
-            raw_lines = [clean_text.strip()]
+            clean_text = re.sub(r"^(?:Answer:\s*|\*\*Answer:\*\*\s*)", "", text.strip(), flags=re.IGNORECASE).strip()
+            raw_lines = [ln.strip() for ln in clean_text.splitlines() if ln.strip()]
+            if not raw_lines:
+                raw_lines = [clean_text.strip()]
 
-        # 3. Soft-wrap any line longer than 100 characters so it fits on screen
-        lines = []
-        for ln in raw_lines:
-            if len(ln) > 105:
-                lines.extend(textwrap.wrap(ln, width=105))
-            else:
-                lines.append(ln)
+            lines = []
+            for ln in raw_lines:
+                if len(ln) > 105:
+                    lines.extend(textwrap.wrap(ln, width=105))
+                else:
+                    lines.append(ln)
 
-        # 4. Group lines into pairs of 2 lines per page
-        pages = []
-        for i in range(0, len(lines), 2):
-            page_chunk = lines[i:i + 2]
-            pages.append("\n".join(page_chunk))
+            pages = []
+            for i in range(0, len(lines), 2):
+                page_chunk = lines[i:i + 2]
+                pages.append("\n".join(page_chunk))
 
-        if not pages:
-            pages = [clean_text]
+            if not pages:
+                pages = [clean_text]
 
-        self._pages = pages
-        self._page_idx = 0
-        self._page_secs = max(2, page_secs)
-        self._step_page()
+            self._pages = pages
+            self._page_idx = 0
+            self._page_secs = max(2, page_secs)
+            self._step_page()
+        self._run_on_ui(_do)
 
     def _step_page(self):
         """Renders the current 2-line page and schedules the next page or auto-hide."""
@@ -910,130 +1092,315 @@ class Overlay:
             self._page_idx += 1
             self._is_showing_answer = True
 
-            def _render():
-                self.label_var.set(page_text)
-                self.label.update_idletasks()
-                sw = self.root.winfo_screenwidth()
-                sh = self.root.winfo_screenheight()
+            self.label_var.set(page_text)
+            self.label.update_idletasks()
+            sw = self.root.winfo_screenwidth()
+            sh = self.root.winfo_screenheight()
 
-                # Dynamic geometry accommodating 1 or 2 lines
-                num_lines = len(page_text.splitlines())
-                min_h = 28 if num_lines > 1 else 16
-                req_w = max(self.label.winfo_reqwidth() + 8, 30)
-                req_h = max(self.label.winfo_reqheight() + 2, min_h)
+            num_lines = len(page_text.splitlines())
+            min_h = 28 if num_lines > 1 else 16
+            req_w = max(self.label.winfo_reqwidth() + 8, 30)
+            req_h = max(self.label.winfo_reqheight() + 2, min_h)
 
-                w = min(req_w, int(sw * 0.95))
-                h = min(req_h, 45)
+            w = min(req_w, int(sw * 0.95))
+            h = min(req_h, 45)
 
-                curr_x = self.root.winfo_x()
-                curr_y = self.root.winfo_y()
+            curr_x = self.root.winfo_x()
+            curr_y = self.root.winfo_y()
 
-                # Keep window above bottom edge of screen
-                if curr_y + h > sh - 5:
-                    curr_y = max(5, sh - h - 5)
+            if curr_y + h > sh - 5:
+                curr_y = max(5, sh - h - 5)
 
-                self.root.geometry(f"{w}x{h}+{curr_x}+{curr_y}")
-
-                # Schedule transition to next page after page_secs
-                self._page_job = self.root.after(int(self._page_secs * 1000), self._step_page)
-
-            self.root.after(0, _render)
+            self.root.geometry(f"{w}x{h}+{curr_x}+{curr_y}")
+            self._page_job = self.root.after(int(self._page_secs * 1000), self._step_page)
         else:
-            # All pages completed -> revert to idle
             self._cancel_paging()
             self._is_showing_answer = False
-            def _revert():
-                self.label_var.set(":")
-                self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
-            self.root.after(0, _revert)
+            self.label_var.set(":")
+            self.root.geometry(f"20x16+{self.root.winfo_x()}+{self.root.winfo_y()}")
+
+    def _fit_prompt_to_context(self, user_prompt: str, system_prompt: str, max_tokens: int) -> str:
+        """Ensures prompt tokens + max_tokens never exceed context window, preventing ValueError crashes."""
+        if not self.llm:
+            return user_prompt
+        try:
+            n_ctx = getattr(self.llm, "n_ctx", lambda: 4096)()
+            budget = n_ctx - max_tokens - 32
+            if budget <= 100:
+                budget = n_ctx - 64
+
+            full_text = f"<|im_start|>system\n{system_prompt}<|im_end|>\n<|im_start|>user\n{user_prompt}<|im_end|>\n<|im_start|>assistant\n"
+            tokens = self.llm.tokenize(full_text.encode("utf-8", errors="replace"))
+            if len(tokens) <= budget:
+                return user_prompt
+
+            excess = len(tokens) - budget
+            log(f"[WARN] Prompt exceeds context budget by {excess} tokens. Trimming to fit...")
+            trim_chars = excess * 4 + 100
+            if len(user_prompt) > trim_chars + 200:
+                head_len = min(600, len(user_prompt) // 4)
+                tail_len = min(1500, len(user_prompt) // 2)
+                user_prompt = user_prompt[:head_len] + "\n...[Context trimmed to fit model window]...\n" + user_prompt[-tail_len:]
+        except Exception as e:
+            log(f"[WARN] Token budget check failed: {e}")
+        return user_prompt
 
     # ── Main flow ─────────────────────────────────────────────────────────────
 
+    def on_hotkey_pressed(self):
+        """Handles hotkey press with debounce and clean interruption of any in-flight task."""
+        now = time.time()
+        if now - self._last_hotkey_time < 0.25:
+            return  # Debounce key repeats
+        self._last_hotkey_time = now
+
+        with self._state_lock:
+            self._active_request_id += 1
+            req_id = self._active_request_id
+            # Signal any currently running task to abort cleanly
+            self._current_abort_event.set()
+            new_abort = threading.Event()
+            self._current_abort_event = new_abort
+            self._is_processing = True
+
+        log(f"[INFO] Hotkey triggered (Request #{req_id})...")
+        threading.Thread(target=self._run_pipeline, args=(req_id, new_abort), daemon=True).start()
+
     def go(self):
+        """Forwarder to on_hotkey_pressed for backwards compatibility."""
+        self.on_hotkey_pressed()
+
+    def _unload_text_model(self):
+        """Unloads the resident text LLM and frees its VRAM/RAM so the vision model can run safely within 4 GB VRAM."""
+        if self.llm is not None:
+            try:
+                self.llm.close()
+            except Exception:
+                pass
+            del self.llm
+            self.llm = None
+            gc.collect()
+
+    def _reload_text_model(self, cfg: dict):
+        """Reloads the active text LLM after the vision model has been unloaded."""
+        if self.llm is not None:
+            return
+        gpu_layers = cfg.get("n_gpu_layers", -1)
+        n_ctx = cfg.get("n_ctx", N_CTX)
+        n_threads = cfg.get("n_threads", N_THREADS)
+        gpu_status = get_gpu_status()
+        if not (gpu_status.get("supports_offload") and gpu_layers != 0):
+            gpu_layers = 0
+        try:
+            self.llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=n_ctx,
+                n_threads=n_threads,
+                n_gpu_layers=gpu_layers,
+                verbose=False
+            )
+        except Exception as e:
+            log(f"[WARN] Text model GPU reload failed ({e}); falling back to CPU...")
+            self.llm = Llama(
+                model_path=str(MODEL_PATH),
+                n_ctx=min(n_ctx, 2048),
+                n_threads=n_threads,
+                n_gpu_layers=0,
+                verbose=False
+            )
+
+    def _run_pipeline(self, req_id: int, abort_event: threading.Event):
+        """Pipeline execution with safe cancellation at every step."""
+        def is_stale():
+            return abort_event.is_set() or req_id != self._active_request_id
+
         self._cancel_hide()
         self._cancel_paging()
         self._is_showing_answer = False
 
-        # Step 0: Check model readiness first before running OCR
-        if self._llm_error:
-            self._set(self._llm_error)
-            self._schedule_hide()
-            return
-
-        if self._llm_loading:
-            self._set("loading...")
-            # Wait up to 60s for model loading to finish
-            for i in range(120):
-                if not self._llm_loading:
+        # Step 0: Check model readiness
+        if self._is_restarting or self._llm_loading:
+            for _ in range(90):
+                if is_stale():
+                    return
+                if not self._is_restarting and not self._llm_loading:
                     break
-                if i % 4 == 0:
-                    dots = "." * ((i // 4) % 4)
-                    self._set(f"loading{dots}")
-                time.sleep(0.5)
+                time.sleep(0.3)
 
         if self.llm is None:
             err_msg = self._llm_error or ("no model" if not MODEL_PATH.exists() else "model error")
             self._set(err_msg)
             self._schedule_hide()
+            with self._state_lock:
+                if req_id == self._active_request_id:
+                    self._is_processing = False
             return
 
         try:
-            # 1. Capture screen
+            # 1. Capture screen (screenshot + Windows OCR)
             self._set("cap")
-            text = capture_text()
-
-            if not text:
-                self._set("no text")
-                self._schedule_hide()
+            if is_stale():
+                return
+            img, text = capture_screen_and_text()
+            if is_stale():
                 return
 
-            if len(text) > 4000:
-                text = text[:4000]
-
-            # 2. RAG & Keyword Matching: find relevant notes and match key terms
             cfg = load_config()
+            run_vis = (img is not None) and should_run_vision(text, cfg)
+
+            if not text and not run_vis:
+                self._set("no text")
+                self._schedule_hide()
+                with self._state_lock:
+                    if req_id == self._active_request_id:
+                        self._is_processing = False
+                return
+
+            if len(text) > 3500:
+                text = text[:3500]
+
+            # 2. Vision stage (strictly sequential: never two models on 4 GB GPU at once)
+            # On 4 GB VRAM (e.g., GTX 1050), Qwen3-4B (~2.8 GB VRAM) + LFM2.5-VL-1.6B (~1.5 GB)
+            # cannot coexist in VRAM. When vision runs on GPU, we unload the text model first,
+            # run vision, fully unload vision, and reload the text model while "vis" is shown.
+            # When vision_always=False and no diagram cues are found, vision is skipped and the
+            # text model stays resident for zero-overhead plain-text latency.
+            vision_desc = ""
+            vis_until = 0.0
+            if run_vis:
+                vis_gpu_layers = int(cfg.get("vision_n_gpu_layers", cfg.get("n_gpu_layers", -1)))
+                text_gpu_layers = int(cfg.get("n_gpu_layers", -1))
+                unloaded_for_vis = False
+                with self._inference_lock:
+                    if is_stale():
+                        return
+                    if vis_gpu_layers != 0 and text_gpu_layers != 0:
+                        log("[VISION] Unloading text model to free 4 GB VRAM before vision stage...")
+                        self._unload_text_model()
+                        unloaded_for_vis = True
+
+                    vision_desc = describe_screen(
+                        img,
+                        ocr_text=text,
+                        cfg=cfg,
+                        abort_event=abort_event,
+                        log_fn=log,
+                    )
+
+                    if is_stale():
+                        if unloaded_for_vis:
+                            threading.Thread(target=self._reload_text_model, args=(cfg,), daemon=True).start()
+                        return
+
+                    # Cosmetic non-blocking "vis" label; text RAG + reload + generation start immediately
+                    vis_secs = float(cfg.get("vis_label_secs", 2))
+                    if vis_secs > 0:
+                        self._set("vis")
+                        vis_until = time.time() + vis_secs
+
+                    if unloaded_for_vis:
+                        log("[VISION] Reloading text model after vision VRAM release...")
+                        self._reload_text_model(cfg)
+
+            if is_stale():
+                return
+
+            # 3. RAG & Keyword Matching: include vision description terms so diagram parts match notes
             rag_limit = cfg.get("rag_max_chars", 6000)
             active_sub = cfg.get("active_subject", "ALL")
-            relevant_notes = find_relevant_context(text, max_chars=rag_limit, target_subject=active_sub)
-            keywords_section = get_keyword_matches_section(text, relevant_notes)
+            rag_query = f"{text}\n{vision_desc}" if vision_desc else text
+            relevant_notes = find_relevant_context(rag_query, max_chars=rag_limit, target_subject=active_sub)
+            if is_stale():
+                return
+            keywords_section = get_keyword_matches_section(rag_query, relevant_notes)
+            if is_stale():
+                return
 
-            # 3. Query model directly via llama_cpp
-            self._set("...")
+            # 4. Query text model safely under exclusive inference lock
+            if time.time() >= vis_until:
+                self._set("...")
             answer = ""
-            try:
-                custom_prompt = cfg.get("custom_system_prompt", "").strip()
-                system_prompt = custom_prompt if custom_prompt else DEFAULT_SYSTEM_PROMPT
-                max_tokens = cfg.get("max_tokens", 220)
-                temp = cfg.get("temperature", 0.0)
 
-                if relevant_notes:
-                    study_notes_block = f"STUDY NOTES (PRIORITY KNOWLEDGE BASE):\n{relevant_notes}\n\n"
-                else:
-                    study_notes_block = "STUDY NOTES: No relevant notes found for this question. (Answer independently using your general knowledge).\n\n"
+            with self._inference_lock:
+                if is_stale():
+                    return
+                if self.llm is None:
+                    self._reload_text_model(cfg)
 
-                user_prompt = (
-                    f"KEYWORD MATCHES:\n{keywords_section}\n\n"
-                    f"{study_notes_block}"
-                    f"SCREEN TEXT:\n{text}\n\n"
-                    f"Answer:"
-                )
+                try:
+                    custom_prompt = cfg.get("custom_system_prompt", "").strip()
+                    system_prompt = custom_prompt if custom_prompt else DEFAULT_SYSTEM_PROMPT
+                    max_tokens = cfg.get("max_tokens", 1024)
+                    temp = cfg.get("temperature", 0.0)
 
-                response = self.llm.create_chat_completion(
-                    messages=[
-                        {"role": "system", "content": system_prompt},
-                        {"role": "user", "content": user_prompt}
-                    ],
-                    max_tokens=max_tokens,
-                    temperature=temp
-                )
-                raw_answer = response["choices"][0]["message"]["content"] or ""
-                # Strip thinking tags if generated (closed or unclosed)
-                clean_answer = re.sub(r"<think>.*?(?:</think>|$)", "", raw_answer, flags=re.DOTALL).strip()
-                answer = clean_answer or raw_answer.strip()
-            except Exception as fe:
-                log(f"[ERROR] Inference error: {fe}")
-                self._set(f"err: {type(fe).__name__}")
-                self._schedule_hide()
+                    if relevant_notes:
+                        study_notes_block = f"[RELEVANT STUDY NOTES]\n{relevant_notes}\n\n"
+                    else:
+                        study_notes_block = "[RELEVANT STUDY NOTES]\nNo relevant notes found for this question. (Answer independently using your general knowledge).\n\n"
+
+                    if vision_desc:
+                        # Truncate vision description if needed so context never overflows
+                        if len(vision_desc) > 1800:
+                            vision_desc = vision_desc[:1800] + "\n...[truncated]"
+                        vision_block = (
+                            f"[SCREEN DESCRIPTION FROM VISION MODEL]\n{vision_desc}\n\n"
+                            "VISION INSTRUCTIONS: When the question asks what a labelled part (A, B, C...) is, "
+                            "or when the options are pictures, use the [SCREEN DESCRIPTION FROM VISION MODEL] lines "
+                            "('A: ...', 'Option B: ...') together with [RELEVANT STUDY NOTES] to identify them and "
+                            "answer in the exact format the question asks for. The OCR text is the exact wording of "
+                            "the question; the screen description only helps with diagrams/figures; if they disagree, "
+                            "trust the OCR text for wording (and let the study notes correct any wrong diagram guesses).\n\n"
+                        )
+                    else:
+                        vision_block = ""
+
+                    user_prompt = (
+                        f"KEYWORD MATCHES:\n{keywords_section}\n\n"
+                        f"[OCR TEXT FROM SCREEN]\n{text}\n\n"
+                        f"{vision_block}"
+                        f"{study_notes_block}"
+                        f"Answer:"
+                    )
+
+                    # Ensure prompt comfortably fits inside context window
+                    user_prompt = self._fit_prompt_to_context(user_prompt, system_prompt, max_tokens)
+
+                    raw_chunks = []
+                    response_stream = self.llm.create_chat_completion(
+                        messages=[
+                            {"role": "system", "content": system_prompt},
+                            {"role": "user", "content": user_prompt}
+                        ],
+                        max_tokens=max_tokens,
+                        temperature=temp,
+                        stream=True
+                    )
+
+                    for chunk in response_stream:
+                        if is_stale():
+                            log(f"[INFO] Request #{req_id} interrupted by user.")
+                            return
+                        delta = chunk.get("choices", [{}])[0].get("delta", {}).get("content", "")
+                        if delta:
+                            raw_chunks.append(delta)
+
+                    raw_answer = "".join(raw_chunks)
+                    # Strip thinking tags if generated (closed or unclosed)
+                    clean_answer = re.sub(r"<think>.*?(?:</think>|$)", "", raw_answer, flags=re.DOTALL).strip()
+                    clean_answer = clean_latex_artifacts(clean_answer)
+                    answer = clean_answer or raw_answer.strip()
+                except Exception as fe:
+                    if is_stale():
+                        return
+                    log(f"[ERROR] Inference error: {fe}")
+                    log("[INFO] Error occurred during inference. Automatically restarting with rolling animation...")
+                    threading.Thread(target=self._recover_model, daemon=True).start()
+                    with self._state_lock:
+                        if req_id == self._active_request_id:
+                            self._is_processing = False
+                    return
+
+            if is_stale():
                 return
 
             # If auto-copy is enabled in settings, copy clean answer to clipboard
@@ -1046,21 +1413,264 @@ class Overlay:
             self._display_answer(answer, page_secs=page_secs)
 
         except Exception as e:
-            log(f"[ERROR] Unexpected error in go(): {e}")
-            self._set(f"err: {type(e).__name__}")
-            self._schedule_hide()
+            if is_stale():
+                return
+            log(f"[ERROR] Unexpected error in pipeline: {e}")
+            log("[INFO] Unexpected pipeline error. Automatically restarting with rolling animation...")
+            threading.Thread(target=self._recover_model, daemon=True).start()
+        finally:
+            with self._state_lock:
+                if req_id == self._active_request_id:
+                    self._is_processing = False
 
     def run(self):
-        self.root.mainloop()
+        """Runs the Tkinter main loop with exception protection."""
+        while True:
+            try:
+                self.root.mainloop()
+                break
+            except KeyboardInterrupt:
+                break
+            except Exception as e:
+                log(f"[CRITICAL] GUI loop exception: {e}")
+                log(traceback.format_exc())
+                time.sleep(0.5)
 
 
-# ── OCR ────────────────────────────────────────────────────────────────────────
+# ── OCR & Chemical Formula Normalizer ─────────────────────────────────────────
 
-def capture_text():
-    """Screenshot → OCR → text string."""
+def _reconstruct_spatial_lines(result: dict) -> str:
+    """Reconstructs reading lines by sorting OCR words by vertical row (y) and horizontal position (x).
+    Prevents winocr from scrambling chemical equations, superscripts, and multi-column options across lines.
+    """
+    if not result or not isinstance(result, dict):
+        return ""
+    lines_data = result.get("lines", [])
+    if not lines_data:
+        return result.get("text", "").strip()
+
+    words = []
+    for line in lines_data:
+        for w in line.get("words", []):
+            txt = w.get("text", "").strip()
+            if not txt:
+                continue
+            rect = w.get("bounding_rect", {})
+            x = float(rect.get("x", 0.0))
+            y = float(rect.get("y", 0.0))
+            h = max(float(rect.get("height", 14.0)), 6.0)
+            width = max(float(rect.get("width", 8.0)), 2.0)
+            words.append({
+                "text": txt,
+                "x": x,
+                "y": y,
+                "cy": y + h * 0.5,
+                "h": h,
+                "w": width
+            })
+
+    if not words:
+        return result.get("text", "").strip()
+
+    words.sort(key=lambda item: item["cy"])
+    rows = []
+    for w in words:
+        placed = False
+        for row in rows:
+            avg_cy = sum(item["cy"] for item in row) / len(row)
+            avg_h = max(sum(item["h"] for item in row) / len(row), 12.0)
+            if abs(w["cy"] - avg_cy) <= max(avg_h * 0.78, 11.5):
+                row.append(w)
+                placed = True
+                break
+        if not placed:
+            rows.append([w])
+
+    out_lines = []
+    for row in rows:
+        row.sort(key=lambda item: item["x"])
+        out_lines.append(" ".join(item["text"] for item in row))
+    return "\n".join(out_lines)
+
+
+def normalize_chemical_ocr(text: str) -> str:
+    """Repairs common Windows OCR misreads on chemical formulas, ionic charges, subscripts, and redox equations."""
+    if not text:
+        return text
+
+    # 1. Reconstruct known chemical equations where winocr drops parenthesized formulas or arrows
+    equation_fixes = [
+        # Fe2(SO4)3 + 2KI -> 2FeSO4 + K2SO4 + I2
+        (r"(?:\+?\s*2\s*K[I1l\]|]\s*)?2\s*FeS[O0]4\s*\+\s*K2S[O0][4,]\s*\+\s*(?:I2|12)",
+         "Fe2(SO4)3 + 2KI -> 2FeSO4 + K2SO4 + I2"),
+        # K2Cr2O7 + SnCl2 -> Cr(OH)3 + SnCl4
+        (r"K2Cr2[O0]7\s*\+?\s*[sS]nC[l1]2\s*(?:->)?\s*(?:Cr[\(i]OH\)?[3g]\s*\+?\s*)?[sS]nC[l1]4",
+         "K2Cr2O7 + SnCl2 -> Cr(OH)3 + SnCl4"),
+        # Cr2O7^2- + Fe2+ -> Cr3+ + Fe3+
+        (r"[cC]r2[O0]7\s*2-?\s*\+\s*Fe2[\+\*].*?Fe3[\+\*]?",
+         "Cr2O7^2- + Fe2+ -> Cr3+ + Fe3+"),
+        # MnO4^-(aq) + I^-(aq) -> MnO2(s) + IO3^-(aq)
+        (r"(?:Mn[O0]4-?\s*\(aq\)\s*\+?\s*(?:[I1]-?\s*\(aq\))?\s*)?Mn[O0]2\s*\(s\)\s*\+\s*[I1][O0]3-?\s*\(aq\)",
+         "MnO4^-(aq) + I^-(aq) -> MnO2(s) + IO3^-(aq)"),
+        # CrO4^2- + S^2- -> Cr(OH)3 + S
+        (r"[cC]r[O0][4a]\s*(?:2-|-)?\s*\+\s*S\s*(?:2-|-)(?:\s*(?:->)?\s*Cr\(?OH\)?3\s*\+\s*S)?",
+         "CrO4^2- + S^2- -> Cr(OH)3 + S"),
+        # N2H4 + MnO4^- -> MnO2 + N2 + H2O
+        (r"(?:N2H4\s*\+\s*)?\+?\s*Mn[O0]4-\s*(?:->)?\s*[mM]n[O0]2\s*\+\s*N2\s*\+\s*H2[O0]",
+         "N2H4 + MnO4^- -> MnO2 + N2 + H2O"),
+        # Cr3+ + Br2 -> CrO4^2- + Br-
+        (r"(?:Cr(?:3\+|3\*)?\s*\+\s*)?Br2\s*(?:->)?\s*[cC]r[O0]4\s*2-\s*(?:\+\s*Br-)?",
+         "Cr3+ + Br2 -> CrO4^2- + Br-"),
+        # Subshell electronic configuration flattening (1s2 -> 1s^2, etc.)
+        (r"\b([1-7][spdf])([1-9]|1[0-4])\b", r"\1^\2"),
+    ]
+    for pat, repl in equation_fixes:
+        text = re.sub(pat, repl, text)
+
+    # 2. Repair individual chemical formulas, oxoanions, halides, and charges
+    token_fixes = [
+        (r"\bC03\s*2-?\b", "CO3^2-"),
+        (r"\bC02\b", "CO2"),
+        (r"\bS04\s*2-\b", "SO4^2-"),
+        (r"\bS04\b", "SO4"),
+        (r"\bS03\s*2-\b", "SO3^2-"),
+        (r"\bS02\b", "SO2"),
+        (r"\bN03\s*-?\b", "NO3^-"),
+        (r"\bN02\b", "NO2"),
+        (r"\bH20\b", "H2O"),
+        (r"\bH2S04\b", "H2SO4"),
+        (r"\bCuS04\b", "CuSO4"),
+        (r"\bFeS04\b", "FeSO4"),
+        (r"\bFe2\(S04\)3\b", "Fe2(SO4)3"),
+        (r"\bK2S04\b", "K2SO4"),
+        (r"\bK2SO,\b", "K2SO4"),
+        (r"\bNa2S04\b", "Na2SO4"),
+        (r"\bNa2S03\b", "Na2SO3"),
+        (r"\bK2Cr207\b", "K2Cr2O7"),
+        (r"\b[cC]r2[O0]7\s*2-?\b", "Cr2O7^2-"),
+        (r"\b[cC]r[O0]4\s*2-\b", "CrO4^2-"),
+        (r"\b[cC]r04\b", "CrO4^2-"),
+        (r"\bKMn04\b", "KMnO4"),
+        (r"\bMn04\s*-\b", "MnO4^-"),
+        (r"\bMn04-\b", "MnO4^-"),
+        (r"\b[mM]n02\b", "MnO2"),
+        (r"\b103\s*-", "IO3^- "),
+        (r"\b103-\b", "IO3^-"),
+        (r"\bC[l1][O0]3\s*-", "ClO3^-"),
+        (r"\bC[l1][oO]-", "ClO^-"),
+        (r"\bCuC12\s+cu\b", "CuCl2 -> Cu+"),
+        (r"\bCuC12\b", "CuCl2"),
+        (r"\b[sS]nC12\b", "SnCl2"),
+        (r"\b[sS]nC14\b", "SnCl4"),
+        (r"\bFeC12\b", "FeCl2"),
+        (r"\bFeC13\b", "FeCl3"),
+        (r"\bNaC1\b", "NaCl"),
+        (r"\bHC1\b", "HCl"),
+        (r"\bC12\b", "Cl2"),
+        (r"\bCriOH\)g\b", "Cr(OH)3"),
+        (r"\bCr\(0H\)3\b", "Cr(OH)3"),
+        (r"\bCr\(0H\)2\b", "Cr(OH)2"),
+        (r"\b2K[1l\]|]\b", "2KI"),
+        (r"\bFe2\*", "Fe2+"),
+        (r"\bFe3\*", "Fe3+"),
+        (r"\bCr3\*", "Cr3+"),
+        (r"\bMn\s+2\+", "Mn2+"),
+    ]
+    for pat, repl in token_fixes:
+        text = re.sub(pat, repl, text)
+
+    # 3. General pattern rules for any unseen chemical formulas misread by OCR:
+    # (a) Convert zero '0' to capital 'O' in any chemical oxide/oxoanion formula (e.g. Pb02 -> PbO2, V205 -> V2O5, As203 -> As2O3)
+    text = re.sub(r"\b([A-Z][a-z]?\d*)0([1-9]?\b)", r"\1O\2", text)
+    text = re.sub(r"\b([A-Z][a-z]?\d*[A-Z][a-z]?\d*)0([1-9]?\b)", r"\1O\2", text)
+    # (b) Convert 'C1' to 'Cl' in any chloride formula (e.g. PbC12 -> PbCl2, HC1 -> HCl, A1C13 -> AlCl3, SnC12 -> SnCl2)
+    text = re.sub(r"([A-Z][a-z]?\d*)C1([1-9]?\b)", r"\1Cl\2", text)
+    text = re.sub(r"\b(\d*)HC1\b", r"\1HCl", text)
+    text = re.sub(r"\b(\d*)C12\b", r"\1Cl2", text)
+
+    return text
+
+
+def clean_latex_artifacts(text: str) -> str:
+    """Removes raw LaTeX formatting ($...$, \\frac{}{}, \\sqrt{}, \\lambda) from answers,
+    converting them into clean, human-readable plain text formulas.
+    """
+    if not text:
+        return text
+
+    # Strip math delimiters
+    text = text.replace('$$', '').replace('$', '')
+
+    # Fix accidental OCR / phonetics for lambda (e.g., 'lander' -> λ) upfront
+    text = re.sub(r'\blander\b', 'λ', text, flags=re.IGNORECASE)
+
+    # Convert common LaTeX symbols to readable Unicode
+    symbol_map = [
+        ('\\alpha', 'α'),
+        ('\\beta', 'β'),
+        ('\\gamma', 'γ'),
+        ('\\delta', 'δ'),
+        ('\\Delta', 'Δ'),
+        ('\\theta', 'θ'),
+        ('\\lambda', 'λ'),
+        ('\\Lambda', 'λ'),
+        ('\\mu', 'μ'),
+        ('\\pi', 'π'),
+        ('\\rho', 'ρ'),
+        ('\\sigma', 'σ'),
+        ('\\Sigma', 'Σ'),
+        ('\\omega', 'ω'),
+        ('\\Omega', 'Ω'),
+        ('\\infty', '∞'),
+        ('\\times', '×'),
+        ('\\div', '÷'),
+        ('\\pm', '±'),
+        ('\\mp', '∓'),
+        ('\\leq', '≤'),
+        ('\\le', '≤'),
+        ('\\geq', '≥'),
+        ('\\ge', '≥'),
+        ('\\neq', '≠'),
+        ('\\approx', '≈'),
+        ('\\to', '→'),
+        ('\\rightarrow', '→'),
+        ('\\leftarrow', '←'),
+        ('\\cdot', '·'),
+        ('\\circ', '°'),
+    ]
+    for pat, sym in symbol_map:
+        text = text.replace(pat, sym)
+
+    # Clean \text{...}, \mathrm{...}, \mathbf{...}
+    text = re.sub(r'\\(?:text|mathrm|mathbf|mathit)\{([^{}]+)\}', r'\1', text)
+
+    # Clean \sqrt[n]{x} and \sqrt{x}
+    text = re.sub(r'\\sqrt\[([^\]]+)\]\{([^{}]+)\}', r'\1√(\2)', text)
+    text = re.sub(r'\\sqrt\{([^{}]+)\}', r'√(\1)', text)
+
+    # Clean nested or simple \frac{A}{B} or frac{A}{B} -> (A)/(B)
+    for _ in range(4):
+        text = re.sub(r'\\?frac\{([^{}]+)\}\{([^{}]+)\}', r'(\1)/(\2)', text)
+
+    # Handle unclosed frac{A}/B or frac{A}{B with optional spaces
+    text = re.sub(r'\\?frac\{([^{}]+)\}\s*/\s*([a-zA-Z0-9_α-ωΑ-Ω\(\)]+)', r'(\1)/(\2)', text)
+    text = re.sub(r'\\?frac\{([^{}]+)\}', r'(\1)', text)
+
+    # Clean stray LaTeX backslashes before common functions
+    text = re.sub(r'\\([a-zA-Z]+)', r'\1', text)
+
+    # Final sweep for any leftover lander
+    text = re.sub(r'\blander\b', 'λ', text, flags=re.IGNORECASE)
+
+    return text
+
+
+def capture_screen_and_text():
+    """Screenshot → (PIL Image, OCR text with Spatial Line Reconstruction & Chemical Formula Normalization)."""
     img = None
     try:
-        with mss.mss() as sct:
+        MSS_Class = getattr(mss, "MSS", None) or getattr(mss, "mss", None)
+        with MSS_Class() as sct:
             mon = sct.monitors[1] if len(sct.monitors) > 1 else sct.monitors[0]
             raw = sct.grab(mon)
             img = Image.frombytes("RGB", raw.size, raw.bgra, "raw", "BGRX")
@@ -1069,16 +1679,27 @@ def capture_text():
             from PIL import ImageGrab
             img = ImageGrab.grab()
         except Exception:
-            return ""
+            return None, ""
 
-    if img is None:
-        return ""
+    if img is None or img.width <= 0 or img.height <= 0:
+        return None, ""
 
     try:
         result = winocr.recognize_pil_sync(img, "en")
-        return result.get("text", "").strip() if result else ""
-    except Exception:
-        return ""
+        if not result:
+            return img, ""
+        spatial_text = _reconstruct_spatial_lines(result)
+        raw_text = spatial_text if spatial_text else result.get("text", "").strip()
+        return img, normalize_chemical_ocr(raw_text).strip()
+    except Exception as e:
+        log(f"[WARN] OCR error: {e}")
+        return img, ""
+
+
+def capture_text():
+    """Screenshot → OCR → Spatial Line Reconstruction → Chemical Formula Normalization."""
+    _, text = capture_screen_and_text()
+    return text
 
 
 if __name__ == "__main__":
@@ -1090,7 +1711,13 @@ if __name__ == "__main__":
         print("=" * 60 + "\n")
         sys.exit(0)
 
-    # Prompt user to select their exam subject for this session
+    # Prompt user to select AI model, GPU/CPU compute mode, vision model, and exam subject
+    interactive_boot = ("--restarting" not in sys.argv)
+    MODEL_PATH = prompt_model_selection(interactive=interactive_boot)
+    compute_mode = prompt_compute_mode(interactive=interactive_boot)
+    vision_choice = prompt_vision_selection(interactive=interactive_boot, compute_mode=compute_mode)
+    CFG = load_config()
+    N_GPU_LAYERS = CFG.get("n_gpu_layers", -1)
     active_subj = prompt_select_subject()
     disp_subj = "ALL SUBJECTS (Auto-Detect)" if active_subj == "ALL" else active_subj.replace("_", " ").title()
 
@@ -1099,6 +1726,20 @@ if __name__ == "__main__":
     print(f"  Active Exam Subject: {disp_subj}")
     print(f"  Hotkey: {HOTKEY}  |  Dismiss/Replay: {DISMISS_HOTKEY}")
     print(f"  Active Model: {MODEL_PATH.name}")
+    print(f"  Compute Mode: {compute_mode.upper()} | Vision: {vision_choice.upper()}")
     print(f"  Log File: {LOG_FILE}")
     print("=======================================================")
-    Overlay().run()
+
+    while True:
+        try:
+            Overlay().run()
+            break
+        except KeyboardInterrupt:
+            break
+        except Exception as e:
+            log(f"[CRITICAL] Top-level assistant crash: {e}")
+            log(traceback.format_exc())
+            time.sleep(1)
+            log("[INFO] Restarting overlay assistant automatically...")
+            if "--restarting" not in sys.argv:
+                sys.argv.append("--restarting")
