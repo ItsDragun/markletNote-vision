@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBT Examination — Visual &amp; Diagram Practice Test</title>
+<title>CBT Examination — Notes-Based Visual &amp; Diagram Practice</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
@@ -212,8 +212,8 @@
 <body>
 <header>
   <div>
-    <div class="brand">MarkletNote CBT — Visual &amp; Diagram Practice Exam</div>
-    <div class="sub">8 Diagram, Circuit, Graph, Geometry &amp; Picture-Option Questions (Press Ctrl+Shift+Z to test assistant)</div>
+    <div class="brand">MarkletNote CBT — Curriculum Notes Visual &amp; Diagram Exam</div>
+    <div class="sub">8 Diagram Questions from your Livestock Farming, Chemistry, Technical Drawing, Biology, Physics &amp; Math notes</div>
   </div>
   <div class="timer" id="timer">15:00</div>
 </header>
@@ -222,7 +222,7 @@
   <section class="card">
     <div class="q-meta">
       <span class="q-num" id="qNum">Question 1 of 8</span>
-      <span class="q-subj" id="qSubj">Biology</span>
+      <span class="q-subj" id="qSubj">Livestock Farming</span>
     </div>
     <div class="q-text" id="qText"></div>
     <div class="diagram-box" id="diagramBox" style="display:none;"></div>
@@ -242,7 +242,7 @@
     <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
     <div class="score-banner" id="scoreBanner"></div>
     <div class="hint-bar">
-      Tip: Keep MarkletNote running and press <b>Ctrl+Shift+Z</b> on any question to test OCR + Vision + Text LLM.
+      Tip: Select <b>ALL SUBJECTS</b> (or the matching subject) in MarkletNote and press <b>Ctrl+Shift+Z</b> to test OCR + Vision + RAG Notes!
     </div>
   </aside>
 </main>
@@ -251,149 +251,158 @@
 const QUESTIONS = [
   {
     id: 1,
-    subject: "Biology",
-    text: "In the animal cell diagram below, what is the part labelled B?",
+    subject: "Livestock Farming",
+    text: "In the earthen fish pond diagram below, identify the parts labelled A, B, C and D. Which structure is labelled C (removes excess rainwater so the dike does not overflow)?",
     diagram: `
-      <svg width="520" height="270" viewBox="0 0 520 270" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="260" cy="135" rx="145" ry="105" fill="#fef9c3" stroke="#1e293b" stroke-width="3"/>
-        <circle cx="260" cy="135" r="42" fill="#bfdbfe" stroke="#1e293b" stroke-width="2.5"/>
-        <circle cx="268" cy="130" r="11" fill="#1d4ed8"/>
-        <ellipse cx="165" cy="110" rx="26" ry="14" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
-        <path d="M146 110 Q155 103 165 110 T184 110" fill="none" stroke="#991b1b" stroke-width="1.8"/>
-        <line x1="400" y1="90" x2="455" y2="65" stroke="#dc2626" stroke-width="2.5"/>
-        <text x="462" y="70" font-size="18" font-weight="bold" fill="#dc2626">A</text>
-        <line x1="292" y1="108" x2="365" y2="38" stroke="#dc2626" stroke-width="2.5"/>
-        <text x="372" y="42" font-size="18" font-weight="bold" fill="#dc2626">B</text>
-        <line x1="145" y1="115" x2="72" y2="115" stroke="#dc2626" stroke-width="2.5"/>
-        <text x="50" y="121" font-size="18" font-weight="bold" fill="#dc2626">C</text>
-        <line x1="210" y1="195" x2="105" y2="230" stroke="#dc2626" stroke-width="2.5"/>
-        <text x="84" y="236" font-size="18" font-weight="bold" fill="#dc2626">D</text>
+      <svg width="540" height="250" viewBox="0 0 540 250" xmlns="http://www.w3.org/2000/svg">
+        <rect x="90" y="55" width="360" height="140" rx="6" fill="#bae6fd" stroke="#78350f" stroke-width="14"/>
+        <rect x="40" y="75" width="60" height="14" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+        <polygon points="88,78 98,82 88,86" fill="#0f172a"/>
+        <text x="18" y="87" font-size="18" font-weight="bold" fill="#dc2626">A</text>
+        <line x1="270" y1="55" x2="270" y2="22" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="263" y="18" font-size="18" font-weight="bold" fill="#dc2626">B</text>
+        <rect x="440" y="75" width="60" height="14" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+        <text x="508" y="87" font-size="18" font-weight="bold" fill="#dc2626">C</text>
+        <rect x="415" y="155" width="18" height="32" fill="#475569" stroke="#0f172a" stroke-width="2"/>
+        <rect x="440" y="164" width="55" height="12" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+        <text x="504" y="175" font-size="18" font-weight="bold" fill="#dc2626">D</text>
+        <text x="270" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#0369a1">FISH POND WATER</text>
       </svg>`,
-    options: ["Cell membrane", "Nucleus", "Mitochondrion", "Cytoplasm"],
-    answer: 1
+    options: ["Inlet", "Dike (Wall)", "Spillway", "Monk / Outlet"],
+    answer: 2
   },
   {
     id: 2,
-    subject: "Physics",
-    text: "Identify the components marked P, Q and R in the electric circuit diagram shown.",
+    subject: "Chemistry",
+    text: "In the electrolytic cell diagram shown, what is the electrode labelled P (connected to the positive terminal where oxidation occurs)?",
     diagram: `
-      <svg width="520" height="270" viewBox="0 0 520 270" xmlns="http://www.w3.org/2000/svg">
-        <rect x="110" y="55" width="300" height="165" fill="none" stroke="#0f172a" stroke-width="3"/>
-        <rect x="235" y="40" width="50" height="30" fill="#ffffff"/>
-        <line x1="250" y1="32" x2="250" y2="78" stroke="#0f172a" stroke-width="4"/>
-        <line x1="268" y1="44" x2="268" y2="66" stroke="#0f172a" stroke-width="3"/>
-        <text x="252" y="24" font-size="18" font-weight="bold" fill="#2563eb">P</text>
-        <rect x="394" y="102" width="32" height="72" fill="#ffffff"/>
-        <polyline points="410,102 397,114 423,126 397,138 423,150 397,162 410,174" fill="none" stroke="#0f172a" stroke-width="3"/>
-        <text x="435" y="144" font-size="18" font-weight="bold" fill="#2563eb">Q</text>
-        <circle cx="260" cy="220" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
-        <line x1="245" y1="205" x2="275" y2="235" stroke="#0f172a" stroke-width="2.5"/>
-        <line x1="275" y1="205" x2="245" y2="235" stroke="#0f172a" stroke-width="2.5"/>
-        <text x="253" y="262" font-size="18" font-weight="bold" fill="#2563eb">R</text>
+      <svg width="500" height="270" viewBox="0 0 500 270" xmlns="http://www.w3.org/2000/svg">
+        <path d="M130,105 L130,235 L370,235 L370,105" fill="#e0f2fe" stroke="#0f172a" stroke-width="3"/>
+        <line x1="130" y1="130" x2="370" y2="130" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+        <rect x="175" y="95" width="24" height="110" fill="#64748b" stroke="#0f172a" stroke-width="2.5"/>
+        <rect x="301" y="95" width="24" height="110" fill="#64748b" stroke="#0f172a" stroke-width="2.5"/>
+        <polyline points="187,95 187,40 232,40" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+        <polyline points="313,95 313,40 268,40" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="232" y1="22" x2="232" y2="58" stroke="#0f172a" stroke-width="4"/>
+        <line x1="244" y1="30" x2="244" y2="50" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="256" y1="22" x2="256" y2="58" stroke="#0f172a" stroke-width="4"/>
+        <line x1="268" y1="30" x2="268" y2="50" stroke="#0f172a" stroke-width="2.5"/>
+        <text x="216" y="34" font-size="15" font-weight="bold" fill="#dc2626">+</text>
+        <text x="275" y="34" font-size="15" font-weight="bold" fill="#2563eb">-</text>
+        <text x="152" y="155" font-size="18" font-weight="bold" fill="#dc2626">P</text>
+        <text x="334" y="155" font-size="18" font-weight="bold" fill="#2563eb">Q</text>
+        <text x="250" y="218" text-anchor="middle" font-size="14" font-weight="bold" fill="#0369a1">R (Electrolyte)</text>
       </svg>`,
-    options: [
-      "P: Battery, Q: Resistor, R: Lamp/Bulb",
-      "P: Switch, Q: Capacitor, R: Ammeter",
-      "P: Lamp/Bulb, Q: Battery, R: Resistor",
-      "P: Voltmeter, Q: Switch, R: Battery"
-    ],
+    options: ["Anode", "Cathode", "Salt bridge", "Electrolyte"],
     answer: 0
   },
   {
     id: 3,
     subject: "Technical Drawing",
-    text: "Which of the picture options below shows a screwdriver?",
+    text: "Which of the picture options below shows the standard First-Angle Projection symbol (European / ISO standard)?",
     pictureOptions: [
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="42" width="34" height="36" rx="8" fill="#c68b59" stroke="#111" stroke-width="2.5"/><circle cx="52" cy="60" r="7" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="69,48 175,38 175,68 69,62" fill="#cbd5e1" stroke="#111" stroke-width="2"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="103,18 109,18 111,48 101,48" fill="#cbd5e1" stroke="#111" stroke-width="2"/><line x1="106" y1="48" x2="86" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><line x1="106" y1="48" x2="126" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><circle cx="106" cy="48" r="5" fill="#fff" stroke="#111" stroke-width="2"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="102" y="46" width="14" height="62" fill="#c68b59" stroke="#111" stroke-width="2.5"/><rect x="78" y="22" width="60" height="24" fill="#94a3b8" stroke="#111" stroke-width="2.5"/><polygon points="78,22 56,12 50,24 78,44" fill="#94a3b8" stroke="#111" stroke-width="2.5"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="44" width="44" height="32" rx="10" fill="#f59e0b" stroke="#111" stroke-width="2.5"/><line x1="48" y1="46" x2="48" y2="74" stroke="#111" stroke-width="1.5"/><line x1="60" y1="46" x2="60" y2="74" stroke="#111" stroke-width="1.5"/><rect x="79" y="56" width="76" height="8" fill="#cbd5e1" stroke="#111" stroke-width="2"/><polygon points="155,54 176,56 176,64 155,66" fill="#94a3b8" stroke="#111" stroke-width="2"/></svg>`
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="40,42 95,30 95,90 40,78" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="155" cy="60" r="30" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="155" cy="60" r="16" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="25" y1="60" x2="195" y2="60" stroke="#64748b" stroke-width="1.5" stroke-dasharray="10,4,2,4"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><circle cx="65" cy="60" r="30" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="65" cy="60" r="16" fill="none" stroke="#0f172a" stroke-width="2.5"/><polygon points="125,42 180,30 180,90 125,78" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="25" y1="60" x2="195" y2="60" stroke="#64748b" stroke-width="1.5" stroke-dasharray="10,4,2,4"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="110,20 165,45 165,85 110,108 55,85 55,45" fill="#eff6ff" stroke="#0f172a" stroke-width="2.5"/><polyline points="55,45 110,68 165,45" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="110" y1="68" x2="110" y2="108" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="45" y="30" width="130" height="60" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="45" y1="60" x2="175" y2="60" stroke="#0f172a" stroke-width="2" stroke-dasharray="6,5"/></svg>`
     ],
-    answer: 3
+    answer: 0
   },
   {
     id: 4,
-    subject: "Technical Drawing",
-    text: "Which of the picture options below shows a hammer?",
-    pictureOptions: [
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="98" y="42" width="20" height="64" rx="4" fill="#cbd5e1" stroke="#111" stroke-width="2.5"/><path d="M90,18 L90,34 L126,34 L126,18 L116,18 L116,28 L100,28 L100,18 Z" fill="#cbd5e1" stroke="#111" stroke-width="2.5"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="102" y="46" width="14" height="62" fill="#c68b59" stroke="#111" stroke-width="2.5"/><rect x="78" y="22" width="60" height="24" fill="#94a3b8" stroke="#111" stroke-width="2.5"/><polygon points="78,22 56,12 50,24 78,44" fill="#94a3b8" stroke="#111" stroke-width="2.5"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="103,18 109,18 111,48 101,48" fill="#cbd5e1" stroke="#111" stroke-width="2"/><line x1="106" y1="48" x2="86" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><line x1="106" y1="48" x2="126" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><circle cx="106" cy="48" r="5" fill="#fff" stroke="#111" stroke-width="2"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="42" width="34" height="36" rx="8" fill="#c68b59" stroke="#111" stroke-width="2.5"/><circle cx="52" cy="60" r="7" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="69,48 175,38 175,68 69,62" fill="#cbd5e1" stroke="#111" stroke-width="2"/></svg>`
-    ],
+    subject: "Biology",
+    text: "In the human digestive system diagram below, which organ is labelled B (where pepsin digests proteins in an acidic medium of pH 1.5–2.0)?",
+    diagram: `
+      <svg width="480" height="270" viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+        <rect x="228" y="20" width="22" height="75" fill="#fecdd3" stroke="#0f172a" stroke-width="2.5"/>
+        <path d="M235,95 C295,95 315,155 245,170 C205,178 195,140 225,115 Z" fill="#fda4af" stroke="#0f172a" stroke-width="2.5"/>
+        <path d="M165,105 L220,90 L220,130 L170,132 Z" fill="#b45309" opacity="0.8" stroke="#0f172a" stroke-width="2"/>
+        <path d="M235,170 C215,195 275,205 260,225 C245,245 200,220 230,248" fill="none" stroke="#f97316" stroke-width="10" stroke-linecap="round"/>
+        <line x1="250" y1="55" x2="325" y2="42" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="332" y="47" font-size="18" font-weight="bold" fill="#dc2626">A</text>
+        <line x1="285" y1="135" x2="365" y2="122" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="372" y="128" font-size="18" font-weight="bold" fill="#dc2626">B</text>
+        <line x1="175" y1="115" x2="105" y2="95" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="84" y="100" font-size="18" font-weight="bold" fill="#dc2626">C</text>
+        <line x1="260" y1="220" x2="355" y2="225" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="364" y="231" font-size="18" font-weight="bold" fill="#dc2626">D</text>
+      </svg>`,
+    options: ["Oesophagus", "Stomach", "Liver", "Small Intestine"],
     answer: 1
   },
   {
     id: 5,
     subject: "Physics",
-    text: "From the distance-time graph shown below, calculate the speed of the object.",
+    text: "In the projectile motion trajectory diagram shown, what do P and Q represent respectively?",
     diagram: `
-      <svg width="460" height="260" viewBox="0 0 460 260" xmlns="http://www.w3.org/2000/svg">
-        <line x1="75" y1="215" x2="410" y2="215" stroke="#0f172a" stroke-width="2.5"/>
-        <line x1="75" y1="215" x2="75" y2="25" stroke="#0f172a" stroke-width="2.5"/>
-        <line x1="75" y1="55" x2="355" y2="55" stroke="#cbd5e1" stroke-dasharray="5,5"/>
-        <line x1="355" y1="215" x2="355" y2="55" stroke="#cbd5e1" stroke-dasharray="5,5"/>
-        <line x1="75" y1="215" x2="355" y2="55" stroke="#2563eb" stroke-width="3.5"/>
-        <circle cx="355" cy="55" r="5" fill="#dc2626"/>
-        <text x="48" y="60" font-size="14" font-weight="bold">20</text>
-        <text x="55" y="218" font-size="14" font-weight="bold">0</text>
-        <text x="350" y="235" font-size="14" font-weight="bold">4</text>
-        <text x="200" y="252" font-size="14" font-weight="bold">Time (s)</text>
-        <text x="15" y="130" font-size="14" font-weight="bold" transform="rotate(-90 25,130)">Distance (m)</text>
+      <svg width="520" height="250" viewBox="0 0 520 250" xmlns="http://www.w3.org/2000/svg">
+        <line x1="45" y1="205" x2="475" y2="205" stroke="#0f172a" stroke-width="2.5"/>
+        <path d="M75,205 Q260,15 445,205" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+        <line x1="75" y1="205" x2="135" y2="125" stroke="#16a34a" stroke-width="2.5"/>
+        <polygon points="131,122 140,119 138,129" fill="#16a34a"/>
+        <text x="112" y="122" font-size="15" font-weight="bold" fill="#16a34a">u</text>
+        <text x="108" y="196" font-size="14" font-weight="bold">θ</text>
+        <line x1="260" y1="205" x2="260" y2="110" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,4"/>
+        <text x="268" y="158" font-size="18" font-weight="bold" fill="#dc2626">P</text>
+        <line x1="75" y1="226" x2="445" y2="226" stroke="#7c3aed" stroke-width="2.5"/>
+        <text x="255" y="244" font-size="18" font-weight="bold" fill="#7c3aed">Q</text>
       </svg>`,
-    options: ["4 m/s", "5 m/s", "16 m/s", "80 m/s"],
-    answer: 1
+    options: [
+      "P: Maximum height (H), Q: Horizontal range (R)",
+      "P: Horizontal range (R), Q: Time of flight (T)",
+      "P: Initial velocity (u), Q: Acceleration (g)",
+      "P: Angle of projection, Q: Maximum height (H)"
+    ],
+    answer: 0
   },
   {
     id: 6,
-    subject: "Biology",
-    text: "In the food chain diagram shown, which organism is the secondary consumer?",
-    diagram: `
-      <svg width="540" height="140" viewBox="0 0 540 140" xmlns="http://www.w3.org/2000/svg">
-        <rect x="15" y="45" width="90" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
-        <text x="60" y="72" text-anchor="middle" font-size="14" font-weight="bold">Grass</text>
-        <line x1="105" y1="67" x2="140" y2="67" stroke="#0f172a" stroke-width="2.5"/>
-        <polygon points="140,62 150,67 140,72" fill="#0f172a"/>
-        <rect x="150" y="45" width="110" height="44" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
-        <text x="205" y="72" text-anchor="middle" font-size="14" font-weight="bold">Grasshopper</text>
-        <line x1="260" y1="67" x2="295" y2="67" stroke="#0f172a" stroke-width="2.5"/>
-        <polygon points="295,62 305,67 295,72" fill="#0f172a"/>
-        <rect x="305" y="45" width="85" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-        <text x="347" y="72" text-anchor="middle" font-size="14" font-weight="bold">Frog</text>
-        <line x1="390" y1="67" x2="425" y2="67" stroke="#0f172a" stroke-width="2.5"/>
-        <polygon points="425,62 435,67 425,72" fill="#0f172a"/>
-        <rect x="435" y="45" width="90" height="44" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
-        <text x="480" y="72" text-anchor="middle" font-size="14" font-weight="bold">Snake</text>
-      </svg>`,
-    options: ["Grass", "Grasshopper", "Frog", "Snake"],
-    answer: 2
+    subject: "Physics",
+    text: "Which of the picture options below shows a single fixed pulley (velocity ratio = 1)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><line x1="75" y1="12" x2="145" y2="12" stroke="#0f172a" stroke-width="4"/><line x1="110" y1="12" x2="110" y2="42" stroke="#0f172a" stroke-width="2.5"/><circle cx="110" cy="48" r="20" fill="#cbd5e1" stroke="#0f172a" stroke-width="2.5"/><line x1="90" y1="48" x2="90" y2="95" stroke="#0f172a" stroke-width="2.5"/><rect x="78" y="95" width="24" height="16" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/><line x1="130" y1="48" x2="130" y2="104" stroke="#dc2626" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="40,98 180,98 180,38" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/><rect x="100" y="54" width="26" height="18" transform="rotate(-23 113 63)" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="100,98 120,98 110,76" fill="#64748b" stroke="#0f172a" stroke-width="2"/><line x1="35" y1="76" x2="185" y2="76" stroke="#0f172a" stroke-width="5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><circle cx="95" cy="60" r="34" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/><circle cx="95" cy="60" r="12" fill="#94a3b8" stroke="#0f172a" stroke-width="2.5"/><rect x="107" y="54" width="60" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`
+    ],
+    answer: 0
   },
   {
     id: 7,
-    subject: "Chemistry",
-    text: "Which of the picture options below shows a conical flask?",
-    pictureOptions: [
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="75" y="25" width="70" height="75" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/><line x1="70" y1="25" x2="150" y2="25" stroke="#0f172a" stroke-width="3"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="96,20 124,20 124,45 158,100 62,100 96,45" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><path d="M96,20 L96,86 A14,14 0 0,0 124,86 L124,20 Z" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/></svg>`,
-      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="94" y="18" width="32" height="80" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/><rect x="80" y="98" width="60" height="7" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`
-    ],
+    subject: "Mathematics",
+    text: "From the coordinate geometry graph shown, calculate the gradient m of the straight line passing through (1, 2) and (3, 8).",
+    diagram: `
+      <svg width="460" height="260" viewBox="0 0 460 260" xmlns="http://www.w3.org/2000/svg">
+        <line x1="80" y1="215" x2="400" y2="215" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="80" y1="215" x2="80" y2="25" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="120" y1="185" x2="320" y2="45" stroke="#2563eb" stroke-width="3"/>
+        <circle cx="160" cy="157" r="5" fill="#dc2626"/>
+        <circle cx="280" cy="73" r="5" fill="#dc2626"/>
+        <text x="168" y="166" font-size="14" font-weight="bold">(1, 2)</text>
+        <text x="288" y="75" font-size="14" font-weight="bold">(3, 8)</text>
+        <text x="392" y="233" font-size="14" font-weight="bold">x</text>
+        <text x="64" y="32" font-size="14" font-weight="bold">y</text>
+      </svg>`,
+    options: ["2", "3", "4", "6"],
     answer: 1
   },
   {
     id: 8,
-    subject: "Mathematics",
-    text: "Calculate the length x of the hypotenuse in the right-angled triangle shown.",
+    subject: "Further Mathematics",
+    text: "In the curve diagram shown, the straight line touches y = x² at the point (2, 4). What is the gradient of this tangent line at x = 2?",
     diagram: `
-      <svg width="420" height="240" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg">
-        <polygon points="100,195 310,195 100,50" fill="#eff6ff" stroke="#0f172a" stroke-width="3"/>
-        <rect x="100" y="177" width="18" height="18" fill="none" stroke="#0f172a" stroke-width="2"/>
-        <text x="58" y="128" font-size="16" font-weight="bold">3 cm</text>
-        <text x="195" y="218" font-size="16" font-weight="bold">4 cm</text>
-        <text x="220" y="112" font-size="18" font-weight="bold" fill="#dc2626">x</text>
+      <svg width="460" height="250" viewBox="0 0 460 250" xmlns="http://www.w3.org/2000/svg">
+        <line x1="70" y1="210" x2="400" y2="210" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="140" y1="225" x2="140" y2="20" stroke="#0f172a" stroke-width="2.5"/>
+        <path d="M90,115 Q140,295 290,45" fill="none" stroke="#2563eb" stroke-width="3"/>
+        <line x1="165" y1="190" x2="310" y2="55" stroke="#dc2626" stroke-width="2.5"/>
+        <circle cx="242" cy="118" r="5" fill="#dc2626"/>
+        <text x="252" y="124" font-size="14" font-weight="bold">(2, 4)</text>
+        <text x="295" y="45" font-size="14" font-weight="bold" fill="#2563eb">y = x²</text>
+        <text x="180" y="160" font-size="13" font-weight="bold" fill="#dc2626">Tangent</text>
       </svg>`,
-    options: ["5 cm", "6 cm", "7 cm", "12 cm"],
-    answer: 0
+    options: ["2", "4", "8", "16"],
+    answer: 1
   }
 ];
 
