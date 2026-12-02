@@ -67,7 +67,7 @@ MarkletNote is now **100% portable and self-contained**. All Python runtimes, VC
 
 ### Keyboard Shortcuts
 * **`Ctrl + Shift + Z`**: Fast OCR-only capture (no vision model), match study notes, and display answer.
-* **`Ctrl + Shift + V`**: Capture screen with **OCR + Vision Model** (for diagrams, charts, circuits, and picture options).
+* **`Ctrl + Alt + Z`**: Capture screen with **OCR + Vision Model** (for diagrams, charts, circuits, and picture options).
 * **`Ctrl + Shift + X`**: Dismiss visible answer immediately, or replay the last answer if it has hidden.
 
 ---
@@ -106,7 +106,7 @@ Edit visually in **`settings.bat`** or via `config.json`:
 | `max_tokens` | `220` | Maximum token limit generated for answers |
 | `rag_max_chars` | `6000` | Maximum characters of matched notes injected into prompt |
 | `hotkey` | `ctrl+shift+z` | Global shortcut for fast OCR-only capture (no vision model) |
-| `vision_hotkey` | `ctrl+shift+v` | Global shortcut for OCR + Vision model capture (diagrams/pictures) |
+| `vision_hotkey` | `ctrl+alt+z` | Global shortcut for OCR + Vision model capture (diagrams/pictures) |
 | `dismiss_hotkey` | `ctrl+shift+x` | Global keyboard shortcut to hide or replay answer |
 | `auto_hide_secs` | `10` | Seconds before direct answer overlay auto-hides |
 | `theory_page_secs`| `6` | Duration (seconds) each 2-line page of a theory answer stays on screen |

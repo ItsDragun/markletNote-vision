@@ -111,7 +111,7 @@ DEFAULT_CONFIG = {
     "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
     "active_subject": "ALL",
     "hotkey": "ctrl+shift+z",
-    "vision_hotkey": "ctrl+shift+v",
+    "vision_hotkey": "ctrl+alt+z",
     "dismiss_hotkey": "ctrl+shift+x",
     "auto_hide_secs": 10,
     "theory_page_secs": 6,

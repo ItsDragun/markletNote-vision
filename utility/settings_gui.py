@@ -1376,10 +1376,10 @@ class SettingsApp(tk.Tk):
         )
 
         # 1b. Vision Trigger Hotkey (OCR + Vision)
-        self.vision_hotkey_var = tk.StringVar(value=self.config_data.get("vision_hotkey", "ctrl+shift+v"))
+        self.vision_hotkey_var = tk.StringVar(value=self.config_data.get("vision_hotkey", "ctrl+alt+z"))
         self._create_setting_row(
             card, "OCR + Vision Capture Hotkey (vision_hotkey)",
-            "Captures screen and runs both Windows OCR and the LFM2.5-VL vision model for diagrams/pictures (Default: ctrl+shift+v; note: Windows does not expose the laptop Fn key to apps).",
+            "Captures screen and runs both Windows OCR and the LFM2.5-VL vision model for diagrams/pictures (Default: ctrl+alt+z).",
             lambda p: tk.Entry(p, textvariable=self.vision_hotkey_var, font=("Segoe UI", 9, "bold"), width=15, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, justify="center")
         )
 

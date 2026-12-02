@@ -42,7 +42,7 @@ except ImportError:
 
 CFG            = load_config()
 HOTKEY         = CFG.get("hotkey", "ctrl+shift+z")
-VISION_HOTKEY  = CFG.get("vision_hotkey", "ctrl+shift+v")
+VISION_HOTKEY  = CFG.get("vision_hotkey", "ctrl+alt+z")
 DISMISS_HOTKEY = CFG.get("dismiss_hotkey", "ctrl+shift+x")
 MODEL_PATH     = get_active_model_path()
 AUTO_HIDE_SECS = CFG.get("auto_hide_secs", 10)
@@ -669,7 +669,7 @@ class Overlay:
 
         # Secret hotkeys with debounce and safe interruption
         # HOTKEY (Ctrl+Shift+Z) = OCR-only (fast, no vision)
-        # VISION_HOTKEY (Ctrl+Shift+V) = OCR + Vision model
+        # VISION_HOTKEY (Ctrl+Alt+Z) = OCR + Vision model
         keyboard.add_hotkey(HOTKEY, lambda: self.on_hotkey_pressed(use_vision=False))
         try:
             if VISION_HOTKEY and VISION_HOTKEY.lower() != HOTKEY.lower():
