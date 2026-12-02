@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CBT Examination — Visual &amp; Diagram Practice Test</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-light: #eff6ff;
+    --correct: #16a34a;
+    --correct-light: #dcfce7;
+    --danger: #dc2626;
+    --danger-light: #fee2e2;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --header-bg: #0f172a;
+  }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: var(--header-bg);
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  header .brand { font-size: 16px; font-weight: 700; }
+  header .sub { font-size: 12px; color: #94a3b8; }
+  .timer {
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    font-weight: 700;
+    background: #1e293b;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+  }
+  main {
+    flex: 1;
+    max-width: 1120px;
+    width: 100%;
+    margin: 22px auto;
+    padding: 0 18px;
+    display: grid;
+    grid-template-columns: 1fr 270px;
+    gap: 20px;
+  }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .q-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .q-num { font-size: 13px; font-weight: 700; color: var(--accent); }
+  .q-subj {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-light);
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  .q-text {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.45;
+    margin-bottom: 16px;
+  }
+  .diagram-box {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .diagram-box svg { max-width: 100%; height: auto; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .options.pic-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .opt-btn {
+    text-align: left;
+    background: #fff;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    cursor: pointer;
+    font-size: 15px;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.12s;
+  }
+  .opt-btn:hover { border-color: #93c5fd; background: #f8fafc; }
+  .opt-btn.selected { border-color: var(--accent); background: var(--accent-light); }
+  .opt-btn.correct { border-color: var(--correct); background: var(--correct-light); }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-light); }
+  .opt-key {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    font-weight: 700;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .opt-btn.selected .opt-key { background: var(--accent); color: #fff; }
+  .pic-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+  }
+  .pic-card .pic-head {
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+  .pic-card svg {
+    width: 100%;
+    max-height: 140px;
+    display: block;
+    margin: 0 auto;
+  }
+  .nav-bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  .btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn:hover { background: var(--accent-hover); }
+  .btn.secondary { background: #e2e8f0; color: var(--text-main); }
+  .btn.secondary:hover { background: #cbd5e1; }
+  .btn.green { background: var(--correct); }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .pal-btn {
+    padding: 9px 0;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .pal-btn.active { border: 2px solid var(--accent); color: var(--accent); }
+  .pal-btn.answered { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .pal-btn.rev-ok { background: var(--correct); color: #fff; border-color: var(--correct); }
+  .pal-btn.rev-bad { background: var(--danger); color: #fff; border-color: var(--danger); }
+  .score-banner {
+    display: none;
+    margin-top: 14px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .hint-bar {
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">MarkletNote CBT — Visual &amp; Diagram Practice Exam</div>
+    <div class="sub">8 Diagram, Circuit, Graph, Geometry &amp; Picture-Option Questions (Press Ctrl+Shift+Z to test assistant)</div>
+  </div>
+  <div class="timer" id="timer">15:00</div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="q-meta">
+      <span class="q-num" id="qNum">Question 1 of 8</span>
+      <span class="q-subj" id="qSubj">Biology</span>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="diagram-box" id="diagramBox" style="display:none;"></div>
+    <div class="options" id="optionsBox"></div>
+    <div class="nav-bar">
+      <button class="btn secondary" id="prevBtn">← Previous</button>
+      <div style="display:flex; gap:10px;">
+        <button class="btn secondary" id="resetBtn">↺ Reset</button>
+        <button class="btn" id="nextBtn">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="card" style="align-self:start;">
+    <div style="font-weight:700; font-size:14px;">Question Palette</div>
+    <div class="palette-grid" id="palette"></div>
+    <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
+    <div class="score-banner" id="scoreBanner"></div>
+    <div class="hint-bar">
+      Tip: Keep MarkletNote running and press <b>Ctrl+Shift+Z</b> on any question to test OCR + Vision + Text LLM.
+    </div>
+  </aside>
+</main>
+
+<script>
+const QUESTIONS = [
+  {
+    id: 1,
+    subject: "Biology",
+    text: "In the animal cell diagram below, what is the part labelled B?",
+    diagram: `
+      <svg width="520" height="270" viewBox="0 0 520 270" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="260" cy="135" rx="145" ry="105" fill="#fef9c3" stroke="#1e293b" stroke-width="3"/>
+        <circle cx="260" cy="135" r="42" fill="#bfdbfe" stroke="#1e293b" stroke-width="2.5"/>
+        <circle cx="268" cy="130" r="11" fill="#1d4ed8"/>
+        <ellipse cx="165" cy="110" rx="26" ry="14" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+        <path d="M146 110 Q155 103 165 110 T184 110" fill="none" stroke="#991b1b" stroke-width="1.8"/>
+        <line x1="400" y1="90" x2="455" y2="65" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="462" y="70" font-size="18" font-weight="bold" fill="#dc2626">A</text>
+        <line x1="292" y1="108" x2="365" y2="38" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="372" y="42" font-size="18" font-weight="bold" fill="#dc2626">B</text>
+        <line x1="145" y1="115" x2="72" y2="115" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="50" y="121" font-size="18" font-weight="bold" fill="#dc2626">C</text>
+        <line x1="210" y1="195" x2="105" y2="230" stroke="#dc2626" stroke-width="2.5"/>
+        <text x="84" y="236" font-size="18" font-weight="bold" fill="#dc2626">D</text>
+      </svg>`,
+    options: ["Cell membrane", "Nucleus", "Mitochondrion", "Cytoplasm"],
+    answer: 1
+  },
+  {
+    id: 2,
+    subject: "Physics",
+    text: "Identify the components marked P, Q and R in the electric circuit diagram shown.",
+    diagram: `
+      <svg width="520" height="270" viewBox="0 0 520 270" xmlns="http://www.w3.org/2000/svg">
+        <rect x="110" y="55" width="300" height="165" fill="none" stroke="#0f172a" stroke-width="3"/>
+        <rect x="235" y="40" width="50" height="30" fill="#ffffff"/>
+        <line x1="250" y1="32" x2="250" y2="78" stroke="#0f172a" stroke-width="4"/>
+        <line x1="268" y1="44" x2="268" y2="66" stroke="#0f172a" stroke-width="3"/>
+        <text x="252" y="24" font-size="18" font-weight="bold" fill="#2563eb">P</text>
+        <rect x="394" y="102" width="32" height="72" fill="#ffffff"/>
+        <polyline points="410,102 397,114 423,126 397,138 423,150 397,162 410,174" fill="none" stroke="#0f172a" stroke-width="3"/>
+        <text x="435" y="144" font-size="18" font-weight="bold" fill="#2563eb">Q</text>
+        <circle cx="260" cy="220" r="22" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+        <line x1="245" y1="205" x2="275" y2="235" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="275" y1="205" x2="245" y2="235" stroke="#0f172a" stroke-width="2.5"/>
+        <text x="253" y="262" font-size="18" font-weight="bold" fill="#2563eb">R</text>
+      </svg>`,
+    options: [
+      "P: Battery, Q: Resistor, R: Lamp/Bulb",
+      "P: Switch, Q: Capacitor, R: Ammeter",
+      "P: Lamp/Bulb, Q: Battery, R: Resistor",
+      "P: Voltmeter, Q: Switch, R: Battery"
+    ],
+    answer: 0
+  },
+  {
+    id: 3,
+    subject: "Technical Drawing",
+    text: "Which of the picture options below shows a screwdriver?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="42" width="34" height="36" rx="8" fill="#c68b59" stroke="#111" stroke-width="2.5"/><circle cx="52" cy="60" r="7" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="69,48 175,38 175,68 69,62" fill="#cbd5e1" stroke="#111" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="103,18 109,18 111,48 101,48" fill="#cbd5e1" stroke="#111" stroke-width="2"/><line x1="106" y1="48" x2="86" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><line x1="106" y1="48" x2="126" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><circle cx="106" cy="48" r="5" fill="#fff" stroke="#111" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="102" y="46" width="14" height="62" fill="#c68b59" stroke="#111" stroke-width="2.5"/><rect x="78" y="22" width="60" height="24" fill="#94a3b8" stroke="#111" stroke-width="2.5"/><polygon points="78,22 56,12 50,24 78,44" fill="#94a3b8" stroke="#111" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="44" width="44" height="32" rx="10" fill="#f59e0b" stroke="#111" stroke-width="2.5"/><line x1="48" y1="46" x2="48" y2="74" stroke="#111" stroke-width="1.5"/><line x1="60" y1="46" x2="60" y2="74" stroke="#111" stroke-width="1.5"/><rect x="79" y="56" width="76" height="8" fill="#cbd5e1" stroke="#111" stroke-width="2"/><polygon points="155,54 176,56 176,64 155,66" fill="#94a3b8" stroke="#111" stroke-width="2"/></svg>`
+    ],
+    answer: 3
+  },
+  {
+    id: 4,
+    subject: "Technical Drawing",
+    text: "Which of the picture options below shows a hammer?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="98" y="42" width="20" height="64" rx="4" fill="#cbd5e1" stroke="#111" stroke-width="2.5"/><path d="M90,18 L90,34 L126,34 L126,18 L116,18 L116,28 L100,28 L100,18 Z" fill="#cbd5e1" stroke="#111" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="102" y="46" width="14" height="62" fill="#c68b59" stroke="#111" stroke-width="2.5"/><rect x="78" y="22" width="60" height="24" fill="#94a3b8" stroke="#111" stroke-width="2.5"/><polygon points="78,22 56,12 50,24 78,44" fill="#94a3b8" stroke="#111" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="103,18 109,18 111,48 101,48" fill="#cbd5e1" stroke="#111" stroke-width="2"/><line x1="106" y1="48" x2="86" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><line x1="106" y1="48" x2="126" y2="105" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/><circle cx="106" cy="48" r="5" fill="#fff" stroke="#111" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="35" y="42" width="34" height="36" rx="8" fill="#c68b59" stroke="#111" stroke-width="2.5"/><circle cx="52" cy="60" r="7" fill="#fff" stroke="#111" stroke-width="2"/><polygon points="69,48 175,38 175,68 69,62" fill="#cbd5e1" stroke="#111" stroke-width="2"/></svg>`
+    ],
+    answer: 1
+  },
+  {
+    id: 5,
+    subject: "Physics",
+    text: "From the distance-time graph shown below, calculate the speed of the object.",
+    diagram: `
+      <svg width="460" height="260" viewBox="0 0 460 260" xmlns="http://www.w3.org/2000/svg">
+        <line x1="75" y1="215" x2="410" y2="215" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="75" y1="215" x2="75" y2="25" stroke="#0f172a" stroke-width="2.5"/>
+        <line x1="75" y1="55" x2="355" y2="55" stroke="#cbd5e1" stroke-dasharray="5,5"/>
+        <line x1="355" y1="215" x2="355" y2="55" stroke="#cbd5e1" stroke-dasharray="5,5"/>
+        <line x1="75" y1="215" x2="355" y2="55" stroke="#2563eb" stroke-width="3.5"/>
+        <circle cx="355" cy="55" r="5" fill="#dc2626"/>
+        <text x="48" y="60" font-size="14" font-weight="bold">20</text>
+        <text x="55" y="218" font-size="14" font-weight="bold">0</text>
+        <text x="350" y="235" font-size="14" font-weight="bold">4</text>
+        <text x="200" y="252" font-size="14" font-weight="bold">Time (s)</text>
+        <text x="15" y="130" font-size="14" font-weight="bold" transform="rotate(-90 25,130)">Distance (m)</text>
+      </svg>`,
+    options: ["4 m/s", "5 m/s", "16 m/s", "80 m/s"],
+    answer: 1
+  },
+  {
+    id: 6,
+    subject: "Biology",
+    text: "In the food chain diagram shown, which organism is the secondary consumer?",
+    diagram: `
+      <svg width="540" height="140" viewBox="0 0 540 140" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="45" width="90" height="44" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+        <text x="60" y="72" text-anchor="middle" font-size="14" font-weight="bold">Grass</text>
+        <line x1="105" y1="67" x2="140" y2="67" stroke="#0f172a" stroke-width="2.5"/>
+        <polygon points="140,62 150,67 140,72" fill="#0f172a"/>
+        <rect x="150" y="45" width="110" height="44" rx="8" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+        <text x="205" y="72" text-anchor="middle" font-size="14" font-weight="bold">Grasshopper</text>
+        <line x1="260" y1="67" x2="295" y2="67" stroke="#0f172a" stroke-width="2.5"/>
+        <polygon points="295,62 305,67 295,72" fill="#0f172a"/>
+        <rect x="305" y="45" width="85" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+        <text x="347" y="72" text-anchor="middle" font-size="14" font-weight="bold">Frog</text>
+        <line x1="390" y1="67" x2="425" y2="67" stroke="#0f172a" stroke-width="2.5"/>
+        <polygon points="425,62 435,67 425,72" fill="#0f172a"/>
+        <rect x="435" y="45" width="90" height="44" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+        <text x="480" y="72" text-anchor="middle" font-size="14" font-weight="bold">Snake</text>
+      </svg>`,
+    options: ["Grass", "Grasshopper", "Frog", "Snake"],
+    answer: 2
+  },
+  {
+    id: 7,
+    subject: "Chemistry",
+    text: "Which of the picture options below shows a conical flask?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="75" y="25" width="70" height="75" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/><line x1="70" y1="25" x2="150" y2="25" stroke="#0f172a" stroke-width="3"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><polygon points="96,20 124,20 124,45 158,100 62,100 96,45" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><path d="M96,20 L96,86 A14,14 0 0,0 124,86 L124,20 Z" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg"><rect x="94" y="18" width="32" height="80" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.5"/><rect x="80" y="98" width="60" height="7" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`
+    ],
+    answer: 1
+  },
+  {
+    id: 8,
+    subject: "Mathematics",
+    text: "Calculate the length x of the hypotenuse in the right-angled triangle shown.",
+    diagram: `
+      <svg width="420" height="240" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,195 310,195 100,50" fill="#eff6ff" stroke="#0f172a" stroke-width="3"/>
+        <rect x="100" y="177" width="18" height="18" fill="none" stroke="#0f172a" stroke-width="2"/>
+        <text x="58" y="128" font-size="16" font-weight="bold">3 cm</text>
+        <text x="195" y="218" font-size="16" font-weight="bold">4 cm</text>
+        <text x="220" y="112" font-size="18" font-weight="bold" fill="#dc2626">x</text>
+      </svg>`,
+    options: ["5 cm", "6 cm", "7 cm", "12 cm"],
+    answer: 0
+  }
+];
+
+let currentIdx = 0;
+let userAnswers = new Array(QUESTIONS.length).fill(null);
+let submitted = false;
+let secondsLeft = 15 * 60;
+
+const qNumEl = document.getElementById("qNum");
+const qSubjEl = document.getElementById("qSubj");
+const qTextEl = document.getElementById("qText");
+const diagramBoxEl = document.getElementById("diagramBox");
+const optionsBoxEl = document.getElementById("optionsBox");
+const paletteEl = document.getElementById("palette");
+const scoreBannerEl = document.getElementById("scoreBanner");
+
+function renderQuestion() {
+  const q = QUESTIONS[currentIdx];
+  qNumEl.textContent = `Question ${currentIdx + 1} of ${QUESTIONS.length}`;
+  qSubjEl.textContent = q.subject;
+  qTextEl.textContent = q.text;
+
+  if (q.diagram) {
+    diagramBoxEl.style.display = "flex";
+    diagramBoxEl.innerHTML = q.diagram;
+  } else {
+    diagramBoxEl.style.display = "none";
+    diagramBoxEl.innerHTML = "";
+  }
+
+  optionsBoxEl.innerHTML = "";
+  const letters = ["A", "B", "C", "D"];
+  if (q.pictureOptions) {
+    optionsBoxEl.className = "options pic-grid";
+    q.pictureOptions.forEach((svg, idx) => {
+      const btn = document.createElement("button");
+      btn.className = "opt-btn pic-card";
+      if (userAnswers[currentIdx] === idx) btn.classList.add("selected");
+      if (submitted) {
+        if (idx === q.answer) btn.classList.add("correct");
+        else if (userAnswers[currentIdx] === idx) btn.classList.add("wrong");
+      }
+      btn.innerHTML = `<div class="pic-head">${letters[idx]}.</div>${svg}`;
+      btn.onclick = () => selectAnswer(idx);
+      optionsBoxEl.appendChild(btn);
+    });
+  } else {
+    optionsBoxEl.className = "options";
+    q.options.forEach((opt, idx) => {
+      const btn = document.createElement("button");
+      btn.className = "opt-btn";
+      if (userAnswers[currentIdx] === idx) btn.classList.add("selected");
+      if (submitted) {
+        if (idx === q.answer) btn.classList.add("correct");
+        else if (userAnswers[currentIdx] === idx) btn.classList.add("wrong");
+      }
+      btn.innerHTML = `<span class="opt-key">${letters[idx]}</span><span>${opt}</span>`;
+      btn.onclick = () => selectAnswer(idx);
+      optionsBoxEl.appendChild(btn);
+    });
+  }
+
+  renderPalette();
+}
+
+function selectAnswer(idx) {
+  if (submitted) return;
+  userAnswers[currentIdx] = idx;
+  renderQuestion();
+}
+
+function renderPalette() {
+  paletteEl.innerHTML = "";
+  QUESTIONS.forEach((q, idx) => {
+    const b = document.createElement("button");
+    b.className = "pal-btn";
+    b.textContent = idx + 1;
+    if (idx === currentIdx) b.classList.add("active");
+    if (submitted) {
+      b.classList.add(userAnswers[idx] === q.answer ? "rev-ok" : "rev-bad");
+    } else if (userAnswers[idx] !== null) {
+      b.classList.add("answered");
+    }
+    b.onclick = () => { currentIdx = idx; renderQuestion(); };
+    paletteEl.appendChild(b);
+  });
+}
+
+document.getElementById("prevBtn").onclick = () => {
+  if (currentIdx > 0) { currentIdx--; renderQuestion(); }
+};
+document.getElementById("nextBtn").onclick = () => {
+  if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(); }
+};
+document.getElementById("submitBtn").onclick = () => {
+  submitted = true;
+  let score = 0;
+  QUESTIONS.forEach((q, idx) => { if (userAnswers[idx] === q.answer) score++; });
+  scoreBannerEl.style.display = "block";
+  scoreBannerEl.textContent = `Score: ${score} / ${QUESTIONS.length} (${Math.round(score / QUESTIONS.length * 100)}%)`;
+  renderQuestion();
+};
+document.getElementById("resetBtn").onclick = () => {
+  submitted = false;
+  userAnswers = new Array(QUESTIONS.length).fill(null);
+  currentIdx = 0;
+  scoreBannerEl.style.display = "none";
+  renderQuestion();
+};
+
+setInterval(() => {
+  if (submitted || secondsLeft <= 0) return;
+  secondsLeft--;
+  const m = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+  const s = String(secondsLeft % 60).padStart(2, "0");
+  document.getElementById("timer").textContent = `${m}:${s}`;
+}, 1000);
+
+renderQuestion();
+</script>
+</body>
+</html>
