@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical Drawing — Diagram CBT Exam</title>
+<link rel="stylesheet" href="cbt_style.css">
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand"><a class="back-link" href="index.html">← All Subjects</a>Technical Drawing — Diagram CBT Exam</div>
+    <div class="sub">Orthographic Projection, Building Sections, Isometric &amp; Lines (from notes/TECHNICAL_DRAWING/)</div>
+  </div>
+  <div class="timer" id="timer">10:00</div>
+</header>
+<main>
+  <section class="card">
+    <div class="q-meta"><span class="q-num" id="qNum"></span><span class="q-subj" id="qSubj"></span></div>
+    <div class="q-text" id="qText"></div>
+    <div class="diagram-box" id="diagramBox" style="display:none;"></div>
+    <div class="options" id="optionsBox"></div>
+    <div class="nav-bar">
+      <button class="btn secondary" id="prevBtn">← Previous</button>
+      <div style="display:flex; gap:10px;"><button class="btn secondary" id="resetBtn">↺ Reset</button><button class="btn" id="nextBtn">Next →</button></div>
+    </div>
+  </section>
+  <aside class="card" style="align-self:start;">
+    <div style="font-weight:700; font-size:14px;">Question Palette</div>
+    <div class="palette-grid" id="palette"></div>
+    <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
+    <div class="score-banner" id="scoreBanner"></div>
+    <div class="hint-bar">Select <b>TECHNICAL_DRAWING</b> in MarkletNote and press <b>Ctrl+Shift+Z</b>.</div>
+  </aside>
+</main>
+<script src="cbt_engine.js"></script>
+<script>
+initDiagramCBT("Technical Drawing", [
+  {
+    text: "Which picture option shows the standard First-Angle Projection symbol (European / ISO standard)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><polygon points="40,42 95,30 95,90 40,78" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="155" cy="60" r="30" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="155" cy="60" r="16" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="25" y1="60" x2="195" y2="60" stroke="#64748b" stroke-width="1.5" stroke-dasharray="10,4,2,4"/></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="65" cy="60" r="30" fill="none" stroke="#0f172a" stroke-width="2.5"/><circle cx="65" cy="60" r="16" fill="none" stroke="#0f172a" stroke-width="2.5"/><polygon points="125,42 180,30 180,90 125,78" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="25" y1="60" x2="195" y2="60" stroke="#64748b" stroke-width="1.5" stroke-dasharray="10,4,2,4"/></svg>`,
+      `<svg viewBox="0 0 220 120"><polygon points="110,20 165,45 165,85 110,108 55,85 55,45" fill="#eff6ff" stroke="#0f172a" stroke-width="2.5"/><polyline points="55,45 110,68 165,45" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="110" y1="68" x2="110" y2="108" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120"><rect x="45" y="30" width="130" height="60" fill="none" stroke="#0f172a" stroke-width="2.5"/><line x1="45" y1="60" x2="175" y2="60" stroke="#0f172a" stroke-width="2" stroke-dasharray="6,5"/></svg>`
+    ],
+    answer: 0
+  },
+  {
+    text: "In First-Angle Orthographic Projection shown below, where is the Plan (Top View) placed relative to the Front Elevation (FE)?",
+    diagram: `<svg width="420" height="220" viewBox="0 0 420 220"><rect x="90" y="35" width="110" height="65" fill="#dbeafe" stroke="#0f172a" stroke-width="2"/><text x="145" y="73" text-anchor="middle" font-weight="bold">Front (FE)</text><rect x="230" y="35" width="100" height="65" fill="#dcfce7" stroke="#0f172a" stroke-width="2"/><text x="280" y="73" text-anchor="middle" font-weight="bold">End View</text><rect x="90" y="125" width="110" height="65" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/><text x="145" y="162" text-anchor="middle" font-weight="bold" fill="#dc2626">P (Plan)</text></svg>`,
+    options: ["Directly below the Front Elevation", "Directly above the Front Elevation", "To the left of the End View", "Inside the End View"],
+    answer: 0
+  },
+  {
+    text: "In the building foundation section diagram below, what is the concrete base labelled F (spreads the wall load onto the soil)?",
+    diagram: `<svg width="420" height="230" viewBox="0 0 420 230"><polygon points="100,85 210,25 320,85" fill="#fca5a5" stroke="#0f172a" stroke-width="2.5"/><rect x="135" y="85" width="150" height="80" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/><rect x="110" y="165" width="200" height="35" fill="#94a3b8" stroke="#dc2626" stroke-width="2.5"/><text x="210" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">F</text></svg>`,
+    options: ["Strip Foundation", "Roof Truss", "Lintel", "Gable Wall"],
+    answer: 0
+  },
+  {
+    text: "Which picture option shows an Isometric Cube (drawn with 30° receding axes)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><polygon points="110,18 168,45 168,85 110,110 52,85 52,45" fill="#eff6ff" stroke="#0f172a" stroke-width="2.5"/><polyline points="52,45 110,70 168,45" fill="none" stroke="#0f172a" stroke-width="2"/><line x1="110" y1="70" x2="110" y2="110" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120"><rect x="65" y="30" width="90" height="60" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="110" cy="60" r="35" fill="#fef3c7" stroke="#0f172a" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><polygon points="110,20 160,95 60,95" fill="#dcfce7" stroke="#0f172a" stroke-width="2.5"/></svg>`
+    ],
+    answer: 0
+  },
+  {
+    text: "Which engineering line type shown below is a Hidden Detail line (short uniform dashes)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><line x1="25" y1="60" x2="195" y2="60" stroke="#0f172a" stroke-width="4"/></svg>`,
+      `<svg viewBox="0 0 220 120"><line x1="25" y1="60" x2="195" y2="60" stroke="#0f172a" stroke-width="3" stroke-dasharray="8,6"/></svg>`,
+      `<svg viewBox="0 0 220 120"><line x1="25" y1="60" x2="195" y2="60" stroke="#0f172a" stroke-width="2" stroke-dasharray="18,5,3,5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><path d="M25,60 Q55,40 85,60 T145,60 T195,60" fill="none" stroke="#0f172a" stroke-width="2.5"/></svg>`
+    ],
+    answer: 1
+  }
+]);
+</script>
+</body>
+</html>

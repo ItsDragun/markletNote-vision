@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Technologies — Diagram CBT Exam</title>
+<link rel="stylesheet" href="cbt_style.css">
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand"><a class="back-link" href="index.html">← All Subjects</a>Digital Technologies — Diagram CBT Exam</div>
+    <div class="sub">Hardware, Spreadsheets, HTML/CSS &amp; Websites (from notes/DIGITAL_TECHNOLOGIES/digital_technologies.txt)</div>
+  </div>
+  <div class="timer" id="timer">10:00</div>
+</header>
+<main>
+  <section class="card">
+    <div class="q-meta"><span class="q-num" id="qNum"></span><span class="q-subj" id="qSubj"></span></div>
+    <div class="q-text" id="qText"></div>
+    <div class="diagram-box" id="diagramBox" style="display:none;"></div>
+    <div class="options" id="optionsBox"></div>
+    <div class="nav-bar">
+      <button class="btn secondary" id="prevBtn">← Previous</button>
+      <div style="display:flex; gap:10px;"><button class="btn secondary" id="resetBtn">↺ Reset</button><button class="btn" id="nextBtn">Next →</button></div>
+    </div>
+  </section>
+  <aside class="card" style="align-self:start;">
+    <div style="font-weight:700; font-size:14px;">Question Palette</div>
+    <div class="palette-grid" id="palette"></div>
+    <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
+    <div class="score-banner" id="scoreBanner"></div>
+    <div class="hint-bar">Select <b>DIGITAL_TECHNOLOGIES</b> in MarkletNote and press <b>Ctrl+Shift+Z</b>.</div>
+  </aside>
+</main>
+<script src="cbt_engine.js"></script>
+<script>
+initDiagramCBT("Digital Technologies", [
+  {
+    text: "In the computer system block diagram below, which component is labelled X (processes data and executes instructions)?",
+    diagram: `<svg width="520" height="190" viewBox="0 0 520 190"><rect x="25" y="65" width="110" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="80" y="95" text-anchor="middle" font-size="14" font-weight="bold">Input</text><rect x="200" y="55" width="120" height="70" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/><text x="260" y="96" text-anchor="middle" font-size="20" font-weight="bold" fill="#dc2626">X</text><rect x="385" y="65" width="110" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="440" y="95" text-anchor="middle" font-size="14" font-weight="bold">Output</text><rect x="200" y="145" width="120" height="34" rx="6" fill="#fef3c7" stroke="#ca8a04" stroke-width="2"/><text x="260" y="167" text-anchor="middle" font-size="13" font-weight="bold">Storage</text><line x1="135" y1="90" x2="200" y2="90" stroke="#0f172a" stroke-width="2.5"/><line x1="320" y1="90" x2="385" y2="90" stroke="#0f172a" stroke-width="2.5"/><line x1="260" y1="125" x2="260" y2="145" stroke="#0f172a" stroke-width="2"/></svg>`,
+    options: ["CPU (Central Processing Unit)", "Monitor", "Printer", "Keyboard"],
+    answer: 0
+  },
+  {
+    text: "In the CSS Box Model diagram shown, which layer is labelled P (the space between the border and the content)?",
+    diagram: `<svg width="420" height="220" viewBox="0 0 420 220"><rect x="40" y="20" width="340" height="180" fill="#fef3c7" stroke="#ca8a04" stroke-width="2" stroke-dasharray="5,4"/><text x="210" y="38" text-anchor="middle" font-size="12" font-weight="bold">Margin</text><rect x="75" y="48" width="270" height="130" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/><text x="210" y="64" text-anchor="middle" font-size="12" font-weight="bold">Border</text><rect x="105" y="72" width="210" height="86" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/><text x="210" y="88" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">P</text><rect x="140" y="96" width="140" height="44" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/><text x="210" y="123" text-anchor="middle" font-size="13" font-weight="bold">Content</text></svg>`,
+    options: ["Padding", "Margin", "Outline", "Viewport"],
+    answer: 0
+  },
+  {
+    text: "In the spreadsheet grid shown, what formula in cell C2 multiplies Quantity (A2) by Price (B2)?",
+    diagram: `<svg width="420" height="170" viewBox="0 0 420 170"><rect x="60" y="25" width="300" height="120" fill="#fff" stroke="#0f172a" stroke-width="2"/><line x1="160" y1="25" x2="160" y2="145" stroke="#0f172a" stroke-width="1.5"/><line x1="260" y1="25" x2="260" y2="145" stroke="#0f172a" stroke-width="1.5"/><line x1="60" y1="65" x2="360" y2="65" stroke="#0f172a" stroke-width="1.5"/><line x1="60" y1="105" x2="360" y2="105" stroke="#0f172a" stroke-width="1.5"/><text x="110" y="50" text-anchor="middle" font-weight="bold">A (Qty)</text><text x="210" y="50" text-anchor="middle" font-weight="bold">B (Price)</text><text x="310" y="50" text-anchor="middle" font-weight="bold">C (Total)</text><text x="110" y="90" text-anchor="middle">5</text><text x="210" y="90" text-anchor="middle">200</text><text x="310" y="90" text-anchor="middle" font-weight="bold" fill="#dc2626">?</text></svg>`,
+    options: ["=A2*B2", "=SUM(A2:B2)", "=A2+B2", "=DIV(A2,B2)"],
+    answer: 0
+  },
+  {
+    text: "In the web publishing diagram below, what does the arrow from Local Computer to Web Server represent?",
+    diagram: `<svg width="480" height="150" viewBox="0 0 480 150"><rect x="30" y="45" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="95" y="80" text-anchor="middle" font-size="13" font-weight="bold">Local Computer</text><rect x="320" y="45" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="385" y="80" text-anchor="middle" font-size="13" font-weight="bold">Web Hosting Server</text><line x1="160" y1="75" x2="310" y2="75" stroke="#dc2626" stroke-width="3"/><polygon points="308,69 320,75 308,81" fill="#dc2626"/><text x="240" y="60" text-anchor="middle" font-size="13" font-weight="bold" fill="#dc2626">Upload / Deploy</text></svg>`,
+    options: ["Publishing / uploading website files to a host", "Formatting a hard drive", "Compiling C++ kernel", "Printing a spreadsheet"],
+    answer: 0
+  },
+  {
+    text: "Which picture option represents a Pie Chart used in spreadsheets to show percentage shares of a whole?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><rect x="45" y="60" width="22" height="40" fill="#3b82f6"/><rect x="85" y="30" width="22" height="70" fill="#16a34a"/><rect x="125" y="48" width="22" height="52" fill="#f59e0b"/></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="110" cy="60" r="38" fill="#3b82f6" stroke="#0f172a" stroke-width="2"/><path d="M110,60 L110,22 A38,38 0 0,1 148,60 Z" fill="#f59e0b" stroke="#0f172a" stroke-width="2"/><path d="M110,60 L148,60 A38,38 0 0,1 90,92 Z" fill="#16a34a" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120"><polyline points="40,95 85,55 130,72 180,25" fill="none" stroke="#2563eb" stroke-width="3.5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="65" cy="80" r="5" fill="#dc2626"/><circle cx="110" cy="45" r="5" fill="#dc2626"/><circle cx="155" cy="70" r="5" fill="#dc2626"/></svg>`
+    ],
+    answer: 1
+  }
+]);
+</script>
+</body>
+</html>

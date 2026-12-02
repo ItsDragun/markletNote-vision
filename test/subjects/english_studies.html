@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Studies — Diagram CBT Exam</title>
+<link rel="stylesheet" href="cbt_style.css">
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand"><a class="back-link" href="index.html">← All Subjects</a>English Studies — Diagram CBT Exam</div>
+    <div class="sub">Affixes, Sentence Types, Consonants, Vowels &amp; Stress (from notes/ENGLISH_STUDIES/english_studies.txt)</div>
+  </div>
+  <div class="timer" id="timer">10:00</div>
+</header>
+<main>
+  <section class="card">
+    <div class="q-meta"><span class="q-num" id="qNum"></span><span class="q-subj" id="qSubj"></span></div>
+    <div class="q-text" id="qText"></div>
+    <div class="diagram-box" id="diagramBox" style="display:none;"></div>
+    <div class="options" id="optionsBox"></div>
+    <div class="nav-bar">
+      <button class="btn secondary" id="prevBtn">← Previous</button>
+      <div style="display:flex; gap:10px;"><button class="btn secondary" id="resetBtn">↺ Reset</button><button class="btn" id="nextBtn">Next →</button></div>
+    </div>
+  </section>
+  <aside class="card" style="align-self:start;">
+    <div style="font-weight:700; font-size:14px;">Question Palette</div>
+    <div class="palette-grid" id="palette"></div>
+    <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
+    <div class="score-banner" id="scoreBanner"></div>
+    <div class="hint-bar">Select <b>ENGLISH_STUDIES</b> in MarkletNote and press <b>Ctrl+Shift+Z</b>.</div>
+  </aside>
+</main>
+<script src="cbt_engine.js"></script>
+<script>
+initDiagramCBT("English Studies", [
+  {
+    text: "In the word-formation diagram for 'unhappiness', what is the part labelled A ('un-')?",
+    diagram: `<svg width="460" height="140" viewBox="0 0 460 140"><rect x="30" y="45" width="110" height="48" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/><text x="85" y="75" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">A: un-</text><rect x="175" y="45" width="110" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="230" y="75" text-anchor="middle" font-size="16" font-weight="bold">happy (root)</text><rect x="320" y="45" width="110" height="48" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="375" y="75" text-anchor="middle" font-size="16" font-weight="bold">-ness</text></svg>`,
+    options: ["Prefix", "Suffix", "Infix", "Root morpheme"],
+    answer: 0
+  },
+  {
+    text: "In the vowel quadrilateral diagram shown, where is the high front vowel /iː/ (as in 'seat') located?",
+    diagram: `<svg width="420" height="220" viewBox="0 0 420 220"><polygon points="90,40 330,40 330,180 175,180" fill="#f8fafc" stroke="#0f172a" stroke-width="2.5"/><circle cx="90" cy="40" r="8" fill="#dc2626"/><text x="68" y="34" font-size="16" font-weight="bold" fill="#dc2626">P</text><circle cx="330" cy="40" r="8" fill="#2563eb"/><text x="344" y="44" font-size="16" font-weight="bold" fill="#2563eb">Q</text><circle cx="175" cy="180" r="8" fill="#16a34a"/><text x="150" y="198" font-size="16" font-weight="bold" fill="#16a34a">R</text><text x="115" y="24" font-size="12" font-weight="bold">Front</text><text x="295" y="24" font-size="12" font-weight="bold">Back</text></svg>`,
+    options: ["Position P (High Front)", "Position Q (High Back)", "Position R (Low)", "Outside the chart"],
+    answer: 0
+  },
+  {
+    text: "In the sentence structure diagram below, what type of sentence is shown (two independent clauses joined by 'but')?",
+    diagram: `<svg width="480" height="150" viewBox="0 0 480 150"><rect x="20" y="50" width="160" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="100" y="80" text-anchor="middle" font-size="13" font-weight="bold">Independent Clause 1</text><rect x="205" y="55" width="70" height="40" rx="6" fill="#fef3c7" stroke="#ca8a04" stroke-width="2"/><text x="240" y="80" text-anchor="middle" font-size="14" font-weight="bold">but</text><rect x="300" y="50" width="160" height="50" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="380" y="80" text-anchor="middle" font-size="13" font-weight="bold">Independent Clause 2</text></svg>`,
+    options: ["Simple sentence", "Compound sentence", "Fragment", "Exclamatory phrase"],
+    answer: 1
+  },
+  {
+    text: "In the syllable stress diagram for 'e-DU-ca-tion', which syllable receives the primary stress?",
+    diagram: `<svg width="460" height="150" viewBox="0 0 460 150"><rect x="40" y="80" width="80" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><text x="80" y="105" text-anchor="middle" font-weight="bold">e-</text><rect x="140" y="40" width="80" height="80" fill="#fecaca" stroke="#dc2626" stroke-width="2.5"/><text x="180" y="85" text-anchor="middle" font-weight="bold" fill="#dc2626">DU</text><rect x="240" y="80" width="80" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><text x="280" y="105" text-anchor="middle" font-weight="bold">-ca-</text><rect x="340" y="80" width="80" height="40" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/><text x="380" y="105" text-anchor="middle" font-weight="bold">-tion</text></svg>`,
+    options: ["First syllable (e-)", "Second syllable (-DU-)", "Third syllable (-ca-)", "Fourth syllable (-tion)"],
+    answer: 1
+  },
+  {
+    text: "Which diagram shows a Complex Sentence (1 independent clause + 1 subordinate/dependent clause)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><rect x="45" y="40" width="130" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="110" y="64" text-anchor="middle" font-size="12" font-weight="bold">1 Independent Clause</text></svg>`,
+      `<svg viewBox="0 0 220 120"><rect x="15" y="40" width="85" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="57" y="64" text-anchor="middle" font-size="11" font-weight="bold">Indep.</text><rect x="120" y="40" width="85" height="40" rx="6" fill="#fef3c7" stroke="#ca8a04" stroke-width="2"/><text x="162" y="64" text-anchor="middle" font-size="11" font-weight="bold">Dependent</text></svg>`,
+      `<svg viewBox="0 0 220 120"><rect x="15" y="40" width="85" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="57" y="64" text-anchor="middle" font-size="11" font-weight="bold">Indep. 1</text><rect x="120" y="40" width="85" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="162" y="64" text-anchor="middle" font-size="11" font-weight="bold">Indep. 2</text></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="110" cy="60" r="30" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/></svg>`
+    ],
+    answer: 1
+  }
+]);
+</script>
+</body>
+</html>

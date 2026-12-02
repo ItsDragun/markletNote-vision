@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physics — Diagram CBT Exam</title>
+<link rel="stylesheet" href="cbt_style.css">
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand"><a class="back-link" href="index.html">← All Subjects</a>Physics — Diagram CBT Exam</div>
+    <div class="sub">Projectiles, Machines, Vectors, Motion Graphs &amp; Gas Laws (from notes/PHYSICS/physics.txt)</div>
+  </div>
+  <div class="timer" id="timer">10:00</div>
+</header>
+<main>
+  <section class="card">
+    <div class="q-meta"><span class="q-num" id="qNum"></span><span class="q-subj" id="qSubj"></span></div>
+    <div class="q-text" id="qText"></div>
+    <div class="diagram-box" id="diagramBox" style="display:none;"></div>
+    <div class="options" id="optionsBox"></div>
+    <div class="nav-bar">
+      <button class="btn secondary" id="prevBtn">← Previous</button>
+      <div style="display:flex; gap:10px;"><button class="btn secondary" id="resetBtn">↺ Reset</button><button class="btn" id="nextBtn">Next →</button></div>
+    </div>
+  </section>
+  <aside class="card" style="align-self:start;">
+    <div style="font-weight:700; font-size:14px;">Question Palette</div>
+    <div class="palette-grid" id="palette"></div>
+    <button class="btn green" id="submitBtn" style="width:100%; margin-top:16px;">Submit Exam</button>
+    <div class="score-banner" id="scoreBanner"></div>
+    <div class="hint-bar">Select <b>PHYSICS</b> in MarkletNote and press <b>Ctrl+Shift+Z</b>.</div>
+  </aside>
+</main>
+<script src="cbt_engine.js"></script>
+<script>
+initDiagramCBT("Physics", [
+  {
+    text: "In the projectile motion trajectory diagram shown, what do P and Q represent respectively?",
+    diagram: `<svg width="500" height="230" viewBox="0 0 500 230"><line x1="40" y1="190" x2="460" y2="190" stroke="#0f172a" stroke-width="2.5"/><path d="M70,190 Q250,10 430,190" fill="none" stroke="#2563eb" stroke-width="3.5"/><line x1="70" y1="190" x2="130" y2="110" stroke="#16a34a" stroke-width="2.5"/><text x="108" y="110" font-size="15" font-weight="bold" fill="#16a34a">u</text><text x="103" y="180" font-size="14" font-weight="bold">θ</text><line x1="250" y1="190" x2="250" y2="100" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5,4"/><text x="258" y="148" font-size="18" font-weight="bold" fill="#dc2626">P</text><line x1="70" y1="210" x2="430" y2="210" stroke="#7c3aed" stroke-width="2.5"/><text x="245" y="226" font-size="18" font-weight="bold" fill="#7c3aed">Q</text></svg>`,
+    options: ["P: Maximum height (H), Q: Horizontal range (R)", "P: Horizontal range (R), Q: Time of flight", "P: Initial velocity, Q: Acceleration", "P: Angle, Q: Maximum height"],
+    answer: 0
+  },
+  {
+    text: "Which picture option shows a single fixed pulley (velocity ratio = 1)?",
+    pictureOptions: [
+      `<svg viewBox="0 0 220 120"><line x1="75" y1="12" x2="145" y2="12" stroke="#0f172a" stroke-width="4"/><line x1="110" y1="12" x2="110" y2="42" stroke="#0f172a" stroke-width="2.5"/><circle cx="110" cy="48" r="20" fill="#cbd5e1" stroke="#0f172a" stroke-width="2.5"/><line x1="90" y1="48" x2="90" y2="95" stroke="#0f172a" stroke-width="2.5"/><rect x="78" y="95" width="24" height="16" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/><line x1="130" y1="48" x2="130" y2="104" stroke="#dc2626" stroke-width="2.5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><polygon points="40,98 180,98 180,38" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/><rect x="100" y="54" width="26" height="18" transform="rotate(-23 113 63)" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`,
+      `<svg viewBox="0 0 220 120"><polygon points="100,98 120,98 110,76" fill="#64748b" stroke="#0f172a" stroke-width="2"/><line x1="35" y1="76" x2="185" y2="76" stroke="#0f172a" stroke-width="5"/></svg>`,
+      `<svg viewBox="0 0 220 120"><circle cx="95" cy="60" r="34" fill="#e2e8f0" stroke="#0f172a" stroke-width="2.5"/><circle cx="95" cy="60" r="12" fill="#94a3b8" stroke="#0f172a" stroke-width="2.5"/><rect x="107" y="54" width="60" height="12" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/></svg>`
+    ],
+    answer: 0
+  },
+  {
+    text: "From the Velocity-Time graph shown, calculate the total distance covered (area under the graph) from t = 0 to t = 6 s.",
+    diagram: `<svg width="440" height="230" viewBox="0 0 440 230"><line x1="70" y1="190" x2="390" y2="190" stroke="#0f172a" stroke-width="2.5"/><line x1="70" y1="190" x2="70" y2="25" stroke="#0f172a" stroke-width="2.5"/><polygon points="70,190 310,60 310,190" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="42" y="65" font-size="14" font-weight="bold">10</text><text x="54" y="195" font-size="14" font-weight="bold">0</text><text x="305" y="210" font-size="14" font-weight="bold">6</text><text x="200" y="224" font-size="13" font-weight="bold">Time (s)</text><text x="15" y="120" font-size="13" font-weight="bold" transform="rotate(-90 20,120)">Velocity (m/s)</text></svg>`,
+    options: ["16 m", "30 m", "60 m", "120 m"],
+    answer: 1
+  },
+  {
+    text: "Two perpendicular forces 3 N and 4 N act at a point as shown. What is the magnitude of the resultant force R?",
+    diagram: `<svg width="380" height="210" viewBox="0 0 380 210"><line x1="90" y1="165" x2="260" y2="165" stroke="#0f172a" stroke-width="3"/><line x1="90" y1="165" x2="90" y2="45" stroke="#0f172a" stroke-width="3"/><line x1="90" y1="165" x2="260" y2="45" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,4"/><text x="170" y="186" font-size="15" font-weight="bold">4 N</text><text x="50" y="110" font-size="15" font-weight="bold">3 N</text><text x="180" y="96" font-size="17" font-weight="bold" fill="#dc2626">R</text></svg>`,
+    options: ["5 N", "7 N", "12 N", "1 N"],
+    answer: 0
+  },
+  {
+    text: "The graph shows Pressure (P) against Volume (V) at constant temperature. Which gas law does this curve represent?",
+    diagram: `<svg width="420" height="210" viewBox="0 0 420 210"><line x1="70" y1="180" x2="370" y2="180" stroke="#0f172a" stroke-width="2.5"/><line x1="70" y1="180" x2="70" y2="25" stroke="#0f172a" stroke-width="2.5"/><path d="M95,40 Q135,145 340,165" fill="none" stroke="#2563eb" stroke-width="3.5"/><text x="210" y="202" font-size="14" font-weight="bold">Volume (V)</text><text x="24" y="115" font-size="14" font-weight="bold" transform="rotate(-90 24,115)">Pressure (P)</text></svg>`,
+    options: ["Boyle's Law", "Charles's Law", "Ohm's Law", "Hooke's Law"],
+    answer: 0
+  }
+]);
+</script>
+</body>
+</html>
