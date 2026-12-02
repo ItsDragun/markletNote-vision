@@ -1367,12 +1367,20 @@ class SettingsApp(tk.Tk):
         card = tk.Frame(frame, bg=CARD_BG, padx=18, pady=14, highlightbackground=CARD_BORDER, highlightthickness=1)
         card.pack(fill=tk.X, pady=6)
 
-        # 1. Trigger Hotkey
+        # 1. Trigger Hotkey (OCR-only)
         self.hotkey_var = tk.StringVar(value=self.config_data.get("hotkey", "ctrl+shift+z"))
         self._create_setting_row(
-            card, "Capture & Answer Trigger Hotkey",
-            "Press this global key combination to take a screen capture, match notes, and display the answer.",
+            card, "OCR-Only Capture Hotkey (hotkey)",
+            "Fast OCR-only capture without running the vision model (Default: ctrl+shift+z).",
             lambda p: tk.Entry(p, textvariable=self.hotkey_var, font=("Segoe UI", 9, "bold"), width=15, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, justify="center")
+        )
+
+        # 1b. Vision Trigger Hotkey (OCR + Vision)
+        self.vision_hotkey_var = tk.StringVar(value=self.config_data.get("vision_hotkey", "ctrl+shift+v"))
+        self._create_setting_row(
+            card, "OCR + Vision Capture Hotkey (vision_hotkey)",
+            "Captures screen and runs both Windows OCR and the LFM2.5-VL vision model for diagrams/pictures (Default: ctrl+shift+v; note: Windows does not expose the laptop Fn key to apps).",
+            lambda p: tk.Entry(p, textvariable=self.vision_hotkey_var, font=("Segoe UI", 9, "bold"), width=15, bg=INPUT_BG, fg=TEXT_MAIN, insertbackground=TEXT_MAIN, bd=1, relief=tk.SOLID, justify="center")
         )
 
         # 2. Dismiss & Replay Hotkey
@@ -1435,6 +1443,7 @@ class SettingsApp(tk.Tk):
     def _save_hotkeys_settings(self):
         updates = {
             "hotkey": self.hotkey_var.get().strip().lower(),
+            "vision_hotkey": self.vision_hotkey_var.get().strip().lower(),
             "dismiss_hotkey": self.dismiss_var.get().strip().lower(),
             "auto_hide_secs": int(self.hide_var.get()),
             "theory_page_secs": int(self.theory_page_var.get()),

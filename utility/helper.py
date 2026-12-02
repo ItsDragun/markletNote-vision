@@ -42,6 +42,7 @@ except ImportError:
 
 CFG            = load_config()
 HOTKEY         = CFG.get("hotkey", "ctrl+shift+z")
+VISION_HOTKEY  = CFG.get("vision_hotkey", "ctrl+shift+v")
 DISMISS_HOTKEY = CFG.get("dismiss_hotkey", "ctrl+shift+x")
 MODEL_PATH     = get_active_model_path()
 AUTO_HIDE_SECS = CFG.get("auto_hide_secs", 10)
@@ -667,7 +668,14 @@ class Overlay:
         threading.Thread(target=self._init_model, daemon=True).start()
 
         # Secret hotkeys with debounce and safe interruption
-        keyboard.add_hotkey(HOTKEY, self.on_hotkey_pressed)
+        # HOTKEY (Ctrl+Shift+Z) = OCR-only (fast, no vision)
+        # VISION_HOTKEY (Ctrl+Shift+V) = OCR + Vision model
+        keyboard.add_hotkey(HOTKEY, lambda: self.on_hotkey_pressed(use_vision=False))
+        try:
+            if VISION_HOTKEY and VISION_HOTKEY.lower() != HOTKEY.lower():
+                keyboard.add_hotkey(VISION_HOTKEY, lambda: self.on_hotkey_pressed(use_vision=True))
+        except Exception as hk_err:
+            log(f"[WARN] Could not register vision_hotkey '{VISION_HOTKEY}': {hk_err}")
         keyboard.add_hotkey(DISMISS_HOTKEY, self.dismiss_or_replay)
 
         # Start adaptive color sampler using Tk event loop (100% thread-safe)
@@ -1147,7 +1155,7 @@ class Overlay:
 
     # ── Main flow ─────────────────────────────────────────────────────────────
 
-    def on_hotkey_pressed(self):
+    def on_hotkey_pressed(self, use_vision: bool = False):
         """Handles hotkey press with debounce and clean interruption of any in-flight task."""
         now = time.time()
         if now - self._last_hotkey_time < 0.25:
@@ -1163,12 +1171,13 @@ class Overlay:
             self._current_abort_event = new_abort
             self._is_processing = True
 
-        log(f"[INFO] Hotkey triggered (Request #{req_id})...")
-        threading.Thread(target=self._run_pipeline, args=(req_id, new_abort), daemon=True).start()
+        mode_lbl = "OCR+VISION" if use_vision else "OCR-ONLY"
+        log(f"[INFO] Hotkey triggered (Request #{req_id}, {mode_lbl})...")
+        threading.Thread(target=self._run_pipeline, args=(req_id, new_abort, use_vision), daemon=True).start()
 
     def go(self):
         """Forwarder to on_hotkey_pressed for backwards compatibility."""
-        self.on_hotkey_pressed()
+        self.on_hotkey_pressed(use_vision=False)
 
     def _unload_text_model(self):
         """Unloads the resident text LLM and frees its VRAM/RAM so the vision model can run safely within 4 GB VRAM."""
@@ -1209,7 +1218,7 @@ class Overlay:
                 verbose=False
             )
 
-    def _run_pipeline(self, req_id: int, abort_event: threading.Event):
+    def _run_pipeline(self, req_id: int, abort_event: threading.Event, use_vision: bool = False):
         """Pipeline execution with safe cancellation at every step."""
         def is_stale():
             return abort_event.is_set() or req_id != self._active_request_id
@@ -1246,7 +1255,7 @@ class Overlay:
                 return
 
             cfg = load_config()
-            run_vis = (img is not None) and should_run_vision(text, cfg)
+            run_vis = bool(use_vision) and (img is not None) and bool(cfg.get("vision_enabled", True))
 
             if not text and not run_vis:
                 self._set("no text")
@@ -1724,7 +1733,7 @@ if __name__ == "__main__":
     print("=======================================================")
     print("  MarkletNote - Screen Reader Assistant")
     print(f"  Active Exam Subject: {disp_subj}")
-    print(f"  Hotkey: {HOTKEY}  |  Dismiss/Replay: {DISMISS_HOTKEY}")
+    print(f"  OCR-Only Hotkey: {HOTKEY}  |  Vision Hotkey: {VISION_HOTKEY}  |  Dismiss: {DISMISS_HOTKEY}")
     print(f"  Active Model: {MODEL_PATH.name}")
     print(f"  Compute Mode: {compute_mode.upper()} | Vision: {vision_choice.upper()}")
     print(f"  Log File: {LOG_FILE}")

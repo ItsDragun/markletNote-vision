@@ -1,7 +1,8 @@
 {
   "active_model": "qwen3-4b-instruct-q4_k_m.gguf",
-  "active_subject": "LIVESTOCK_FARMING",
+  "active_subject": "BIOLOGY",
   "hotkey": "ctrl+shift+z",
+  "vision_hotkey": "ctrl+shift+v",
   "dismiss_hotkey": "ctrl+shift+x",
   "auto_hide_secs": 10,
   "theory_page_secs": 6,
@@ -15,6 +16,7 @@
   "auto_copy_clipboard": false,
   "custom_system_prompt": "",
   "vision_enabled": true,
+  "vision_active_model": "1.6b",
   "vision_model_gpu": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
   "vision_mmproj_gpu": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
   "vision_model_cpu": "LFM2.5-VL-450M-Q8_0.gguf",
